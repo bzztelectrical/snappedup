@@ -136,3 +136,5 @@ Finish with a 4-line summary: daily post title, guide written and guides refresh
 **Standing posting approval (user, 28 Nov 08:26):** "i trust you to post things... you have my approval in bulk". Social posts of our own content (Instagram, TikTok, Pinterest) no longer need a per-batch "post all": build each week's batch and post/schedule it. Rules still apply: links to our site only, never straight to Amazon; affiliate disclosure on every post; no repinning or bulk follows; no forums/Reddit. Volume stays as agreed (Pinterest 5 a day, Instagram and TikTok twice a day) unless the user changes it. Emails to the list are not covered: the footer address is still needed from the user before any send.
 
 **BF live page title (28 Nov):** seoTitle is "Black Friday Weekend & Cyber Monday 2026 UK: Live Deals" to catch weekend and Cyber Monday searches. Keep it until 30 Nov; from 1 Dec switch it to a Christmas deals title.
+
+**Chrome (user, 28 Nov 21:32):** "you're allowed to open anything in chrome". Open tabs/sites as needed without asking. If a tab reports zero size, open one new tab and reuse it for the rest of the run.
