@@ -225,7 +225,7 @@ UK search volumes on Bing over the last 3 months. Google is roughly 20-30x bigge
 - [ ] nintendo-switch-2-bundle-deals-uk: Nintendo Switch 2 bundle deals UK — NOTE 18 Nov pm: passed over for higher-earning Amazon-device topics (consoles pay 1%)
 - [ ] ps5-bundle-deals-uk: PS5 bundle deals UK — NOTE 18 Nov pm: passed over (consoles 1%)
 - [ ] lego-advent-calendar-2026-deals: Lego advent calendar 2026 deals — NOTE 18 Nov pm: overlaps lego-advent-calendar-2026; refresh that page instead
-- [ ] oled-tv-deals-uk: OLED TV deals UK (LG C-series and rivals)
+- [x] oled-tv-deals-uk: OLED TV deals UK (LG C-series and rivals) — published 29 Nov
 - [x] robot-vacuum-deals-uk: Robot vacuum deals UK (written 26 Nov, see section C) — NOTE 19 Nov pm: skipped, no dated Amazon robot-vac prices (only 8 Nov Roborock and 19 Nov Ecovacs brand-site prices, not a partner)
 - [ ] ring-doorbell-deals-uk: Ring doorbell deals UK
 - [x] echo-dot-deals-uk: (written 27 Nov morning run) Echo Dot and Alexa deals UK — NOTE 19 Nov pm: still no dated Amazon Echo prices (PriceSpy doesn't list Amazon for Echo devices; Trusted Reviews/TechRadar live blogs couldn't be fetched). NOTE 18 Nov pm: skipped, no dated UK Echo prices found (only Oct launch prices); retry from 19 Nov when Amazon Black Friday Week starts

@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "slug": "black-friday-2026-live-deals-uk",
   "title": "Black Friday 2026 UK live deals: the best offers right now",
   "seoTitle": "Black Friday Weekend & Cyber Monday 2026 UK: Live Deals",
@@ -9,7 +9,7 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Last checked: Saturday 28 November, 17:53.** Black Friday has passed, but Amazon's Black Friday Week runs until Cyber Monday (30 November) and most of the best prices are still live. The three standouts right now: the **AirPods Pro 3 at £155.98** (a record low), the **Mac mini M6 at £692.70** and the **Dyson V8 Cyclone at £189** (£161 off), all at Amazon.\n\nNew this evening: the **LG B6 65-inch OLED at £1,259.10**, the **JBL Xtreme 4 speaker at £159** (more than half off) and the **Ninja Creami Soft Serve at £224**, all at Amazon. The V8 Cyclone replaces the older V8 at £199.99, and the Ninja AF300UK is now £119.99. We've taken off the LG C6 65-inch (the B6 is £270 cheaper), the De'Longhi Magnifica Evo and the KitchenAid Mini Chopper, as we couldn't re-confirm them today. **PS5 buyers:** most UK bundles have sold out; see our [PS5 guide](/guides/ps5-black-friday-deals-2026/). Prices were reported on 27–28 November, so check the retailer's page before you buy. Many Amazon prices need Prime: a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers the rest of the sale. Today's shortlist is in [Saturday's deals](/deals/2026-11-28-saturday-deals/).",
+  "intro": "**Last checked: Sunday 29 November, morning.** One day to go: Amazon's Black Friday Week ends on Cyber Monday (30 November) and the best prices from the weekend are still live. The three standouts: the **AirPods Pro 3 at £155.98** (a record low), the **Echo Show 8 at £99.99** (half price, also a record low) and the **Dyson V8 Cyclone at £189** (£161 off), all at Amazon.\n\nNew today: the **Echo Show 8** and the **Samsung Galaxy Watch 8 Classic at £289** (£160 off, its lowest yet), both at Amazon, plus the **Dyson Supersonic Origin hair dryer at £174.99** direct from Dyson. Everything else below was re-checked against UK live coverage dated 28 November (TechRadar and T3); no fresher UK prices had been published by Sunday morning, so check the retailer's page before you buy. **PS5 buyers:** most UK bundles have sold out; see our [PS5 guide](/guides/ps5-black-friday-deals-2026/). Many Amazon prices need Prime: a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers the rest of the sale. Today's shortlist is in [Sunday's deals](/deals/2026-11-29-sunday-deals/), and [when is Cyber Monday 2026 UK](/guides/when-is-cyber-monday-2026-uk/) explains what to expect tomorrow.",
   "deals": [
     {
       "name": "Apple AirPods Pro 3",
@@ -30,6 +30,26 @@
       "verdict": "Big drop",
       "verdictLevel": "great",
       "note": "£692.70 at Amazon (T3 and TechRadar UK, 28 November), about £206 off this year's Mac mini. The cheapest way into a new Mac if you already have a screen."
+    },
+    {
+      "name": "Amazon Echo Show 8",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+8",
+      "verdict": "Lowest price",
+      "verdictLevel": "great",
+      "note": "Half price and a record low (TechRadar, 28 November). The Echo Show 5 is £69.99 and the Show 11 £174.99 if you want smaller or bigger."
+    },
+    {
+      "name": "Samsung Galaxy Watch 8 Classic",
+      "retailer": "Amazon",
+      "price": 289,
+      "was": 449,
+      "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+Classic",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£160 off and cheaper than ever, per TechRadar. Android phones only."
     },
     {
       "name": "Dyson V8 Cyclone Cordless Vacuum",
@@ -160,6 +180,16 @@
       "verdict": "Lowest price",
       "verdictLevel": "great",
       "note": "£31.99 at Amazon (TechRadar UK live blog, 28 November), more than half off. The easiest upgrade for an older TV."
+    },
+    {
+      "name": "Dyson Supersonic Origin Hair Dryer",
+      "retailer": "Dyson",
+      "price": 174.99,
+      "was": 249.99,
+      "url": "https://www.dyson.co.uk/search-results?query=Supersonic+Origin",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£75 off direct from Dyson (TechRadar, 28 November). The full Supersonic motor with one smoothing nozzle; see our [Dyson Black Friday deals](/guides/dyson-black-friday-deals-2026/)."
     },
     {
       "name": "ghd Helios Hair Dryer",
