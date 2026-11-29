@@ -82,3 +82,4 @@
 - functions/api/amz.js: token from api.amazon.co.uk (LwA client_credentials, scope creatorsapi::default), searchItems/getItems on creatorsapi.amazon, marketplace www.amazon.co.uk, tag snappedup-21. Title-match ≥60% or no image. Edge cache 24h (errors 1h). Client script adds the photo to Amazon deal cards and points See deal at the product page.
 - 27 Nov 07:56 first test: token OK, searchItems 403 "account does not currently meet the eligibility requirements" = Amazon's up-to-48h review. Re-check scheduled.
 - Credential secret was pasted into chat by the user: once photos work, ask the user to create a second credential, swap it into Cloudflare and delete the first.
+- 29 Nov: user decided NOT to rotate the Creators API credential ("dont care about it being in this chat unless you spot something odd"). Watch for odd signs: unexplained 429s or usage while the site is quiet; if seen, tell the user and recommend rotating then.
