@@ -266,3 +266,5 @@ nav a { white-space: nowrap; }
   .browse-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
 @media (max-width: 380px) { .browse-ad { display: none; } .browse-title::before { content: "Ad · "; font-weight: 600; color: #ffd27a; font-size: 0.8rem; } }
+
+.amz-live { margin: 4px 0 8px; font-size: 0.86rem; font-weight: 700; color: #b12704; }

@@ -351,7 +351,8 @@ function next(){if(busy||stop||!q.length)return;busy=true;var c=q.shift(),a=c.ge
 fetch('/api/amz?'+(a?'asin='+encodeURIComponent(a):'q='+encodeURIComponent(k))).then(function(r){return r.json()}).then(function(j){
 if(!j||!j.ok){if(j&&/rate limit|eligib|paused/.test(j.error||''))stop=true;return}
 var l=document.createElement('a');l.className='deal-img';l.href=j.url;l.rel='sponsored nofollow noopener';l.target='_blank';var i=document.createElement('img');i.src=j.img;i.alt=j.title||'';i.loading='lazy';i.decoding='async';l.appendChild(i);c.insertBefore(l,c.firstChild);c.classList.add('has-img');
-var b=c.querySelector('.deal-bottom .btn');if(b)b.href=j.url;}).catch(function(){}).then(function(){busy=false;setTimeout(next,1100)});}
+var b=c.querySelector('.deal-bottom .btn');if(b)b.href=j.url;
+if(j.priceText&&j.at){var t=new Date(j.at),p=document.createElement('p');p.className='amz-live';p.title='Amazon price at the time shown. Prices and availability can change; the price on Amazon at the time of purchase applies.';p.textContent='Amazon price now: '+j.priceText+' (checked '+t.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' '+t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')';var bot=c.querySelector('.deal-bottom');if(bot)c.insertBefore(p,bot);}}).catch(function(){}).then(function(){busy=false;setTimeout(next,1100)});}
 if(!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);q.push(e.target);next();}})},{rootMargin:'100px'});cards.forEach(function(c){io.observe(c)});})();
 </script>

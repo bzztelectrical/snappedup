@@ -8,7 +8,7 @@ const TOKEN_URLS = ["https://api.amazon.co.uk/auth/o2/token", "https://api.amazo
 const API = "https://creatorsapi.amazon/catalog/v1";
 const MARKET = "www.amazon.co.uk";
 const TAG = "snappedup-21";
-const RESOURCES = ["images.primary.large", "itemInfo.title"];
+const RESOURCES = ["images.primary.large", "itemInfo.title", "offersV2.listings.price", "offersV2.listings.isBuyBoxWinner"];
 
 let cachedToken = null;
 let tokenExpires = 0;
@@ -80,7 +80,13 @@ function shape(it) {
   let url = it?.detailPageURL || `https://www.amazon.co.uk/dp/${it.asin}`;
   if (!/[?&]tag=/.test(url)) url += (url.includes("?") ? "&" : "?") + `tag=${TAG}`;
   if (!img) return { ok: false, error: "no image" };
-  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "" };
+  // Live Amazon price (buy-box listing). Shown with the time it was fetched, as Amazon requires.
+  const ls = it?.offersV2?.listings || [];
+  const l = ls.find((x) => x?.isBuyBoxWinner) || ls[0];
+  const pr = l?.price || {};
+  const amt = pr?.money?.amount ?? pr?.amount ?? null;
+  const disp = pr?.money?.displayAmount || pr?.displayAmount || (amt != null ? `£${Number(amt).toFixed(2)}` : null);
+  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "", price: amt != null ? Number(amt) : null, priceText: disp, at: new Date().toISOString() };
 }
 
 export async function onRequestGet({ request, env, waitUntil }) {
