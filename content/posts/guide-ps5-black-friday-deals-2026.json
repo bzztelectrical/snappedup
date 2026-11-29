@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-10-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "slug": "ps5-black-friday-deals-2026",
   "title": "PS5 Black Friday deals 2026 UK: the best console prices now",
   "seoTitle": "PS5 Black Friday Deals 2026 UK: Stock, PS5 Pro & Controllers",
@@ -9,26 +9,8 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: there's no real PS5 console discount this Black Friday weekend, but the PS5 Digital Edition is in stock at PlayStation Direct at £519.99 (£559.99 with a second DualSense).** Most UK PS5 bundles have sold out since GTA VI launched on 19 November, and the PS5 Pro is near impossible to find (TechRadar, 28 November). EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** is the only bundle still listed, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals: the **DualSense Edge is £149.99 at Amazon**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 headset £229 (both Amazon), the Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal is £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99 and GTA VI £64.95 at Amazon. Amazon's Black Friday Week runs to Cyber Monday, 30 November. Prices last checked on Saturday 28 November 2026 at 2pm. For other gaming and tech deals, see our [Black Friday 2026 live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer: there's no real PS5 console discount this Black Friday weekend, and consoles are now sold out across the UK (T3, Sunday 29 November).** Amazon's PS5 bundle has gone back to pre-order with delivery in mid-January, and the PS5 Pro is near impossible to find. EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** is the only bundle still listed, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals, and Amazon has most of them: the **DualSense Edge is £149.99**, the **Razer BlackShark V3 headset £89.99**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 £229.99 (re-checked Sunday morning). The Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99, Hell Is Us £15.80 and GTA VI £64.95. Last checked Sunday 29 November, 10am.",
   "deals": [
-    {
-      "name": "PS5 Digital Edition (PS5 Slim Digital)",
-      "retailer": "PlayStation Direct",
-      "price": 519.99,
-      "url": "https://direct.playstation.com/en-gb/buy-consoles",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£519.99 at PlayStation Direct, back in stock since Black Friday afternoon (T3, 27 November 3:52pm); TechRadar's PS5 live blog still lists PlayStation Direct as having consoles on 28 November. Not a discount, but Sony's normal price while most shops are sold out."
-    },
-    {
-      "name": "PS5 Digital Edition + second DualSense controller",
-      "retailer": "PlayStation Direct",
-      "price": 559.99,
-      "url": "https://direct.playstation.com/en-gb/buy-consoles",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£559.99 at PlayStation Direct with two DualSense controllers (T3, 27 November 3:52pm). A second pad for £40, cheaper than buying one separately even at Amazon's £42.99."
-    },
     {
       "name": "PS5 Slim Digital Edition + DualSense + £100 EE Game Card",
       "retailer": "EE",
@@ -48,7 +30,7 @@
       "url": "https://www.amazon.co.uk/s?k=DualSense+Edge",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£149.99 at Amazon (TechRadar PS5 live blog, 28 November 10:12), £50 off. Swappable sticks and back paddles; the best pad for competitive players."
+      "note": "£149.99 at Amazon (TechRadar PS5 live blog, 28 November 10:12), £50 off. Swappable sticks and back paddles; the best pad for competitive players. Still listed on Sunday 29 November."
     },
     {
       "name": "Sony DualSense Wireless Controller (White)",
@@ -83,12 +65,22 @@
     {
       "name": "Turtle Beach Stealth Pro 2 Wireless Headset",
       "retailer": "Amazon",
-      "price": 229,
+      "price": 229.99,
       "was": 299.99,
       "url": "https://www.amazon.co.uk/s?k=Turtle+Beach+Stealth+Pro+2",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£229 at Amazon (TechRadar PS5 live blog, 28 November 10:53), £71 off. A premium noise-cancelling gaming headset with swappable batteries."
+      "note": "£229.99 at Amazon (TechRadar PS5 live blog, re-checked Sunday 29 November 8:09am), £70 off. A premium noise-cancelling gaming headset that works on PS5 and PC."
+    },
+    {
+      "name": "Razer BlackShark V3 Gaming Headset",
+      "retailer": "Amazon",
+      "price": 89.99,
+      "was": 149.99,
+      "url": "https://www.amazon.co.uk/s?k=Razer+BlackShark+V3",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£89.99 at Amazon (TechRadar PS5 live blog, updated 29 November), £60 off. A comfortable wired-or-wireless headset at the price of Sony's Pulse Elite."
     },
     {
       "name": "PlayStation Portal (Midnight Black)",
@@ -141,6 +133,16 @@
       "note": "£26 at Amazon (TechRadar UK, 27 November 09:33). One of the best-reviewed RPGs of recent years at about half price."
     },
     {
+      "name": "Hell Is Us (PS5)",
+      "retailer": "Amazon",
+      "price": 15.8,
+      "was": 39.99,
+      "url": "https://www.amazon.co.uk/s?k=Hell+Is+Us+PS5",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£15.80 at Amazon (TechRadar PS5 live blog, 28 November 8:32pm), over 60% off a well-reviewed action adventure."
+    },
+    {
       "name": "PlayStation Store £70 credit (digital code)",
       "retailer": "ShopTo",
       "price": 60.85,
@@ -152,5 +154,5 @@
       "amazonCompare": false
     }
   ],
-  "body": "## PS5 prices to aim for this Black Friday\n\nPS5 prices went up in April 2026: the Digital Edition from £429.99 to £519.99, the disc model from £479.99 to £569.99 and the PS5 Pro from £699.99 to £789.99. That makes last year's deals a less direct guide, but they show how far Sony is willing to go.\n\n- **Black Friday 2025:** Sony's own promotion cut the Digital Edition to £294.99, the disc model to £389.99 and the PS5 Pro to £609.99, and most big retailers matched it. Argos went further on the Pro, selling it for £569.99.\n- **Lowest prices in the last six months (Which?):** about £375 for the Digital Edition, £442 for the disc model and £570 for the Pro.\n- **Our targets for 2026:** under £400 for the Digital Edition, under £450 for the disc model and under £650 for the PS5 Pro. Any of those is a good deal at the new prices.\n\n## Which PS5 should you buy?\n\n**PS5 Digital Edition:** the cheapest way in. Games are bought as downloads from the PlayStation Store, which means no second-hand games. You can add Sony's disc drive later if you change your mind, but it costs extra.\n\n**PS5 with disc drive:** worth the extra if you buy games on disc, trade them in or borrow them, or want to play 4K Blu-rays. Over a few years, cheaper second-hand games can cover the price difference.\n\n**PS5 Pro:** sharper picture and smoother frame rates on a good 4K TV. It doesn't come with a disc drive. Only worth the big premium if you play a lot and have a TV that shows the difference.\n\n**Certified Refurbished:** sold by Sony with a warranty, and £90 to £120 less than new. A sensible choice while new consoles are scarce.\n\n## Will the PS5 be cheaper on Black Friday 2026?\n\nUpdate, 28 November: no. Grand Theft Auto VI came out on 19 November and sold in huge numbers, and many people bought a PS5 to play it. TechRadar says most UK PS5 bundles have now sold out and PS5 Pro stock is almost non-existent, and resellers have pushed prices up sharply.\n\nPlayStation Direct has had the PS5 Digital Edition in stock at £519.99 since Black Friday afternoon, so check there first. What to do: buy only from a big retailer at or near Sony's prices (£519.99 Digital, £569.99 disc, £789.99 Pro), set stock alerts at Argos and Amazon, and accept a bundle if that's all that's in stock. EE's Slim Digital bundle with a £100 EE game card at £644.98 is the only bundle we could confirm today, and it won't ship for about a month. Accessories and games are the genuine PS5 deals: the DualSense Edge is £149.99 at Amazon, the white DualSense £43 at Currys, the Pulse Elite headset £89.99 at PlayStation Direct and this year's big games are cut too (prices checked 28 November). [Check Amazon's DualSense prices](https://www.amazon.co.uk/s?k=DualSense+wireless+controller).\n\n### Why is the PS5 out of stock in the UK?\n\nDemand jumped when GTA VI launched on 19 November, just before Black Friday. Most shops have sold out of consoles and bundles; PlayStation Direct is the most reliable place to find the Digital Edition at Sony's price.\n\n### Is it worth buying a PS5 now or waiting for Cyber Monday?\n\nIf you find a PS5 in stock at a big retailer at Sony's normal price, buy it: with stock this short, waiting for Cyber Monday is more likely to leave you without one. Never pay a reseller hundreds over the normal price; stock usually recovers after the Christmas rush.\n\n### When do PS5 Black Friday deals end?\n\nThey run to Cyber Monday, 30 November. Bundle deals started in mid-November, but most sold out after GTA VI's launch on 19 November, so this year the savings are on games, controllers, headsets and PlayStation Store credit rather than consoles.\n\n### Should I buy a PS5 Digital Edition or the disc version?\n\nDigital if you're happy buying all your games online. Disc if you like second-hand games or lending games to friends, as the savings on games add up.\n\n### Is a refurbished PS5 worth it?\n\nSony's Certified Refurbished consoles are checked and come with a warranty, so they're a safe buy. The Digital Edition was £429.99 when we checked on 22 October; we couldn't confirm today's price, and it may have gone up. With new consoles scarce this year, refurbished is worth a look.\n\nSee also our [Black Friday 2026 guides](/black-friday/), including [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [Lego](/guides/lego-black-friday-deals-2026/), and [what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/)."
+  "body": "## PS5 prices to aim for this Black Friday\n\nPS5 prices went up in April 2026: the Digital Edition from £429.99 to £519.99, the disc model from £479.99 to £569.99 and the PS5 Pro from £699.99 to £789.99. That makes last year's deals a less direct guide, but they show how far Sony is willing to go.\n\n- **Black Friday 2025:** Sony's own promotion cut the Digital Edition to £294.99, the disc model to £389.99 and the PS5 Pro to £609.99, and most big retailers matched it. Argos went further on the Pro, selling it for £569.99.\n- **Lowest prices in the last six months (Which?):** about £375 for the Digital Edition, £442 for the disc model and £570 for the Pro.\n- **Our targets for 2026:** under £400 for the Digital Edition, under £450 for the disc model and under £650 for the PS5 Pro. Any of those is a good deal at the new prices.\n\n## Which PS5 should you buy?\n\n**PS5 Digital Edition:** the cheapest way in. Games are bought as downloads from the PlayStation Store, which means no second-hand games. You can add Sony's disc drive later if you change your mind, but it costs extra.\n\n**PS5 with disc drive:** worth the extra if you buy games on disc, trade them in or borrow them, or want to play 4K Blu-rays. Over a few years, cheaper second-hand games can cover the price difference.\n\n**PS5 Pro:** sharper picture and smoother frame rates on a good 4K TV. It doesn't come with a disc drive. Only worth the big premium if you play a lot and have a TV that shows the difference.\n\n**Certified Refurbished:** sold by Sony with a warranty, and £90 to £120 less than new. A sensible choice while new consoles are scarce.\n\n## Will the PS5 be cheaper on Black Friday 2026?\n\nUpdate, 28 November: no. Grand Theft Auto VI came out on 19 November and sold in huge numbers, and many people bought a PS5 to play it. TechRadar says most UK PS5 bundles have now sold out and PS5 Pro stock is almost non-existent, and resellers have pushed prices up sharply.\n\nPlayStation Direct had the PS5 Digital Edition at £519.99 on Black Friday afternoon, but by Sunday 29 November consoles were sold out across the UK. What to do: buy only from a big retailer at or near Sony's prices (£519.99 Digital, £569.99 disc, £789.99 Pro), set stock alerts at Argos and Amazon, and accept a bundle if that's all that's in stock. EE's Slim Digital bundle with a £100 EE game card at £644.98 is the only bundle we could confirm today, and it won't ship for about a month. Accessories and games are the genuine PS5 deals: the DualSense Edge is £149.99 at Amazon, the white DualSense £43 at Currys, the Pulse Elite headset £89.99 at PlayStation Direct and this year's big games are cut too (prices checked 29 November). [Check Amazon's DualSense prices](https://www.amazon.co.uk/s?k=DualSense+wireless+controller).\n\n### Why is the PS5 out of stock in the UK?\n\nDemand jumped when GTA VI launched on 19 November, just before Black Friday. Most shops have sold out of consoles and bundles; PlayStation Direct has been the most reliable place to find the Digital Edition at Sony's price when it restocks.\n\n### Is it worth buying a PS5 now or waiting for Cyber Monday?\n\nIf you find a PS5 in stock at a big retailer at Sony's normal price, buy it: with stock this short, waiting for Cyber Monday is more likely to leave you without one. Never pay a reseller hundreds over the normal price; stock usually recovers after the Christmas rush.\n\n### When do PS5 Black Friday deals end?\n\nThey run to Cyber Monday, 30 November. Bundle deals started in mid-November, but most sold out after GTA VI's launch on 19 November, so this year the savings are on games, controllers, headsets and PlayStation Store credit rather than consoles.\n\n### Should I buy a PS5 Digital Edition or the disc version?\n\nDigital if you're happy buying all your games online. Disc if you like second-hand games or lending games to friends, as the savings on games add up.\n\n### Is a refurbished PS5 worth it?\n\nSony's Certified Refurbished consoles are checked and come with a warranty, so they're a safe buy. The Digital Edition was £429.99 when we checked on 22 October; we couldn't confirm today's price, and it may have gone up. With new consoles scarce this year, refurbished is worth a look.\n\nSee also our [Black Friday 2026 guides](/black-friday/), including [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [Lego](/guides/lego-black-friday-deals-2026/), and [what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/)."
 }
