@@ -95,3 +95,4 @@ Levers ranked (impact × speed), owner of each:
 5. TikTok to 1,000 followers for the link (mine): more posts that invite follows; track follower count daily.
 6. Paid test (user's money): Pinterest ads £5/day only if clicks earn more than they cost (we earn ~£0.24/click; CPC must be under that).
 Daily targets (bots excluded / Amazon clicks / £): by 6 Dec 300 / 100 / £25; by 13 Dec 450 / 160 / £40; by 20 Dec 600 / 220 / £55.
+- 29 Nov 13:02 SHIPPED: live Amazon price line on every Amazon card ("Amazon price now: £X (checked HH:MM date)") from the Creators API buy-box listing, cached 24h. Judge it by clicks per visit in the next 3 daily reviews (was ~29% on 28 Nov: 40 clicks / 137 visits). Also 15 pins/day started (10 extra published 12:08).
