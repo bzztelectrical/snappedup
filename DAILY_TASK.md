@@ -138,3 +138,9 @@ Finish with a 4-line summary: daily post title, guide written and guides refresh
 **BF live page title (28 Nov):** seoTitle is "Black Friday Weekend & Cyber Monday 2026 UK: Live Deals" to catch weekend and Cyber Monday searches. Keep it until 30 Nov; from 1 Dec switch it to a Christmas deals title.
 
 **Chrome (user, 28 Nov 21:32):** "you're allowed to open anything in chrome". Open tabs/sites as needed without asking. If a tab reports zero size, open one new tab and reuse it for the rest of the run.
+
+**DAILY CRITICAL REVIEW (user, 29 Nov: "be super critical... strive to get expediently better every day"):** every morning at ~08:30:
+1. Pull the numbers in ONE browser_batch: Amazon home (MTD → yesterday's clicks/ordered/dispatched/£ by difference with the last SCORECARD row), Cloudflare Web Analytics bots-excluded last-24h visits + top 5 paths + /tt /ig /pin /fb, Pinterest analytics (outbound clicks), Kit subscriber count.
+2. Compare with yesterday, the same weekday last week, and the daily targets in GROWTH_LOG (29 Nov). Name every number that went backwards and the evidence-based cause. No excuses, no "it's normal".
+3. SHIP at least one concrete improvement the same morning aimed at the weakest number (from the GROWTH_LOG lever list or a better idea), and log it in GROWTH_LOG with how tomorrow's numbers will judge it.
+4. SCORECARD row. Message the user 3 lines: numbers vs yesterday and target, cause, what was shipped. Questions only for decisions that are truly theirs.

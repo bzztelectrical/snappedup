@@ -83,3 +83,15 @@
 - 27 Nov 07:56 first test: token OK, searchItems 403 "account does not currently meet the eligibility requirements" = Amazon's up-to-48h review. Re-check scheduled.
 - Credential secret was pasted into chat by the user: once photos work, ask the user to create a second credential, swap it into Cloudflare and delete the first.
 - 29 Nov: user decided NOT to rotate the Creators API credential ("dont care about it being in this chat unless you spot something odd"). Watch for odd signs: unexplained 429s or usage while the site is quiet; if seen, tell the user and recommend rotating then.
+
+## 29 Nov: "Saturday was a disaster" — the honest maths and the daily routine from now on
+Where we are: Nov MTD £150.71 from 619 clicks = £0.24 per click. £1,000/week = £143/day = ~590 clicks/day. At our 30–45% visit→click rate that's ~1,500 real visits/day. Saturday: 137 visits, 40 clicks, £16.70. We are ~12x short and the trend is NOT fast enough.
+Diagnosis (evidence): conversion is fine (orders/click 20–45%). Traffic is the problem: Google sends ~0 (GSC 8 clicks/28 days), 98% of visits have no referrer, TikTok/Instagram have no clickable link (TikTok blocked until 1,000 followers, IG until 19 Dec), Pinterest is the only tap-through channel and runs at 5 pins/day.
+Levers ranked (impact × speed), owner of each:
+1. Clicks per visit (mine): official photos live 29 Nov; next: live Amazon prices on cards, a photo "top pick" box above the fold on every guide. Target visit→click 45%+.
+2. Pinterest volume (mine, raised to 15/day 29 Nov after "up the game massively"): Christmas gift searches peak in December and every pin links straight to a guide. Schedule evenings, read outbound clicks per pin daily, make more of what works.
+3. Google (mine): move page-2 pages to page 1 (treadmill, Airwrap price, Ring, KU, Prime) and publish Christmas long-tail guides daily; request indexing for every refreshed page.
+4. Email (needs the user's footer address): first send Cyber Monday.
+5. TikTok to 1,000 followers for the link (mine): more posts that invite follows; track follower count daily.
+6. Paid test (user's money): Pinterest ads £5/day only if clicks earn more than they cost (we earn ~£0.24/click; CPC must be under that).
+Daily targets (bots excluded / Amazon clicks / £): by 6 Dec 300 / 100 / £25; by 13 Dec 450 / 160 / £40; by 20 Dec 600 / 220 / £55.
