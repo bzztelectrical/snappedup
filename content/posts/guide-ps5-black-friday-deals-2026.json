@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-10-22",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "slug": "ps5-black-friday-deals-2026",
   "title": "PS5 Black Friday deals 2026 UK: the best console prices now",
   "seoTitle": "PS5 Black Friday Deals 2026 UK: Stock, PS5 Pro & Controllers",
@@ -9,8 +9,17 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: there's no real PS5 console discount this Black Friday weekend, and consoles are now sold out across the UK (T3, Sunday 29 November).** Amazon's PS5 bundle has gone back to pre-order with delivery in mid-January, and the PS5 Pro is near impossible to find. EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** is the only bundle still listed, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals, and Amazon has most of them: the **DualSense Edge is £149.99**, the **Razer BlackShark V3 headset £89.99**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 £229.99 (re-checked Sunday morning). The Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99, Hell Is Us £15.80 and GTA VI £64.95. Last checked Sunday 29 November, 10am.",
+  "intro": "**Short answer: there's still no big PS5 console discount on Cyber Monday, and stock is very limited (T3, Monday 30 November).** The best console deal this morning is the **PS5 Digital Edition with two DualSense controllers at £559 at PlayStation Direct**; Amazon's 1TB bundle with two pads is £609.99 but is thought to be sold out. EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** was still listed on 28 November, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals, and Amazon has most of them: the **DualSense Edge is £149.99**, the **Razer BlackShark V3 headset £89.99**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 £229.99 (last checked over the weekend). The Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99, Hell Is Us £15.80 and GTA VI £64.99. Cyber Monday is the last day of most sales. Last checked Monday 30 November, 10:15am.",
   "deals": [
+    {
+      "name": "PS5 Digital Edition (825GB) + two DualSense controllers",
+      "retailer": "PlayStation Direct",
+      "price": 559,
+      "url": "https://direct.playstation.com/en-gb/",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£559 at PlayStation Direct on Cyber Monday morning (T3 live blog, 30 November, 9:27am), about 5% off with a second controller included. Stock is limited, so it may sell out today. Amazon's PS5 1TB bundle with two pads is £609.99 but is thought to be sold out."
+    },
     {
       "name": "PS5 Slim Digital Edition + DualSense + £100 EE Game Card",
       "retailer": "EE",
@@ -95,12 +104,12 @@
     {
       "name": "GTA VI (PS5)",
       "retailer": "Amazon",
-      "price": 64.95,
+      "price": 64.99,
       "was": 69.99,
       "url": "https://www.amazon.co.uk/s?k=GTA+6+PS5",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£64.95 at Amazon (TechRadar PS5 live blog, 28 November). A small saving on the biggest game of the year, and it ships from Amazon rather than a marketplace seller."
+      "note": "£64.99 at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 12:26am). A small saving on the biggest game of the year."
     },
     {
       "name": "Call of Duty: Modern Warfare 4 (PS5)",
@@ -121,16 +130,6 @@
       "verdict": "Good price",
       "verdictLevel": "good",
       "note": "£33.99 at Amazon (TechRadar PS5 live blog, 28 November 10:29). The pirate-era remake, £10 off."
-    },
-    {
-      "name": "Clair Obscur: Expedition 33 (PS5)",
-      "retailer": "Amazon",
-      "price": 26,
-      "was": 49.99,
-      "url": "https://www.amazon.co.uk/s?k=Clair+Obscur+Expedition+33+PS5",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£26 at Amazon (TechRadar UK, 27 November 09:33). One of the best-reviewed RPGs of recent years at about half price."
     },
     {
       "name": "Hell Is Us (PS5)",
