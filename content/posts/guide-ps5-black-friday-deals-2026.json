@@ -9,8 +9,17 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: there's still no big PS5 console discount on Cyber Monday, and stock is very limited (T3, Monday 30 November).** The best console deal this morning is the **PS5 Digital Edition with two DualSense controllers at £559 at PlayStation Direct**; Amazon's 1TB bundle with two pads is £609.99 but is thought to be sold out. EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** was still listed on 28 November, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals, and Amazon has most of them: the **DualSense Edge is £149.99**, the **Razer BlackShark V3 headset £89.99**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 £229.99 (last checked over the weekend). The Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99, Hell Is Us £15.80 and GTA VI £64.99. Cyber Monday is the last day of most sales. Last checked Monday 30 November, 10:15am.",
+  "intro": "**Short answer: there's still no big PS5 console discount on Cyber Monday, and stock is very limited (T3, Monday 30 November).** The best console deal this morning is the **PS5 Digital Edition with two DualSense controllers at £559 at PlayStation Direct**; **Amazon's PS5 Disc Edition with two pads is back in stock at £609.99** (TechRadar, 11:29am). EE's **PS5 Slim Digital + DualSense + £100 EE game card at £644.98** was still listed on 28 November, with dispatch in over 28 days. Don't pay resellers.\n\nControllers, headsets and games are the real deals, and Amazon has most of them: the **DualSense Edge is £149.99**, the **Razer BlackShark V3 headset £89.99**, the Razer Raiju V3 Pro £149 and the Turtle Beach Stealth Pro 2 £229.99 (last checked over the weekend). The Pulse Elite is £89.99 at PlayStation Direct and the PlayStation Portal £205 at EE. Amazon has sold out of the standard DualSense; Currys has the white one at £43. Call of Duty: Modern Warfare 4 is £47.99, Hell Is Us £15.80 and GTA VI £64.99. Cyber Monday is the last day of most sales. Last checked Monday 30 November, 1:53pm.",
   "deals": [
+    {
+      "name": "PS5 Disc Edition + two DualSense controllers",
+      "retailer": "Amazon",
+      "price": 609.99,
+      "url": "https://www.amazon.co.uk/s?k=PS5+Disc+Edition+two+DualSense+controllers+bundle",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "Back in stock at Amazon at £609.99 (TechRadar UK Cyber Monday live blog, 30 November, 11:29am) after selling out earlier. The disc version, with a spare pad included, from a shop that earns us a small commission at no cost to you."
+    },
     {
       "name": "PS5 Digital Edition (825GB) + two DualSense controllers",
       "retailer": "PlayStation Direct",
@@ -39,7 +48,7 @@
       "url": "https://www.amazon.co.uk/s?k=DualSense+Edge",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£149.99 at Amazon (TechRadar PS5 live blog, 28 November 10:12), £50 off. Swappable sticks and back paddles; the best pad for competitive players. Still listed on Sunday 29 November."
+      "note": "£149.99 at Amazon, re-confirmed on Cyber Monday (TechRadar UK Cyber Monday live blog, 30 November, 12:58pm), £50 off. Swappable sticks and back paddles; the pro pad worth having if you play competitively."
     },
     {
       "name": "Sony DualSense Wireless Controller (White)",
@@ -119,7 +128,7 @@
       "url": "https://www.amazon.co.uk/s?k=Call+of+Duty+Modern+Warfare+4+PS5",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£47.99 at Amazon (TechRadar PS5 live blog, 28 November 09:01), £22 off this year's Call of Duty."
+      "note": "£47.99 at Amazon, re-confirmed on Cyber Monday (T3 live blog, 30 November, 11:29am), £22 off this year's Call of Duty."
     },
     {
       "name": "Assassin's Creed Black Flag Resynced (PS5)",
