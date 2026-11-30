@@ -134,3 +134,7 @@ NOT AVAILABLE (26 Nov): the account is already Business, but TikTok won't let th
 
 - From the 30 Nov batch: the last slide of every carousel ends with a big, plain "snappedupdeals.co.uk/tt" call to action (short address, easy to type), and the first slide shows it small at the bottom.
 - 26 Nov 12:25: giveaway line removed from the bio at the user's request. Bio now: "🚨snappedupdeals.co.uk🚨 / UK deals worth having, price-checked daily 🇬🇧" (72/80). No giveaways without written terms.
+
+## 30 Nov: cut to 1 carousel a day (evidence: /tt = 0 visits in 7 days)
+14 carousels (~2,950 views) sent 0 visits to /tt in the week to 30 Nov. From the 30 Nov batch: ONE carousel a day at 19:30 (Cyber Monday day: 12:30), same design as Instagram. Slides carry no prices (they'd go stale); prices are "checked <date>" in captions only. End slide: big /tt pill + "Follow for a new list every day" (followers to 1,000 is the only TikTok goal that unlocks a link). Text-only "big" cards are fine: the best performer last week (Cyber Monday, 276) was text-only.
+Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130/specs.py (renders .tt and .ig versions; render.sh pads IG to 1080x1350), captions.json has caption_tt / caption_ig. Studio flow unchanged; /tiktokstudio/upload?tab=photo opens the Photos tab directly; JS-click the "Add sound" button; dates 1–5 Dec are on the November calendar grid, 6 Dec needs the next-month arrow (552,308).

@@ -40,10 +40,11 @@ ctext(d,y+20,S["sub"],f("Inter-Black.otf",54),YEL)
 card=(70,y+150,W-70,1700); d.rounded_rectangle(card,radius=48,fill=PAPER)
 imgs=[p for p in picks if p.get("img")]
 if not imgs:
-    yy=card[1]+90
+    room=card[3]-card[1]; bs=min(120,int(room/len(picks)/2.15)); ls=max(34,int(bs*0.4))
+    yy=card[1]+int(bs*0.45)
     for p in picks:
-        yy=ctext(d,yy,p.get("big",p["name"]),f("InterDisplay-Black.otf",120),INK)+10
-        yy=ctext(d,yy,"✓ "+p["label"].capitalize().replace(" dec"," Dec").replace(" nov"," Nov"),f("Inter-Black.otf",46),(46,170,90))+60
+        yy=ctext(d,yy,p.get("big",p["name"]),f("InterDisplay-Black.otf",bs),INK)+6
+        yy=ctext(d,yy,"✓ "+p["label"].capitalize().replace(" dec"," Dec").replace(" nov"," Nov").replace(" tv"," TV"),f("Inter-Black.otf",ls),(46,170,90))+int(bs*0.45)
 if imgs:
     ch=card[3]-card[1]; cwid=card[2]-card[0]
     top=prod(imgs[0]["img"],(cwid-120,int(ch*0.55))); im.paste(top,(card[0]+(cwid-top.width)//2,card[1]+40+(int(ch*0.55)-top.height)//2))
@@ -51,7 +52,8 @@ if imgs:
     for j,p in enumerate(rest):
         bw=(cwid-80)//max(1,len(rest)); pi=prod(p["img"],(bw-30,int(ch*0.36)))
         im.paste(pi,(card[0]+40+j*bw+(bw-pi.width)//2,card[1]+int(ch*0.6)+(int(ch*0.36)-pi.height)//2))
-ctext(d,1760,S.get("swipe","Swipe for the ranking →"),f("Inter-Black.otf",50),PAPER)
+ctext(d,1745,S.get("swipe","Swipe for the ranking →"),f("Inter-Black.otf",50),PAPER)
+if S.get("url"): ctext(d,1830,S["url"],f("Inter-Black.otf",36),YEL)
 im.save(f"{out}/01.jpg",quality=92)
 # picks, countdown
 order=list(range(n))[::-1] if not S.get("countup") else list(range(n))
@@ -66,7 +68,7 @@ for k,i in enumerate(order):
         pi=prod(p["img"],(900,820)); im.paste(pi,((W-pi.width)//2,380+(820-pi.height)//2))
         y=1250
     else:
-        e=p.get("big","");y=ctext(d,560,e,f("InterDisplay-Black.otf",150),RED) ; y=max(y+60,1000)
+        e=p.get("big","");bf=210 if len(e)<=6 else 150;y=ctext(d,600,e,f("InterDisplay-Black.otf",bf),RED,mw=980) ; y=max(y+80,1000)
     y=ltext(d,70,y,p["name"],f("InterDisplay-Black.otf",96),INK,mw=940)
     y=ltext(d,70,y+20,p["line"],f("Inter-Bold.otf",54),MUTED,mw=940,lh=1.2)
     d.rectangle((0,1780,W,H),fill=CREAM); ctext(d,1815,S.get("foot","Today's price → snappedupdeals.co.uk/start"),f("Inter-Black.otf",44),INK)
@@ -96,7 +98,8 @@ while True:
     fs-=4
 yy=y+220
 d.rounded_rectangle(((W-tw)/2-44,yy,(W+tw)/2+44,yy+150),radius=34,fill=PAPER); d.text(((W-tw)/2,yy+26),t,font=fo,fill=INK)
-ctext(d,yy+200,S.get("endsub","Full ranking + today's prices"),f("Inter-Black.otf",52),PAPER)
+yy=ctext(d,yy+200,S.get("endsub","Full ranking + today's prices"),f("Inter-Black.otf",52),PAPER)
+if S.get("follow"): ctext(d,yy+60,S["follow"],f("Inter-Black.otf",50),YEL)
 ctext(d,1700,"#ad · We may earn commission from links. Prices change.",f("Inter-Bold.otf",34),PAPER)
 im.save(f"{out}/{k:02d}.jpg",quality=92)
 print("slides",k)

@@ -50,3 +50,6 @@ Never let Instagram go a day without a post. If a weekly batch hasn't started ye
 
 ## Channel address (from 25 Nov)
 Use **snappedupdeals.co.uk/ig** in every caption, slide and link for this channel (not /start). Same page as /start, but it shows up as its own path in Cloudflare Web Analytics, so we can finally see what this channel sends. 98% of visits arrive with no referrer, so this is the only attribution we have. (Already-scheduled 23 to 29 Nov posts and pin drafts still say /start; leave them.)
+
+## 30 Nov: 1 carousel a day
+/ig sent 6 visits in 7 days from 14 posts. From 30 Nov: one post a day (19:00; 30 Nov 12:00 for Cyber Monday), the same carousel as TikTok with /ig on it. Slides: Desktop\snapped-up\w1130\<name>.ig\ (staged at /mnt/user-data/uploads/snapped-up/w1130/), captions caption_ig in tiktok/carousel/w1130/captions.json. One send_later per slot (set 30 Nov).

@@ -1,0 +1,44 @@
+{
+ "kicker": "CYBER MONDAY · ENDS TONIGHT",
+ "hook": "Cyber Monday: our 3 most-checked deals",
+ "sub": "Amazon's sale ends at midnight",
+ "countup": true,
+ "picks": [
+  {
+   "label": "AUDIO",
+   "shop": "Amazon · Apple",
+   "img": "../img/airpods-pro3.png",
+   "name": "AirPods Pro 3",
+   "line": "Our most-read page this week. We check the price every day."
+  },
+  {
+   "label": "GAMING",
+   "shop": "Amazon · Argos · Currys",
+   "img": "../img/dualsense.png",
+   "name": "PS5 bundles + pads",
+   "line": "Consoles, bundles and the DualSense pad, compared across shops."
+  },
+  {
+   "label": "HAIR",
+   "shop": "Amazon · Argos · Dyson",
+   "img": "../img/airwrap-id.png",
+   "name": "Dyson Airwrap i.d.",
+   "line": "Which shop is cheapest today, and which Airwrap to get."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE MIDNIGHT",
+  "title": "Check 3 things",
+  "rows": [
+   "Compare with last month's price, not the 'was' price",
+   "Check who sells it: Amazon or a shop you know",
+   "Buying a gift? Check the returns date runs past Christmas"
+  ]
+ },
+ "endq": "Did you buy anything this Black Friday?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Swipe for all 3 →",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

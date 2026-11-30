@@ -1,0 +1,44 @@
+{
+ "kicker": "STOCKING FILLERS",
+ "hook": "Stocking fillers for adults that aren't rubbish",
+ "sub": "Amazon prices checked 30 Nov",
+ "countup": true,
+ "picks": [
+  {
+   "label": "FOR THE OLD TV",
+   "shop": "Amazon",
+   "big": "HD",
+   "name": "Fire TV Stick HD",
+   "line": "Turns any TV with HDMI into a smart TV. Under £20."
+  },
+  {
+   "label": "FOR THE COMMUTE",
+   "shop": "Amazon",
+   "big": "POP+",
+   "name": "JLab Go Air Pop+ earbuds",
+   "line": "Cheap wireless earbuds that don't feel cheap. Under £25."
+  },
+  {
+   "label": "FOR EVERYONE",
+   "shop": "Amazon",
+   "big": "USB-C",
+   "name": "Anker USB-C cables",
+   "line": "Nobody ever has enough cables. Fast-charging and tough."
+  }
+ ],
+ "tip": {
+  "label": "STOCKING RULES",
+  "title": "Small, useful, fun",
+  "rows": [
+   "One useful thing, one fun thing, one treat",
+   "Check their phone charges by USB-C",
+   "Keep receipts: Christmas returns run into January"
+  ]
+ },
+ "endq": "Best stocking filler you've ever had?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Swipe for all 3 →",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

@@ -48,9 +48,14 @@ const words = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9.+ ]/g, " ")
 // show (or link to) the wrong product.
 function bestMatch(items, q) {
   const qw = [...new Set(words(q))];
+  // Pack sizes must match (30 Nov: "Tapo P110 2 pack" matched the 4-pack and showed its price on a 2-pack card).
+  const packOf = (s) => (String(s || "").match(/(\d+)\s*-?\s*(?:pack|pk)\b/i) || [])[1];
+  const qPack = packOf(q);
   let best = null, bestScore = 0;
   for (const it of items || []) {
-    const tw = new Set(words(it?.itemInfo?.title?.displayValue));
+    const title = it?.itemInfo?.title?.displayValue;
+    if (qPack && packOf(title) && packOf(title) !== qPack) continue;
+    const tw = new Set(words(title));
     const hit = qw.filter((w) => tw.has(w)).length;
     const score = qw.length ? hit / qw.length : 0;
     if (score > bestScore) { best = it; bestScore = score; }
@@ -102,7 +107,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 300);
 
   const cache = caches.default;
-  const key = new Request(`https://cache.snappedup/amz?${asin ? "asin=" + asin : "q=" + encodeURIComponent(q.toLowerCase())}`);
+  const key = new Request(`https://cache.snappedup/amz?${asin ? "asin=" + asin : "q=" + encodeURIComponent(q.toLowerCase()) + (/\bpack\b/i.test(q) ? "&v=2" : "")}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
