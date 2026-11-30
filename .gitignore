@@ -1,3 +1,5 @@
 dist/
 node_modules/
 .DS_Store
+tiktok/carousel/w*/out/
+tiktok/carousel/w*/ig/
