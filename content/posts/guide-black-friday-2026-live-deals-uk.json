@@ -9,7 +9,7 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Last checked: Monday 30 November, 1:53pm.** It's Cyber Monday, the last day of Amazon's Black Friday Week, and most of these prices end tonight. The three standouts right now: the **AirPods Pro 3 at £155.98** (still a record low), the **Roborock Qrevo S Pro robot vacuum and mop at £249** (down another £50 since yesterday) and the **ghd Original straightener at £89.40** (40% off), all at Amazon.\n\nNew since this morning: Amazon has the **PS5 Disc Edition with two DualSense controllers back in stock at £609.99**, the **DualSense Edge is £149.99** and the **Shark StainForce cordless spot cleaner is £98.96**. TechRadar also has LG's **C6 55-inch OLED at £1,195**, the **TCL 55C7L mini-LED TV at £749** and the **LEGO Icons Road Bike at £86.99**, all at Amazon. We've taken off the Braun IPL, the Ninja AF300UK air fryer and the basic Kindle because we couldn't re-confirm them today. Our [PS5 guide](/guides/ps5-black-friday-deals-2026/) has the rest of the console deals. Many Amazon prices need Prime: a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers today. Today's shortlist is in [Cyber Monday deals](/deals/2026-11-30-cyber-monday-deals/), and [when is Cyber Monday 2026 UK](/guides/when-is-cyber-monday-2026-uk/) explains when each sale ends.",
+  "intro": "**Last checked: Monday 30 November, 5:53pm.** Cyber Monday ends at midnight tonight and these are the last hours of Amazon's Black Friday Week. The three standouts right now: the **AirPods Pro 3 at £155.98** (still a record low), the **Roborock Qrevo S Pro robot vacuum and mop at £249** and the **ghd Original straightener at £89.40**, all at Amazon.\n\nNew this evening: Amazon has the **Ninja AF300UK dual-zone air fryer back at £119.99**, the **Fire TV Stick 4K at £31.99**, the **Ninja Crispi at £99** and a **Ring 2K Plus doorbell with an indoor camera for £74.99**. We've taken off the Oura Ring 5 (back up to £399 in the colour still discounted), the PS5 two-controller bundle (a pre-order at full price, not a deal), and the Sonos Era 300, JBL Xtreme 4 and the solo Ring doorbell and Pan-Tilt camera, which we couldn't re-confirm today. Our [PS5 guide](/guides/ps5-black-friday-deals-2026/) has the console deals. Many Amazon prices need Prime: a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers tonight. Today's shortlist is in [Cyber Monday deals](/deals/2026-11-30-cyber-monday-deals/), and [when is Cyber Monday 2026 UK](/guides/when-is-cyber-monday-2026-uk/) explains when each sale ends.",
   "deals": [
     {
       "name": "Apple AirPods Pro 3",
@@ -19,7 +19,7 @@
       "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still a record-low £155.98 at Amazon on Cyber Monday morning (T3 Cyber Monday live blog, 30 November, 8:37am). £63 off, and better value than Apple's own gift-card offer."
+      "note": "Still a record-low £155.98 at Amazon on Cyber Monday evening (T3 and TechRadar UK, 30 November). £63 off; the previous UK low was £165."
     },
     {
       "name": "Roborock Qrevo S Pro Robot Vacuum and Mop",
@@ -39,7 +39,17 @@
       "url": "https://www.amazon.co.uk/s?k=ghd+Original+hair+straightener",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "40% off at Amazon this morning (T3 Cyber Monday live blog, 30 November, 9:36am). The classic ghd styler, and a reliable gift at under £90."
+      "note": "£89.40 at Amazon on Cyber Monday (T3 live blog, 30 November, 9:36am). 40% off the UK's best-known straightener."
+    },
+    {
+      "name": "Ninja Foodi Dual Zone Air Fryer AF300UK",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/s?k=Ninja+AF300UK",
+      "verdict": "Good price",
+      "verdictLevel": "great",
+      "note": "Back down to £119.99 at Amazon this evening (TechRadar UK Cyber Monday live blog, 30 November, 5:43pm). Two 3.8L drawers that finish together; the UK's best-selling dual-zone model."
     },
     {
       "name": "Amazon Kindle Paperwhite (2024, 16GB)",
@@ -49,7 +59,7 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+2024",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£65 off at Amazon, re-confirmed this morning (T3 Cyber Monday live blog, 30 November, 8:17am). The waterproof, fast-page-turn Kindle most readers should buy."
+      "note": "£134.99 for the 16GB, ad-free 2024 model on Cyber Monday (T3 live blog, 30 November). £65 off and its Black Friday low."
     },
     {
       "name": "LG B6 65-inch OLED TV",
@@ -62,6 +72,16 @@
       "note": "The cheapest way into a 65-inch LG OLED this year (TechRadar UK Cyber Monday live blog, 30 November, 8:19am). The 55-inch is £876.60 and the 48-inch £696, also at Amazon."
     },
     {
+      "name": "LG C6 55-inch OLED TV (OLED55C6)",
+      "retailer": "Amazon",
+      "price": 1195,
+      "was": 1399,
+      "url": "https://www.amazon.co.uk/s?k=LG+OLED55C6",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£1,195 at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 1:33pm). LG's brighter mid-range OLED for 2026, ideal for PS5 and Xbox at 144Hz."
+    },
+    {
       "name": "Garmin fēnix 8 (47mm)",
       "retailer": "Amazon",
       "price": 479.99,
@@ -69,17 +89,7 @@
       "url": "https://www.amazon.co.uk/s?k=Garmin+fenix+8+47mm",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£220 off the 47mm in Slate Grey at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 9:17am). The 43mm Whitestone is £499.99."
-    },
-    {
-      "name": "Sony WH-1000XM6",
-      "retailer": "Amazon",
-      "price": 298,
-      "was": 399,
-      "url": "https://www.amazon.co.uk/s?k=Sony+WH-1000XM6",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£101 off Sony's latest noise-cancelling headphones at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 7:45am). Black has sold out; other colours are still £298."
+      "note": "£479.99 at Amazon in Slate Grey (TechRadar UK Cyber Monday live blog, 30 November, 9:17am). £220 off Garmin's flagship adventure watch."
     },
     {
       "name": "Shark StainForce Cordless Spot Cleaner",
@@ -89,7 +99,17 @@
       "url": "https://www.amazon.co.uk/s?k=Shark+StainForce+Cordless",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "About £71 off at Amazon (T3 Cyber Monday live blog, 30 November, 10:16am). Handy for pets, kids and stairs, and well timed before Christmas guests."
+      "note": "£98.96 at Amazon (T3 Cyber Monday live blog, 30 November, 10:16am). Cordless spot cleaner for carpets, stairs and car seats."
+    },
+    {
+      "name": "TCL 55C7L 55-inch Mini-LED TV (2026)",
+      "retailer": "Amazon",
+      "price": 749,
+      "was": 849,
+      "url": "https://www.amazon.co.uk/s?k=TCL+55C7L",
+      "verdict": "Ends tonight",
+      "verdictLevel": "good",
+      "note": "£749 at Amazon until midnight (TechRadar UK Cyber Monday live blog, 30 November, 1:14pm). A bright mini-LED for much less than an OLED."
     },
     {
       "name": "LEGO Icons Star Trek U.S.S. Enterprise NCC-1701-D (10356)",
@@ -99,7 +119,7 @@
       "url": "https://www.amazon.co.uk/s?k=LEGO+10356+Enterprise",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Record-low price and still in stock at Amazon (T3 Cyber Monday live blog, 30 November, 8:46am). LEGO.com's own offer is on back order."
+      "note": "£279.99 at Amazon and still in stock (T3 Cyber Monday live blog, 30 November, 8:55am). £70 off, a record low for the set."
     },
     {
       "name": "Amazon Kindle Colorsoft (2024, 16GB)",
@@ -109,7 +129,7 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Colorsoft+16GB",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£115 off the colour-screen Kindle at Amazon (T3 Cyber Monday live blog, 30 November, 8:17am). Best for comics and magazines."
+      "note": "£144.99 for the ad-free 16GB model on Cyber Monday (T3 live blog, 30 November). £115 off the colour Kindle."
     },
     {
       "name": "Apple Mac mini (M6, 2026)",
@@ -122,25 +142,6 @@
       "note": "Around £206 off at Amazon (T3 Apple Cyber Monday live blog, 30 November). The cheapest Mac desktop has rarely been lower."
     },
     {
-      "name": "Oura Ring 5",
-      "retailer": "Amazon",
-      "price": 299,
-      "was": 399,
-      "url": "https://www.amazon.co.uk/s?k=Oura+Ring+5",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "A record low at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 6:01am). The Gold finish is dearer at £399."
-    },
-    {
-      "name": "PlayStation 5 Disc Edition + two DualSense controllers",
-      "retailer": "Amazon",
-      "price": 609.99,
-      "url": "https://www.amazon.co.uk/s?k=PS5+Disc+Edition+two+DualSense+controllers+bundle",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Back on sale at Amazon this lunchtime (TechRadar UK Cyber Monday live blog, 30 November, 11:29am) after selling out earlier. Not a big discount, but stock has been the problem all week, so buy it if you see it."
-    },
-    {
       "name": "Apple AirTag (2nd generation), 4-pack",
       "retailer": "Amazon",
       "price": 71.78,
@@ -148,17 +149,7 @@
       "url": "https://www.amazon.co.uk/s?k=Apple+AirTag+2nd+generation+4+pack",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Under £18 a tag at Amazon (T3 Cyber Monday live blog, updated 30 November). A single AirTag is about £20."
-    },
-    {
-      "name": "Ring Battery Video Doorbell 2K",
-      "retailer": "Amazon",
-      "price": 39.99,
-      "was": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 1:25am). No wiring needed."
+      "note": "£71.78 at Amazon on Cyber Monday (T3 live blog, 30 November). Under £18 per tag."
     },
     {
       "name": "Blink Outdoor 4 camera + Blink doorbell bundle",
@@ -168,27 +159,27 @@
       "url": "https://www.amazon.co.uk/s?k=Blink+Outdoor+4+doorbell+bundle",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "A camera and a doorbell for £24.99 at Amazon. It sold out early this morning and is back in stock (TechRadar UK Cyber Monday live blog, 30 November, 5:36am)."
+      "note": "Back in stock at £24.99 for both at Amazon (TechRadar UK Cyber Monday live blog, 30 November). It sold out earlier in the sale."
     },
     {
-      "name": "Ring Pan-Tilt Indoor Camera 2K",
+      "name": "Ninja Crispi Portable Glass Air Fryer",
       "retailer": "Amazon",
-      "price": 29.99,
-      "was": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Pan-Tilt+Indoor+Camera+2K",
-      "verdict": "Big drop",
+      "price": 99,
+      "was": 149.99,
+      "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi",
+      "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Half price at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 7:30am). Swivels to cover a whole room."
+      "note": "£99 at Amazon on Cyber Monday (TechRadar UK top picks, 30 November). Glass containers you cook, serve and store in."
     },
     {
-      "name": "Hisense 65-inch Canvas TV (65S7STUK)",
+      "name": "Amazon Fire TV Stick 4K",
       "retailer": "Amazon",
-      "price": 999,
-      "was": 1599,
-      "url": "https://www.amazon.co.uk/s?k=Hisense+65S7STUK",
-      "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "£600 off at Amazon (T3 Cyber Monday live blog, updated 30 November). An art-style TV that looks like a framed picture when off."
+      "price": 31.99,
+      "was": 69.99,
+      "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K",
+      "verdict": "Lowest price",
+      "verdictLevel": "great",
+      "note": "£31.99 at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 4:34pm). Over half off; an easy stocking filler."
     },
     {
       "name": "Bowers & Wilkins PX7 S2e Wireless Headphones",
@@ -198,17 +189,7 @@
       "url": "https://www.amazon.co.uk/s?k=Bowers+Wilkins+PX7+S2e",
       "verdict": "Big drop",
       "verdictLevel": "good",
-      "note": "About £120 off at Amazon (T3 Cyber Monday live blog, 30 November). Great sound for the money."
-    },
-    {
-      "name": "JBL Xtreme 4",
-      "retailer": "Amazon",
-      "price": 159,
-      "was": 329.99,
-      "url": "https://www.amazon.co.uk/s?k=JBL+Xtreme+4",
-      "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "More than half price at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 8:01am). A big, rugged party speaker."
+      "note": "£208 at Amazon on Cyber Monday (T3 live blog, 30 November). £121 off premium noise-cancelling headphones."
     },
     {
       "name": "Sony DualSense Edge Wireless Controller",
@@ -228,17 +209,17 @@
       "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+Classic",
       "verdict": "Big drop",
       "verdictLevel": "good",
-      "note": "£160 off at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 6:39am). The best Android smartwatch with a rotating bezel. The Galaxy Watch Ultra is £349."
+      "note": "£289 at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 6:39am). £160 off, with the rotating bezel."
     },
     {
-      "name": "Sonos Era 300",
+      "name": "Ring Battery Video Doorbell 2K Plus + Indoor Camera Plus",
       "retailer": "Amazon",
-      "price": 399,
-      "was": 499,
-      "url": "https://www.amazon.co.uk/s?k=Sonos+Era+300",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£100 off at Amazon (T3 live blogs, 30 November). The portable Sonos Move 2 is £359."
+      "price": 74.99,
+      "was": 199.98,
+      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K+Plus+Indoor+Camera+Plus",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£74.99 for the pair at Amazon (T3 Cyber Monday live blog, 30 November, 10:34am). Ring's head-to-toe 2K doorbell plus an indoor camera."
     },
     {
       "name": "Oral-B iO Series 3 Electric Toothbrush",
@@ -247,18 +228,39 @@
       "url": "https://www.amazon.co.uk/s?k=Oral-B+iO3",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£49.99 at Amazon (TechRadar UK Cyber Monday top picks, updated 30 November). We've left out the £175 'was' price, which few people ever paid."
+      "note": "£49.99 at Amazon (TechRadar UK Cyber Monday top picks, 30 November). Oral-B's entry iO with the magnetic drive, for well under half price.",
+      "was": 175
     },
     {
-      "name": "LEGO Classic Large Creative Brick Box (10698)",
+      "name": "LEGO Icons Road Bike (10357)",
       "retailer": "Amazon",
-      "price": 28.99,
-      "was": 44.99,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+Classic+10698",
+      "price": 86.99,
+      "was": 109.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Icons+Road+Bike",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "A safe present for any age at Amazon (TechRadar UK Cyber Monday top picks, updated 30 November)."
+      "note": "£86.99 at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 12:12pm). A display set for cyclists."
+    },
+    {
+      "name": "Sony WH-1000XM6",
+      "retailer": "Amazon",
+      "price": 298,
+      "was": 399,
+      "url": "https://www.amazon.co.uk/s?k=Sony+WH-1000XM6",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£101 off Sony's latest noise-cancelling headphones at Amazon (TechRadar UK Cyber Monday live blog, 30 November, 7:45am). Black has sold out; other colours are still £298."
+    },
+    {
+      "name": "Hisense 65-inch Canvas TV (65S7STUK)",
+      "retailer": "Amazon",
+      "price": 999,
+      "was": 1599,
+      "url": "https://www.amazon.co.uk/s?k=Hisense+65S7STUK",
+      "verdict": "Big drop",
+      "verdictLevel": "good",
+      "note": "£999 at Amazon on Cyber Monday (T3 live blog, 30 November). A wall-hugging art-frame TV for £600 off."
     }
   ],
-  "body": "## Tech\n\nApple: the AirPods Pro 3 are still a record-low £155.98 at Amazon, a 4-pack of AirTags is £71.78 and the Mac mini M6 is £692.70. Amazon's own devices: the Kindle Paperwhite is £134.99, and the Kindle Colorsoft £144.99, while the Ring Battery Video Doorbell 2K is £39.99, the Ring Pan-Tilt indoor camera £29.99 and a Blink Outdoor 4 camera with a doorbell is £24.99 for both. For TVs, LG's B6 OLED is £1,259.10 for 65 inches (£876.60 for 55), the brighter LG C6 55-inch is £1,195, the TCL 55C7L mini-LED is £749 and the Hisense 65-inch Canvas is £999, all at Amazon.\n\nFor audio, Sony's WH-1000XM6 are £298 in the colours that haven't sold out, the Bowers & Wilkins PX7 S2e £208, the JBL Xtreme 4 £159 and the Sonos Era 300 £399. On your wrist, the Garmin fēnix 8 is £479.99, the Galaxy Watch 8 Classic £289 and the Oura Ring 5 a record-low £299. Gamers: Amazon has the PS5 Disc Edition with two controllers back at £609.99, the DualSense Edge at £149.99 and GTA 6 at £64.99, and the Switch 2 Sports Resort bundle is £399.99 at Currys.\n\nMore: [Kindle](/guides/kindle-black-friday-deals-2026/), [Echo](/guides/echo-dot-deals-uk/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [AirPods](/guides/airpods-black-friday-deals-2026/), [TVs](/guides/tv-black-friday-deals-2026/), [smartwatches](/guides/smartwatch-deals-uk/), [Garmin](/guides/garmin-deals-uk/), [PS5](/guides/ps5-black-friday-deals-2026/), [Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [Amazon Black Friday 2026](/guides/amazon-black-friday-2026-uk/).\n\n## Home & kitchen\n\nThe Roborock Qrevo S Pro robot vacuum and mop is down to £249 and the Shark StainForce cordless spot cleaner is £98.96, both at Amazon. Currys has the Shark Stratos cordless at £199 and the Ninja DZ901UK air fryer at £149.99 if you'd rather buy there. For robot vacuums, see our [robot vacuum guide](/guides/robot-vacuum-deals-uk/).\n\nMore: [air fryers](/guides/air-fryer-black-friday-deals-2026/), [Ninja](/guides/ninja-black-friday-deals-2026/), [coffee machines](/guides/coffee-machine-black-friday-deals-2026/), [Dyson](/guides/dyson-black-friday-deals-2026/) and [Shark](/guides/shark-black-friday-deals-2026/).\n\n## Beauty\n\nThe ghd Original straightener is £89.40 at Amazon today. Dyson's own site has the Supersonic Origin hair dryer at £174.99. For electric toothbrushes, the Oral-B iO Series 3 is £49.99 at Amazon; see our [Oral-B guide](/guides/oral-b-black-friday-deals-2026/). For hair, see our [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/).\n\nMore: [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd](/guides/ghd-black-friday-deals-2026/) and [Oral-B](/guides/oral-b-black-friday-deals-2026/).\n\n## Toys & gifts\n\nLEGO's Star Trek U.S.S. Enterprise (10356) is still a record-low £279.99 at Amazon, the LEGO Icons Road Bike is £86.99 and the LEGO Classic Large Creative Brick Box is £28.99, all at Amazon. Argos has LEGO Concorde at £130. Our [LEGO Cyber Monday deals](/guides/lego-black-friday-deals-2026/) page has more sets. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's worth buying at Hamleys.\n\nMore: [Hamleys Black Friday 2026](/guides/hamleys-black-friday-2026/), [Lego](/guides/lego-black-friday-deals-2026/), [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [PS5](/guides/ps5-black-friday-deals-2026/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday. We compare it with price history and last year's Black Friday prices, and we leave out deals where the 'was' price is inflated. When Amazon matches the cheapest shop, we link Amazon. Many Amazon prices need Prime during Black Friday Week; our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) explains how to time a trial.\n\n### When is Black Friday 2026 in the UK?\n\nIt was on Friday 27 November, and the sales carry on to Cyber Monday, 30 November. Our [when is Black Friday 2026 guide](/guides/when-is-black-friday-2026-uk/) lists every retailer's dates.\n\n### Are Black Friday deals still on today?\n\nYes, until tonight. Amazon's Black Friday Week ends on Cyber Monday, 30 November, and most of the prices on this page are still live this morning. We check every deal three times a day and take off any that have ended, so if it's listed here it was live when we last checked.\n\n### When is Cyber Monday 2026?\n\nCyber Monday is today, **Monday 30 November 2026**, the last day of Amazon's Black Friday Week. We're updating this page three times today, so new Cyber Monday prices show up here. More on the dates in our [when is Cyber Monday guide](/guides/when-is-cyber-monday-2026-uk/).\n\n### Should I buy now or wait?\n\nBuy today if you want it. Most of these prices end at midnight tonight, and popular items are already selling out. Some Amazon prices may last into December, but there's no guarantee.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) up to the end of Cyber Monday. Deals that end or go up in price are removed.\n\nSee [every Black Friday 2026 guide](/black-friday/) for brand-by-brand prices."
+  "body": "## Tech\n\nApple: the AirPods Pro 3 are still a record-low £155.98 at Amazon, a 4-pack of AirTags is £71.78 and the Mac mini M6 is £692.70. Amazon's own devices: the Kindle Paperwhite is £134.99, the Kindle Colorsoft £144.99 and the Fire TV Stick 4K £31.99, while a Ring Battery Video Doorbell 2K Plus with an Indoor Camera Plus is £74.99 and a Blink Outdoor 4 camera with a doorbell is £24.99 for both. For TVs, LG's B6 OLED is £1,259.10 for 65 inches (£876.60 for 55), the brighter C6 55-inch is £1,195, the TCL 55C7L mini-LED is £749 until midnight and the Hisense 65-inch Canvas is £999, all at Amazon.\n\nFor audio, Sony's WH-1000XM6 are £298 in the colours that haven't sold out and the Bowers & Wilkins PX7 S2e £208. On your wrist, the Garmin fēnix 8 is £479.99 and the Galaxy Watch 8 Classic £289. Gamers: the DualSense Edge is £149.99 and GTA 6 £64.99 at Amazon; the PS5 two-controller bundle is a pre-order at full price, so we've left it off.\n\nMore: [Kindle](/guides/kindle-black-friday-deals-2026/), [Echo](/guides/echo-dot-deals-uk/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [AirPods](/guides/airpods-black-friday-deals-2026/), [TVs](/guides/tv-black-friday-deals-2026/), [smartwatches](/guides/smartwatch-deals-uk/), [Garmin](/guides/garmin-deals-uk/), [PS5](/guides/ps5-black-friday-deals-2026/), [Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [Amazon Black Friday 2026](/guides/amazon-black-friday-2026-uk/).\n\n## Home & kitchen\n\nThe Roborock Qrevo S Pro robot vacuum and mop is down to £249, the Shark StainForce cordless spot cleaner is £98.96, the Ninja AF300UK dual-zone air fryer is back to £119.99 and the Ninja Crispi glass air fryer is £99, all at Amazon. Currys has the Shark Stratos cordless at £199 and the Ninja DZ901UK air fryer at £149.99 if you'd rather buy there. For robot vacuums, see our [robot vacuum guide](/guides/robot-vacuum-deals-uk/).\n\nMore: [air fryers](/guides/air-fryer-black-friday-deals-2026/), [Ninja](/guides/ninja-black-friday-deals-2026/), [coffee machines](/guides/coffee-machine-black-friday-deals-2026/), [Dyson](/guides/dyson-black-friday-deals-2026/) and [Shark](/guides/shark-black-friday-deals-2026/).\n\n## Beauty\n\nThe ghd Original straightener is £89.40 at Amazon today. Dyson's own site has the Supersonic Origin hair dryer at £174.99. For electric toothbrushes, the Oral-B iO Series 3 is £49.99 at Amazon; see our [Oral-B guide](/guides/oral-b-black-friday-deals-2026/). For hair, see our [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/).\n\nMore: [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd](/guides/ghd-black-friday-deals-2026/) and [Oral-B](/guides/oral-b-black-friday-deals-2026/).\n\n## Toys & gifts\n\nLEGO's Star Trek U.S.S. Enterprise (10356) is still a record-low £279.99 at Amazon, the LEGO Icons Road Bike is £86.99 and the LEGO Classic Large Creative Brick Box is £28.99, all at Amazon. Argos has LEGO Concorde at £130. Our [LEGO Cyber Monday deals](/guides/lego-black-friday-deals-2026/) page has more sets. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's worth buying at Hamleys.\n\nMore: [Hamleys Black Friday 2026](/guides/hamleys-black-friday-2026/), [Lego](/guides/lego-black-friday-deals-2026/), [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [PS5](/guides/ps5-black-friday-deals-2026/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday. We compare it with price history and last year's Black Friday prices, and we leave out deals where the 'was' price is inflated. When Amazon matches the cheapest shop, we link Amazon. Many Amazon prices need Prime during Black Friday Week; our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) explains how to time a trial.\n\n### When is Black Friday 2026 in the UK?\n\nIt was on Friday 27 November, and the sales carry on to Cyber Monday, 30 November. Our [when is Black Friday 2026 guide](/guides/when-is-black-friday-2026-uk/) lists every retailer's dates.\n\n### Are Black Friday deals still on today?\n\nYes, until tonight. Amazon's Black Friday Week ends on Cyber Monday, 30 November, and the prices on this page were live this evening. We check every deal three times a day and take off any that have ended, so if it's listed here it was live when we last checked.\n\n### When is Cyber Monday 2026?\n\nCyber Monday is today, **Monday 30 November 2026**, the last day of Amazon's Black Friday Week. Prices on this page were last checked at 5:53pm and most end at midnight. More on the dates in our [when is Cyber Monday guide](/guides/when-is-cyber-monday-2026-uk/).\n\n### Should I buy now or wait?\n\nBuy today if you want it. Most of these prices end at midnight tonight, and popular items are already selling out. Some Amazon prices may last into December, but there's no guarantee.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) up to the end of Cyber Monday. Deals that end or go up in price are removed.\n\nSee [every Black Friday 2026 guide](/black-friday/) for brand-by-brand prices."
 }
