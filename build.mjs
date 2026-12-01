@@ -226,7 +226,8 @@ function bountyBox(p) {
 function eventNotice(p) {
   for (const n of site.eventNotices || []) {
     if (todayUK <= n.endedAfter || (n.until && todayUK > n.until)) continue;
-    if (!(n.match || []).some((x) => p.slug.includes(x))) continue; // slug only: evergreen gift guides carry a black-friday tag for the hub
+    if (!(n.match || []).some((x) => p.slug.includes(x))) continue;
+    if ((n.exclude || []).includes(p.slug)) continue; // the live page is kept current by the Christmas live runs // slug only: evergreen gift guides carry a black-friday tag for the hub
     const when = shortDate(p.updated || p.date);
     return `<aside class="event-notice" role="note"><p><strong>${esc(n.headline)}</strong> ${esc(n.text.replace("{date}", when))}</p><p class="en-links">${n.links.map(([t, u]) => isExternal(u) ? `<a href="${esc(affiliate(u))}" rel="sponsored nofollow noopener" target="_blank">${esc(t)} →</a>` : `<a href="${esc(u)}">${esc(t)} →</a>`).join(" · ")}</p></aside>`;
   }

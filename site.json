@@ -169,6 +169,10 @@
       "text": "The prices on this page were last checked on {date}, and many will have gone back up. For prices you can get today:",
       "links": [
         [
+          "Christmas deals, checked today",
+          "/guides/black-friday-2026-live-deals-uk/"
+        ],
+        [
           "Amazon's deals today",
           "https://www.amazon.co.uk/deals"
         ],
@@ -180,6 +184,9 @@
           "Today's hand-picked deals",
           "/deals/"
         ]
+      ],
+      "exclude": [
+        "black-friday-2026-live-deals-uk"
       ]
     }
   ],
