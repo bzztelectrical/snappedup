@@ -1,95 +1,65 @@
 {
   "type": "guide",
   "date": "2026-10-23",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "slug": "tv-black-friday-deals-2026",
-  "title": "TV Black Friday deals 2026 UK: OLED and budget TV prices to beat",
-  "seoTitle": "TV Black Friday Deals 2026 UK: OLED & Budget Prices",
-  "description": "TV Black Friday 2026: today's UK prices for LG, Samsung, Sony, Hisense and TCL TVs, last year's lows and which models are worth buying now.",
+  "title": "TV deals for Christmas 2026 UK: OLED and budget TV prices",
+  "seoTitle": "TV Deals for Christmas 2026 UK: OLED & Budget Prices",
+  "description": "TV deals for Christmas 2026: today's UK prices on LG OLEDs, Amazon Ember and more after Black Friday, with target prices and which models to buy.",
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: on Cyber Monday the best-value TVs are still the LG B6 OLEDs at Amazon: £876.60 for the 55-inch and £1,259.10 for the 65-inch, their lowest prices yet.** For a bright mini-LED, the TCL 55C7L is £749 at Amazon until midnight, and the Hisense 65-inch Canvas is £999.\n\nWe compare each TV against what it actually sold for recently, not the shop's 'was' price. Prices were checked on Cyber Monday, 30 November 2026 (TechRadar UK and T3 live blogs), and most end at midnight tonight. We've taken off the Ember 50-inch and 65-inch and the LG C6 65-inch because we couldn't re-confirm them today. For other deals, see our [Black Friday 2026 live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer: the best TV deals still live for Christmas are the LG C6 55-inch OLED at £1,117.18 direct from LG (£1,195 at Amazon) and the 48-inch LG B6 OLED at £696.60 at Amazon.** On a budget, Amazon's Ember 50-inch is £269.99 and the 75-inch is £959.99.\n\nBlack Friday and Cyber Monday have ended and several of last week's prices have gone (the LG B6 55- and 65-inch, TCL 55C7L and Hisense Canvas are off this page until we can re-confirm them). Prices below were checked on Tuesday 1 December 2026 (TechRadar UK and T3). For other deals, see our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
   "deals": [
     {
-      "name": "LG B6 55-inch OLED TV (OLED55B65LA, 2026)",
+      "name": "LG C6 55-inch OLED TV (OLED55C6) at Amazon",
       "retailer": "Amazon",
-      "price": 876.6,
-      "was": 1199,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED55B65LA",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "£876.60 at Amazon on Cyber Monday (TechRadar UK live blog, 30 November, 8:19am), £322 off and well below October's £1,199. LG's cheapest OLED, with the same picture processing as the C-series for most viewing."
-    },
-    {
-      "name": "LG B6 65-inch OLED TV (2026)",
-      "retailer": "Amazon",
-      "price": 1259.1,
-      "was": 1599,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED65B6",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "£1,259.10 at Amazon on Cyber Monday (TechRadar UK live blog, 30 November, 8:19am), about £340 off. The best-value big OLED this Black Friday."
-    },
-    {
-      "name": "TCL 55C7L 55-inch Mini-LED TV (2026)",
-      "retailer": "Amazon",
-      "price": 749,
-      "url": "https://www.amazon.co.uk/s?k=TCL+55C7L",
-      "verdict": "Ends tonight",
-      "verdictLevel": "good",
-      "note": "£749 at Amazon until midnight (TechRadar UK Cyber Monday live blog, 30 November, 1:14pm). A bright SQD mini-LED for well under OLED money.",
-      "was": 849
-    },
-    {
-      "name": "LG C6 55-inch OLED TV (OLED55C66LB)",
-      "retailer": "LG",
-      "price": 1175.98,
-      "was": 1699.98,
-      "url": "https://www.lg.com/uk/tvs-soundbars/oled-evo/oled55c66lb/",
+      "price": 1195,
+      "was": 1399,
+      "url": "https://www.amazon.co.uk/s?k=LG+OLED55C6",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£1,175.98 at LG's own store on Cyber Monday (T3, 30 November); Amazon is £1,195 (TechRadar UK, 30 November, 1:33pm). Brighter than the B6 with better gaming features."
-    },
-    {
-      "name": "Hisense 65-inch Canvas TV (65S7STUK)",
-      "retailer": "Amazon",
-      "price": 999,
-      "was": 1599,
-      "url": "https://www.amazon.co.uk/s?k=Hisense+65S7STUK",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£999 at Amazon on Cyber Monday (T3, 30 November), £600 off. A picture-frame style TV with a matte screen that shows art when it's off; a cheaper alternative to Samsung's Frame."
+      "note": "£1,195 at Amazon on 1 December (TechRadar UK, 9:29am). £78 more than LG direct, but with Amazon's delivery and returns."
     },
     {
       "name": "LG B6 48-inch OLED TV (2026)",
       "retailer": "Amazon",
-      "price": 696,
+      "price": 696.6,
       "was": 899,
       "url": "https://www.amazon.co.uk/s?k=LG+OLED48B6",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£696 at Amazon (TechRadar UK live blog, 30 November), £203 off. A small OLED that works as a bedroom TV or a gaming monitor."
+      "note": "£696.60 at Amazon with the on-page voucher (TechRadar UK, 1 December), about £200 off. A small OLED for a bedroom or gaming desk."
+    },
+    {
+      "name": "LG C6 55-inch OLED TV (OLED55C66LB)",
+      "retailer": "LG",
+      "price": 1117.18,
+      "was": 1699.98,
+      "url": "https://www.lg.com/uk/tvs-soundbars/oled-evo/oled55c66lb/",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£1,117.18 at LG's own store with a free LG account (T3 live blog, 1 December, 8:17am). Amazon is £1,195 (TechRadar UK, 1 December, 9:29am) if you'd rather buy there."
     },
     {
       "name": "Amazon Ember 75-inch 4K TV",
       "retailer": "Amazon",
-      "price": 959,
+      "price": 959.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Ember+75",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£959 at Amazon on Cyber Monday (T3, 30 November), 40% off. One of the cheapest ways to get a 75-inch screen from a name you know."
+      "note": "£959.99 at Amazon, 40% off (T3, 1 December). One of the cheapest ways to get a 75-inch screen from a big name."
     },
     {
-      "name": "LG OLED evo G6 77-inch (2026)",
+      "name": "Amazon Ember 50-inch 4-Series 4K TV",
       "retailer": "Amazon",
-      "price": 2788.38,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED77G6",
+      "price": 269.99,
+      "was": 499.99,
+      "url": "https://www.amazon.co.uk/s?k=Amazon+Ember+50+inch+4-Series",
       "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "£2,788.38 at Amazon with the on-page voucher (T3 Cyber Monday live blog, 30 November, 5:10pm). LG's brightest OLED in a huge size; only worth it if you have the room.",
-      "was": 3699
+      "verdictLevel": "great",
+      "note": "£269.99 at Amazon after Cyber Monday (TechRadar UK Amazon round-up, 1 December). A cheap 50-inch with Fire TV built in, good for a bedroom or a teenager."
     }
   ],
-  "body": "## TV prices to aim for this Black Friday\n\nThese are last year's Black Friday prices (or the lowest recent price) for the TVs people ask about most. A deal at or below these is genuinely good.\n\n- **LG C5 55-inch OLED:** £979 at Richer Sounds on Black Friday 2025. Aim for under £1,000 on any 55-inch C-series OLED.\n- **LG C5 65-inch OLED:** £1,279 last Black Friday. The newer C6 65-inch is £1,529.10 at Amazon on Black Friday (27 November), so the gap is closing.\n- **LG B6 55-inch OLED:** £876.60 at Amazon (28 November), down from £974 last week and £1,199 in October; the 65-inch is £1,259.10. That beats last year's B5, which dropped just below £900. PriceSpy has seen £799 from one smaller shop.\n- **Samsung S90F 55-inch OLED:** £699 in the last six months, according to Which?. Anything near £999 isn't a deal.\n- **Sony Bravia 8 II 65-inch:** £1,999 last Black Friday, and about £2,199 at most shops today. Aim for £2,000 or less.\n- **TCL C7K 65-inch Mini LED:** £749 last Black Friday. Wait for that.\n- **Amazon Ember 50-inch 4K:** £269.99 at Amazon (27 November), its lowest price yet.\n\n## Which type of TV should you buy?\n\n**OLED (LG, Samsung S90F/S95F, Sony Bravia 8 II):** each pixel makes its own light, so blacks are perfectly black and contrast is the best you can get. Ideal for films and dimmer rooms. LG's B series is the cheapest way in; the C series is brighter and has better gaming features; Samsung's S90F is the main rival to the LG C.\n\n**Mini LED (Hisense U7, TCL C7K, Samsung QN90F):** an LCD with thousands of tiny backlights. Brighter than most OLEDs, which helps in sunny living rooms, and usually cheaper size for size. Blacks aren't quite as deep, and you may see a faint glow around bright objects on a dark background.\n\n**Budget 4K LED (Hisense A6, Samsung U-series, Amazon's own TVs):** fine for everyday TV in a bedroom or kitchen, or for anyone on a tight budget. Don't expect strong HDR or good motion handling for sport.\n\n**What size?** For a 4K TV, most people sit around 2 to 2.5 metres away, which suits a 55- or 65-inch screen. If you're torn, go bigger: almost nobody regrets it.\n\n## Watch out for Black Friday model numbers\n\nThe same TV can be sold under different model codes at different shops, and some TVs appear around Black Friday with codes you won't find elsewhere, which makes them hard to compare. Check the full model code before you buy. For example, the LG B6 55-inch is OLED55B65LA at Currys and OLED55B6ELC at Argos, and the Hisense 55U7STUK is a different TV from the 55U7STUK PRO.\n\nAlso look out for checkout codes. Several of the best prices at Richer Sounds and Sevenoaks only apply when you enter a code at checkout, and some brands offer cashback that you have to claim after you buy.\n\n## When are TVs cheapest?\n\nBlack Friday is usually the best time of year for TV prices, with the biggest drops in the week before and on Cyber Monday. New models launch in spring, and last year's TVs often drop again from around March to May as shops clear stock. If you can wait until then, you may do even better than Black Friday on an outgoing model.\n\n### Are TV deals still on after Cyber Monday?\n\nMost end at midnight on Cyber Monday, 30 November. If a TV here is at or below the targets above (the LG B6 55- and 65-inch and the TCL 55C7L are), buy today. Some prices hang on into December, but there's no guarantee, and the next big drops usually come in the Boxing Day and January sales.\n\n### Is OLED worth the extra money?\n\nFor films and darker rooms, yes. For a very bright room or lots of daytime TV, a good Mini LED like the TCL C7L can look better and costs less.\n\n### Is last year's model a better deal?\n\nOften. The LG C5 is still a superb TV and is cheaper than the C6, and the picture difference between them is small. Buy last year's model while stock lasts.\n\n### Do I need a soundbar?\n\nMost thin TVs have weak speakers. Even a budget soundbar is a noticeable upgrade, and soundbars are also heavily discounted on Black Friday.\n\nSee all our [Black Friday 2026 guides](/black-friday/), including [PS5](/guides/ps5-black-friday-deals-2026/) and [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/), and [what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/)."
+  "body": "## TV prices to aim for this Christmas\n\nThese are last year's Black Friday prices (or the lowest recent price) for the TVs people ask about most. A deal at or below these is genuinely good.\n\n- **LG C5 55-inch OLED:** £979 at Richer Sounds on Black Friday 2025. Aim for under £1,000 on any 55-inch C-series OLED.\n- **LG C5 65-inch OLED:** £1,279 last Black Friday. The newer C6 65-inch is £1,529.10 at Amazon on Black Friday (27 November), so the gap is closing.\n- **LG B6 55-inch OLED:** £876.60 at Amazon (28 November), down from £974 last week and £1,199 in October; the 65-inch is £1,259.10. That beats last year's B5, which dropped just below £900. PriceSpy has seen £799 from one smaller shop.\n- **Samsung S90F 55-inch OLED:** £699 in the last six months, according to Which?. Anything near £999 isn't a deal.\n- **Sony Bravia 8 II 65-inch:** £1,999 last Black Friday, and about £2,199 at most shops today. Aim for £2,000 or less.\n- **TCL C7K 65-inch Mini LED:** £749 last Black Friday. Wait for that.\n- **Amazon Ember 50-inch 4K:** £269.99 at Amazon (27 November), its lowest price yet.\n\n## Which type of TV should you buy?\n\n**OLED (LG, Samsung S90F/S95F, Sony Bravia 8 II):** each pixel makes its own light, so blacks are perfectly black and contrast is the best you can get. Ideal for films and dimmer rooms. LG's B series is the cheapest way in; the C series is brighter and has better gaming features; Samsung's S90F is the main rival to the LG C.\n\n**Mini LED (Hisense U7, TCL C7K, Samsung QN90F):** an LCD with thousands of tiny backlights. Brighter than most OLEDs, which helps in sunny living rooms, and usually cheaper size for size. Blacks aren't quite as deep, and you may see a faint glow around bright objects on a dark background.\n\n**Budget 4K LED (Hisense A6, Samsung U-series, Amazon's own TVs):** fine for everyday TV in a bedroom or kitchen, or for anyone on a tight budget. Don't expect strong HDR or good motion handling for sport.\n\n**What size?** For a 4K TV, most people sit around 2 to 2.5 metres away, which suits a 55- or 65-inch screen. If you're torn, go bigger: almost nobody regrets it.\n\n## Watch out for Black Friday model numbers\n\nThe same TV can be sold under different model codes at different shops, and some TVs appear around Black Friday with codes you won't find elsewhere, which makes them hard to compare. Check the full model code before you buy. For example, the LG B6 55-inch is OLED55B65LA at Currys and OLED55B6ELC at Argos, and the Hisense 55U7STUK is a different TV from the 55U7STUK PRO.\n\nAlso look out for checkout codes. Several of the best prices at Richer Sounds and Sevenoaks only apply when you enter a code at checkout, and some brands offer cashback that you have to claim after you buy.\n\n## When are TVs cheapest?\n\nBlack Friday is usually the best time of year for TV prices, with the biggest drops in the week before and on Cyber Monday. New models launch in spring, and last year's TVs often drop again from around March to May as shops clear stock. If you can wait until then, you may do even better than Black Friday on an outgoing model.\n\n### Are TV deals still on after Black Friday?\n\nSome are. Black Friday and Cyber Monday ended on 30 November, but the LG C6 and B6 48-inch and Amazon's Ember TVs are still cut on 1 December. Prices often wobble through December, and the next big drops usually come in the Boxing Day and January sales. If a TV is at or below the targets above and you need it for Christmas, buy it now.\n\n### Is OLED worth the extra money?\n\nFor films and darker rooms, yes. For a very bright room or lots of daytime TV, a good Mini LED like the TCL C7L can look better and costs less.\n\n### Is last year's model a better deal?\n\nOften. The LG C5 is still a superb TV and is cheaper than the C6, and the picture difference between them is small. Buy last year's model while stock lasts.\n\n### Do I need a soundbar?\n\nMost thin TVs have weak speakers. Even a budget soundbar is a noticeable upgrade, and soundbars are also heavily discounted on Black Friday.\n\nSee our [Christmas live deals](/guides/black-friday-2026-live-deals-uk/) and [Christmas gift guides](/christmas-gifts/), plus [PS5](/guides/ps5-black-friday-deals-2026/) and [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/), and [what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/)."
 }
