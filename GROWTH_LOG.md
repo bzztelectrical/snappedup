@@ -112,3 +112,10 @@ Judge on 7 Dec: /tt + /ig visits (keep or kill), TikTok followers (174 today), P
 - Weakest-number fix: traffic → 15 pins/day now runs every morning (DAILY_TASK), social effort moved to Pinterest; first Pinterest referral showed up in Cloudflare today.
 - Tomorrow (1 Dec): Black Friday is over — switch BF-titled top pages (TV, AirPods, PS5, Switch 2, BF live) to Christmas framing ("… deals for Christmas 2026") so they don't look stale in search; refresh heated throw (19 Nov prices, top-5 page last week) and robot vacuum (new top-5 page).
 - 30 Nov 09:07 user on the email footer address: "we havnt got any yet so that doesnt matter". Agreed: don't ask again until the list has real (non-test) confirmed subscribers worth emailing; then ask once, before the first send. The real problem is 0 sign-ups, not the address.
+## 1 Dec 06:25 — user: "Remember we can't be dipping that's not an option"
+Cyber Monday (30 Nov): +69 clicks, +24 ordered, +£33.55 incl. first bounty £4.50. November: £230.99, 742 clicks, 174 ordered. Visits 158/24h (+20% on the day before; Switch 2 refresh = 12 visits, #2 page).
+Risk: BF demand ends today across the market, so the BF pages (our top traffic) will fade. Actions taken 06:25:
+- Black Friday live runs extended as "Christmas live updates" 1–24 Dec, 3x a day (09:53/13:53/17:53): same live page URL (keeps its ranking) retitled "Christmas Deals 2026 UK: Best Live Deals Today", plus each run retitles/refreshes 3 top BF pages to Christmas framing with today's prices (TV, AirPods, PS5, Switch 2, LEGO first).
+- Live page: honest "BF ended at midnight, re-checking at ~10am" note at the top; Amazon BF page switched to past tense ("When did Amazon Black Friday end?").
+- The built-in "Black Friday has ended" notice now shows on every other BF page with links to Christmas live deals, Amazon deals today and gift guides; the live page is excluded.
+Measure: weekly totals (visits, clicks, ordered, £) must beat the week before; daily review flags any day below the same weekday last week.
