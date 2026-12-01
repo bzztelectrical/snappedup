@@ -10,17 +10,17 @@
     "black-friday",
     "christmas"
   ],
-  "intro": "**Last checked: Tuesday 1 December, 9:55am.** The three standouts right now: the **AirPods Pro 3 at £155.98**, the **Kindle Paperwhite at £134.99** and the **LEGO Star Trek Enterprise at £279.99**, all still at their Black Friday lows at Amazon.\n\nBlack Friday and Cyber Monday prices ended at midnight, but plenty are still live: the Ninja AF300UK air fryer (£119.99), Fire TV Stick 4K (£31.99), the Kindles and Ring and Blink cameras are all still cut, and Argos, Currys and Very say their sales run until the end of today. We've taken off deals that went back up or that we couldn't re-confirm this morning: the Roborock Qrevo S Pro, ghd Original, Garmin fēnix 8, Galaxy Watch 8 Classic, Mac mini, DualSense Edge, the TCL and Hisense TVs and the sold-out Blink Outdoor 4 bundle. We re-check every deal three times a day until Christmas Eve. Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
+  "intro": "**Last checked: Tuesday 1 December, 1:55pm.** The three standouts right now: the **Dyson Airwrap i.d. Curly+Coily at a record-low £349**, the **Kindle Paperwhite at £134.99** and the **LEGO Star Trek Enterprise at £279.99**, all at Amazon.\n\nBlack Friday and Cyber Monday prices have officially ended, but plenty are still live today: the Echo Show 8 is half price at £99.99 (Echo offers end tonight), the Ninja AF300UK air fryer is £119.99, the Fire TV Stick 4K £31.99 and Ring's newest battery doorbell £39.99. Argos, Currys and Very say their sales end tonight, so the LEGO Game Boy code and the Shark Stratos price may go at midnight. The AirPods Pro 3 have crept up from £155.98 to £174, so they've dropped down the list, and we've taken off the Garmin Forerunner 165, Fitbit Charge 6 and LG B6 48-inch, which we couldn't re-confirm this afternoon. We re-check every deal three times a day until Christmas Eve. Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
   "deals": [
     {
-      "name": "Apple AirPods Pro 3",
+      "name": "Dyson Airwrap i.d. Multi-Styler and Dryer, Curly+Coily",
       "retailer": "Amazon",
-      "price": 155.98,
-      "was": 219,
-      "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
+      "price": 349,
+      "was": 479.99,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap+i.d.+Curly+Coily",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£155.98 at Amazon when we checked at 8:40am on 1 December, still the Black Friday low. The price is moving (TechRadar saw £174 later), so check the live price on the button."
+      "note": "£349 at Amazon (TechRadar UK live blog, 1 December, 10:33am), a record low and £31 less than on 26 November. The version for curly and coily hair; see our [Airwrap price guide](/guides/dyson-airwrap-deals-uk/) to pick the right one."
     },
     {
       "name": "Amazon Kindle Paperwhite (2024, 16GB)",
@@ -30,7 +30,7 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+16GB+2024",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still £134.99 on Tuesday morning (T3 live blog, 1 December, 7:52am). £65 off and its Black Friday low; a safe Christmas present for any reader."
+      "note": "Still £134.99 at Amazon on Tuesday (T3 live blog 8:05am; TechRadar's 1 December Amazon round-up). £65 off and its Black Friday low; a safe Christmas buy."
     },
     {
       "name": "LEGO Icons Star Trek U.S.S. Enterprise NCC-1701-D (10356)",
@@ -40,7 +40,17 @@
       "url": "https://www.amazon.co.uk/s?k=LEGO+10356+Enterprise",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still in stock at its record-low £279.99 (T3 live blog, 1 December, 8:05am). £70 off a 3,600-piece display set."
+      "note": "Still in stock at its record-low £279.99 at Amazon (T3 live blog, 1 December, 8:17am). £70 off a 3,600-piece display set."
+    },
+    {
+      "name": "Amazon Echo Show 8",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+8",
+      "verdict": "Lowest price",
+      "verdictLevel": "great",
+      "note": "Half price, a record low (TechRadar UK, 1 December, 10:44am). Amazon says the Echo Show offers end tonight. Every Echo price is in our [Echo deals guide](/guides/echo-dot-deals-uk/)."
     },
     {
       "name": "Ninja Foodi Dual Zone Air Fryer AF300UK",
@@ -73,16 +83,6 @@
       "note": "£99 at Amazon this morning (TechRadar UK, 1 December, 9:48am); TechRadar isn't sure it lasts beyond today."
     },
     {
-      "name": "Philips Hue Festavia String Lights (20m)",
-      "retailer": "Amazon",
-      "price": 139.99,
-      "was": 199.99,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Hue+Festavia+20m",
-      "verdict": "Seasonal pick",
-      "verdictLevel": "good",
-      "note": "£139.99 at Amazon (TechRadar UK, 1 December). App-controlled tree lights with gradient effects, in time for decorating weekend."
-    },
-    {
       "name": "Amazon Fire TV Stick 4K",
       "retailer": "Amazon",
       "price": 31.99,
@@ -100,17 +100,17 @@
       "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar UK, 1 December). Ring's deals are due to end tonight, 1 December."
+      "note": "Half price at Amazon (TechRadar UK, 1 December). Ring's deals end tonight; at noon TechRadar also flagged the doorbell with an Indoor Camera Plus for £44.99."
     },
     {
-      "name": "Blink Outdoor 2K+ camera + Blink Wired 2K doorbell",
+      "name": "Apple AirPods Pro 3",
       "retailer": "Amazon",
-      "price": 34.99,
-      "was": 129.98,
-      "url": "https://www.amazon.co.uk/s?k=Blink+Outdoor+2K+Blink+Wired+Doorbell+bundle",
-      "verdict": "Big drop",
+      "price": 174,
+      "was": 219,
+      "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
+      "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£34.99 for both at Amazon (TechRadar UK, 1 December). The older Outdoor 4 bundle has sold out; this newer pair replaces it."
+      "note": "£174 at Amazon in TechRadar's 1 December round-up, up from the £155.98 Black Friday low we saw at 8:40am. Still £45 under list price, but no longer the standout; the button shows Amazon's live price."
     },
     {
       "name": "Amazon Kindle Colorsoft (2024, 16GB)",
@@ -123,64 +123,24 @@
       "note": "£144.99 for the ad-free model (T3 live blog, 1 December, 7:52am). £115 off the colour Kindle."
     },
     {
-      "name": "Amazon Kindle (2026, 16GB)",
+      "name": "Philips Hue Festavia String Lights (20m)",
       "retailer": "Amazon",
-      "price": 119.99,
-      "was": 149.99,
-      "url": "https://www.amazon.co.uk/s?k=Kindle+2026+16GB",
-      "verdict": "Good price",
+      "price": 139.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/s?k=Philips+Hue+Festavia+20m",
+      "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "£119.99 at Amazon (TechRadar UK, 1 December; T3 saw £119). The basic Kindle, light enough for a stocking."
+      "note": "£139.99 at Amazon (TechRadar UK, 1 December). App-controlled tree lights with gradient effects, in time for decorating weekend."
     },
     {
-      "name": "Sony WH-1000XM6",
+      "name": "Oral-B iO Series 2 Electric Toothbrush",
       "retailer": "Amazon",
-      "price": 298,
-      "was": 349,
-      "url": "https://www.amazon.co.uk/s?k=Sony+WH-1000XM6",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£298 at Amazon after Cyber Monday (TechRadar UK Amazon round-up, 1 December). Sony's best noise-cancelling headphones."
-    },
-    {
-      "name": "Sonos Era 300",
-      "retailer": "Amazon",
-      "price": 399,
-      "was": 499,
-      "url": "https://www.amazon.co.uk/s?k=Sonos+Era+300",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£100 off at Amazon (T3 live blog, 1 December; TechRadar, 1 December). Sonos's spatial-audio speaker."
-    },
-    {
-      "name": "LG C6 55-inch OLED TV (OLED55C6)",
-      "retailer": "Amazon",
-      "price": 1195,
-      "was": 1399,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED55C6",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£1,195 at Amazon (TechRadar UK, 1 December, 9:29am). LG's own shop is cheaper at £1,117.18 with a free LG account (T3 live blog, 1 December), so check there if you don't mind buying direct."
-    },
-    {
-      "name": "LG B6 48-inch OLED TV (2026)",
-      "retailer": "Amazon",
-      "price": 696.6,
-      "was": 899,
-      "url": "https://www.amazon.co.uk/s?k=LG+B6+48+inch+OLED",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£696.60 at Amazon with the on-page voucher (TechRadar UK, 1 December). A small OLED for a bedroom or gaming desk."
-    },
-    {
-      "name": "Shark Stratos Cordless Vacuum",
-      "retailer": "Currys",
-      "price": 199,
-      "was": 419.99,
-      "url": "https://www.currys.co.uk/search?q=shark%20stratos",
+      "price": 54.99,
+      "was": 160,
+      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+2",
       "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£199 at Currys this morning (TechRadar UK, 1 December, 9:51am). Shark's anti-hair-wrap cordless for under half its old price."
+      "verdictLevel": "good",
+      "note": "£54.99 at Amazon (TechRadar UK Amazon round-up, 1 December). The entry iO model with the magnetic drive; a practical gift for under £60."
     },
     {
       "name": "Shark CryoGlow LED Face Mask",
@@ -203,14 +163,34 @@
       "note": "£49 at Amazon (TechRadar UK Amazon round-up, 1 December). Half price; a neat starter pod machine."
     },
     {
-      "name": "De'Longhi Dedica Style Espresso Machine",
+      "name": "Sony WH-1000XM6",
       "retailer": "Amazon",
-      "price": 129,
-      "was": 178.99,
-      "url": "https://www.amazon.co.uk/s?k=De'Longhi+Dedica+Style",
+      "price": 298,
+      "was": 349,
+      "url": "https://www.amazon.co.uk/s?k=Sony+WH-1000XM6",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£129 at Amazon (TechRadar UK Amazon round-up, 1 December). A slim manual espresso machine with a steam wand."
+      "note": "£298 at Amazon after Cyber Monday (TechRadar UK Amazon round-up, 1 December). Sony's best noise-cancelling headphones."
+    },
+    {
+      "name": "Blink Outdoor 2K+ camera + Blink Wired 2K doorbell",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "was": 129.98,
+      "url": "https://www.amazon.co.uk/s?k=Blink+Outdoor+2K+Blink+Wired+Doorbell+bundle",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£34.99 for both at Amazon (TechRadar UK, 1 December). The older Outdoor 4 bundle has sold out; this newer pair replaces it."
+    },
+    {
+      "name": "Amazon Kindle (2026, 16GB)",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "was": 149.99,
+      "url": "https://www.amazon.co.uk/s?k=Kindle+2026+16GB",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£119.99 at Amazon (TechRadar UK, 1 December; T3 saw £119). The basic Kindle, light enough for a stocking."
     },
     {
       "name": "Apple AirTag (2nd generation), 4-pack",
@@ -223,24 +203,44 @@
       "note": "£74 at Amazon (T3 live blog, 1 December), up slightly from £71.78 on Cyber Monday. Under £19 a tag."
     },
     {
-      "name": "Garmin Forerunner 165",
-      "retailer": "Argos",
-      "price": 149.99,
-      "was": 249,
-      "url": "https://www.argos.co.uk/search/garmin-forerunner-165/",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£149.99 at Argos (T3 live blog, 1 December). Garmin's AMOLED running watch for £99 off."
+      "name": "Sonos Era 300",
+      "retailer": "Amazon",
+      "price": 399,
+      "was": 499,
+      "url": "https://www.amazon.co.uk/s?k=Sonos+Era+300",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£100 off at Amazon (T3 live blog, 1 December; TechRadar, 1 December). Sonos's spatial-audio speaker."
     },
     {
-      "name": "Fitbit Charge 6",
+      "name": "De'Longhi Dedica Style Espresso Machine",
       "retailer": "Amazon",
-      "price": 74.99,
-      "was": 139.99,
-      "url": "https://www.amazon.co.uk/s?k=Fitbit+Charge+6",
+      "price": 129,
+      "was": 178.99,
+      "url": "https://www.amazon.co.uk/s?k=De'Longhi+Dedica+Style",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£129 at Amazon (TechRadar UK Amazon round-up, 1 December). A slim manual espresso machine with a steam wand."
+    },
+    {
+      "name": "LG C6 55-inch OLED TV (OLED55C6)",
+      "retailer": "Amazon",
+      "price": 1195,
+      "was": 1399,
+      "url": "https://www.amazon.co.uk/s?k=LG+OLED55C6",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£1,195 at Amazon (TechRadar UK, 1 December, 9:29am). LG's own shop is cheaper at £1,117.18 with a free LG account (T3 live blog, 1 December), so check there if you don't mind buying direct."
+    },
+    {
+      "name": "Shark Stratos Cordless Vacuum",
+      "retailer": "Currys",
+      "price": 199,
+      "was": 419.99,
+      "url": "https://www.currys.co.uk/search?q=shark%20stratos",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£74.99 at Amazon (TechRadar UK Amazon round-up, 1 December). A simple fitness tracker gift."
+      "note": "£199 at Currys (TechRadar UK, 1 December, 9:51am). Shark's anti-hair-wrap cordless for under half its old price; Currys says its sale ends tonight."
     },
     {
       "name": "LEGO Game Boy (72046)",
@@ -250,7 +250,7 @@
       "url": "https://www.argos.co.uk/search/lego-game-boy/",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£36.90 at Argos with code EXTRA10, which expires tonight (TechRadar UK, 1 December)."
+      "note": "£36.90 at Argos with code EXTRA10, which expires tonight (TechRadar UK, 1 December, 11:32am). Argos's Black Friday sale ends today."
     },
     {
       "name": "LEGO Classic Large Creative Brick Box",
@@ -263,5 +263,5 @@
       "note": "£29.99 at Amazon (TechRadar UK Amazon round-up, 1 December). An easy present for 4–10s."
     }
   ],
-  "body": "## Tech\n\nApple: the AirPods Pro 3 are £155.98 at Amazon and a 4-pack of AirTags is £74. Amazon's own devices are still cut: the Kindle Paperwhite is £134.99, the Colorsoft £144.99, the basic Kindle £119.99 and the Fire TV Stick 4K £31.99. For the front door, the newest Ring Battery Video Doorbell 2K is half price at £39.99 (Ring's deals end tonight) and a Blink Outdoor 2K+ camera with a wired doorbell is £34.99 for both. For TVs, LG's C6 55-inch OLED is £1,195 at Amazon (£1,117.18 direct from LG) and the 48-inch B6 is £696.60.\n\nFor audio, the Bose QuietComfort Earbuds are £99, Sony's WH-1000XM6 £298 and the Sonos Era 300 £399. For fitness, Argos has the Garmin Forerunner 165 at £149.99 and Amazon the Fitbit Charge 6 at £74.99.\n\nMore: [AirPods](/guides/airpods-black-friday-deals-2026/), [Kindle](/guides/kindle-black-friday-deals-2026/), [TVs](/guides/tv-black-friday-deals-2026/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nThe Ninja AF300UK dual-zone air fryer is £119.99 and the Ninja Crispi £99 at Amazon, though the Crispi may not last past today. Coffee: the Nespresso Vertuo Pop is half price at £49 and the De'Longhi Dedica Style £129. Currys has the Shark Stratos cordless vacuum at £199. Decorating this weekend? Philips Hue's Festavia 20m tree lights are £139.99 at Amazon.\n\nMore: [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/), [smart home gifts](/guides/smart-home-gifts-uk/) and [air fryers](/guides/air-fryer-black-friday-deals-2026/).\n\n## Beauty\n\nShark's CryoGlow LED mask is £215 at Amazon. For smaller presents, our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) and [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/) pages have today's picks.\n\nMore: [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/), [gifts for Mum](/guides/christmas-gifts-for-mum-2026/) and the [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/).\n\n## Toys & gifts\n\nLEGO's Star Trek Enterprise is still a record-low £279.99 at Amazon, the LEGO Game Boy is £36.90 at Argos with code EXTRA10 (today only) and the LEGO Classic Large Creative Brick Box is £29.99 at Amazon. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys guide](/guides/hamleys-black-friday-2026/).\n\nMore: [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [LEGO deals](/guides/lego-black-friday-deals-2026/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday. We compare it with price history and leave out deals where the 'was' price is inflated. When Amazon matches the cheapest shop, we link Amazon. Some Amazon prices need Prime; a [free Prime trial](https://www.amazon.co.uk/amazonprime) also gets you faster Christmas delivery.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended, but many prices are still live, as listed above. Argos, Currys and Very say their sales run until the end of 1 December, and Amazon has kept a lot of its Black Friday prices on Kindles, air fryers and Apple gear. We remove anything that goes back up.\n\n### Will prices drop again before Christmas?\n\nSome will. Amazon and the big shops usually run more deals through December, and the next big sale is Boxing Day. If something here is at its Black Friday low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRetailers usually publish Christmas cut-offs in the first half of December. From 10 December we list the next cut-off at the top of this page. Order big items early, as delivery slows in the last week.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget."
+  "body": "## Tech\n\nApple: the AirPods Pro 3 are now £174 at Amazon (up from £155.98 this morning) and a 4-pack of AirTags is £74. Amazon's own devices are still cut: the Kindle Paperwhite is £134.99, the Colorsoft £144.99, the basic Kindle £119.99 and the Fire TV Stick 4K £31.99. For the front door, the newest Ring Battery Video Doorbell 2K is half price at £39.99 (Ring's deals end tonight) and the Echo Show 8, which shows who's at the door, is a record-low £99.99 and a Blink Outdoor 2K+ camera with a wired doorbell is £34.99 for both. For TVs, LG's C6 55-inch OLED is £1,195 at Amazon (£1,117.18 direct from LG).\n\nFor audio, the Bose QuietComfort Earbuds are £99, Sony's WH-1000XM6 £298 and the Sonos Era 300 £399. \n\nMore: [AirPods](/guides/airpods-black-friday-deals-2026/), [Kindle](/guides/kindle-black-friday-deals-2026/), [TVs](/guides/tv-black-friday-deals-2026/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [Echo and Echo Show](/guides/echo-dot-deals-uk/), [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nThe Ninja AF300UK dual-zone air fryer is £119.99 and the Ninja Crispi £99 at Amazon, though TechRadar isn't sure the Crispi price lasts past today. Coffee: the Nespresso Vertuo Pop is half price at £49 and the De'Longhi Dedica Style £129. Currys has the Shark Stratos cordless vacuum at £199. Decorating this weekend? Philips Hue's Festavia 20m tree lights are £139.99 at Amazon.\n\nMore: [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/), [smart home gifts](/guides/smart-home-gifts-uk/) and [air fryers](/guides/air-fryer-black-friday-deals-2026/).\n\n## Beauty\n\nDyson's Airwrap i.d. Curly+Coily is a record-low £349 at Amazon this morning, Shark's CryoGlow LED mask is £215 and the Oral-B iO Series 2 toothbrush £54.99. For smaller presents, our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) and [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/) pages have today's picks.\n\nMore: [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/), [gifts for Mum](/guides/christmas-gifts-for-mum-2026/) and the [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/).\n\n## Toys & gifts\n\nLEGO's Star Trek Enterprise is still a record-low £279.99 at Amazon, the LEGO Game Boy is £36.90 at Argos with code EXTRA10 (today only) and the LEGO Classic Large Creative Brick Box is £29.99 at Amazon. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys guide](/guides/hamleys-black-friday-2026/).\n\nMore: [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [LEGO deals](/guides/lego-black-friday-deals-2026/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday. We compare it with price history and leave out deals where the 'was' price is inflated. When Amazon matches the cheapest shop, we link Amazon. Some Amazon prices need Prime; a [free Prime trial](https://www.amazon.co.uk/amazonprime) also gets you faster Christmas delivery.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended, but many prices are still live, as listed above. Argos, Currys and Very say their sales run until the end of 1 December, and Amazon has kept a lot of its Black Friday prices on Kindles, air fryers and Apple gear. We remove anything that goes back up.\n\n### Will prices drop again before Christmas?\n\nSome will. Amazon and the big shops usually run more deals through December, and the next big sale is Boxing Day. If something here is at its Black Friday low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRetailers usually publish Christmas cut-offs in the first half of December. From 10 December we list the next cut-off at the top of this page. Order big items early, as delivery slows in the last week.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget."
 }
