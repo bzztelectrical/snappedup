@@ -37,6 +37,7 @@ Set up 19 Nov 2026 (user: "instagram is logged in set it up").
 | 29 Nov 2026 12:04 | 3 Secret Santa gifts under £10 (13-sun-1230-secretsanta) | 5 | Batch 23–29 Nov. Caption uses /ig. Viewport 1568x764 coordinates. |
 | 29 Nov 2026 19:04 | Cyber Monday is tomorrow (14-sun-1930-cybermonday) | 5 | Last post of the 23–29 Nov batch (all 14 posted; 2 went out late after missed slots). Caption uses /ig. |
 | 30 Nov 2026 12:03 | Cyber Monday: our 3 most-checked deals (01-mon-1230-cybermonday) | 6 | Batch 30 Nov–6 Dec (1 a day). Slides already 1080x1350; still pick 4:5 in crop. Caption uses /ig. Profile showed 721 followers / 724 following at 12:00. |
+| 1 Dec 2026 19:02 | Secret Santa gifts under £20 they'll keep (02-tue-1930-secretsanta20) | 6 | Caption /ig. Profile at 19:00: 789 followers / 920 following (following jumped from 724 on 30 Nov; not done by this session). |
 
 How-to that works on web: Create → Post → upload all slides to the file input → crop icon bottom-left → **4:5** (default is 1:1, which cuts slides) → Next → Next → click the caption box via its ref (clicking by coordinates can miss, and typing outside the box fires Instagram's keyboard shortcuts) → click inside the caption to close hashtag suggestions → Share. Slides: TikTok 9:16 slides scaled into 1080×1350 with the slide's own background colour as padding (scratch script; see the 19 Nov session).
 
