@@ -119,3 +119,10 @@ Risk: BF demand ends today across the market, so the BF pages (our top traffic) 
 - Live page: honest "BF ended at midnight, re-checking at ~10am" note at the top; Amazon BF page switched to past tense ("When did Amazon Black Friday end?").
 - The built-in "Black Friday has ended" notice now shows on every other BF page with links to Christmas live deals, Amazon deals today and gift guides; the live page is excluded.
 Measure: weekly totals (visits, clicks, ordered, £) must beat the week before; daily review flags any day below the same weekday last week.
+## 1 Dec 08:31 daily critical review
+- Numbers: 163 visits/24h, +23% on yesterday's 132, still 54% of the 300 target. Cyber Monday: +69 clicks (vs 54 Sun; target 100), +24 ordered, +£33.55 incl. first-ever bounty £4.50. November closed at £230.99 / 742 clicks / 174 ordered.
+- What went backwards: nothing day-on-day; vs target, clicks (69 vs 100) and visits (163 vs 300). Email sign-ups still 0 (Kit = the user's test only).
+- Why up: the trend refresh worked — the Switch 2 page refreshed yesterday for "nintendo switch 2 cyber monday deals" was the #2 page (12 visits).
+- TREND shipped: Google Trends Shopping UK had no buying searches we serve (news: price fixing, LEGO octopus; travel tuesday). Amazon Movers & Shakers was all AirPods (Pro 3 cases from 4 brands, AirPods 5 #1) → NEW guide airpods-pro-3-case-uk (7 Amazon picks, Creators API prices 1 Dec) + AirPods guide moved to Christmas framing (Pro 3 still £155.98 = BF low; Max 2 back up to £489.99). Both indexing-requested in GSC. 15 pins published 09:00–09:20 (2 for cases, 1 AirPods, live deals, robot vacuum, OLED, her/him/mum/dad, teen girls/boys, Secret Santa £10, gamers, beauty stocking fillers).
+- Weakest-number fix (visits vs target): pages refreshed after the BF end no longer show the "Black Friday has ended" banner (it made fresh pages look stale); Christmas live runs now retitle 3 BF pages per run; PartnerBoost: Wavytalk (15%) added to Airwrap + gifts-for-her.
+- Watch: 3 visits came from app.partnerboost.com (my own link generation; ignore).
