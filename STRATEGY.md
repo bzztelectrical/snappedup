@@ -1,6 +1,13 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
 
+## THE STRATEGY IN ONE LINE (owner, 2 Dec 2026)
+**Get more people onto the site and flowing through to Amazon.** Everything we do is judged by: (1) more visitors, mostly from Google; (2) more of them clicking through to Amazon (every Amazon visit can earn on anything they buy for 24h); (3) Amazon bounty ads earning on top.
+- **Google rankings + click-through:** pages for what people are searching right now (trend scout every morning), refreshed before the peak; titles/descriptions written to win the click (the answer + "today's prices"), request indexing on every new/refreshed page; improve pages with impressions but low clicks first.
+- **Flow to Amazon:** Amazon is the pick wherever it sells the item; quick picks and the first card above the fold; live Amazon photo + price on every card; clear "See deal on Amazon" buttons.
+- **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
+- **Traffic sources:** Google first, Pinterest 15 pins/day second (links straight to guides), TikTok/Instagram 1/day for followers.
+
 ## OWNER RULES (2 Dec 2026, restated by the user: "keep most things in Amazon as any sales result in revenue" and "no going backwards… the strategy and review should be in support of continual progression")
 1. **AMAZON FIRST.** Every product link goes to Amazon UK with tag snappedup-21 wherever Amazon sells it. The Amazon cookie earns on *anything* the visitor buys in the next 24 hours, not just the product clicked, so a brand programme's higher % on one item is usually worth less. PartnerBoost/brand links (pboost.me) are NOT used for products Amazon sells; all were switched back to Amazon on 2 Dec. Joined PartnerBoost programmes (Wavytalk, RayNeo) stay joined but unused unless the owner says otherwise. Other retailers only when Amazon doesn't sell the item or is clearly worse value (then Awin partners).
 2. **CONTINUAL PROGRESSION.** Reviews measure progress on rolling totals, not single days: each morning compare the last 7 days (visits, Amazon clicks, ordered items) with the 7 days before. The plan for each day must be the next step up from what worked (more of the pages/topics that grew), not a change of direction. Amazon earnings are paid on dispatch and lag orders by days, so judge demand on clicks + ordered items; report earnings alongside, never as the only number.

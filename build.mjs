@@ -209,16 +209,32 @@ function quickPicks(list = []) {
   return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above. <a href="#deals">See all ${list.length} picks ↓</a></p></aside>`;
 }
 
-// Audible £20 bounty box (growth 25 Nov): Amazon pays £20 per Audible sign-up until 17 Dec 2026, vs ~£0.30 per product click.
-// One compact, clearly-labelled box on relevant guides/daily posts that don't already mention Audible. Config: site.json bountyBox.
-function bountyBox(p) {
-  const b = site.bountyBox;
-  if (!b || b.until < todayUK) return "";
-  if ((b.exclude || []).some((x) => p.slug.includes(x))) return "";
+// Bounty ads (owner 2 Dec: "show adverts … that link to the amazon bounties, so we can get revenue from that too").
+// Amazon pays a fixed bounty per sign-up (Audible £20 until 17 Dec; Prime £3; Prime Student/Young Adults; Music Unlimited; Baby List).
+// Each post gets up to two clearly-labelled ads: the best-matching bounty high on the page, and Prime lower down if the
+// first wasn't Prime. Config: site.json bountyAds (priority order; match "*" = any page). Never on a page about that offer.
+function bountyFor(p, skipIds = []) {
   const hay = [p.slug, ...(p.tags || [])].join(" ");
-  if (p.type !== "daily" && !(b.match || []).some((x) => hay.includes(x))) return "";
-  if (/hz\/audible|audible-free-trial/.test(JSON.stringify(p))) return "";
-  return `<aside class="bounty-box" aria-label="Audible offer (ad)"><p><span class="bb-ad">Ad</span> <strong>${esc(b.headline)}</strong> ${esc(b.text)}</p><p class="bb-links"><a class="btn" href="${esc(affiliate(b.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(b.cta)}<span aria-hidden="true"> →</span></a> <a href="${esc(b.guide)}">How the offer works</a></p></aside>`;
+  const raw = JSON.stringify(p.deals || []);
+  for (const b of site.bountyAds || []) {
+    if (skipIds.includes(b.id) || !b.until || b.until < todayUK) continue;
+    if ((b.exclude || []).some((x) => p.slug.includes(x))) continue;
+    const any = (b.match || []).includes("*");
+    if (!any && !(b.id === "audible" && p.type === "daily") && !(b.match || []).some((x) => hay.includes(x))) continue;
+    if (raw.includes(b.url.replace("https://www.amazon.co.uk", ""))) continue; // a deal card already promotes it
+    return b;
+  }
+  return null;
+}
+function bountyAd(b, where) {
+  if (!b) return "";
+  const guide = b.guide ? ` <a href="${esc(b.guide)}">How it works</a>` : "";
+  return `<aside class="bounty-box bb-${where}" aria-label="${esc(b.label || "Amazon offer (ad)")}"><p><span class="bb-ad">Ad</span> <strong>${esc(b.headline)}</strong> ${esc(b.text)}</p><p class="bb-links"><a class="btn" href="${esc(affiliate(b.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(b.cta)}<span aria-hidden="true"> →</span></a>${guide}</p></aside>`;
+}
+function bountyAds(p) {
+  const top = bountyFor(p);
+  const second = top && top.id !== "prime" ? bountyFor(p, [top.id, ...(site.bountyAds || []).filter((x) => x.id !== "prime").map((x) => x.id)]) : null;
+  return { top: bountyAd(top, "top"), bottom: bountyAd(second, "bottom") };
 }
 
 // After an event ends (site.json eventNotices), event pages say so at the top and point to what's on now,
@@ -502,10 +518,11 @@ for (const p of posts) {
   ${eventNotice(p)}
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
+  ${(p.__ads = bountyAds(p)).top}
   ${deals(p.deals)}
-  ${bountyBox(p)}
   ${p.type === "guide" ? signupBox("post") : ""}
   ${p.body ? `<div class="prose">${md(p.body)}</div>` : ""}
+  ${p.__ads.bottom}
   ${disclosureNote}
 </article>
 <section class="more">

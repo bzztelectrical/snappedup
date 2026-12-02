@@ -193,5 +193,145 @@
   "email": {
     "kitFormId": "10250018",
     "note": "Kit (kit.com) form 'Snapped Up daily deals (site)', ID 10250018. Double opt-in ON. After sign-up Kit redirects to /thanks/, after confirming to /confirmed/. Free plan after the 14-day trial; never upgrade without the user."
-  }
+  },
+  "bountyAds": [
+    {
+      "until": "2026-12-17",
+      "headline": "Audible: £0.99 a month for 3 months, plus a £10 bonus.",
+      "text": "Audible's Black Friday offer for eligible members ends on 17 December 2026. It renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.",
+      "cta": "Check your Audible offer on Amazon",
+      "url": "https://www.amazon.co.uk/hz/audible/mlp",
+      "guide": "/guides/audible-free-trial-deals-uk/",
+      "match": [
+        "gift",
+        "gifts",
+        "kindle",
+        "airpods",
+        "headphone",
+        "earbud",
+        "book",
+        "runner",
+        "stocking",
+        "grandparent",
+        "mum",
+        "dad",
+        "christmas",
+        "black-friday-2026-live",
+        "amazon-black-friday",
+        "when-is",
+        "cyber-monday",
+        "boxing-day",
+        "echo",
+        "fire-tv",
+        "teenage",
+        "prime"
+      ],
+      "exclude": [
+        "edifier",
+        "audible",
+        "kindle-unlimited",
+        "toys",
+        "kids",
+        "hamleys",
+        "pokemon",
+        "stem-",
+        "advent",
+        "year-olds",
+        "lego-black-friday"
+      ],
+      "id": "audible",
+      "label": "Audible offer (ad)"
+    },
+    {
+      "id": "music",
+      "label": "Amazon Music Unlimited offer (ad)",
+      "until": "2027-01-11",
+      "headline": "Amazon Music Unlimited: 3 months free.",
+      "text": "For new subscribers (Prime members included) until 11 January 2027, then £11.99 a month unless you cancel. 100 million songs, ad-free, on any phone, speaker or Echo.",
+      "cta": "Start the free trial on Amazon",
+      "url": "https://www.amazon.co.uk/music/unlimited",
+      "guide": "/guides/amazon-music-unlimited-free-trial-uk/",
+      "match": [
+        "headphone",
+        "earbud",
+        "speaker",
+        "sonos",
+        "echo",
+        "music",
+        "airpods",
+        "bluetooth",
+        "turntable",
+        "record-player",
+        "alexa"
+      ],
+      "exclude": [
+        "amazon-music-unlimited"
+      ]
+    },
+    {
+      "id": "student",
+      "label": "Prime Student offer (ad)",
+      "until": "2027-12-31",
+      "headline": "Prime Student: 6 months free, then half price.",
+      "text": "For UK students in higher education and all 18–24 year olds: free one-day delivery, Prime Video and more for 6 months, then £4.49 a month unless you cancel.",
+      "cta": "Check Prime Student on Amazon",
+      "url": "https://www.amazon.co.uk/primestudent",
+      "guide": "/guides/prime-student-uk/",
+      "match": [
+        "student",
+        "uni",
+        "teenage",
+        "teen",
+        "young-adult",
+        "laptop",
+        "ipad",
+        "chromebook",
+        "dorm"
+      ],
+      "exclude": [
+        "prime-student"
+      ]
+    },
+    {
+      "id": "baby",
+      "label": "Amazon Baby List (ad)",
+      "until": "2027-12-31",
+      "headline": "Expecting? Make an Amazon Baby List.",
+      "text": "It's free, comes with a free welcome box for eligible lists, and gives you a completion discount on what's left near your due date.",
+      "cta": "Start a Baby List on Amazon",
+      "url": "https://www.amazon.co.uk/baby-reg/homepage",
+      "guide": "",
+      "match": [
+        "baby",
+        "newborn",
+        "nursery",
+        "pregnan",
+        "new-parent",
+        "new-mum",
+        "new-dad",
+        "pram",
+        "pushchair",
+        "momcozy"
+      ],
+      "exclude": []
+    },
+    {
+      "id": "prime",
+      "label": "Amazon Prime offer (ad)",
+      "until": "2027-12-31",
+      "headline": "Ordering for Christmas? Try Amazon Prime free for 30 days.",
+      "text": "Free one-day delivery on millions of Prime items, plus Prime Video. Free for 30 days for eligible new members, then £8.99 a month unless you cancel.",
+      "cta": "Start your Prime free trial",
+      "url": "https://www.amazon.co.uk/amazonprime",
+      "guide": "/guides/amazon-prime-free-trial-black-friday-2026/",
+      "match": [
+        "*"
+      ],
+      "exclude": [
+        "amazon-prime-free-trial",
+        "prime-student",
+        "prime-video"
+      ]
+    }
+  ]
 }
