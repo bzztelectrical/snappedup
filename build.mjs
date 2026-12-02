@@ -228,18 +228,35 @@ function bountyFor(p, skipIds = []) {
 }
 function bountyAd(b, where) {
   if (!b) return "";
-  const guide = b.guide ? ` <a href="${esc(b.guide)}">How it works</a>` : "";
-  return `<aside class="bounty-box bb-${where}" aria-label="${esc(b.label || "Amazon offer (ad)")}"><p><span class="bb-ad">Ad</span> <strong>${esc(b.headline)}</strong> ${esc(b.text)}</p><p class="bb-links"><a class="btn" href="${esc(affiliate(b.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(b.cta)}<span aria-hidden="true"> →</span></a>${guide}</p></aside>`;
+  return bountyCarousel([b], where);
+}
+// All bounties that suit this page, best first (Audible £20 → … → Prime £3).
+function bountyList(p) {
+  const out = [], skip = [];
+  for (;;) { const b = bountyFor(p, skip); if (!b) break; out.push(b); skip.push(b.id); }
+  return out;
+}
+// Amazon-style rotating ad (owner 2 Dec: "make it look more like an amazon advert, and make it flick through the
+// different services"). White card, "Sponsored" label, service name in its colour, yellow Amazon-style button,
+// auto-advances every 5s (pauses on hover/touch), dots to jump. Works as a static first slide without JS.
+function bountyCarousel(list, where) {
+  if (!list.length) return "";
+  const slide = (b, i) => {
+    const guide = b.guide ? `<a class="ba-more" href="${esc(b.guide)}">How it works</a>` : "";
+    return `<div class="ba-slide${i === 0 ? " is-on" : ""}" data-i="${i}"${i ? ' aria-hidden="true"' : ""}><p class="ba-brand ba-${esc(b.id)}">${esc(b.brand || b.id)}</p><p class="ba-head">${esc(b.headline)}</p><p class="ba-text">${esc(b.text)}</p><p class="ba-cta"><a class="ba-btn" href="${esc(affiliate(b.url))}" rel="sponsored nofollow noopener" target="_blank"${i ? ' tabindex="-1"' : ""}>${esc(b.cta)}</a>${guide}</p></div>`;
+  };
+  const dots = list.length > 1 ? `<div class="ba-dots" role="tablist">${list.map((b, i) => `<button type="button" class="ba-dot${i === 0 ? " is-on" : ""}" data-i="${i}" aria-label="Show ad ${i + 1}: ${esc(b.brand || b.id)}"></button>`).join("")}</div>` : "";
+  return `<aside class="bounty-box ba ba-${where}" aria-label="Amazon offers (ad)" data-n="${list.length}"><p class="ba-label">Sponsored · Ad</p><div class="ba-track">${list.map(slide).join("")}</div>${dots}</aside>`;
 }
 // Pages that aren't posts (home, /start, hubs, channel pages) get the same ads (owner 2 Dec: "i dont see any adds").
 function pageAds(pathname, body) {
   if (NO_SIGNUP.includes(pathname) || /class="bounty-box/.test(body)) return { top: "", bottom: "" };
-  return bountyAds({ slug: pathname.replace(/\//g, "-") || "home", tags: ["gift", "christmas"], type: "page", deals: [] });
+  return bountyAds({ slug: pathname.replace(/\//g, "-") || "home", tags: ["gift", "christmas", "music", "student", "baby"], type: "page", deals: [] });
 }
 function bountyAds(p) {
-  const top = bountyFor(p);
-  const second = top && top.id !== "prime" ? bountyFor(p, [top.id, ...(site.bountyAds || []).filter((x) => x.id !== "prime").map((x) => x.id)]) : null;
-  return { top: bountyAd(top, "top"), bottom: bountyAd(second, "bottom") };
+  const list = bountyList(p);
+  // Top: rotating ad through every suitable offer. Bottom: the same set starting from the second offer.
+  return { top: bountyCarousel(list, "top"), bottom: list.length > 1 ? bountyCarousel([...list.slice(1), list[0]], "bottom") : "" };
 }
 
 // After an event ends (site.json eventNotices), event pages say so at the top and point to what's on now,
@@ -380,6 +397,17 @@ var b=c.querySelector('.deal-bottom .btn');if(b)b.href=j.url;
 if(j.priceText&&j.at){var t=new Date(j.at),p=document.createElement('p');p.className='amz-live';p.title='Amazon price at the time shown. Prices and availability can change; the price on Amazon at the time of purchase applies.';p.textContent='Amazon price now: '+j.priceText+' (checked '+t.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' '+t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')';var bot=c.querySelector('.deal-bottom');if(bot)c.insertBefore(p,bot);}}).catch(function(){}).then(function(){busy=false;setTimeout(next,1100)});}
 if(!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);q.push(e.target);next();}})},{rootMargin:'100px'});cards.forEach(function(c){io.observe(c)});})();
+</script>
+<script>
+(function(){[].slice.call(document.querySelectorAll('.ba[data-n]')).forEach(function(box){var n=+box.getAttribute('data-n');if(n<2)return;
+var sl=box.querySelectorAll('.ba-slide'),dt=box.querySelectorAll('.ba-dot'),cur=0,timer=null,paused=false;
+function show(i){cur=(i+n)%n;for(var k=0;k<n;k++){var on=k===cur;sl[k].classList.toggle('is-on',on);sl[k].setAttribute('aria-hidden',on?'false':'true');var a=sl[k].querySelector('.ba-btn');if(a)a.tabIndex=on?0:-1;if(dt[k])dt[k].classList.toggle('is-on',on);}}
+function go(){clearInterval(timer);timer=setInterval(function(){if(!paused&&!document.hidden)show(cur+1)},5000);}
+[].forEach.call(dt,function(d){d.addEventListener('click',function(){show(+d.getAttribute('data-i'));go();})});
+box.addEventListener('mouseenter',function(){paused=true});box.addEventListener('mouseleave',function(){paused=false});
+box.addEventListener('focusin',function(){paused=true});box.addEventListener('focusout',function(){paused=false});
+var x0=null;box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(cur+(dx<0?1:-1));go();}x0=null;},{passive:true});
+if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches)go();});})();
 </script>
 </body>
 </html>`;

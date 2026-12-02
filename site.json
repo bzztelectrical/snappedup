@@ -240,7 +240,8 @@
         "lego-black-friday"
       ],
       "id": "audible",
-      "label": "Audible offer (ad)"
+      "label": "Audible offer (ad)",
+      "brand": "audible"
     },
     {
       "id": "music",
@@ -266,7 +267,8 @@
       ],
       "exclude": [
         "amazon-music-unlimited"
-      ]
+      ],
+      "brand": "amazon music unlimited"
     },
     {
       "id": "student",
@@ -290,7 +292,8 @@
       ],
       "exclude": [
         "prime-student"
-      ]
+      ],
+      "brand": "prime student"
     },
     {
       "id": "baby",
@@ -313,7 +316,8 @@
         "pushchair",
         "momcozy"
       ],
-      "exclude": []
+      "exclude": [],
+      "brand": "amazon baby list"
     },
     {
       "id": "prime",
@@ -331,7 +335,8 @@
         "amazon-prime-free-trial",
         "prime-student",
         "prime-video"
-      ]
+      ],
+      "brand": "amazon prime"
     }
   ]
 }

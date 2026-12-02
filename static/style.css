@@ -198,15 +198,22 @@ nav a { white-space: nowrap; }
 .start-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .start-btn { margin-left: 0; display: inline-block; }
 /* Audible bounty box + post-event notice (growth 25 Nov) */
-.bounty-box { max-width: 760px; margin: 18px 0; padding: 16px 20px; background: linear-gradient(135deg, #131a2b 0%, #232f3e 100%); color: #fff; border: 2px solid #ff9900; border-radius: var(--radius); box-shadow: 0 6px 18px rgba(0,0,0,.18); }
-.bounty-box p { margin: 0 0 10px; line-height: 1.45; color: #e8ecf3; }
-.bounty-box p:last-child { margin: 0; }
-.bounty-box strong { display: block; font-size: 1.18rem; line-height: 1.3; color: #fff; margin: 6px 0 4px; }
-.bb-ad { display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #232f3e; background: #ff9900; border-radius: 4px; padding: 1px 6px; }
-.bb-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 0.92rem; }
-.bb-links a:not(.btn) { color: #ffcf7a; }
-.bounty-box .btn { margin-left: 0; background: #ff9900; color: #131a2b; border-color: #ff9900; font-weight: 800; }
-.bounty-box .btn:hover { background: #ffb340; }
+.bounty-box.ba { position: relative; max-width: 760px; margin: 18px 0; padding: 12px 18px 14px; background: #fff; color: #0f1111; border: 1px solid #d5d9d9; border-radius: 8px; box-shadow: 0 2px 5px rgba(15,17,17,.15); font-family: "Amazon Ember", Arial, sans-serif; }
+.ba-label { margin: 0 0 4px; font-size: 0.72rem; color: #565959; }
+.ba-track { display: grid; }
+.ba-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .45s ease; }
+.ba-slide.is-on { opacity: 1; visibility: visible; }
+.ba-brand { margin: 0 0 2px; font-weight: 800; font-size: 1.05rem; letter-spacing: -0.01em; text-transform: lowercase; }
+.ba-audible { color: #f8991c; } .ba-prime, .ba-student { color: #00a8e1; } .ba-music { color: #8d5dff; } .ba-baby { color: #e0577a; }
+.ba-head { margin: 0 0 4px; font-size: 1.15rem; font-weight: 700; line-height: 1.3; color: #0f1111; }
+.ba-text { margin: 0 0 10px; font-size: 0.9rem; line-height: 1.45; color: #333; }
+.ba-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0; }
+.ba-btn { display: inline-block; padding: 8px 18px; background: #ffd814; border: 1px solid #fcd200; border-radius: 100px; color: #0f1111; font-size: 0.92rem; font-weight: 600; text-decoration: none; box-shadow: 0 2px 5px rgba(213,217,217,.5); }
+.ba-btn:hover { background: #f7ca00; }
+.ba-more { font-size: 0.85rem; color: #007185; }
+.ba-dots { display: flex; gap: 6px; justify-content: center; margin-top: 10px; }
+.ba-dot { width: 8px; height: 8px; padding: 0; border-radius: 50%; border: 0; background: #d5d9d9; cursor: pointer; }
+.ba-dot.is-on { background: #232f3e; }
 .event-notice { max-width: 760px; margin: 8px 0 18px; padding: 14px 18px; background: var(--wait-soft); border: 1px solid var(--line); border-radius: var(--radius); }
 .event-notice p { margin: 0 0 6px; }
 .event-notice p:last-child { margin: 0; font-weight: 600; }
