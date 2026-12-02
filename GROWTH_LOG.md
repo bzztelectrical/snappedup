@@ -130,3 +130,11 @@ Measure: weekly totals (visits, clicks, ordered, £) must beat the week before; 
 ## 2 Dec 07:58 — owner correction
 User: "keep most things in amazon as any sales result in revenue… no going backwards so the strategy and review should be in support of continual progression". My 07:31 plan to compare PartnerBoost rates for Roborock/eufy/INIU was wrong: dropped. All pboost.me links removed (Wavytalk → Amazon /dp/B0DW7RJ8SZ; Edifier → Amazon search). Rules written into STRATEGY.md and DAILY_TASK.md (Amazon first; reviews on rolling 7-day progress; earnings lag orders).
 1 Dec actuals (Amazon "Yesterday"): 79 clicks (best since Black Friday), 19 ordered, 12 dispatched, £9.10 (low-value items dispatched that day). Rolling view to track from tomorrow: 7-day clicks / ordered vs previous 7 days.
+
+## 2 Dec 2026 08:40: daily critical review
+- Numbers: 236 visits/24h (+45% on 163; 79% of the 300 target). Amazon Tue 1 Dec: 79 clicks (+14% on Mon, 2.4x last Tue; target 100), 19 ordered, £9.10. Clicks per visit ~48%.
+- Backwards: earnings (£9.10 vs £33.55) because low-value items dispatched; ordered items are up, so it follows. Pinterest is the weakest channel: 49 impressions and 2 outbound clicks in 30 days despite 15 pins/day since 30 Nov. Google referrals still ~1/day.
+- Leak found and fixed (aimed at clicks → orders): AirPods Pro 3 are "currently unavailable" at Amazon UK. They were the #1 card on the page that got 101 visits (43% of the site). AirPods 5 (£109, in stock) are now top pick, Pro 3 card says sold out, and quick picks/ticker skip sold-out cards (new `soldOut` flag in build/check). Judge tomorrow: AirPods page clicks → orders; Amazon ordered items on 2 Dec ≥ 19.
+- Also shipped: Amazon-style rotating subscription ad on every page (Audible £20 bounty first, then Music Unlimited, Prime Student, Baby List, Prime). Judge: bounty line in Associates over the next 7 days (first bounty £4.50 on 30 Nov).
+- Pinterest: keep 15/day until the 7-day rolling check on 6 Dec (owner rule: no switching on one weak day); if outbound clicks are still under 5/week, move that time to Google (refreshing the top 10 pages' titles to the exact searches).
+
