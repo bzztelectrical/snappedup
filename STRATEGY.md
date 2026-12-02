@@ -1,5 +1,10 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+
+## OWNER RULES (2 Dec 2026, restated by the user: "keep most things in Amazon as any sales result in revenue" and "no going backwards… the strategy and review should be in support of continual progression")
+1. **AMAZON FIRST.** Every product link goes to Amazon UK with tag snappedup-21 wherever Amazon sells it. The Amazon cookie earns on *anything* the visitor buys in the next 24 hours, not just the product clicked, so a brand programme's higher % on one item is usually worth less. PartnerBoost/brand links (pboost.me) are NOT used for products Amazon sells; all were switched back to Amazon on 2 Dec. Joined PartnerBoost programmes (Wavytalk, RayNeo) stay joined but unused unless the owner says otherwise. Other retailers only when Amazon doesn't sell the item or is clearly worse value (then Awin partners).
+2. **CONTINUAL PROGRESSION.** Reviews measure progress on rolling totals, not single days: each morning compare the last 7 days (visits, Amazon clicks, ordered items) with the 7 days before. The plan for each day must be the next step up from what worked (more of the pages/topics that grew), not a change of direction. Amazon earnings are paid on dispatch and lag orders by days, so judge demand on clicks + ordered items; report earnings alongside, never as the only number.
+3. Don't propose switching programmes, cutting Amazon links or "rethinking" what's working as a response to one weak day.
 Goal: £1,000/week by end of Feb 2027. Maths: ~£0.24 per Amazon click → ~590 clicks/day → ~1,500 real visits/day at our 30–45% click rate. Now: ~140–270 visits, 40–100 clicks. ~10x gap. Conversion is fine; TRAFFIC is the problem.
 
 ## Principle: be critical every day

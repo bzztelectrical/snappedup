@@ -150,3 +150,5 @@ New rejections 6–9 Nov: Three ("URL is irrelevant to advertiser brand"), Shore
 - DECLINED 77 with a polite message (Subject "Thank you for the invitation"): non-UK programmes got "we're a UK-only deals site… happy to look again if you launch a UK programme"; the two UK ones (APEXEL-UK phone lenses 10%, Kuycon UK monitors 5%) got "don't fit the buying guides we're focusing on this season… happy to look again in the new year".
 - Caution: Edifier via PartnerBoost had ~200 clicks and 0 orders in Nov. Check PartnerBoost → Amazon Reports for Wavytalk clicks/orders in the 7 Dec review; drop it if the pattern repeats.
 - Also seen: PartnerBoost → Amazon → Offers & Links (UK) lists other UK Amazon brands (Roborock, eufy UK, INIU-UK, Momcozy UK, Ultrahuman). Worth checking their rates against Associates before the next robot vacuum / power bank refresh.
+
+- 2 Dec: owner rule — keep products on Amazon (the 24h Amazon cookie earns on everything bought). Wavytalk card switched back to the Amazon /dp link; Edifier guide's pboost links switched to Amazon search links. No PartnerBoost links on the site now.
