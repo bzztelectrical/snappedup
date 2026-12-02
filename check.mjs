@@ -32,7 +32,7 @@ for (const p of posts) {
   const dl = (p.description || "").length;
   if (dl < 70 || dl > 160) warn(p.f, `description is ${dl} chars (aim 70–155)`);
   for (const [i, d] of (p.deals || []).entries()) {
-    if (typeof d.price !== "number") err(p.f, `deal ${i + 1} price must be a number`);
+    if (typeof d.price !== "number" && !(d.soldOut && d.price == null)) err(p.f, `deal ${i + 1} price must be a number`);
     if (d.was != null && typeof d.was !== "number") err(p.f, `deal ${i + 1} "was" must be a number`);
     if (d.was != null && d.was <= d.price) warn(p.f, `deal ${i + 1} "was" (${d.was}) isn't higher than price (${d.price})`);
     if (!/^https:\/\//.test(d.url || "")) err(p.f, `deal ${i + 1} url must start with https://`);

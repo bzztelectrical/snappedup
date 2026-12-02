@@ -203,7 +203,7 @@ function quickPicks(list = []) {
   // Leak fix (growth 25 Nov): within a verdict level, picks that earn (Amazon, Awin partners) come before shops that don't,
   // and a non-earning pick gets an "or compare on Amazon" link so the three most-clicked buttons on a page can still pay.
   const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1);
-  const pick = [...list].map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
+  const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
   const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare on Amazon</a>` : ""; };
   const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
   return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above. <a href="#deals">See all ${list.length} picks ↓</a></p></aside>`;
@@ -430,7 +430,7 @@ const posts = readJsonDir(path.join(ROOT, "content/posts"))
 for (const p of posts) {
   for (const k of ["title", "date", "description"]) if (!p[k]) throw new Error(`${p.file}: missing "${k}"`);
   for (const d of p.deals || []) {
-    if (!d.name || !d.url || d.price == null) throw new Error(`${p.file}: every deal needs name, url, price`);
+    if (!d.name || !d.url || (d.price == null && !d.soldOut)) throw new Error(`${p.file}: every deal needs name, url, price`);
   }
 }
 
@@ -465,7 +465,7 @@ topBanner = (() => {
     for (const d of p.deals || []) {
       if (fromThis >= 3) break; // variety: max 3 ticker items per page
       const pinned = !!(p.tickerUntil && p.tickerUntil >= todayUK); // partner promo we promised to feature
-      if (d.ticker === false) continue;
+      if (d.ticker === false || d.soldOut) continue;
       if (d.retailer !== "Amazon" || !(/amazon\.co\.uk/.test(d.url) || (pinned && /pboost\.me/.test(d.url)))) continue;
       const key = d.name.toLowerCase().replace(/^(amazon|apple)\s+/, "").replace(/[^a-z0-9]+/g, " ").trim().split(" ").slice(0, 4).join(" "); // one per product family
       const key2 = key.split(" ").slice(0, 2).join(" ") + "@" + d.price; // same brand, same price = same product

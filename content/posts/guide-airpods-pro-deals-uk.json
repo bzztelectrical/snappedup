@@ -15,12 +15,11 @@
     {
       "name": "Apple AirPods Pro 3",
       "retailer": "Amazon",
-      "price": 200,
-      "was": 219,
       "url": "https://www.amazon.co.uk/dp/B0FQF32239",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£19 under Apple's price and the cheapest big UK retailer we found today. Buy now if you need them; otherwise wait for a Black Friday Week drop towards £175 to £189."
+      "verdict": "Sold out at Amazon",
+      "verdictLevel": "wait",
+      "note": "Amazon UK listed them as currently unavailable on 2 Dec (they were £155.98 on 1 Dec). See our [AirPods Christmas deals](/guides/airpods-black-friday-deals-2026/) for today's prices.",
+      "soldOut": true
     },
     {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
