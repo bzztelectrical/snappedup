@@ -231,6 +231,11 @@ function bountyAd(b, where) {
   const guide = b.guide ? ` <a href="${esc(b.guide)}">How it works</a>` : "";
   return `<aside class="bounty-box bb-${where}" aria-label="${esc(b.label || "Amazon offer (ad)")}"><p><span class="bb-ad">Ad</span> <strong>${esc(b.headline)}</strong> ${esc(b.text)}</p><p class="bb-links"><a class="btn" href="${esc(affiliate(b.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(b.cta)}<span aria-hidden="true"> →</span></a>${guide}</p></aside>`;
 }
+// Pages that aren't posts (home, /start, hubs, channel pages) get the same ads (owner 2 Dec: "i dont see any adds").
+function pageAds(pathname, body) {
+  if (NO_SIGNUP.includes(pathname) || /class="bounty-box/.test(body)) return { top: "", bottom: "" };
+  return bountyAds({ slug: pathname.replace(/\//g, "-") || "home", tags: ["gift", "christmas"], type: "page", deals: [] });
+}
 function bountyAds(p) {
   const top = bountyFor(p);
   const second = top && top.id !== "prime" ? bountyFor(p, [top.id, ...(site.bountyAds || []).filter((x) => x.id !== "prime").map((x) => x.id)]) : null;
@@ -349,7 +354,9 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
 </header>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
+${pageAds(pathname, body).top}
 ${body}
+${pageAds(pathname, body).bottom}
 ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </main>
 <footer class="site-foot">
