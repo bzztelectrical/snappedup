@@ -163,6 +163,7 @@ function dealCard(d) {
   const off = d.was && d.price && Number(d.was) > Number(d.price) ? Math.round((1 - d.price / d.was) * 100) : null;
   const href = affiliate(d.url);
   return `<article class="deal"${amzAttr(d)}${amzAttr(d) && typeof d.price === "number" ? ` data-price="${d.price}"` : ""}>
+  ${off && off >= 15 ? `<span class="deal-badge">−${off}%</span>` : ""}
   <div class="deal-top">
     <span class="retailer">${esc(d.retailer || "")}</span>
     ${d.verdict ? `<span class="verdict v-${esc((d.verdictLevel || "good").toLowerCase())}">${esc(d.verdict)}</span>` : ""}
@@ -175,7 +176,7 @@ function dealCard(d) {
       ${d.was ? `<span class="was">was <s>${gbp(d.was)}</s></span>` : ""}
     </div>
     ${off ? `<span class="off">−${off}%</span>` : ""}
-    <a class="btn" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a>
+    <a class="btn${amzAttr(d) ? " btn-amz" : ""}" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${amzAttr(d) ? "View on Amazon" : "See deal"}<span aria-hidden="true"> →</span></a>
   </div>
   ${amazonCompare(d)}
 </article>`;
@@ -371,8 +372,8 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
 </header>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
-${pageAds(pathname, body).top}
-${body}
+${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}
+${body.replace("<!--ad-->", pageAds(pathname, body.replace("<!--ad-->", "")).top)}
 ${pageAds(pathname, body).bottom}
 ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </main>
@@ -386,12 +387,13 @@ ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </footer>
 ${partnerBubble}
 <script>
-(function(){var cards=[].slice.call(document.querySelectorAll('.deal[data-asin],.deal[data-q]'));if(!cards.length||!window.fetch)return;
+(function(){var cards=[].slice.call(document.querySelectorAll('.deal[data-asin],.deal[data-q],.teaser[data-asin],.teaser[data-q]'));if(!cards.length||!window.fetch)return;
 /* One request at a time, only for cards actually on screen, and stop for this page view as soon as Amazon says no. */
 var q=[],busy=false,stop=false;
 function next(){if(busy||stop||!q.length)return;busy=true;var c=q.shift(),a=c.getAttribute('data-asin'),k=c.getAttribute('data-q');
 fetch('/api/amz?'+(a?'asin='+encodeURIComponent(a):'q='+encodeURIComponent(k))).then(function(r){return r.json()}).then(function(j){
 if(!j||!j.ok){if(j&&/rate limit|eligib|paused/.test(j.error||''))stop=true;return}
+if(c.classList.contains('teaser')){var ti=c.querySelector('.teaser-img');if(ti){var im=document.createElement('img');im.src=j.img;im.alt='';im.loading='lazy';ti.appendChild(im);c.classList.add('pic-on');}return}
 var l=document.createElement('a');l.className='deal-img';l.href=j.url;l.rel='sponsored nofollow noopener';l.target='_blank';var i=document.createElement('img');i.src=j.img;i.alt=j.title||'';i.loading='lazy';i.decoding='async';l.appendChild(i);c.insertBefore(l,c.firstChild);c.classList.add('has-img');
 var b=c.querySelector('.deal-bottom .btn');if(b)b.href=j.url;
 if(j.priceText&&j.at){var t=new Date(j.at),p=document.createElement('p');p.className='amz-live';p.title='Amazon price at the time shown. Prices and availability can change; the price on Amazon at the time of purchase applies.';p.textContent='Amazon price now: '+j.priceText+' (checked '+t.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' '+t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')';var bot=c.querySelector('.deal-bottom');if(bot)c.insertBefore(p,bot);
@@ -530,7 +532,9 @@ fs.cpSync(path.join(ROOT, "static"), OUT, { recursive: true });
 
 function postTeaser(p) {
   const n = (p.deals || []).length;
-  return `<a class="teaser ${p.type}" href="${postUrl(p)}">
+  const pic = (p.deals || []).find((d) => amzAttr(d) && !d.soldOut);
+  return `<a class="teaser ${p.type}${pic ? " has-pic" : ""}" href="${postUrl(p)}"${pic ? amzAttr(pic) : ""}>
+  ${pic ? `<span class="teaser-img" aria-hidden="true"></span>` : ""}
   <span class="teaser-meta">${LABEL[p.type] || "Daily deals"} · ${p.type === "guide" ? "Updated " + shortDate(p.updated || p.date) : shortDate(p.date)}${n ? ` · ${n} picks` : ""}</span>
   <span class="teaser-title">${esc(p.title)}</span>
   <span class="teaser-desc">${esc(p.description)}</span>
@@ -596,10 +600,38 @@ write("index.html", layout({
   jsonld: { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
-  body: `<section class="hero">
-  <h1>The UK deals actually <span class="hl">worth having.</span></h1>
-  <p>Every day we sift the sales for genuine price drops, check the "was" price isn't made up, and post only the ones worth your money.</p>
+  body: `<section class="hero xmas">
+  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">🎄 Christmas is coming</span><span class="chip">📮 Last 2nd class post: Fri 18 Dec</span></p>
+  <h1>Christmas deals, <span class="hl">actually checked.</span></h1>
+  <p>Gift ideas for everyone on your list, with real prices we check every day. No fake "was" prices, no filler.</p>
+  <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent='🎄 '+d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
 </section>
+<section class="cats" aria-label="Shop by person or budget">
+${[
+  ["🎁", "For her", "/guides/christmas-gifts-for-her-under-50/", "c1"],
+  ["🎁", "For him", "/guides/christmas-gifts-for-him-under-50/", "c2"],
+  ["🧸", "For kids", "/guides/christmas-gifts-for-kids-under-20/", "c3"],
+  ["🎮", "Gamers", "/guides/gifts-for-gamers-uk/", "c4"],
+  ["🧦", "Stocking fillers", "/guides/stocking-fillers-for-adults-uk/", "c5"],
+  ["💷", "Under £20", "/guides/christmas-gifts-under-20-uk/", "c6"],
+  ["🎅", "Secret Santa", "/guides/secret-santa-gifts-under-10/", "c7"],
+  ["📱", "Tech", "/guides/tech-gifts-under-50-uk/", "c8"],
+  ["👵", "Grandparents", "/guides/christmas-gifts-for-grandparents-uk/", "c9"],
+  ["💐", "Mum", "/guides/christmas-gifts-for-mum-2026/", "c10"],
+  ["🍺", "Dad", "/guides/christmas-gifts-for-dad-2026/", "c11"],
+  ["🧺", "Hampers", "/guides/christmas-hampers-2026/", "c12"],
+].filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-i" aria-hidden="true">${i}</span><span class="cat-l">${esc(l)}</span></a>`).join("\n")}
+</section>
+${(() => {
+  const seen = new Set(), hot = [];
+  for (const p of [...posts].filter((q) => (q.updated || q.date) >= yesterdayUK).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)))
+    for (const d of p.deals || []) {
+      if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
+      const k = d.name.toLowerCase().split(" ").slice(0, 3).join(" "); if (seen.has(k)) continue; seen.add(k); hot.push(d);
+    }
+  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>🔥 Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
+})()}
+<!--ad-->
 ${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
   <span class="spot-label">This week's spotlight</span>
   <span class="spot-title">${esc(latestSpot.title)}</span>
@@ -607,7 +639,7 @@ ${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
 </a>` : ""}
 ${posts.some((p) => p.type === "guide") ? `<section class="more">
   <div class="section-head"><h2>Buying guides</h2><a href="/guides/">All guides →</a></div>
-  <div class="teasers">${posts.filter((p) => p.type === "guide").sort((x, y) => (y.updated || y.date).localeCompare(x.updated || x.date)).slice(0, 4).map(postTeaser).join("")}</div>
+  <div class="teasers">${posts.filter((p) => p.type === "guide").sort((x, y) => (y.updated || y.date).localeCompare(x.updated || x.date)).slice(0, 8).map(postTeaser).join("")}</div>
 </section>` : ""}
 ${latestDaily ? `<section class="today">
   <div class="section-head"><h2>Today's picks</h2><a href="${postUrl(latestDaily)}">${esc(shortDate(latestDaily.date))} · full post →</a></div>
