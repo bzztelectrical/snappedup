@@ -55,3 +55,4 @@ Use **snappedupdeals.co.uk/ig** in every caption, slide and link for this channe
 
 ## 30 Nov: 1 carousel a day
 /ig sent 6 visits in 7 days from 14 posts. From 30 Nov: one post a day (19:00; 30 Nov 12:00 for Cyber Monday), the same carousel as TikTok with /ig on it. Slides: Desktop\snapped-up\w1130\<name>.ig\ (staged at /mnt/user-data/uploads/snapped-up/w1130/), captions caption_ig in tiktok/carousel/w1130/captions.json. One send_later per slot (set 30 Nov).
+| 3 Dec 22:05 | 04-thu-1930-audible (6 slides, 4:5) | posted 3 hours late (session was down at 19:00). 03-wed-1930-gamers50 missed 2 Dec: rescheduled to 4 Dec 12:30 |
