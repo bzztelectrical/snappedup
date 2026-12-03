@@ -162,7 +162,7 @@ function amzAttr(d) {
 function dealCard(d) {
   const off = d.was && d.price && Number(d.was) > Number(d.price) ? Math.round((1 - d.price / d.was) * 100) : null;
   const href = affiliate(d.url);
-  return `<article class="deal"${amzAttr(d)}>
+  return `<article class="deal"${amzAttr(d)}${amzAttr(d) && typeof d.price === "number" ? ` data-price="${d.price}"` : ""}>
   <div class="deal-top">
     <span class="retailer">${esc(d.retailer || "")}</span>
     ${d.verdict ? `<span class="verdict v-${esc((d.verdictLevel || "good").toLowerCase())}">${esc(d.verdict)}</span>` : ""}
@@ -394,7 +394,11 @@ fetch('/api/amz?'+(a?'asin='+encodeURIComponent(a):'q='+encodeURIComponent(k))).
 if(!j||!j.ok){if(j&&/rate limit|eligib|paused/.test(j.error||''))stop=true;return}
 var l=document.createElement('a');l.className='deal-img';l.href=j.url;l.rel='sponsored nofollow noopener';l.target='_blank';var i=document.createElement('img');i.src=j.img;i.alt=j.title||'';i.loading='lazy';i.decoding='async';l.appendChild(i);c.insertBefore(l,c.firstChild);c.classList.add('has-img');
 var b=c.querySelector('.deal-bottom .btn');if(b)b.href=j.url;
-if(j.priceText&&j.at){var t=new Date(j.at),p=document.createElement('p');p.className='amz-live';p.title='Amazon price at the time shown. Prices and availability can change; the price on Amazon at the time of purchase applies.';p.textContent='Amazon price now: '+j.priceText+' (checked '+t.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' '+t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')';var bot=c.querySelector('.deal-bottom');if(bot)c.insertBefore(p,bot);}}).catch(function(){}).then(function(){busy=false;setTimeout(next,1100)});}
+if(j.priceText&&j.at){var t=new Date(j.at),p=document.createElement('p');p.className='amz-live';p.title='Amazon price at the time shown. Prices and availability can change; the price on Amazon at the time of purchase applies.';p.textContent='Amazon price now: '+j.priceText+' (checked '+t.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' '+t.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+')';var bot=c.querySelector('.deal-bottom');if(bot)c.insertBefore(p,bot);
+/* 3 Dec: when Amazon's live price has moved away from the price we wrote, say so on the card instead of showing two prices. */
+var sp=parseFloat(c.getAttribute('data-price')),lp=j.price;if(sp>0&&lp>0&&lp/sp<1.8&&lp/sp>0.55&&Math.abs(lp-sp)/sp>0.03){var up=lp>sp,pr=c.querySelector('.price'),w=c.querySelector('.was'),o=c.querySelector('.off'),v=c.querySelector('.verdict');
+if(pr)pr.textContent=j.priceText;if(o)o.remove();if(w)w.textContent=(up?'up from ':'down from ')+'\u00a3'+sp.toFixed(2);else if(pr){var s=document.createElement('span');s.className='was';s.textContent=(up?'up from ':'down from ')+'\u00a3'+sp.toFixed(2);pr.parentNode.appendChild(s);}
+if(v){v.textContent=up?'Price has gone up':'Cheaper now';v.className='verdict '+(up?'v-wait':'v-great');}c.classList.add(up?'price-up':'price-down');}}}).catch(function(){}).then(function(){busy=false;setTimeout(next,1100)});}
 if(!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);q.push(e.target);next();}})},{rootMargin:'100px'});cards.forEach(function(c){io.observe(c)});})();
 </script>

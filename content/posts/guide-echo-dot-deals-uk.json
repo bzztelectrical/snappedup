@@ -1,89 +1,82 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "slug": "echo-dot-deals-uk",
   "title": "Echo Dot deals UK: Christmas prices on every Echo and Echo Show",
-  "seoTitle": "Echo Dot Deals UK: Christmas 2026 Echo Show Prices",
-  "description": "Echo deals still live on 1 December 2026: Echo Spot £44.99, Echo Dot £49.99, Echo Show 8 half price at £99.99, plus which Alexa device to buy.",
+  "seoTitle": "Echo Dot Deals UK, December 2026: Black Friday Prices Have Ended",
+  "description": "Echo prices on 3 December 2026: Black Friday deals have ended, Echo Dot back to £94.99, Echo Show 8 £199.99. What to pay and which to buy.",
   "tags": [
     "amazon-devices",
     "smart-home",
     "black-friday",
     "christmas"
   ],
-  "intro": "**The cheapest Echo deal right now is the Echo Spot alarm clock at £44.99, and the latest Echo Dot is £49.99, both still at Black Friday prices on Amazon on 1 December.** If you want a screen, the Echo Show 8 is half price at a record-low £99.99 and the best value of the range; the Echo Show 5 is £69.99 for a bedside table.\n\nThese prices were re-checked on Tuesday 1 December 2026 (TechRadar UK live blog, 10:44am, and TechRadar's Amazon round-up). TechRadar reports that the Echo Show offers end tonight, so if you want one for Christmas, today is the day. For other Amazon devices, see our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/) and [Kindle deals for Christmas](/guides/kindle-black-friday-deals-2026/) guides, or the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer: Amazon's Black Friday Echo deals ended on 1 December. On 3 December the Echo Dot is back to £94.99 (it was £49.99), the Echo Spot £109.99 and the Echo Show 8 £199.99.** Unless you need one for Christmas, wait: Echo devices are cut in every big Amazon sale, and they rarely stay at full price for long.\n\nIf you do buy now, the Echo Show 8 is still the best all-rounder and the Echo Dot the best small speaker. Prices checked on Thursday 3 December 2026 at 10pm with Amazon's own product data; the price on each card updates through the day. For other Amazon devices, see our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/) and [Kindle prices](/guides/kindle-black-friday-deals-2026/).",
   "deals": [
     {
       "name": "Amazon Echo Spot",
       "retailer": "Amazon",
-      "price": 44.99,
-      "was": 109.99,
+      "price": 109.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Spot",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£44.99 at Amazon on 1 December (TechRadar Amazon round-up). A smart alarm clock with a small round screen; the cheapest Echo with a display."
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £109.99 at Amazon, from £44.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Dot (latest model)",
       "retailer": "Amazon",
-      "price": 49.99,
-      "was": 94.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Dot",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£49.99 at Amazon on 1 December (TechRadar Amazon round-up). The easiest way to add Alexa to a kitchen or bedroom; check the listing shows the newest model."
+      "price": 94.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £94.99 at Amazon, from £49.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 5",
       "retailer": "Amazon",
-      "price": 69.99,
-      "was": 99.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+5",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£69.99 on 1 December, ending tonight (TechRadar UK, 10:44am). A bedside clock, sunrise alarm and camera viewer; video calls are cramped on it."
+      "price": 99.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £99.99 at Amazon, from £69.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 8",
       "retailer": "Amazon",
-      "price": 99.99,
-      "was": 199.99,
+      "price": 199.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+8",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Half price and a record low on 1 December, ending tonight (TechRadar UK, 10:44am). The one we'd buy for most kitchens: big enough for recipes and video calls."
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £199.99 at Amazon, from £99.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 11",
       "retailer": "Amazon",
-      "price": 174.99,
-      "was": 249.99,
+      "price": 249.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+11",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£174.99 on 1 December, ending tonight (TechRadar UK). Only worth the extra £75 over the Show 8 if you'll watch on it."
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £249.99 at Amazon, from £174.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 15",
       "retailer": "Amazon",
-      "price": 239.99,
-      "was": 349.99,
+      "price": 349.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+15",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£239.99 on 1 December, ending tonight (TechRadar UK). A wall-mountable family hub for calendars, lists, photos and doorbell views."
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £349.99 at Amazon, from £239.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 21",
       "retailer": "Amazon",
-      "price": 399.99,
-      "was": 499.99,
+      "price": 499.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+21",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£399.99 on 1 December, ending tonight (TechRadar UK). Amazon's biggest display, almost a small TV; most homes will be happier with the Show 8 or 15."
+      "verdict": "Wait for a drop",
+      "verdictLevel": "wait",
+      "note": "Checked 3 Dec, 10pm: back to £499.99 at Amazon, from £399.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     }
   ],
-  "body": "## Which Echo should you buy?\n\nAmazon's range splits into speakers (no screen) and displays (Echo Show). Here's the short version.\n\n- **Echo Dot:** the default smart speaker. Ask for music, the radio, timers, weather and smart-home controls. Good enough for a bedroom or kitchen; not a replacement for a proper music speaker.\n- **Echo Spot:** a Dot-sized alarm clock with a small screen. Buy it for a bedside table.\n- **Echo Show 5:** a small display for a bedside or desk. Handy for camera views and a sunrise alarm.\n- **Echo Show 8:** the sweet spot. Big enough for video calls, recipes and photos, and half price today.\n- **Echo Show 11 and 15:** bigger screens for a family kitchen or hallway. The 15 can go on a wall as a shared calendar and noticeboard.\n- **Echo Show 21:** the largest display. Only worth it if you'll watch a lot on it.\n\nIf you have a Ring doorbell or camera, any Echo Show can show the live view when someone rings, which is the most useful thing a screen adds. See our [Ring doorbell deals guide](/guides/ring-doorbell-black-friday-deals-2026/) and [home security deals](/guides/home-security-deals-uk/) for camera prices.\n\n## What's a good price?\n\nEcho devices are discounted in every big Amazon sale (Prime Day in summer, Prime Big Deal Days in October and Black Friday Week), so never pay full price. As a rough guide from this season's prices:\n\n- **Echo Dot:** around £50 or less is a good price for the latest model.\n- **Echo Show 5:** under £70.\n- **Echo Show 8:** £100 or less, as now, is as low as it usually goes.\n- **Echo Show 15:** under £250.\n\nOlder generations are often cheaper still, but they may stop getting new features sooner. Check the model year on the listing.\n\n## Get more from it\n\nAn Echo is much better with a music service. Amazon offers a free trial of [Amazon Music Unlimited](https://www.amazon.co.uk/music/unlimited), which adds ad-free music and more songs than Prime Music; check the trial length and monthly price on that page before you sign up, as Amazon changes the offer often. Prime members get some music included, and some Echo deal prices need Prime, so a [free Prime trial](https://www.amazon.co.uk/amazonprime) can pay for itself, and it speeds up Christmas delivery too.\n\n## When do Echo prices drop?\n\nThe lowest Echo prices of the year are usually in Amazon's own sales, and Black Friday Week (19 to 30 November 2026) is one of the biggest. Amazon kept its Black Friday Echo prices on for 1 December, but TechRadar reports the Echo Show offers end tonight, and most Echo devices then go back to full price, though some come back on offer before Christmas. If a price on this page is still live, it's a good one. For gift ideas, see our [smart home gifts](/guides/smart-home-gifts-uk/) and [Christmas gift guides](/christmas-gifts/).\n\n## Echo Dot deals FAQs\n\n### How much is an Echo Dot right now?\n\nThe latest Echo Dot is £49.99 at Amazon on 1 December 2026, still its Black Friday price (TechRadar). The Echo Spot alarm clock is £44.99.\n\n### Is the Echo Dot or Echo Show better?\n\nThe Dot is better if you only want voice control and music. The Show is better if you want video calls, a photo frame, recipes or to see who's at the door. At £99.99, the Echo Show 8 is the best-value screen today.\n\n### Do Echo deals need Prime?\n\nSome Amazon deal prices are for Prime members only. The listing will say so. A free Prime trial covers that, and gets faster Christmas delivery.\n\n### Are Echo deals still on after Cyber Monday?\n\nYes, on 1 December, but not for long: TechRadar reports the Echo Show offers end tonight. Some Echo devices usually come back on offer before Christmas, and we update this page when they do.\n\n### Does an Echo work without a subscription?\n\nYes. Alexa, the radio, timers, smart-home controls and basic music all work with no subscription. A music service just gives you more songs and no ads."
+  "body": "## Which Echo should you buy?\n\nAmazon's range splits into speakers (no screen) and displays (Echo Show). Here's the short version.\n\n- **Echo Dot:** the default smart speaker. Ask for music, the radio, timers, weather and smart-home controls. Good enough for a bedroom or kitchen; not a replacement for a proper music speaker.\n- **Echo Spot:** a Dot-sized alarm clock with a small screen. Buy it for a bedside table.\n- **Echo Show 5:** a small display for a bedside or desk. Handy for camera views and a sunrise alarm.\n- **Echo Show 8:** the sweet spot. Big enough for video calls, recipes and photos.\n- **Echo Show 11 and 15:** bigger screens for a family kitchen or hallway. The 15 can go on a wall as a shared calendar and noticeboard.\n- **Echo Show 21:** the largest display. Only worth it if you'll watch a lot on it.\n\nIf you have a Ring doorbell or camera, any Echo Show can show the live view when someone rings, which is the most useful thing a screen adds. See our [Ring doorbell deals guide](/guides/ring-doorbell-black-friday-deals-2026/) and [home security deals](/guides/home-security-deals-uk/) for camera prices.\n\n## What's a good price?\n\nEcho devices are discounted in every big Amazon sale (Prime Day in summer, Prime Big Deal Days in October and Black Friday Week), so never pay full price. As a rough guide from this season's prices:\n\n- **Echo Dot:** around £50 or less is a good price for the latest model.\n- **Echo Show 5:** under £70.\n- **Echo Show 8:** £100 or less is as low as it usually goes.\n- **Echo Show 15:** under £250.\n\nOlder generations are often cheaper still, but they may stop getting new features sooner. Check the model year on the listing.\n\n## Get more from it\n\nAn Echo is much better with a music service. Amazon offers a free trial of [Amazon Music Unlimited](https://www.amazon.co.uk/music/unlimited), which adds ad-free music and more songs than Prime Music; check the trial length and monthly price on that page before you sign up, as Amazon changes the offer often. Prime members get some music included, and some Echo deal prices need Prime, so a [free Prime trial](https://www.amazon.co.uk/amazonprime) can pay for itself, and it speeds up Christmas delivery too.\n\n## When do Echo prices drop?\n\nThe lowest Echo prices of the year are usually in Amazon's own sales, and Black Friday Week (19 to 30 November 2026) is one of the biggest. Amazon kept its Black Friday Echo prices on for 1 December, but TechRadar reports the Echo Show offers end tonight, and most Echo devices then go back to full price, though some come back on offer before Christmas. If a price on this page is still live, it's a good one. For gift ideas, see our [smart home gifts](/guides/smart-home-gifts-uk/) and [Christmas gift guides](/christmas-gifts/).\n\n## Echo Dot deals FAQs\n\n### How much is an Echo Dot right now?\n\nThe latest Echo Dot is £49.99 at Amazon on 1 December 2026, still its Black Friday price (TechRadar). The Echo Spot alarm clock is £44.99.\n\n### Is the Echo Dot or Echo Show better?\n\nThe Dot is better if you only want voice control and music. The Show is better if you want video calls, a photo frame, recipes or to see who's at the door. At £99.99, the Echo Show 8 is the best-value screen today.\n\n### Do Echo deals need Prime?\n\nSome Amazon deal prices are for Prime members only. The listing will say so. A free Prime trial covers that, and gets faster Christmas delivery.\n\n### Are Echo deals still on after Cyber Monday?\n\nYes, on 1 December, but not for long: TechRadar reports the Echo Show offers end tonight. Some Echo devices usually come back on offer before Christmas, and we update this page when they do.\n\n### Does an Echo work without a subscription?\n\nYes. Alexa, the radio, timers, smart-home controls and basic music all work with no subscription. A music service just gives you more songs and no ads."
 }
