@@ -1,6 +1,14 @@
 # Snapped Up — daily publishing instructions
 
 
+## THE DAILY MIRROR (owner, 4 Dec 2026, standing order: read this first, every run)
+"Each day you need to remember the strategy, be super critical and push for the goal… every day should be a hard look in the mirror and make it happen."
+1. **Goal:** at least £1,000/week by end Feb 2027 (= ~2,000 visits/day at ~7p/visit, or more per visit). Say each day how far off we are, in £/week and visits/day.
+2. **Mirror:** name what went backwards or didn't move, the real cause, and what we stop doing. No soft language, no "promising" without a number.
+3. **Make it happen:** ship at least one change aimed at the weakest number the same day, and say how it will be judged.
+4. **Strategy:** STRATEGY.md → GOOGLE PLAN (long-tail exact-question pages, near-page-1 pushes, fresh prices) plus /src/ source tracking; double down on any source that grows.
+5. **Weak channels stay small, not dead:** Pinterest 1 pin/day, Instagram 1 reel/day, TikTok 1 post/day. Don't spend more on them unless their numbers grow.
+
 ## OWNER RULES (2 Dec 2026, restated by the user: "keep most things in Amazon as any sales result in revenue" and "no going backwards… the strategy and review should be in support of continual progression")
 1. **AMAZON FIRST.** Every product link goes to Amazon UK with tag snappedup-21 wherever Amazon sells it. The Amazon cookie earns on *anything* the visitor buys in the next 24 hours, not just the product clicked, so a brand programme's higher % on one item is usually worth less. PartnerBoost/brand links (pboost.me) are NOT used for products Amazon sells; all were switched back to Amazon on 2 Dec. Joined PartnerBoost programmes (Wavytalk, RayNeo) stay joined but unused unless the owner says otherwise. Other retailers only when Amazon doesn't sell the item or is clearly worse value (then Awin partners).
 2. **CONTINUAL PROGRESSION.** Reviews measure progress on rolling totals, not single days: each morning compare the last 7 days (visits, Amazon clicks, ordered items) with the 7 days before. The plan for each day must be the next step up from what worked (more of the pages/topics that grew), not a change of direction. Amazon earnings are paid on dispatch and lag orders by days, so judge demand on clicks + ordered items; report earnings alongside, never as the only number.
