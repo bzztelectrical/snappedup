@@ -620,7 +620,10 @@ for (const p of posts) {
   <div class="teasers">${posts.filter((q) => q !== p && q.type !== "guide").slice(0, 2).map(postTeaser).join("")}</div>
 </section>`;
   const img = fs.existsSync(path.join(ROOT, "static", "og", `${p.slug}.png`)) ? `${site.url}/og/${p.slug}.png` : undefined;
-  write(path.join(postUrl(p), "index.html"), layout({
+  // 4 Dec: Google left 62 pages "discovered/crawled – not indexed", incl. most gift guides. Old daily posts are
+  // stale, near-identical lists, so they're noindex after 7 days and out of the sitemap to focus crawling on guides.
+  const staleDaily = p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const html = layout({
     image: img, seoTitle: p.seoTitle || (p.type === "daily" ? `UK deals today, ${fmtDate(p.date)} | ${site.name}` : undefined),
     title: p.title, description: p.description, pathname: postUrl(p), body, type: "article",
     jsonld: { "@context": "https://schema.org", "@graph": [
@@ -631,7 +634,8 @@ for (const p of posts) {
         { "@type": "ListItem", position: 3, name: p.title, item: site.url + postUrl(p) } ] },
       ...(faqs(p.body).length ? [{ "@type": "FAQPage", mainEntity: faqs(p.body).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
     ] },
-  }));
+  });
+  write(path.join(postUrl(p), "index.html"), staleDaily ? html.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">') : html);
 }
 
 // Home
@@ -771,7 +775,7 @@ write("404.html", layout({ title: "Page not found", pathname: "/404.html",
   body: `<section class="page-head"><h1>That deal's gone.</h1><p>The page you wanted isn't here. <a href="/">Head back to today's picks</a>.</p></section>` }));
 
 // Sitemap, robots, RSS
-const urls = ["/", ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.map(postUrl)];
+const urls = ["/", ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden

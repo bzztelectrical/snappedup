@@ -154,3 +154,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 ## 4 Dec 07:40: price sweep applied
 - Checked all 453 Amazon products on the site against Amazon's live prices (Creators API). Only 126 of 442 matched. 360 cards were BELOW Amazon's real price (Black Friday prices left on the page), 55 were above. Fixed all 415 cards across 81 pages: new price, "Price went up" / "Cheaper now" label and a dated note. 7 matches excluded as different products.
 - Next (morning runs): on pages where most cards now say "Price went up" (gift guides especially), swap in products that are genuinely cheap today so every guide still has 3+ buyable picks.
+
+## 4 Dec 08:00: why Google sends nothing (GSC Page indexing)
+- Only 97 pages indexed; 62 not indexed by Google's choice: 38 "Discovered – currently not indexed" (never even crawled) and 24 "Crawled – currently not indexed". The discovered-not-indexed list is mostly our CHRISTMAS GIFT GUIDES (for dad, mum, grandparents, under £20/£30, gamers, book lovers, boyfriend, gardeners, men who have everything…). Our money pages aren't in Google at all.
+- Causes: new domain with little authority/crawl budget; ~50 near-identical daily deal posts competing for crawl; thin internal linking until today's homepage tiles.
+- Shipped: daily posts older than 7 days are now noindex and out of the sitemap (crawl budget goes to guides); homepage category tiles link the gift guides from the home page; manual "Request indexing" for the top gift guides (GSC allows ~10/day: do 10 more every morning until they're indexed); new page Christmas Jumper Day 2026 (trend, Thu 10 Dec) + 1 pin + indexing requested.
+- Judge: indexed count in GSC Pages (97 → 130+ by 11 Dec), impressions on gift guides.
+- Still missing and needed for authority: real backlinks. Ideas that need no accounts: none reliable; flag to owner (e.g. listing on deal aggregators/HotUKDeals posts by the owner).
