@@ -1,0 +1,36 @@
+# OUTREACH (link building) — started 4 Dec 2026
+
+Owner chose (4 Dec): **price-data study + outreach**. Owner approves every email before it's sent, and emails go from hello@snappedupdeals.co.uk (owner rule).
+
+## Study 1 (live 4 Dec): Prices after Black Friday 2026
+https://snappedupdeals.co.uk/guides/prices-after-black-friday-2026-uk/
+- 310 Amazon UK gifts tracked; 61% cost more on 4 Dec than at Black Friday; typical rise 33%; basket +19% (£59,823 → £70,938).
+- Amazon's own devices: 35 of 40 up, typical rise 85% (Fire TV Stick HD £17.99 → £59.99).
+- 9% cheaper (mostly toys/LEGO).
+
+### Pitch (draft — not sent)
+Subject: Data: 61% of popular gifts cost more on Amazon a week after Black Friday
+
+Hi {name},
+
+We track the Amazon UK prices of 310 popular Christmas gifts every day at Snapped Up. A week on from Black Friday, 61% of them now cost more than they did during the sales, with a typical rise of 33%.
+
+The biggest jumps are Amazon's own devices: 35 of the 40 Echo, Kindle, Fire TV, Ring and Blink products we track have gone back up, typically by 85%. A Fire TV Stick HD went from £17.99 to £59.99, and an Echo Show 8 from £99.99 to £199.99. A few things are cheaper, mostly toys and LEGO.
+
+Full figures, method and the 15 biggest rises are here: https://snappedupdeals.co.uk/guides/prices-after-black-friday-2026-uk/ — happy to send the full dataset or a quote for shoppers still buying this week.
+
+Best wishes,
+Snapped Up
+hello@snappedupdeals.co.uk
+
+### Targets (research next: named consumer/money/tech journalists and tips desks, UK)
+- National money/consumer desks: The Sun Money, Mirror Money, Express Finance, Independent Money, Metro, Daily Mail Money, The i, Evening Standard
+- Tech/deals: TechRadar UK, Trusted Reviews, Pocket-lint, Stuff, T3, Tom's Guide UK (deals editors)
+- Regional (Reach plc money writers: WalesOnline, Manchester Evening News, Birmingham Live, Liverpool Echo, Bristol Post)
+- Consumer: MoneySavingExpert news tips, Which? press
+Rule: personal, short, one email per journalist, no follow-up spam (max one polite follow-up after 4 days).
+
+## Next studies (one a fortnight)
+- Boxing Day vs Black Friday prices (publish 27 Dec)
+- "Real or fake: how many Black Friday 'was' prices were genuine" (our verdict data)
+- January sales price tracker (publish 2–5 Jan)
