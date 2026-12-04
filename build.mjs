@@ -470,6 +470,7 @@ for (const p of posts) {
       const q = L.p / d.price;
       const day = new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" });
       d.checked = day;
+      const iso = new Date(L.at).toISOString().slice(0, 10); if (!p.pricesChecked || iso > p.pricesChecked) p.pricesChecked = iso;
       if (q <= 0.4 || q >= 4 || Math.abs(L.p - d.price) / d.price <= 0.03) continue;
       const old = d.price, up = L.p > old;
       d.price = L.p;
@@ -602,6 +603,7 @@ for (const p of posts) {
   <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? "Buying guide · Updated" : "Daily deals"} · <time datetime="${p.updated || p.date}">${fmtDate(p.updated || p.date)}</time></p>
   <h1>${esc(p.title)}</h1>
   ${eventNotice(p)}
+  ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${(p.__ads = bountyAds(p)).top}
@@ -627,11 +629,12 @@ for (const p of posts) {
     image: img, seoTitle: p.seoTitle || (p.type === "daily" ? `UK deals today, ${fmtDate(p.date)} | ${site.name}` : undefined),
     title: p.title, description: p.description, pathname: postUrl(p), body, type: "article",
     jsonld: { "@context": "https://schema.org", "@graph": [
-      { "@type": "Article", headline: p.title, datePublished: p.date, dateModified: p.updated || p.date, description: p.description, image: img || `${site.url}/og.png`, mainEntityOfPage: site.url + postUrl(p), author: { "@type": "Organization", name: site.name, url: site.url }, publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/og.png` } } },
+      { "@type": "Article", headline: p.title, datePublished: p.date, dateModified: [p.updated || p.date, p.pricesChecked || ""].sort().pop(), description: p.description, image: img || `${site.url}/og.png`, mainEntityOfPage: site.url + postUrl(p), author: { "@type": "Organization", name: site.name, url: site.url }, publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/og.png` } } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: site.url + "/" },
         { "@type": "ListItem", position: 2, name: LABEL[p.type] === "Buying guide" ? "Buying guides" : LABEL[p.type] === "Spotlight" ? "Spotlights" : "Daily deals", item: `${site.url}/${SECTION[p.type] || "deals"}/` },
         { "@type": "ListItem", position: 3, name: p.title, item: site.url + postUrl(p) } ] },
+      ...(p.type === "guide" && (p.deals || []).some((d) => typeof d.price === "number") ? [{ "@type": "ItemList", name: p.title, itemListElement: (p.deals || []).filter((d) => typeof d.price === "number").slice(0, 20).map((d, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Product", name: d.name, offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "GBP", url: affiliate(d.url), seller: { "@type": "Organization", name: d.retailer || "Amazon" }, ...(d.checked || p.pricesChecked ? { priceValidUntil: undefined } : {}) } } })) }] : []),
       ...(faqs(p.body).length ? [{ "@type": "FAQPage", mainEntity: faqs(p.body).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
     ] },
   });
@@ -776,7 +779,9 @@ write("404.html", layout({ title: "Page not found", pathname: "/404.html",
 
 // Sitemap, robots, RSS
 const urls = ["/", ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
+// llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
+write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from

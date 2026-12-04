@@ -354,3 +354,4 @@ nav a { white-space: nowrap; }
 .amz-ok { color: var(--pine); font-weight: 600; font-size: 0.8rem; }
 .deal-live { margin: 0 0 6px; font-size: 0.82rem; font-weight: 700; color: var(--tag); }
 .deal-live.ok { color: var(--pine); font-weight: 600; }
+.prices-checked { margin: -4px 0 12px; font-size: 0.85rem; font-weight: 700; color: var(--pine); }
