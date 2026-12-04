@@ -419,10 +419,10 @@ if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').ma
 <script>
 (function(){try{if(sessionStorage.getItem('su_src'))return;var u=navigator.userAgent||'',q=new URLSearchParams(location.search),m=(q.get('utm_source')||q.get('ref')||'').toLowerCase(),r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
 if(r.indexOf('snappedupdeals')>=0)return;var s=
-/chatgpt|openai/.test(m+r)?'chatgpt':/perplexity/.test(m+r)?'perplexity':/meta\.ai/.test(m+r)?'meta-ai':/gemini/.test(m+r)?'gemini':/copilot|bing\.com\/chat/.test(m+r)?'copilot':
+/chatgpt|openai/.test(m+r)?'chatgpt':/perplexity/.test(m+r)?'perplexity':/meta\\.ai/.test(m+r)?'meta-ai':/gemini/.test(m+r)?'gemini':/copilot|bing\\.com\\/chat/.test(m+r)?'copilot':
 /Instagram/.test(u)||/instagram/.test(m+r)?'instagram':/FBAN|FBAV|FB_IAB/.test(u)||/facebook/.test(m+r)?'facebook':/musical_ly|Bytedance|TikTok/i.test(u)||/tiktok/.test(m+r)?'tiktok':
-/Snapchat/.test(u)?'snapchat':/Pinterest/i.test(u)||/pinterest|pin\.it/.test(m+r)?'pinterest':/WhatsApp/i.test(u)||/whatsapp/.test(m+r)?'whatsapp':/GSA\//.test(u)?'google-app':
-/google\./.test(r)?'google':/bing\./.test(r)?'bing':/mail|kit\.com|convertkit/.test(m+r)?'email':/amazon\./.test(r)?'amazon':/reddit/.test(r)?'reddit':/t\.co|twitter|x\.com/.test(r)?'x-twitter':
+/Snapchat/.test(u)?'snapchat':/Pinterest/i.test(u)||/pinterest|pin\\.it/.test(m+r)?'pinterest':/WhatsApp/i.test(u)||/whatsapp/.test(m+r)?'whatsapp':/GSA\\//.test(u)?'google-app':
+/google\\./.test(r)?'google':/bing\\./.test(r)?'bing':/mail|kit\\.com|convertkit/.test(m+r)?'email':/amazon\\./.test(r)?'amazon':/reddit/.test(r)?'reddit':/t\\.co|twitter|x\\.com/.test(r)?'x-twitter':
 r?'other-site':m?'other-app':/iPhone|iPad/.test(u)?'direct-iphone':/Android/.test(u)?'direct-android':'direct-desktop';
 sessionStorage.setItem('su_src',s);var f=document.createElement('iframe');f.src='/src/'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;(document.body||document.documentElement).appendChild(f);}catch(e){}})();
 </script>
