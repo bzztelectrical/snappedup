@@ -60,3 +60,4 @@ Use **snappedupdeals.co.uk/ig** in every caption, slide and link for this channe
 
 ### REEL FLOW (4 Dec)
 Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). Create → Post → file input (ref of the last file-input) → upload the .mp4 → "Video posts are now shared as reels" → OK → crop icon (bottom-left of preview) → **Original** (keeps 9:16) → Next → Edit screen: leave the "Video has no audio" switch OFF (that switch MUTES the video) → Next → caption → check the "Add AI label" switch is off → Share → wait ~40s for "Your reel has been shared".
+| 4 Dec 19:05 | REEL 05-fri-1930-him50 (12s, 9:16, original soundtrack) | posted on time. |
