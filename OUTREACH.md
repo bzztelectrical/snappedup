@@ -34,3 +34,9 @@ Rule: personal, short, one email per journalist, no follow-up spam (max one poli
 - Boxing Day vs Black Friday prices (publish 27 Dec)
 - "Real or fake: how many Black Friday 'was' prices were genuine" (our verdict data)
 - January sales price tracker (publish 2–5 Jan)
+
+## Sending (owner 4 Dec): hello@ is a Gmail "Send mail as" address
+Flow: in the owner's Gmail (Chrome), Compose → From: hello@snappedupdeals.co.uk → personalised pitch → SAVE AS DRAFT (don't send). Tell the owner how many drafts are waiting; they send (or say "send them" in chat for that batch).
+## Next action (5 Dec morning run): research 15–20 named UK journalists who wrote about Black Friday prices/deals in Nov–Dec 2026 (bylines on the outlets above; public contact emails only, from their author pages, outlet "contact" pages or their own public profiles; no guessing addresses), log them in the table below, and create personalised Gmail drafts.
+| Outlet | Journalist | Public email/source | Draft? | Sent | Link won |
+|---|---|---|---|---|---|
