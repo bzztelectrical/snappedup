@@ -169,6 +169,7 @@ function dealCard(d) {
     ${d.verdict ? `<span class="verdict v-${esc((d.verdictLevel || "good").toLowerCase())}">${esc(d.verdict)}</span>` : ""}
   </div>
   <h3 class="deal-name">${esc(d.name)}</h3>
+  ${d.liveNote ? `<p class="deal-live">${esc(d.liveNote)}</p>` : d.checked ? `<p class="deal-live ok">✓ Amazon price checked ${esc(d.checked)}</p>` : ""}
   ${d.note ? `<p class="deal-note">${inline(d.note)}</p>` : ""}
   <div class="deal-bottom">
     <div class="tag" aria-label="Price">
@@ -438,6 +439,38 @@ for (const p of posts) {
   for (const d of p.deals || []) {
     if (!d.name || !d.url || (d.price == null && !d.soldOut)) throw new Error(`${p.file}: every deal needs name, url, price`);
   }
+}
+
+// ---------- daily Amazon prices (4 Dec) ----------
+// data/amz-prices.json is refreshed every morning by .github/workflows/prices.yml from our own /api/amz.
+// When Amazon's price today differs from the price a card was written with, the card shows today's price,
+// says which way it moved, and stops claiming a deal that has gone. Daily posts keep their dated prices.
+{
+  let live = {};
+  try { live = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
+  const fresh = new Date(Date.now() - 2 * 864e5).toISOString();
+  const key = (d) => { const a = amzAttr(d).match(/data-(asin|q)="([^"]*)"/); return a ? `${a[1]}=${a[2].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")}` : null; };
+  let n = 0;
+  for (const p of posts) {
+    if (p.type === "daily") continue;
+    for (const d of p.deals || []) {
+      if (d.soldOut || typeof d.price !== "number") continue;
+      const k = key(d), L = k && live[k];
+      if (!L || !(L.at > fresh) || !(L.p > 0)) continue;
+      const q = L.p / d.price;
+      const day = new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" });
+      d.checked = day;
+      if (q <= 0.4 || q >= 4 || Math.abs(L.p - d.price) / d.price <= 0.03) continue;
+      const old = d.price, up = L.p > old;
+      d.price = L.p;
+      if (d.was && L.p >= d.was * 0.97) delete d.was;
+      d.verdict = up ? "Price went up" : "Cheaper now";
+      d.verdictLevel = up ? "wait" : "great";
+      d.liveNote = `Amazon price on ${day}: £${L.p.toFixed(2)}, ${up ? "up" : "down"} from £${old.toFixed(2)} when we wrote this.`;
+      n++;
+    }
+  }
+  if (n) console.log(`daily prices: ${n} cards updated`);
 }
 
 // ---------- sitewide Amazon ticker ----------
