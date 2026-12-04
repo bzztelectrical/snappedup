@@ -1,31 +1,51 @@
 {
   "type": "guide",
   "date": "2026-10-20",
-  "updated": "2026-11-28",
+  "updated": "2026-12-04",
   "slug": "dyson-black-friday-deals-2026",
-  "title": "Dyson Black Friday deals 2026 UK: the best prices now",
-  "description": "Today's Dyson Black Friday prices on vacuums, Airwrap, Supersonic and Airstrait, checked against last year's lows so you know which deals are real.",
-  "intro": "**The best Dyson deal this Black Friday weekend is the Dyson V8 Origin at £199.99 at Amazon, £130 off and level with last year's best V8 price.** The Clean+Wash Hygiene floor cleaner is at its cheapest yet, £239.99 at Amazon, and Dyson's own site has the Supersonic Origin at £174.99 and the Airwrap i.d. at £349.99, with code **SAVE15** taking another £15 off this weekend.\n\nOther offers still live: the Ball Animal 3 upright is £259.99 and the V10 Konical with its auto-empty dock £398 at Amazon, and the Spot+Scrub AI robot is about £649. We still haven't found dated UK deals on the V12 Detect Slim or V15 Detect this week, so don't pay full price for those. Prices on this page were reported on 27 and 28 November 2026 (TechRadar, Which?); check the retailer before you buy. The sale runs to Cyber Monday, 30 November. More offers on our [Black Friday live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "title": "Dyson deals for Christmas 2026 UK: the best prices now",
+  "description": "Dyson deals for Christmas 2026: Supersonic £199, V10 with auto-empty dock £394 and Airwrap i.d. £379 at Amazon today, against Black Friday prices.",
+  "intro": "**The best Dyson deal for Christmas right now is the Dyson Supersonic hair dryer at £199 at Amazon, £100 off and in line with the lowest it has sold for.** The V10 Konical with its Auto-empty Dok is £394, a few pounds under its Black Friday price, and the Airwrap i.d. (Straight+Wavy) is £379.\n\nBlack Friday has ended and some Dyson prices have gone back up: the V8 Origin is now £303.90 at Amazon (it was £199.99 on Black Friday), and the Airwrap i.d. Curly+Coily is back to £499.99, so we've taken both off. Amazon prices on this page were checked on Friday 4 December 2026; we've left out Dyson's own-site deals because we couldn't re-confirm them today. More offers on our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
   "deals": [
     {
-      "name": "Dyson V8 Origin Cordless Vacuum",
+      "name": "Dyson Supersonic Hair Dryer (Prussian Blue/Rich Copper)",
       "retailer": "Amazon",
-      "price": 303.98,
-      "was": 329.99,
-      "url": "https://www.amazon.co.uk/s?k=Dyson+V8+Origin",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £303.98, up from £199.99 when we last checked, so wait for a drop unless you need it for Christmas. Still £199.99 at Amazon (TechRadar Dyson deals, 28 November), £130 off and level with last Black Friday's best V8 price. The cheapest way into a Dyson stick vacuum; fine for flats and smaller homes."
+      "price": 199,
+      "was": 299,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Supersonic+hair+dryer",
+      "verdict": "Lowest price",
+      "verdictLevel": "great",
+      "note": "£199 at Amazon on 4 December, £100 off and at the bottom of the £200–£210 range it has sold for in sales. The safest Dyson present this Christmas."
     },
     {
-      "name": "Dyson Clean+Wash Hygiene Wet Floor Cleaner",
+      "name": "Dyson V10 Konical with Auto-empty Dok",
       "retailer": "Amazon",
-      "price": 259.0,
+      "price": 394,
+      "was": 549.99,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+V10+Konical+Auto+Empty",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£394 at Amazon on 4 December, slightly under the £398 it was on Black Friday. The dock empties the bin for you."
+    },
+    {
+      "name": "Dyson Airwrap i.d. Multi-Styler (Straight+Wavy, Plum Copper)",
+      "retailer": "Amazon",
+      "price": 379,
+      "was": 479.99,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap+i.d.+Straight+Wavy",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£379 at Amazon on 4 December, £100 off. Dyson's own site had it at £349.99 on Black Friday, but we couldn't confirm that today."
+    },
+    {
+      "name": "Dyson Clean+Wash Hygiene Wet & Dry Cleaner",
+      "retailer": "Amazon",
+      "price": 259,
       "was": 429.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+Clean+Wash+Hygiene",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £259.00, up from £239.99 when we last checked, so wait for a drop unless you need it for Christmas. £239.99 at Amazon (TechRadar Dyson deals, 28 November), down from £259 last week and the cheapest it has been. A wet cleaner for hard floors, so it complements a cordless vacuum rather than replacing one."
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£259 at Amazon on 4 December, up from £239.99 on Black Friday but still £170 off. Good for homes with lots of hard floors."
     },
     {
       "name": "Dyson Ball Animal 3 Upright Vacuum",
@@ -33,91 +53,42 @@
       "price": 269.99,
       "was": 379.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+Ball+Animal+3",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £269.99, up from £259.99 when we last checked, so wait for a drop unless you need it for Christmas. £120 off at Amazon (TechRadar Dyson deals, 28 November). A corded upright with no battery to wear out, good for big carpeted houses and pet hair."
-    },
-    {
-      "name": "Dyson V10 Konical with Auto Empty Dok",
-      "retailer": "Amazon",
-      "price": 398,
-      "was": 549.99,
-      "url": "https://www.amazon.co.uk/s?k=Dyson+V10+Konical+Auto+Empty",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£398 at Amazon (TechRadar Dyson deals, 28 November), about £152 off. The dock empties the bin for you, which helps if you hate emptying a stick vacuum."
-    },
-    {
-      "name": "Dyson Spot+Scrub AI Robot Vacuum and Mop",
-      "retailer": "Amazon",
-      "price": 649,
-      "was": 1049.99,
-      "url": "https://www.amazon.co.uk/s?k=Dyson+Spot+Scrub+AI",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "About £400 off. TechRadar (28 November) has it at £649.99 at Dyson with a free bottle of cleaning solution and says Amazon is 99p cheaper, so pick whichever you prefer."
+      "note": "£269.99 at Amazon on 4 December, £10 more than on Black Friday. Corded, so no battery to wear out, and strong on carpets and pet hair."
     },
     {
       "name": "Dyson HushJet Purifier Compact",
       "retailer": "Amazon",
-      "price": 299.99,
+      "price": 299,
       "was": 349.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+HushJet+Purifier+Compact",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£50 off at Amazon in silver and white only (TechRadar Dyson deals, 28 November). Dyson's quiet small-room purifier, good for bedrooms."
+      "note": "£299 at Amazon on 4 December, £50 off. Dyson's quiet, small purifier for a bedroom or office."
     },
     {
-      "name": "Dyson Supersonic Origin Hair Dryer (Black/Nickel)",
-      "retailer": "Dyson",
-      "price": 174.99,
-      "was": 249.99,
-      "url": "https://www.dyson.co.uk/deals",
-      "verdict": "Lowest price",
+      "name": "Dyson PencilWash Wet Floor Cleaner",
+      "retailer": "Amazon",
+      "price": 169,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+PencilWash",
+      "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "£75 off at Dyson in Black/Nickel (TechRadar Dyson deals, 28 November), and code SAVE15 takes another £15 off. The same dryer as the standard Supersonic with fewer attachments in the box."
+      "note": "£169 at Amazon on 4 December, down from £179 in November. An ultra-slim hard-floor washer for small kitchens and bathrooms."
     },
     {
-      "name": "Dyson Supersonic Nural Hair Dryer (Straight & Wavy)",
-      "retailer": "Dyson",
-      "price": 269.99,
-      "was": 349.99,
-      "url": "https://www.dyson.co.uk/deals",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£80 off at Dyson (TechRadar Dyson deals, 28 November; Which? also listed £269.99 on 27 November). Adjusts heat as it nears your scalp; Which?'s six-month low is about £250."
-    },
-    {
-      "name": "Dyson Airwrap i.d. Multi-Styler (Straight + Wavy)",
-      "retailer": "Dyson",
-      "price": 349.99,
-      "was": 479.99,
-      "url": "https://www.dyson.co.uk/deals",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£130 off at Dyson (TechRadar Dyson deals, 28 November), or £334.99 with code SAVE15 (Which?, 27 November). That's close to Which?'s six-month low of £329. More models in our [Airwrap price guide](/guides/dyson-airwrap-deals-uk/)."
-    },
-    {
-      "name": "Dyson Airstrait Straightener (Plum)",
-      "retailer": "Dyson",
-      "price": 299.99,
-      "was": 349.99,
-      "url": "https://www.dyson.co.uk/deals",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£50 off at Dyson in Plum (TechRadar Dyson deals, 28 November); Ceramic Pink and Prussian Blue have sold out. Dries and straightens at once, without hot plates."
-    },
-    {
-      "name": "Dyson Purifier Humidify+Cool (PH2)",
-      "retailer": "John Lewis",
-      "price": 549,
-      "was": 699,
-      "url": "https://www.johnlewis.com/search?search-term=dyson%20ph2",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£150 off at John Lewis (TechRadar Dyson deals, 28 November). Purifies, humidifies and cools in one; worth it mainly for allergy sufferers or dry, centrally heated homes."
+      "name": "Dyson V8 Cyclone Cordless Vacuum",
+      "retailer": "Amazon",
+      "price": 289.15,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+V8+Cyclone",
+      "verdict": "Wait",
+      "verdictLevel": "wait",
+      "note": "£289.15 at Amazon on 4 December, up from £189 on 28 November. Wait for the next sale unless you need it before Christmas."
     }
   ],
-  "body": "## Dyson prices to aim for\n\nThese are the prices Dyson's most popular models reached around Black Friday 2025, or their lowest in the last six months. If you see one at or below this figure, it's a real deal.\n\n- **V8 Advanced:** £199 (John Lewis, Black Friday 2025)\n- **Cyclone V10 Total Clean:** £279 (Currys, Black Friday 2025)\n- **V11 Extra:** about £337 (John Lewis, Black Friday 2025)\n- **V12 Detect Slim Absolute:** £349 (John Lewis, Black Friday 2025)\n- **V15 Detect Absolute:** about £450 to £480\n- **V15s Detect Submarine:** £599\n- **V16 Piston Animal:** under £590 (six-month low)\n- **Airwrap i.d.:** £329\n- **Supersonic:** around £200 to £210\n\nWhich? also publishes its own \"genuine saving\" lines. Its threshold for the V15 is under £550, the V12 under £449 and the V8 Animal under £329. Treat those as the minimum: anything above them isn't really a deal.\n\n## When does Dyson's Black Friday sale end?\n\nBlack Friday was on Friday 27 November, and Dyson's sale, like Amazon's Black Friday Week, runs to **Cyber Monday, 30 November**. Dyson's own deals started at the end of October, and this weekend it has added an extra £15 off sale prices with code SAVE15 (TechRadar, 28 November). After Cyber Monday some prices usually stay down into December, but the best ones tend to end on the Monday night.\n\n## Buy from Dyson or a retailer?\n\nRetailers are usually cheaper than Dyson on vacuums: this weekend Amazon has the best prices on the V8 Origin, Clean+Wash Hygiene and Ball Animal 3, while Dyson's own site is cheapest for hair tools. Dyson's own site also has some models the shops don't, such as the Gen5detect. A few things make Dyson's own site worth checking:\n\n- **Two-year guarantee** on vacuums, hair tools, purifiers and fans when you buy new.\n- **Price-match refund:** Dyson says it will refund the difference if you find the same product cheaper at an eligible UK retailer within 35 days.\n- **Bundles and personalisation** you can't get elsewhere. Just check the 'was' price on a bundle: the V15 bundle's £699.99 includes extra tools, so the saving is smaller than it looks.\n\n**Refurbished:** Dyson's refurbished store usually takes £80 to £100 off, but you only get a one-year guarantee and most items were out of stock when we checked.\n\n## Which Dyson vacuum should you buy?\n\n**Small flat or mostly hard floors:** the V12 Detect Slim is light and easy to carry upstairs. It reached £349.99 earlier this month but we haven't seen a dated deal on it this week, so aim for £349 to £399.\n\n**Bigger house, carpets or pets:** the V15 Detect has more suction, a longer battery and a laser that shows up dust on hard floors. It dropped to £479 on 17 November; don't pay much over £500. If you'd rather avoid batteries, the corded Ball Animal 3 at £259.99 is strong on carpets and pet hair.\n\n**Lots of hard floors:** add the Clean+Wash Hygiene (£239.99 at Amazon) or pick a Submarine model that mops as well as vacuums.\n\n**On a budget:** the V8 Origin at £199.99 at Amazon is the one to buy; it does a good job in a flat or smaller home.\n\n### Is it worth waiting for Cyber Monday for a Dyson?\n\nNot for the V8 Origin, Clean+Wash Hygiene or Supersonic Origin: they already match or beat last year's best prices, and Cyber Monday is usually the same or slightly worse. For the V12 and V15, which aren't on a deal we can confirm, compare against the target prices above before you buy.\n\n### Are Dyson Black Friday discounts real?\n\nMostly, but the 'was' prices are high and bundles can make savings look bigger than they are. Compare against the target prices above rather than the percentage off.\n\n### Is Amazon cheaper for Dyson?\n\nThis weekend, yes for vacuums: Amazon has the best prices on the V8 Origin (£199.99), Clean+Wash Hygiene (£239.99) and Ball Animal 3 (£259.99). For hair tools, Dyson's own site is cheapest right now, especially with code SAVE15. Many Amazon Black Friday prices need Prime: see our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/).\n\n### Dyson or Shark?\n\nShark is usually cheaper and has a longer warranty if you register it; Dyson is lighter and has the dust-sensing extras. Our [Shark vs Dyson cordless guide](/guides/shark-vs-dyson-cordless/) compares them model by model, and the [Shark Black Friday deals 2026](/guides/shark-black-friday-deals-2026/) guide has Shark prices.\n\nSee also [Black Friday 2026: what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/) and [every Black Friday 2026 guide](/black-friday/).",
-  "seoTitle": "Dyson Black Friday Deals 2026 UK: Live Deals Today"
+  "body": "## Dyson prices to aim for\n\nThese are the prices Dyson's most popular models reached around Black Friday 2025, or their lowest in the last six months. If you see one at or below this figure, it's a real deal.\n\n- **V8 Advanced:** £199 (John Lewis, Black Friday 2025)\n- **Cyclone V10 Total Clean:** £279 (Currys, Black Friday 2025)\n- **V11 Extra:** about £337 (John Lewis, Black Friday 2025)\n- **V12 Detect Slim Absolute:** £349 (John Lewis, Black Friday 2025)\n- **V15 Detect Absolute:** about £450 to £480\n- **V15s Detect Submarine:** £599\n- **V16 Piston Animal:** under £590 (six-month low)\n- **Airwrap i.d.:** £329\n- **Supersonic:** around £200 to £210\n\nWhich? also publishes its own \"genuine saving\" lines. Its threshold for the V15 is under £550, the V12 under £449 and the V8 Animal under £329. Treat those as the minimum: anything above them isn't really a deal.\n\n## Are Dyson's Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended, and Dyson's extra SAVE15 code ended with them. Some prices have stayed down into December (the Supersonic, V10 Konical with Dok, Airwrap i.d. Straight+Wavy and HushJet Compact above), while the V8 Origin and V8 Cyclone have gone back up. The next big Dyson sale is usually on Boxing Day; see our [Boxing Day sales guide](/guides/boxing-day-sales-2026-uk/).\n\n## Buy from Dyson or a retailer?\n\nRetailers are usually cheaper than Dyson on vacuums: today Amazon has the best prices we can confirm on the Supersonic, V10 Konical with Dok, Clean+Wash Hygiene and Ball Animal 3. Dyson's own site also has some models the shops don't, such as the Gen5detect. A few things make Dyson's own site worth checking:\n\n- **Two-year guarantee** on vacuums, hair tools, purifiers and fans when you buy new.\n- **Price-match refund:** Dyson says it will refund the difference if you find the same product cheaper at an eligible UK retailer within 35 days.\n- **Bundles and personalisation** you can't get elsewhere. Just check the 'was' price on a bundle: the V15 bundle's £699.99 includes extra tools, so the saving is smaller than it looks.\n\n**Refurbished:** Dyson's refurbished store usually takes £80 to £100 off, but you only get a one-year guarantee and most items were out of stock when we checked.\n\n## Which Dyson vacuum should you buy?\n\n**Small flat or mostly hard floors:** the V12 Detect Slim is light and easy to carry upstairs. It reached £349.99 earlier this month but we haven't seen a dated deal on it this week, so aim for £349 to £399.\n\n**Bigger house, carpets or pets:** the V15 Detect has more suction, a longer battery and a laser that shows up dust on hard floors. It dropped to £479 on 17 November; don't pay much over £500. If you'd rather avoid batteries, the corded Ball Animal 3 at £269.99 is strong on carpets and pet hair.\n\n**Lots of hard floors:** add the Clean+Wash Hygiene (£259 at Amazon) or the slimmer PencilWash (£169) or pick a Submarine model that mops as well as vacuums.\n\n**On a budget:** the V8 Origin was £199.99 on Black Friday but is £303.90 today, so wait for Boxing Day unless you need it now; the V10 Konical with Dok at £394 is the better buy at today's prices.\n\n### Should I buy a Dyson now or wait for Boxing Day?\n\nBuy now if you need it for Christmas and it's at or near the target prices above: the Supersonic at £199 already matches its usual sale low. For the V8 Origin, V12 and V15, which are not on a deal we can confirm today, Boxing Day is usually the next chance of Black Friday-level prices.\n\n### Are Dyson Black Friday discounts real?\n\nMostly, but the 'was' prices are high and bundles can make savings look bigger than they are. Compare against the target prices above rather than the percentage off.\n\n### Is Amazon cheaper for Dyson?\n\nOften, yes. Today Amazon has the Supersonic at £199, the V10 Konical with Dok at £394 and the Clean+Wash Hygiene at £259. Dyson's own site is worth checking for hair tools and exclusive colours, and it offers a price-match refund. A [Prime free trial](/guides/amazon-prime-free-trial-black-friday-2026/) gets you free fast delivery before Christmas.\n\n### Dyson or Shark?\n\nShark is usually cheaper and has a longer warranty if you register it; Dyson is lighter and has the dust-sensing extras. Our [Shark vs Dyson cordless guide](/guides/shark-vs-dyson-cordless/) compares them model by model, and the [Shark Black Friday deals 2026](/guides/shark-black-friday-deals-2026/) guide has Shark prices.\n\nSee also our [Christmas live deals](/guides/black-friday-2026-live-deals-uk/), [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/) and [Christmas gift guides](/christmas-gifts/).",
+  "seoTitle": "Dyson Deals for Christmas 2026 UK: Prices Today",
+  "tags": [
+    "christmas"
+  ]
 }
