@@ -36,7 +36,7 @@ Rule: personal, short, one email per journalist, no follow-up spam (max one poli
 - January sales price tracker (publish 2–5 Jan)
 
 ## Sending (owner 4 Dec): hello@ is a Gmail "Send mail as" address
-Flow: in the owner's Gmail (Chrome), Compose → From: hello@snappedupdeals.co.uk → personalised pitch → SAVE AS DRAFT (don't send). Tell the owner how many drafts are waiting; they send (or say "send them" in chat for that batch).
+Flow (owner 4 Dec: "can you not just send them"): research the batch → create Gmail drafts from hello@ → send the owner ONE SendUserMessage listing each recipient (name, outlet, address, source of the address) and the email text → when the owner replies with a yes for THAT batch, send exactly those drafts and log them. Never send a batch without that reply; a yes covers only the batch it answers.
 ## Next action (5 Dec morning run): research 15–20 named UK journalists who wrote about Black Friday prices/deals in Nov–Dec 2026 (bylines on the outlets above; public contact emails only, from their author pages, outlet "contact" pages or their own public profiles; no guessing addresses), log them in the table below, and create personalised Gmail drafts.
 | Outlet | Journalist | Public email/source | Draft? | Sent | Link won |
 |---|---|---|---|---|---|
