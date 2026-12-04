@@ -56,3 +56,7 @@ Use **snappedupdeals.co.uk/ig** in every caption, slide and link for this channe
 ## 30 Nov: 1 carousel a day
 /ig sent 6 visits in 7 days from 14 posts. From 30 Nov: one post a day (19:00; 30 Nov 12:00 for Cyber Monday), the same carousel as TikTok with /ig on it. Slides: Desktop\snapped-up\w1130\<name>.ig\ (staged at /mnt/user-data/uploads/snapped-up/w1130/), captions caption_ig in tiktok/carousel/w1130/captions.json. One send_later per slot (set 30 Nov).
 | 3 Dec 22:05 | 04-thu-1930-audible (6 slides, 4:5) | posted 3 hours late (session was down at 19:00). 03-wed-1930-gamers50 missed 2 Dec: rescheduled to 4 Dec 12:30 |
+| 4 Dec 12:45 | REEL 03-wed-1930-gamers50 (12s, 9:16, original soundtrack) | first reel posted (missed 2 Dec slot). |
+
+### REEL FLOW (4 Dec)
+Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). Create → Post → file input (ref of the last file-input) → upload the .mp4 → "Video posts are now shared as reels" → OK → crop icon (bottom-left of preview) → **Original** (keeps 9:16) → Next → Edit screen: leave the "Video has no audio" switch OFF (that switch MUTES the video) → Next → caption → check the "Add AI label" switch is off → Share → wait ~40s for "Your reel has been shared".
