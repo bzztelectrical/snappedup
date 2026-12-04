@@ -1,8 +1,8 @@
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
 Owner: "we need to align with what's being searched on Google to increase the traffic." Work top to bottom, 3 a day (Google run + morning run). Title = the exact search + "UK 2026". Amazon picks with today's prices. Tick when done.
-- [ ] christmas gifts for women 2026 (top suggestion; we only have "for her under £50") → new page, link from for-her-under-50
-- [ ] christmas gifts for men 2026 (top suggestion) → new page, link from for-him-under-50
-- [ ] stocking fillers for kids (no page) 
+- [x] christmas gifts for women 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-women-2026/ (10 Amazon cards, 4 Dec Creators API prices), linked from for-her-under-50
+- [x] christmas gifts for men 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-men-2026/ (10 Amazon cards), linked from for-him-under-50
+- [x] stocking fillers for kids → DONE 4 Dec Google run: /guides/stocking-fillers-for-kids/ (10 Amazon cards, all under £21), linked from kids-under-20 and stocking-fillers-under-5
 - [ ] stocking fillers for men (no page)
 - [ ] stocking fillers for women (no page)
 - [ ] what to get my husband for christmas (no page)

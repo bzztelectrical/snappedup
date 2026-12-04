@@ -161,3 +161,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Shipped: daily posts older than 7 days are now noindex and out of the sitemap (crawl budget goes to guides); homepage category tiles link the gift guides from the home page; manual "Request indexing" for the top gift guides (GSC allows ~10/day: do 10 more every morning until they're indexed); new page Christmas Jumper Day 2026 (trend, Thu 10 Dec) + 1 pin + indexing requested.
 - Judge: indexed count in GSC Pages (97 → 130+ by 11 Dec), impressions on gift guides.
 - Still missing and needed for authority: real backlinks. Ideas that need no accounts: none reliable; flag to owner (e.g. listing on deal aggregators/HotUKDeals posts by the owner).
+
+## 4 Dec 2026 Google run (evening)
+- New: /guides/christmas-gifts-for-women-2026/ → "christmas gifts for women 2026" (+ "uk", "under £50", "who has everything"); 10 Amazon cards from data/amz-prices.json (Creators API 4 Dec 07:47), linked from for-her-under-50 and the men's page.
+- New: /guides/christmas-gifts-for-men-2026/ → "christmas gifts for men 2026" (+ "what to get my husband for christmas" FAQ); 10 Amazon cards; and /guides/stocking-fillers-for-kids/ → "stocking fillers for kids" (+ toddlers FAQ); 10 Amazon cards under £21, linked from kids-under-20 + stocking-fillers-under-5.
+- Near-page-1 push: dyson-airwrap-deals-uk seoTitle "How Much Does the Dyson Airwrap Cost? UK Price Today" (pos 8) + "will the dyson airwrap go on sale" (11.3) FAQ; 4 Dec Amazon prices (i.d. £379, Origin £399, Co-anda 2x £499.99), stale Argos card dropped. Judge in GSC: impressions/position on these queries by 11 Dec.
