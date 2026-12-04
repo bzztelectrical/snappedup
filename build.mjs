@@ -416,6 +416,16 @@ box.addEventListener('focusin',function(){paused=true});box.addEventListener('fo
 var x0=null;box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(cur+(dx<0?1:-1));go();}x0=null;},{passive:true});
 if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches)go();});})();
 </script>
+<script>
+(function(){try{if(sessionStorage.getItem('su_src'))return;var u=navigator.userAgent||'',q=new URLSearchParams(location.search),m=(q.get('utm_source')||q.get('ref')||'').toLowerCase(),r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
+if(r.indexOf('snappedupdeals')>=0)return;var s=
+/chatgpt|openai/.test(m+r)?'chatgpt':/perplexity/.test(m+r)?'perplexity':/meta\.ai/.test(m+r)?'meta-ai':/gemini/.test(m+r)?'gemini':/copilot|bing\.com\/chat/.test(m+r)?'copilot':
+/Instagram/.test(u)||/instagram/.test(m+r)?'instagram':/FBAN|FBAV|FB_IAB/.test(u)||/facebook/.test(m+r)?'facebook':/musical_ly|Bytedance|TikTok/i.test(u)||/tiktok/.test(m+r)?'tiktok':
+/Snapchat/.test(u)?'snapchat':/Pinterest/i.test(u)||/pinterest|pin\.it/.test(m+r)?'pinterest':/WhatsApp/i.test(u)||/whatsapp/.test(m+r)?'whatsapp':/GSA\//.test(u)?'google-app':
+/google\./.test(r)?'google':/bing\./.test(r)?'bing':/mail|kit\.com|convertkit/.test(m+r)?'email':/amazon\./.test(r)?'amazon':/reddit/.test(r)?'reddit':/t\.co|twitter|x\.com/.test(r)?'x-twitter':
+r?'other-site':m?'other-app':/iPhone|iPad/.test(u)?'direct-iphone':/Android/.test(u)?'direct-android':'direct-desktop';
+sessionStorage.setItem('su_src',s);var f=document.createElement('iframe');f.src='/src/'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;(document.body||document.documentElement).appendChild(f);}catch(e){}})();
+</script>
 </body>
 </html>`;
 }
@@ -763,7 +773,12 @@ write("404.html", layout({ title: "Page not found", pathname: "/404.html",
 // Sitemap, robots, RSS
 const urls = ["/", ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.map(postUrl)];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
-write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\n`);
+// Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
+// /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
+// (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).
+for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop"])
+  write(`src/${s}/index.html`, `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>src ${s}</title></head><body>${s}</body></html>`);
 write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>${esc(site.name)}</title><link>${site.url}</link><description>${esc(site.description)}</description><language>en-gb</language>
