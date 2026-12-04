@@ -171,3 +171,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Last 24h: 94 visits (down from 147). Source pages since 07:35: /src/chatgpt/ = 54 page views, every other source under 7. **ChatGPT is our biggest traffic source by far (~2 in 3 tracked visits).** That's where the "no referrer iPhone" traffic came from all along.
 - Landing pages: Switch 2 (16), AirPods (10), home (8), robot vacuum (7), TV (7): product "deals/price" pages ChatGPT cites.
 - What this changes: ChatGPT search draws on Bing's index, so Bing matters as much as Google. Priorities: (1) every page in Bing (IndexNow on every deploy is already set up; check Bing Webmaster coverage), (2) pages written to be quoted: bold one-paragraph answer + today's price + date at the top, clear product names, FAQs; (3) keep the product/price pages ChatGPT already sends traffic to fresh daily (the price bot does this), (4) more "<product> deals / price today UK" pages for popular products.
+
+## 4 Dec 22:00: Bing Webmaster Tools (owner logged in)
+- Site already verified. Bing search (30d): 7 clicks, 1.4K impressions. **AI Performance (Copilot + partners): 165 citations** since mid-Nov, peaking 34/day around Black Friday, e.g. "airpods black friday deals uk" (11% citation share), "when is black friday in uk" (5.4%), "when does black friday start 2026".
+- IndexNow works: 253 URLs submitted in the last 21h (3.1K total), sources Self + Cloudflare.
+- Problem found: the sitemap Bing knew was last crawled 19 Oct with 12 URLs. Resubmitted https://snappedupdeals.co.uk/sitemap.xml (now ~150 URLs): processing.
+- Bing recommendations: "important new pages missing from your sitemaps" (fixed by the resubmit) and "not enough inbound links from high-quality domains" (backlinks: needs a plan).
+- Daily from now: Bing → AI Performance citations (7 days) + grounding queries; refresh pages that get cited; write pages for cited queries we don't fully answer.
