@@ -1,3 +1,26 @@
+## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
+Owner: "we need to align with what's being searched on Google to increase the traffic." Work top to bottom, 3 a day (Google run + morning run). Title = the exact search + "UK 2026". Amazon picks with today's prices. Tick when done.
+- [ ] christmas gifts for women 2026 (top suggestion; we only have "for her under £50") → new page, link from for-her-under-50
+- [ ] christmas gifts for men 2026 (top suggestion) → new page, link from for-him-under-50
+- [ ] stocking fillers for kids (no page) 
+- [ ] stocking fillers for men (no page)
+- [ ] stocking fillers for women (no page)
+- [ ] what to get my husband for christmas (no page)
+- [ ] best christmas gifts for wife 2026 (no page)
+- [ ] secret santa gifts for women (have only "under £10")
+- [ ] secret santa gifts for men
+- [ ] secret santa gifts for coworkers / funny
+- [ ] stocking fillers for teenage boys / teenage girls
+- [ ] toys for 1 year old / christmas presents for 1 year old
+- [ ] toys for 2 year olds / christmas presents for 2 year old
+- [ ] toys for 4 year old boys
+- [ ] christmas gifts under £10 / under £5
+- [ ] christmas hamper ideas (DIY hamper fillers from Amazon) → link from christmas-hampers-2026
+- [ ] electric blanket double / king size → refresh electric-blanket-deals-uk with those exact searches (cold snap trending 4 Dec)
+- [ ] boxing day sale 2026 uk → refresh boxing-day-sales-2026-uk title to the exact search
+Refresh existing pages to match the exact wording too: gifts-for-teenage-boys-2026 / girls ("gifts for teenage boys uk", "for christmas"), christmas-gifts-for-dad-2026 ("what to get dad for christmas"), christmas-gifts-for-mum-2026 ("christmas presents for mum").
+Re-run autocomplete weekly for new seeds: https://suggestqueries.google.com/complete/search?client=firefox&hl=en-GB&gl=uk&q=<seed>+ (open in Chrome; returns JSON).
+
 ## TRENDING TODAY (read this first; written each morning from Google Trends Shopping UK + Amazon Movers & Shakers)
 How to use: guide runs (afternoon, evening, BF live) do these BEFORE anything else. For each trend: if we already have a matching page, refresh it today (prices dated today/yesterday, seoTitle leading with the trending search, updated: today); if not, write a new guide targeting the exact search. Shopping trends only (no news/sport). Remove items older than 3 days.
 - 3 Dec 22:15 (the 08:31 run was missed while the session was down; caught up at 22:00). Google Trends Shopping UK: "smart glasses" 200+ (+400%), "christmas jumper day" 200+, "counterfeit" 200+. (1) CHRISTMAS JUMPER DAY → SHIP IN THE 4 DEC MORNING RUN: check the 2026 date on Save the Children's site first, then a guide to Christmas jumpers on Amazon UK (adults, kids, family matching, dogs) with Creators API prices, plus 3 pins. (2) Smart glasses: Ray-Ban Meta / Oakley Meta prices on Amazon UK as a gift idea; add to tech-gifts guides if Amazon sells them in stock. (3) AirPods: Pro 3 back in stock at £189 on 3 Dec (sold out 2 Dec), page updated.
