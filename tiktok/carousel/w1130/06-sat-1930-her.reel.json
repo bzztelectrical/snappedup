@@ -1,0 +1,44 @@
+{
+ "kicker": "CHRISTMAS GIFTS FOR HER",
+ "hook": "3 gifts for her that feel like more than they cost",
+ "sub": "Cosy, sweet and a treat",
+ "countup": true,
+ "picks": [
+  {
+   "label": "COSY",
+   "shop": "Dunelm",
+   "big": "WARM",
+   "name": "Dunelm Fleece Electric Throw",
+   "line": "A heated throw for the sofa. Cheaper to run than the heating."
+  },
+  {
+   "label": "SWEET",
+   "shop": "John Lewis",
+   "big": "29 PIECES",
+   "name": "Hotel Chocolat Everything box",
+   "line": "A bit of every Hotel Chocolat favourite in one box."
+  },
+  {
+   "label": "TREAT",
+   "shop": "John Lewis",
+   "big": "GLOW",
+   "name": "Charlotte Tilbury Pillow Talk set",
+   "line": "The famous Pillow Talk shades in one gift set."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Get it right",
+  "rows": [
+   "Check the throw size fits her sofa",
+   "Chocolate: check for allergies first",
+   "Make-up: Pillow Talk suits most skin tones"
+  ]
+ },
+ "endq": "Cosy, sweet or treat?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

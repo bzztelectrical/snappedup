@@ -1,0 +1,44 @@
+{
+ "kicker": "GIFTS FOR GAMERS",
+ "hook": "Gamer gifts under £50 they'll actually use",
+ "sub": "Today's prices on our site",
+ "countup": true,
+ "picks": [
+  {
+   "label": "PLAYSTATION",
+   "shop": "Amazon",
+   "img": "../img/dualsense.png",
+   "name": "PS5 DualSense controller",
+   "line": "Pads wear out, and a second one means someone else can play too."
+  },
+  {
+   "label": "XBOX + PC",
+   "shop": "Amazon",
+   "img": "../img/xbox.png",
+   "name": "Xbox Wireless Controller",
+   "line": "Works with Xbox, Windows PCs and phones, so it suits PC gamers too."
+  },
+  {
+   "label": "FOR SWITCH 2",
+   "shop": "Amazon",
+   "big": "45W",
+   "name": "INIU 45W power bank",
+   "line": "Fast enough to charge a Switch 2 on the go. Under £20."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Check the console first",
+  "rows": [
+   "PS5 pads don't work on Xbox, and Xbox pads don't work on PS5",
+   "Check the colour they already have",
+   "Gift cards beat guessing the game"
+  ]
+ },
+ "endq": "PlayStation or Xbox?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

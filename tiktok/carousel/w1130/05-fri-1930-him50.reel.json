@@ -1,0 +1,44 @@
+{
+ "kicker": "CHRISTMAS GIFTS FOR HIM",
+ "hook": "3 gifts for him under £50 he'll use every week",
+ "sub": "Today's prices on our site",
+ "countup": true,
+ "picks": [
+  {
+   "label": "EVERY MORNING",
+   "shop": "Amazon",
+   "img": "../img/oneblade.png",
+   "name": "Philips OneBlade 360",
+   "line": "Trims, edges and shaves with one tool. The blade lasts about 4 months."
+  },
+  {
+   "label": "EVERY FILM NIGHT",
+   "shop": "Amazon",
+   "big": "4K",
+   "name": "Fire TV Stick 4K Plus",
+   "line": "Turns any TV with HDMI into a fast 4K smart TV."
+  },
+  {
+   "label": "EVERY WEEKEND",
+   "shop": "Currys",
+   "big": "JBL",
+   "name": "JBL Go 5 speaker",
+   "line": "Small, loud and waterproof. Goes from the shower to the garden."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Pick what he'll use",
+  "rows": [
+   "Beard? OneBlade. Old TV? Fire Stick",
+   "Check his TV has a spare HDMI port",
+   "Gift receipt in the card"
+  ]
+ },
+ "endq": "What's the best gift you've given a bloke?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}
