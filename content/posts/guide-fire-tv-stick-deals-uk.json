@@ -6,38 +6,39 @@
   "title": "Fire TV Stick deals UK: today's prices and which stick to buy",
   "seoTitle": "Fire TV Stick Deals UK: Prices and Which to Buy",
   "description": "Today's UK prices on every Fire TV Stick, from the £17.99 HD to the 4K Max at £46.99, which one suits your TV, and the prices worth paying.",
-  "tags": ["amazon-devices", "streaming", "black-friday"],
+  "tags": [
+    "amazon-devices",
+    "streaming",
+    "black-friday"
+  ],
   "intro": "**The best-value Fire TV Stick right now is the new Fire TV Stick 4K (2026) at £31.99 on Amazon, down from £69.99.** If you want the fastest stick with the strongest Wi-Fi, the Fire TV Stick 4K Max is £46.99, less than half its £99.99 price since Amazon's August price rise.\n\nAmazon's device deals started on 16 November and should run through [Amazon Black Friday Week](/guides/amazon-black-friday-2026-uk/) (19 to 30 November). These prices are already around last year's Black Friday level, so there's little reason to wait. Last checked: 18 November 2026.",
   "deals": [
     {
       "name": "Amazon Fire TV Stick 4K (2026)",
       "retailer": "Amazon",
-      "price": 31.99,
-      "was": 69.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+2026",
-      "verdict": "Good price",
-      "verdictLevel": "great",
-      "note": "The new 4K stick, at less than half price and just under its £32.99 launch offer. It runs Amazon's newer Vega OS, so check your apps are in its store. John Lewis matches it."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. The new 4K stick, at less than half price and just under its £32.99 launch offer. It runs Amazon's newer Vega OS, so check your apps are in its store. John Lewis matches it."
     },
     {
       "name": "Amazon Fire TV Stick 4K Max (2nd generation)",
       "retailer": "Amazon",
-      "price": 46.99,
-      "was": 99.99,
+      "price": 99.99,
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Max+2nd+generation",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "The quickest stick, with Wi-Fi 6E and the most storage. Worth the extra £15 if your router is far from the TV. John Lewis matches it."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £99.99, up from £46.99 when we last checked, so wait for a drop unless you need it for Christmas. The quickest stick, with Wi-Fi 6E and the most storage. Worth the extra £15 if your router is far from the TV. John Lewis matches it."
     },
     {
       "name": "Amazon Fire TV Stick 4K Plus (2nd generation)",
       "retailer": "Amazon",
-      "price": 34.99,
-      "was": 79.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Plus",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Runs the familiar Fire OS rather than Vega OS, so every app you already use is there. Only £3 more than the new 4K stick."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £34.99 when we last checked, so wait for a drop unless you need it for Christmas. Runs the familiar Fire OS rather than Vega OS, so every app you already use is there. Only £3 more than the new 4K stick."
     },
     {
       "name": "Amazon Fire TV Stick 4K Select (2025)",

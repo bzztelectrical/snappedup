@@ -25,32 +25,31 @@
     {
       "name": "Apple Watch Series 11 (46mm, GPS)",
       "retailer": "Amazon",
-      "price": 290,
+      "price": 255.0,
       "was": 349,
       "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Series+11+46mm+GPS",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "For an iPhone owner who wants workout tracking and notifications on his wrist. This price is for the Purple Fog and Silver finishes; others may cost more. More in our [Apple Watch deals guide](/guides/apple-watch-deals-uk/)."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £255.00, down from £290.00 when we last checked. For an iPhone owner who wants workout tracking and notifications on his wrist. This price is for the Purple Fog and Silver finishes; others may cost more. More in our [Apple Watch deals guide](/guides/apple-watch-deals-uk/)."
     },
     {
       "name": "Amazon Kindle Paperwhite Signature Edition (2024, 32GB)",
       "retailer": "Amazon",
-      "price": 139.99,
-      "was": 229.99,
+      "price": 229.99,
       "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+Signature+Edition",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "A record low for the top Paperwhite, with wireless charging and an auto-adjusting light. Add a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) so he has books to read on Christmas Day."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £229.99, up from £139.99 when we last checked, so wait for a drop unless you need it for Christmas. A record low for the top Paperwhite, with wireless charging and an auto-adjusting light. Add a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) so he has books to read on Christmas Day."
     },
     {
       "name": "Shokz OpenRun Pro 2 bone-conduction headphones",
       "retailer": "Amazon",
-      "price": 126,
+      "price": 132.99,
       "was": 169,
       "url": "https://www.amazon.co.uk/s?k=Shokz+OpenRun+Pro+2",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Open-ear headphones that leave him able to hear traffic, which is why runners and cyclists like them. TechRadar says this is their lowest price ever."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £132.99, up from £126.00 when we last checked, so wait for a drop unless you need it for Christmas. Open-ear headphones that leave him able to hear traffic, which is why runners and cyclists like them. TechRadar says this is their lowest price ever."
     },
     {
       "name": "Bose QuietComfort Earbuds",
@@ -94,22 +93,21 @@
     {
       "name": "Sony DualSense wireless controller (PS5)",
       "retailer": "Amazon",
-      "price": 42.99,
-      "was": 59.99,
+      "price": 64.76,
       "url": "https://www.amazon.co.uk/s?k=PS5+DualSense+wireless+controller",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A second controller is the PS5 owner's most useful upgrade, so you can play together. For Xbox, the wireless controller is £39.99. More in [gifts for gamers](/guides/gifts-for-gamers-uk/)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £64.76, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. A second controller is the PS5 owner's most useful upgrade, so you can play together. For Xbox, the wireless controller is £39.99. More in [gifts for gamers](/guides/gifts-for-gamers-uk/)."
     },
     {
       "name": "Philips OneBlade 360",
       "retailer": "Amazon",
-      "price": 39.99,
+      "price": 54.99,
       "was": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Philips+OneBlade+360",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Trims, edges and shaves with one tool, so it suits a beard or stubble. Blades are cheap to replace and last a few months each."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £54.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Trims, edges and shaves with one tool, so it suits a beard or stubble. Blades are cheap to replace and last a few months each."
     },
     {
       "name": "Oral-B iO Series 3 electric toothbrush",

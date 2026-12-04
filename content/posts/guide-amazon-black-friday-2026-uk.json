@@ -14,12 +14,12 @@
     {
       "name": "Apple AirPods Pro 3",
       "retailer": "Amazon",
-      "price": 155.98,
+      "price": 189.0,
       "was": 219,
       "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Still £155.98 this morning (T3 and TechRadar UK, 26 November), a record low and £63 off. The best noise-cancelling AirPods most people should buy."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £189.00, up from £155.98 when we last checked, so wait for a drop unless you need it for Christmas. Still £155.98 this morning (T3 and TechRadar UK, 26 November), a record low and £63 off. The best noise-cancelling AirPods most people should buy."
     },
     {
       "name": "Apple AirTag (2nd generation)",
@@ -34,42 +34,41 @@
     {
       "name": "Amazon Kindle (2026, 16GB)",
       "retailer": "Amazon",
-      "price": 119.99,
-      "was": 149.99,
+      "price": 156.97,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Kindle+16GB+2026",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Record-low price on the new Kindle (TechRadar UK, updated 26 November). Pair it with a Kindle Unlimited trial for free reading."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £156.97, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. Record-low price on the new Kindle (TechRadar UK, updated 26 November). Pair it with a Kindle Unlimited trial for free reading."
     },
     {
       "name": "Ring Battery Video Doorbell 2K + Ring Indoor Camera Plus",
       "retailer": "Amazon",
-      "price": 44.99,
+      "price": 119.99,
       "was": 129.98,
       "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K+Indoor+Camera+Plus",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£44.99 for both at Amazon (TechRadar UK, updated 26 November), up £5 from earlier in the week but still about two-thirds off."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £119.99, up from £44.99 when we last checked, so wait for a drop unless you need it for Christmas. £44.99 for both at Amazon (TechRadar UK, updated 26 November), up £5 from earlier in the week but still about two-thirds off."
     },
     {
       "name": "Roborock Qrevo S Pro Robot Vacuum and Mop",
       "retailer": "Amazon",
-      "price": 299.99,
+      "price": 399.99,
       "was": 549.99,
       "url": "https://www.amazon.co.uk/s?k=Roborock+Qrevo+S+Pro",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£250 off at Amazon this morning (TechRadar UK, 26 November) and £20 below its early-November deal. Self-emptying, self-washing robot that vacuums and mops."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £399.99, up from £299.99 when we last checked, so wait for a drop unless you need it for Christmas. £250 off at Amazon this morning (TechRadar UK, 26 November) and £20 below its early-November deal. Self-emptying, self-washing robot that vacuums and mops."
     },
     {
       "name": "Dyson V8 Cyclone Cordless Vacuum",
       "retailer": "Amazon",
-      "price": 198.37,
+      "price": 289.14,
       "was": 349.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+V8+Cyclone",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "The lowest price TechRadar has seen on this model (25 November evening). A newer, stronger V8 than the V8 Origin for about the same money."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £289.14, up from £198.37 when we last checked, so wait for a drop unless you need it for Christmas. The lowest price TechRadar has seen on this model (25 November evening). A newer, stronger V8 than the V8 Origin for about the same money."
     },
     {
       "name": "Hisense 65-inch Canvas TV",
@@ -94,12 +93,12 @@
     {
       "name": "Shokz OpenRun Pro 2 Bone Conduction Headphones",
       "retailer": "Amazon",
-      "price": 126,
+      "price": 132.99,
       "was": 169,
       "url": "https://www.amazon.co.uk/s?k=Shokz+OpenRun+Pro+2",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Lowest-ever price (TechRadar UK, updated 26 November). Open-ear headphones that let runners and cyclists hear traffic."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £132.99, up from £126.00 when we last checked, so wait for a drop unless you need it for Christmas. Lowest-ever price (TechRadar UK, updated 26 November). Open-ear headphones that let runners and cyclists hear traffic."
     },
     {
       "name": "Garmin fēnix 8 (47mm)",
@@ -114,12 +113,12 @@
     {
       "name": "Asus ROG Xbox Ally Handheld",
       "retailer": "Amazon",
-      "price": 379.99,
+      "price": 469.8,
       "was": 499.99,
       "url": "https://www.amazon.co.uk/s?k=Asus+ROG+Xbox+Ally",
-      "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "£379.99 at Amazon (T3, 26 November), £120 off and the best price in a long time. A Windows handheld that runs your Xbox and PC game libraries."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £469.80, up from £379.99 when we last checked, so wait for a drop unless you need it for Christmas. £379.99 at Amazon (T3, 26 November), £120 off and the best price in a long time. A Windows handheld that runs your Xbox and PC game libraries."
     },
     {
       "name": "Philips Baristina Espresso Machine + Milk Frother",

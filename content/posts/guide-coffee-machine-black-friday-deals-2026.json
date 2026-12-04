@@ -15,12 +15,12 @@
     {
       "name": "Sage the Barista Express",
       "retailer": "Amazon",
-      "price": 449,
+      "price": 479.0,
       "was": 629.95,
       "url": "https://www.amazon.co.uk/s?k=Sage+Barista+Express",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "£449 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), down from £499 last week and level with last year's Black Friday low. The classic espresso machine with a built-in grinder."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £479.00, up from £449.00 when we last checked, so wait for a drop unless you need it for Christmas. £449 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), down from £499 last week and level with last year's Black Friday low. The classic espresso machine with a built-in grinder."
     },
     {
       "name": "De'Longhi La Specialista Arte Bean-to-Cup Espresso Machine",
@@ -75,12 +75,12 @@
     {
       "name": "Philips Baristina with milk frother",
       "retailer": "Amazon",
-      "price": 299.99,
+      "price": 249.99,
       "was": 379.99,
       "url": "https://www.amazon.co.uk/s?k=Philips+Baristina",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£299.99 at Amazon (TechRadar UK live blog, 1 December, 9:20am). A compact bean-to-cup that grinds and brews in under a minute."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £249.99, down from £299.99 when we last checked. £299.99 at Amazon (TechRadar UK live blog, 1 December, 9:20am). A compact bean-to-cup that grinds and brews in under a minute."
     },
     {
       "name": "Ninja Luxe Café Mini",
@@ -95,12 +95,11 @@
     {
       "name": "De'Longhi Magnifica Duo",
       "retailer": "Amazon",
-      "price": 549.99,
-      "was": 699.98,
+      "price": 699.99,
       "url": "https://www.amazon.co.uk/s?k=De'Longhi+Magnifica+Duo",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£549.99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Bean-to-cup with automatic milk for one-touch lattes and cappuccinos."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £699.99, up from £549.99 when we last checked, so wait for a drop unless you need it for Christmas. £549.99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Bean-to-cup with automatic milk for one-touch lattes and cappuccinos."
     },
     {
       "name": "Rocket Espresso Appartamento 2.0 Serie Nera",

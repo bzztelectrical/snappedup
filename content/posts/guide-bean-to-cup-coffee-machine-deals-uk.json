@@ -36,42 +36,41 @@
     {
       "name": "De'Longhi Magnifica Evo Next bean-to-cup",
       "retailer": "Amazon",
-      "price": 379,
+      "price": 464.98,
       "was": 599,
       "url": "https://www.amazon.co.uk/s?k=De%27Longhi+Magnifica+Evo+Next",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Our pick for most homes: one-touch espresso and americano from fresh beans, with milky drinks on versions with the LatteCrema carafe (check the listing). The best-value true bean-to-cup this week."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £464.98, up from £379.00 when we last checked, so wait for a drop unless you need it for Christmas. Our pick for most homes: one-touch espresso and americano from fresh beans, with milky drinks on versions with the LatteCrema carafe (check the listing). The best-value true bean-to-cup this week."
     },
     {
       "name": "Sage the Barista Express (built-in grinder)",
       "retailer": "Amazon",
-      "price": 499,
+      "price": 479.0,
       "was": 629.95,
       "url": "https://www.amazon.co.uk/s?k=Sage+Barista+Express",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The classic home espresso machine with a grinder on board. Manual, so there's a learning curve, but the coffee is better than most bean-to-cups."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £479.00, down from £499.00 when we last checked. The classic home espresso machine with a grinder on board. Manual, so there's a learning curve, but the coffee is better than most bean-to-cups."
     },
     {
       "name": "De'Longhi Magnifica Duo bean-to-cup",
       "retailer": "Amazon",
-      "price": 549.99,
-      "was": 699.98,
+      "price": 699.99,
       "url": "https://www.amazon.co.uk/s?k=De%27Longhi+Magnifica+Duo",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A step up from the Evo Next with more one-touch drinks. Check the listing for the milk system it comes with if lattes are most of what you make."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £699.99, up from £549.99 when we last checked, so wait for a drop unless you need it for Christmas. A step up from the Evo Next with more one-touch drinks. Check the listing for the milk system it comes with if lattes are most of what you make."
     },
     {
       "name": "Sage the Barista Pro (built-in grinder)",
       "retailer": "Amazon",
-      "price": 550,
+      "price": 599.95,
       "was": 729.95,
       "url": "https://www.amazon.co.uk/s?k=Sage+Barista+Pro",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A faster-heating, easier-to-dial-in Barista Express with a digital display. Only £51 more than the Express this week, so the better buy of the two."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £599.95, up from £550.00 when we last checked, so wait for a drop unless you need it for Christmas. A faster-heating, easier-to-dial-in Barista Express with a digital display. Only £51 more than the Express this week, so the better buy of the two."
     },
     {
       "name": "Ninja AutoBarista bean-to-cup",
@@ -96,22 +95,20 @@
     {
       "name": "De'Longhi Eletta Explore bean-to-cup",
       "retailer": "Amazon",
-      "price": 749.99,
-      "was": 969.99,
+      "price": 989.0,
       "url": "https://www.amazon.co.uk/s?k=De%27Longhi+Eletta+Explore",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Hot and cold milk drinks from one machine, with a big range of one-touch recipes. For heavy daily latte drinkers."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £989.00, up from £749.99 when we last checked, so wait for a drop unless you need it for Christmas. Hot and cold milk drinks from one machine, with a big range of one-touch recipes. For heavy daily latte drinkers."
     },
     {
       "name": "De'Longhi Eletta Ultra bean-to-cup",
       "retailer": "Amazon",
-      "price": 949.99,
-      "was": 1149,
+      "price": 1149.0,
       "url": "https://www.amazon.co.uk/s?k=De%27Longhi+Eletta+Ultra",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "De'Longhi's top-end Eletta. Only worth it if you want every drink option going; most people are just as happy with the Magnifica range."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £1149.00, up from £949.99 when we last checked, so wait for a drop unless you need it for Christmas. De'Longhi's top-end Eletta. Only worth it if you want every drink option going; most people are just as happy with the Magnifica range."
     },
     {
       "name": "Sage Barista Touch Impress with Cold Brew",

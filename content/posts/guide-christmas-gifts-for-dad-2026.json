@@ -25,12 +25,12 @@
     {
       "name": "Philips OneBlade 360",
       "retailer": "Amazon",
-      "price": 39.99,
+      "price": 54.99,
       "was": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Philips+OneBlade+360",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Trims, edges and shaves with one flexible blade, so it suits stubble, short beards and clean shaves. It was a touch cheaper on Prime Day, but this is a fair price for a gift he'll use every week."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £54.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Trims, edges and shaves with one flexible blade, so it suits stubble, short beards and clean shaves. It was a touch cheaper on Prime Day, but this is a fair price for a gift he'll use every week."
     },
     {
       "name": "Garmin fēnix 8 (47mm, black)",
@@ -45,61 +45,59 @@
     {
       "name": "Shokz OpenRun Pro 2 open-ear headphones",
       "retailer": "Amazon",
-      "price": 126,
+      "price": 132.99,
       "was": 169,
       "url": "https://www.amazon.co.uk/s?k=Shokz+OpenRun+Pro+2",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Sit outside the ear so he can still hear traffic on a run or ride. TechRadar rated £126 the lowest price it has seen."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £132.99, up from £126.00 when we last checked, so wait for a drop unless you need it for Christmas. Sit outside the ear so he can still hear traffic on a run or ride. TechRadar rated £126 the lowest price it has seen."
     },
     {
       "name": "Denon DP-29F turntable (DP29FE2)",
       "retailer": "Amazon",
-      "price": 99,
-      "was": 179,
+      "price": 191.26,
       "url": "https://www.amazon.co.uk/s?k=Denon+DP29F+turntable",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "A fully automatic record player with a built-in preamp, so it plugs into most speakers or a hi-fi. A simple way back into vinyl for a dad with a box of old LPs in the loft."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £191.26, up from £99.00 when we last checked, so wait for a drop unless you need it for Christmas. A fully automatic record player with a built-in preamp, so it plugs into most speakers or a hi-fi. A simple way back into vinyl for a dad with a box of old LPs in the loft."
     },
     {
       "name": "Nirvana: Nevermind (vinyl LP)",
       "retailer": "Amazon",
-      "price": 17.25,
+      "price": 23.98,
       "url": "https://www.amazon.co.uk/s?k=Nirvana+Nevermind+vinyl",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A classic album to unwrap alongside the turntable, about a quarter off. Swap it for whatever he played to death at 20."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £23.98, up from £17.25 when we last checked, so wait for a drop unless you need it for Christmas. A classic album to unwrap alongside the turntable, about a quarter off. Swap it for whatever he played to death at 20."
     },
     {
       "name": "Ninja Foodi StaySharp 6-piece knife block",
       "retailer": "Amazon",
-      "price": 109.99,
+      "price": 101.99,
       "was": 179.99,
       "url": "https://www.amazon.co.uk/s?k=Ninja+Foodi+StaySharp+knife+block",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The block has a built-in sharpener, so the knives stay keen without any fuss. Which? spotted it at about £99 last November, so this is good rather than a record low."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £101.99, down from £109.99 when we last checked. The block has a built-in sharpener, so the knives stay keen without any fuss. Which? spotted it at about £99 last November, so this is good rather than a record low."
     },
     {
       "name": "Bosch Aquatak 120 pressure washer bundle",
       "retailer": "Amazon",
-      "price": 82.99,
+      "price": 89.95,
       "was": 109.99,
       "url": "https://www.amazon.co.uk/s?k=Bosch+Aquatak+120",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "For the dad who washes the car every Sunday or keeps meaning to do the patio. A known brand at a sensible price."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £89.95, up from £82.99 when we last checked, so wait for a drop unless you need it for Christmas. For the dad who washes the car every Sunday or keeps meaning to do the patio. A known brand at a sensible price."
     },
     {
       "name": "Amazon Fire TV Stick 4K Max",
       "retailer": "Amazon",
-      "price": 46.99,
-      "was": 99.99,
+      "price": 99.99,
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Max",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Speeds up an older TV and puts every streaming app on one remote. Reviewers expect this to be the lowest price of the year."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £99.99, up from £46.99 when we last checked, so wait for a drop unless you need it for Christmas. Speeds up an older TV and puts every streaming app on one remote. Reviewers expect this to be the lowest price of the year."
     },
     {
       "name": "The Ultimate Matrix Collection (4K Ultra HD Blu-ray)",

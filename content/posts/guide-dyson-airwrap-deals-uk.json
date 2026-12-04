@@ -16,12 +16,12 @@
     {
       "name": "Dyson Airwrap i.d. Multi-Styler and Dryer, Straight+Wavy",
       "retailer": "Amazon",
-      "price": 349.99,
+      "price": 379.0,
       "was": 479.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap+i.d.+Straight+Wavy",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£349.99 at Amazon on 26 November, down from £369 on 24 November and £130 under the £479.99 RRP. The app-connected Airwrap with the full attachment set; Which? has seen about £329, so this is within £21 of its best price."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £379.00, up from £349.99 when we last checked, so wait for a drop unless you need it for Christmas. £349.99 at Amazon on 26 November, down from £369 on 24 November and £130 under the £479.99 RRP. The app-connected Airwrap with the full attachment set; Which? has seen about £329, so this is within £21 of its best price."
     },
     {
       "name": "Dyson Airwrap Origin Multi-Styler and Dryer, Nickel/Copper",
@@ -36,22 +36,20 @@
     {
       "name": "Dyson Airwrap Origin Multi-Styler and Dryer, Prussian Blue/Rich Copper",
       "retailer": "Amazon",
-      "price": 299,
-      "was": 399,
+      "price": 399.0,
       "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap+Origin+Prussian+Blue",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£299 at Amazon on 26 November (RRP £399.99). £19 more than the Nickel/Copper colour at Argos, so only pick this if you prefer the blue."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £399.00, up from £299.00 when we last checked, so wait for a drop unless you need it for Christmas. £299 at Amazon on 26 November (RRP £399.99). £19 more than the Nickel/Copper colour at Argos, so only pick this if you prefer the blue."
     },
     {
       "name": "Dyson Airwrap i.d. Multi-Styler and Dryer, Curly+Coily",
       "retailer": "Amazon",
-      "price": 379.99,
-      "was": 479.99,
+      "price": 499.99,
       "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap+i.d.+Curly+Coily",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£379.99 at Amazon on 26 November. The version with the narrower 30mm barrel for curly and coily hair; it's £30 more than Straight+Wavy today, so pick it only for that hair type."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £499.99, up from £379.99 when we last checked, so wait for a drop unless you need it for Christmas. £379.99 at Amazon on 26 November. The version with the narrower 30mm barrel for curly and coily hair; it's £30 more than Straight+Wavy today, so pick it only for that hair type."
     },
     {
       "name": "Wavytalk Thermal Brush 38mm (heated round brush)",

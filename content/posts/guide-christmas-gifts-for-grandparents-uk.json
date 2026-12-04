@@ -15,61 +15,57 @@
     {
       "name": "Amazon Echo Show 8",
       "retailer": "Amazon",
-      "price": 119.99,
+      "price": 199.99,
       "url": "https://www.amazon.co.uk/s?k=Echo+Show+8",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Our best overall: an 8-inch screen for video calls with the grandchildren, a rotating album of family photos, the weather and radio, all by voice. £80 off (TechRadar, 21 November). Set it up and add your photos before you wrap it.",
-      "was": 199.99
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £199.99, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. Our best overall: an 8-inch screen for video calls with the grandchildren, a rotating album of family photos, the weather and radio, all by voice. £80 off (TechRadar, 21 November). Set it up and add your photos before you wrap it."
     },
     {
       "name": "Amazon Echo Show 5",
       "retailer": "Amazon",
-      "price": 69.99,
+      "price": 99.99,
       "url": "https://www.amazon.co.uk/s?k=Echo+Show+5",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A smaller, cheaper screen that works as a bedside clock, radio and photo frame, and still does video calls. Pick this if they only want a clock and the news (TechRadar, 21 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £99.99, up from £69.99 when we last checked, so wait for a drop unless you need it for Christmas. A smaller, cheaper screen that works as a bedside clock, radio and photo frame, and still does video calls. Pick this if they only want a clock and the news (TechRadar, 21 November)."
     },
     {
       "name": "Amazon Kindle Paperwhite Signature Edition (2024, 32GB)",
       "retailer": "Amazon",
-      "price": 139.99,
+      "price": 229.99,
       "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+Signature+Edition",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Our best splurge: text can be made as large as they like, the light adjusts itself, and it's waterproof. It charges on a wireless pad, so no fiddly cable. Its lowest price yet (TechRadar, 22 November).",
-      "was": 229.99
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £229.99, up from £139.99 when we last checked, so wait for a drop unless you need it for Christmas. Our best splurge: text can be made as large as they like, the light adjusts itself, and it's waterproof. It charges on a wireless pad, so no fiddly cable. Its lowest price yet (TechRadar, 22 November)."
     },
     {
       "name": "Amazon Kindle (newest model, 16GB)",
       "retailer": "Amazon",
-      "price": 119.99,
+      "price": 134.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Kindle+2024",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "The basic Kindle with a glare-free, adjustable-light screen and big-text options, at a record low. Light enough to hold in one hand for hours. Add a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) so it's full of books on Christmas Day.",
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £134.99, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. The basic Kindle with a glare-free, adjustable-light screen and big-text options, at a record low. Light enough to hold in one hand for hours. Add a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) so it's full of books on Christmas Day.",
       "was": 149.99
     },
     {
       "name": "Amazon Fire TV Stick 4K (latest model)",
       "retailer": "Amazon",
-      "price": 31.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Our best cheap pick: turns an older TV into a smart one, with a simple remote and voice search, so they can say 'play Gardeners' World' instead of hunting through menus. Lowest price yet, re-confirmed 22 November.",
-      "was": 69.99
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. Our best cheap pick: turns an older TV into a smart one, with a simple remote and voice search, so they can say 'play Gardeners' World' instead of hunting through menus. Lowest price yet, re-confirmed 22 November."
     },
     {
       "name": "Ring Battery Video Doorbell + Ring Indoor Camera bundle",
       "retailer": "Amazon",
-      "price": 39.99,
+      "price": 119.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+Indoor+Camera+bundle",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Lets them see who's at the door from a phone or an Echo Show before opening it. Battery-powered, so no wiring. The 'was' adds two list prices together, but £40 for both is excellent (22 November). Saving clips needs a Ring subscription.",
-      "was": 119.98
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £119.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Lets them see who's at the door from a phone or an Echo Show before opening it. Battery-powered, so no wiring. The 'was' adds two list prices together, but £40 for both is excellent (22 November). Saving clips needs a Ring subscription."
     },
     {
       "name": "Oral-B iO Series 3 Electric Toothbrush",

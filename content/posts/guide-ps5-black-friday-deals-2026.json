@@ -23,21 +23,21 @@
     {
       "name": "PS5 Disc Edition + two DualSense controllers",
       "retailer": "Amazon",
-      "price": 609.99,
+      "price": 559.99,
       "url": "https://www.amazon.co.uk/s?k=PS5+Disc+Edition+two+DualSense+controllers+bundle",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£609.99 at Amazon (TechRadar UK, 1 December), but delivery is quoted at one to two months, so it won't arrive for Christmas. Buy the Currys bundle if it's a present."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £559.99, down from £609.99 when we last checked. £609.99 at Amazon (TechRadar UK, 1 December), but delivery is quoted at one to two months, so it won't arrive for Christmas. Buy the Currys bundle if it's a present."
     },
     {
       "name": "Sony DualSense Wireless Controller",
       "retailer": "Amazon",
-      "price": 42.99,
+      "price": 49.8,
       "was": 64.99,
       "url": "https://www.amazon.co.uk/s?k=DualSense+wireless+controller",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£42.99 at Amazon and Argos after Cyber Monday (TechRadar UK, 1 December). The best-value PS5 gift under £50."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £49.80, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. £42.99 at Amazon and Argos after Cyber Monday (TechRadar UK, 1 December). The best-value PS5 gift under £50."
     },
     {
       "name": "PlayStation VR2",
@@ -62,22 +62,21 @@
     {
       "name": "Razer BlackShark V3 Gaming Headset",
       "retailer": "Amazon",
-      "price": 86.02,
+      "price": 89.99,
       "was": 149.99,
       "url": "https://www.amazon.co.uk/s?k=Razer+BlackShark+V3",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£86.02 at Amazon (TechRadar UK PS5 live blog, 30 November), about £64 off. A comfortable wired-or-wireless headset."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £89.99, up from £86.02 when we last checked, so wait for a drop unless you need it for Christmas. £86.02 at Amazon (TechRadar UK PS5 live blog, 30 November), about £64 off. A comfortable wired-or-wireless headset."
     },
     {
       "name": "Turtle Beach Stealth Pro 2 Wireless Headset",
       "retailer": "Amazon",
-      "price": 229.99,
-      "was": 299.99,
+      "price": 299.0,
       "url": "https://www.amazon.co.uk/s?k=Turtle+Beach+Stealth+Pro+2",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£229.99 at Amazon (TechRadar UK PS5 live blog, 30 November, 4:30pm), £70 off. A premium noise-cancelling gaming headset."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £299.00, up from £229.99 when we last checked, so wait for a drop unless you need it for Christmas. £229.99 at Amazon (TechRadar UK PS5 live blog, 30 November, 4:30pm), £70 off. A premium noise-cancelling gaming headset."
     },
     {
       "name": "PlayStation Portal (Midnight Black)",
@@ -92,12 +91,12 @@
     {
       "name": "Astro Bot (PS5)",
       "retailer": "Amazon",
-      "price": 29.99,
+      "price": 50.36,
       "was": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Astro+Bot+PS5",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar UK PS5 live blog, 30 November). The best family game on PS5."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £50.36, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar UK PS5 live blog, 30 November). The best family game on PS5."
     },
     {
       "name": "Clair Obscur: Expedition 33 (PS5)",

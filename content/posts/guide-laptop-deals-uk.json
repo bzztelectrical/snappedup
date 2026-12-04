@@ -15,22 +15,22 @@
     {
       "name": "Lenovo Chromebook 14M8911 (MediaTek Kompanio 540, 4GB, 64GB, 14-inch)",
       "retailer": "Amazon",
-      "price": 159.99,
+      "price": 199.0,
       "was": 349.99,
       "url": "https://www.amazon.co.uk/s?k=Lenovo+Chromebook+14M8911",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The cheapest laptop worth buying this week: fine for browsing, homework and streaming. 4GB and 64GB are the bare minimum, so don't expect heavy multitasking."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £199.00, up from £159.99 when we last checked, so wait for a drop unless you need it for Christmas. The cheapest laptop worth buying this week: fine for browsing, homework and streaming. 4GB and 64GB are the bare minimum, so don't expect heavy multitasking."
     },
     {
       "name": "Acer Chromebook 315 CB315-8H (MediaTek Kompanio 540, 8GB, 128GB, 15.6-inch)",
       "retailer": "Amazon",
-      "price": 279.99,
+      "price": 299.99,
       "was": 399.99,
       "url": "https://www.amazon.co.uk/s?k=Acer+Chromebook+315+CB315-8H",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Double the memory and storage of the Lenovo plus a bigger 15.6-inch screen. A comfortable family or student Chromebook for under £300."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £299.99, up from £279.99 when we last checked, so wait for a drop unless you need it for Christmas. Double the memory and storage of the Lenovo plus a bigger 15.6-inch screen. A comfortable family or student Chromebook for under £300."
     },
     {
       "name": "Asus Vivobook 14 (Intel Core 3, 8GB, 128GB, 14-inch)",
@@ -85,32 +85,32 @@
     {
       "name": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
       "retailer": "Amazon",
-      "price": 1149,
+      "price": 1199.0,
       "was": 1299,
       "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Air+13-inch+M5+16GB+512GB",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The laptop most people should buy if the budget stretches: silent, all-day battery, and fast enough for years. £150 off the 512GB model."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £1199.00, up from £1149.00 when we last checked, so wait for a drop unless you need it for Christmas. The laptop most people should buy if the budget stretches: silent, all-day battery, and fast enough for years. £150 off the 512GB model."
     },
     {
       "name": "Apple MacBook Air 15-inch (M5, 16GB, 512GB)",
       "retailer": "Amazon",
-      "price": 1299,
+      "price": 1369.97,
       "was": 1499,
       "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Air+15-inch+M5+16GB+512GB",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The same machine as the 13-inch with a larger screen and better speakers. Worth the extra £150 if you work on it all day."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £1369.97, up from £1299.00 when we last checked, so wait for a drop unless you need it for Christmas. The same machine as the 13-inch with a larger screen and better speakers. Worth the extra £150 if you work on it all day."
     },
     {
       "name": "Acer Nitro V16 (AMD Ryzen 7, RTX 5070, 16GB, 512GB)",
       "retailer": "Amazon",
-      "price": 1399.99,
+      "price": 1599.99,
       "was": 1699.99,
       "url": "https://www.amazon.co.uk/s?k=Acer+Nitro+V16+RTX+5070",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "An RTX 5070 gaming laptop for £1,400. 512GB is tight for modern games, so budget for an extra SSD later."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £1599.99, up from £1399.99 when we last checked, so wait for a drop unless you need it for Christmas. An RTX 5070 gaming laptop for £1,400. 512GB is tight for modern games, so budget for an extra SSD later."
     },
     {
       "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",

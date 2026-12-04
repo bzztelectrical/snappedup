@@ -15,62 +15,57 @@
     {
       "name": "Ring Battery Video Doorbell 2K",
       "retailer": "Amazon",
-      "price": 39.99,
-      "was": 79.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar and T3, 27 November). Battery-powered, so no wiring; the easiest first step into home security."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar and T3, 27 November). Battery-powered, so no wiring; the easiest first step into home security."
     },
     {
       "name": "Ring Wired Video Doorbell 2K",
       "retailer": "Amazon",
-      "price": 29.99,
-      "was": 59.99,
+      "price": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Wired+Video+Doorbell+2K",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "£29.99 at Amazon (TechRadar, 27 November). The cheapest Ring doorbell if you already have doorbell wiring; it never needs charging."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £59.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. £29.99 at Amazon (TechRadar, 27 November). The cheapest Ring doorbell if you already have doorbell wiring; it never needs charging."
     },
     {
       "name": "Ring Battery Video Doorbell 2K + Chime",
       "retailer": "Amazon",
-      "price": 49.99,
+      "price": 99.99,
       "was": 109.98,
       "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K+Chime",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£49.99 at Amazon (TechRadar, 27 November). Adds a plug-in chime so you hear the bell anywhere in the house."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £99.99, up from £49.99 when we last checked, so wait for a drop unless you need it for Christmas. £49.99 at Amazon (TechRadar, 27 November). Adds a plug-in chime so you hear the bell anywhere in the house."
     },
     {
       "name": "Ring Wired Video Doorbell 4K Pro",
       "retailer": "Amazon",
-      "price": 129.99,
-      "was": 219.99,
+      "price": 229.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Wired+Video+Doorbell+4K+Pro",
-      "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "£129.99 at Amazon (TechRadar, 27 November), £90 off. Ring's sharpest doorbell, for wired homes that want the best picture; John Lewis has it at the same price with a plug-in adapter."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £229.99, up from £129.99 when we last checked, so wait for a drop unless you need it for Christmas. £129.99 at Amazon (TechRadar, 27 November), £90 off. Ring's sharpest doorbell, for wired homes that want the best picture; John Lewis has it at the same price with a plug-in adapter."
     },
     {
       "name": "Ring Indoor Camera Plus",
       "retailer": "Amazon",
-      "price": 24.99,
-      "was": 49.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Indoor+Camera+Plus",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar, 27 November). A small plug-in camera for the hallway or living room."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £24.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar, 27 November). A small plug-in camera for the hallway or living room."
     },
     {
       "name": "Ring Pan-Tilt Indoor Camera 2K",
       "retailer": "Amazon",
-      "price": 29.99,
-      "was": 59.99,
+      "price": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Ring+Pan-Tilt+Indoor+Camera+2K",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Half price at Amazon (TechRadar, 27 November). Turns from your phone to see the whole room, handy for keeping an eye on pets."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £59.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar, 27 November). Turns from your phone to see the whole room, handy for keeping an eye on pets."
     },
     {
       "name": "Ring Outdoor Camera Battery (2-pack)",

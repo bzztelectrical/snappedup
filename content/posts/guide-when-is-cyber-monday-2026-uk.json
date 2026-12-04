@@ -15,12 +15,12 @@
     {
       "name": "Apple AirPods Pro 3",
       "retailer": "Amazon",
-      "price": 155.98,
+      "price": 189.0,
       "was": 219,
       "url": "https://www.amazon.co.uk/s?k=AirPods+Pro+3",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Still at its record low on Cyber Monday morning (TechRadar UK, 30 November). Apple prices rarely fall further, so take it today."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £189.00, up from £155.98 when we last checked, so wait for a drop unless you need it for Christmas. Still at its record low on Cyber Monday morning (TechRadar UK, 30 November). Apple prices rarely fall further, so take it today."
     },
     {
       "name": "Amazon Kindle (2026, 16GB)",
@@ -35,22 +35,21 @@
     {
       "name": "Ninja Foodi Dual Zone 7.6L air fryer (AF300UK)",
       "retailer": "Amazon",
-      "price": 119.99,
-      "was": 199.99,
+      "price": 194.89,
       "url": "https://www.amazon.co.uk/s?k=Ninja+Foodi+Dual+Zone+AF300UK",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "The family-sized two-drawer Ninja, still £119.99 on Cyber Monday (TechRadar UK, 30 November). Take it today."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £194.89, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. The family-sized two-drawer Ninja, still £119.99 on Cyber Monday (TechRadar UK, 30 November). Take it today."
     },
     {
       "name": "Samsung Galaxy Watch 8 Classic",
       "retailer": "Amazon",
-      "price": 289,
+      "price": 278.31,
       "was": 449,
       "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+Classic",
-      "verdict": "Big drop",
+      "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "£160 off on Cyber Monday morning (TechRadar UK, 30 November). For Android phones only."
+      "note": "Amazon price on 4 Dec: £278.31, down from £289.00 when we last checked. £160 off on Cyber Monday morning (TechRadar UK, 30 November). For Android phones only."
     },
     {
       "name": "Ninja Perfect Temperature Kettle",

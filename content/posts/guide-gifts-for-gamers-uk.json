@@ -6,38 +6,39 @@
   "title": "Gifts for gamers UK 2026: ideas under £20, £50 and £100",
   "seoTitle": "Gifts for Gamers UK 2026: Under £20, £50 & £100",
   "description": "The best gifts for gamers in 2026 at Black Friday prices: a PS5 pad £42.99, Xbox controller £39.99, GTA 6 £61.85 and a Switch 2 bundle.",
-  "tags": ["gifts", "black-friday"],
+  "tags": [
+    "gifts",
+    "black-friday"
+  ],
   "intro": "**Our best overall gift for a gamer this Christmas is a spare controller: the PS5 DualSense is £42.99 and the Xbox Wireless Controller £39.99, both at Amazon. Best cheap gift: a 45W power bank for £17.70. Best splurge: the Nintendo Switch 2 Sports Resort bundle at £399.**\n\nEvery price below was published on 20 November 2026, during Amazon's Black Friday Week (19–30 November), so check the product page before you buy. Some Amazon prices need Prime. For more ideas, see all our [Christmas gift guides](/christmas-gifts/) and [every Black Friday 2026 guide](/black-friday/).",
   "deals": [
     {
       "name": "Sony DualSense Wireless Controller (PS5)",
       "retailer": "Amazon",
-      "price": 42.99,
-      "was": 59.99,
+      "price": 64.76,
       "url": "https://www.amazon.co.uk/s?k=PS5+DualSense+wireless+controller",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The safest gift for any PS5 owner: pads wear out, and a second one means a friend or sibling can play too. Around £43 is the going Black Friday price, so there's no point waiting. More in our [PS5 Black Friday guide](/guides/ps5-black-friday-deals-2026/)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £64.76, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. The safest gift for any PS5 owner: pads wear out, and a second one means a friend or sibling can play too. Around £43 is the going Black Friday price, so there's no point waiting. More in our [PS5 Black Friday guide](/guides/ps5-black-friday-deals-2026/)."
     },
     {
       "name": "Microsoft Xbox Wireless Controller",
       "retailer": "Amazon",
-      "price": 39.99,
+      "price": 49.99,
       "was": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Xbox+Wireless+Controller",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Works with Xbox Series X|S, Windows PCs and phones, so it suits PC gamers as well as console players. £20 off is a solid saving on the standard pad."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £49.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Works with Xbox Series X|S, Windows PCs and phones, so it suits PC gamers as well as console players. £20 off is a solid saving on the standard pad."
     },
     {
       "name": "Inui 45W 10,000mAh portable charger",
       "retailer": "Amazon",
-      "price": 17.70,
-      "was": 21.98,
+      "price": 24.99,
       "url": "https://www.amazon.co.uk/s?k=Inui+45W+10000mAh+power+bank",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A pocket power bank fast enough to keep a Switch 2, Steam Deck or phone topped up on a long journey. An easy stocking filler under £20."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £24.99, up from £17.70 when we last checked, so wait for a drop unless you need it for Christmas. A pocket power bank fast enough to keep a Switch 2, Steam Deck or phone topped up on a long journey. An easy stocking filler under £20."
     },
     {
       "name": "Grand Theft Auto 6 (PS5)",
@@ -63,12 +64,12 @@
     {
       "name": "Nothing Ear (3a) noise-cancelling earbuds",
       "retailer": "Amazon",
-      "price": 59,
+      "price": 64.79,
       "was": 99,
       "url": "https://www.amazon.co.uk/s?k=Nothing+Ear+3a",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Good noise-cancelling earbuds for gaming on a phone or a Switch 2 on the bus, for £40 off. They connect by Bluetooth, so they're not ideal for fast competitive games, where a wired headset has less lag."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £64.79, up from £59.00 when we last checked, so wait for a drop unless you need it for Christmas. Good noise-cancelling earbuds for gaming on a phone or a Switch 2 on the bus, for £40 off. They connect by Bluetooth, so they're not ideal for fast competitive games, where a wired headset has less lag."
     },
     {
       "name": "Sony WH-1000XM4 wireless headphones",
@@ -83,12 +84,11 @@
     {
       "name": "Nex Playground motion console",
       "retailer": "Amazon",
-      "price": 188.30,
-      "was": 269.99,
+      "price": 269.0,
       "url": "https://www.amazon.co.uk/s?k=Nex+Playground",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "A camera-based console where the whole family plays by moving, with no controllers. TechRadar reports a record-low price at Amazon. Some games need a subscription after the trial."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £269.00, up from £188.30 when we last checked, so wait for a drop unless you need it for Christmas. A camera-based console where the whole family plays by moving, with no controllers. TechRadar reports a record-low price at Amazon. Some games need a subscription after the trial."
     },
     {
       "name": "Nintendo Switch 2 + Nintendo Switch Sports Resort bundle",

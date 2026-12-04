@@ -24,12 +24,11 @@
     {
       "name": "Philips OneBlade 360",
       "retailer": "Amazon",
-      "price": 39.34,
-      "was": 54.99,
+      "price": 54.99,
       "url": "https://www.amazon.co.uk/s?k=Philips+OneBlade+360",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "One tool that trims, edges and shaves, with a flexible head that follows the jaw. Good for anyone who keeps stubble or a short beard."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £54.99, up from £39.34 when we last checked, so wait for a drop unless you need it for Christmas. One tool that trims, edges and shaves, with a flexible head that follows the jaw. Good for anyone who keeps stubble or a short beard."
     },
     {
       "name": "Montblanc Explorer Platinum eau de parfum",
@@ -53,22 +52,20 @@
     {
       "name": "Renpho massage gun",
       "retailer": "Amazon",
-      "price": 32.24,
-      "was": 39.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Renpho+massage+gun",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "For runners, gym-goers or anyone with stiff shoulders from a desk job. Renpho sells a few models, so check the one you pick is the £32.24 deal."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £32.24 when we last checked, so wait for a drop unless you need it for Christmas. For runners, gym-goers or anyone with stiff shoulders from a desk job. Renpho sells a few models, so check the one you pick is the £32.24 deal."
     },
     {
       "name": "LEGO Marvel Advent Calendar",
       "retailer": "Amazon",
-      "price": 23.99,
-      "was": 29.99,
+      "price": 40.59,
       "url": "https://www.amazon.co.uk/s?k=Lego+Marvel+Advent+Calendar",
-      "verdict": "Seasonal pick",
-      "verdictLevel": "good",
-      "note": "24 small Marvel builds for a grown-up fan, given before 1 December. Lego calendars sell out, so don't wait for Black Friday."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £40.59, up from £23.99 when we last checked, so wait for a drop unless you need it for Christmas. 24 small Marvel builds for a grown-up fan, given before 1 December. Lego calendars sell out, so don't wait for Black Friday."
     },
     {
       "name": "Calvin Klein CK IN2U Him eau de toilette 150ml",

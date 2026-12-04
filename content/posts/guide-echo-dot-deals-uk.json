@@ -26,20 +26,20 @@
     {
       "name": "Amazon Echo Dot (latest model)",
       "retailer": "Amazon",
-      "price": 94.99,
+      "price": 119.99,
       "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
-      "verdict": "Wait for a drop",
+      "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Checked 3 Dec, 10pm: back to £94.99 at Amazon, from £49.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
+      "note": "Amazon price on 4 Dec: £119.99, up from £94.99 when we last checked, so wait for a drop unless you need it for Christmas. Checked 3 Dec, 10pm: back to £94.99 at Amazon, from £49.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 5",
       "retailer": "Amazon",
-      "price": 99.99,
+      "price": 139.98,
       "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
-      "verdict": "Wait for a drop",
+      "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Checked 3 Dec, 10pm: back to £99.99 at Amazon, from £69.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
+      "note": "Amazon price on 4 Dec: £139.98, up from £99.99 when we last checked, so wait for a drop unless you need it for Christmas. Checked 3 Dec, 10pm: back to £99.99 at Amazon, from £69.99 on Black Friday. Echo devices are discounted in every big Amazon sale, so wait unless you need it now."
     },
     {
       "name": "Amazon Echo Show 8",

@@ -14,12 +14,12 @@
     {
       "name": "Amazfit Active Max",
       "retailer": "Amazon",
-      "price": 109.99,
+      "price": 146.49,
       "was": 169.9,
       "url": "https://www.amazon.co.uk/s?k=Amazfit+Active+Max",
-      "verdict": "Best cheap",
-      "verdictLevel": "good",
-      "note": "A big AMOLED screen, GPS and long battery life for about £110, and it works with iPhone and Android. £109.99 at Amazon (TechRadar UK, 26 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £146.49, up from £109.99 when we last checked, so wait for a drop unless you need it for Christmas. A big AMOLED screen, GPS and long battery life for about £110, and it works with iPhone and Android. £109.99 at Amazon (TechRadar UK, 26 November)."
     },
     {
       "name": "Garmin Forerunner 165",
@@ -43,42 +43,41 @@
     {
       "name": "Samsung Galaxy Watch 8 (40mm)",
       "retailer": "Amazon",
-      "price": 219,
+      "price": 198.99,
       "was": 349,
       "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+40mm",
-      "verdict": "Big drop",
+      "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "Our pick for Android phones: slim, bright and full of health tracking. £219 at Amazon (TechRadar UK, 26 November), £130 off."
+      "note": "Amazon price on 4 Dec: £198.99, down from £219.00 when we last checked. Our pick for Android phones: slim, bright and full of health tracking. £219 at Amazon (TechRadar UK, 26 November), £130 off."
     },
     {
       "name": "Samsung Galaxy Watch 8 Classic (46mm, Bluetooth)",
       "retailer": "Amazon",
-      "price": 289,
+      "price": 278.31,
       "was": 449,
       "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+Classic+46mm",
-      "verdict": "Big drop",
+      "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "The one with the rotating bezel and a more traditional watch look. £289 at Amazon (TechRadar UK and the5krunner, 26 November)."
+      "note": "Amazon price on 4 Dec: £278.31, down from £289.00 when we last checked. The one with the rotating bezel and a more traditional watch look. £289 at Amazon (TechRadar UK and the5krunner, 26 November)."
     },
     {
       "name": "Apple Watch Series 11 (46mm, GPS)",
       "retailer": "Amazon",
-      "price": 299,
+      "price": 255.0,
       "was": 349,
       "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Series+11+46mm+GPS",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Last year's main Apple Watch, now £299 at Amazon (TechRadar UK, 26 November). The newer Series 12 adds little for most people; the 42mm Series 11 is £269."
+      "verdict": "Cheaper now",
+      "verdictLevel": "great",
+      "note": "Amazon price on 4 Dec: £255.00, down from £299.00 when we last checked. Last year's main Apple Watch, now £299 at Amazon (TechRadar UK, 26 November). The newer Series 12 adds little for most people; the 42mm Series 11 is £269."
     },
     {
       "name": "Google Pixel Watch 5 (41mm, Wi-Fi)",
       "retailer": "Amazon",
-      "price": 299,
-      "was": 369,
+      "price": 362.87,
       "url": "https://www.amazon.co.uk/s?k=Google+Pixel+Watch+5+41mm",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Google's latest, with Fitbit health tracking built in; best with a Pixel or other Android phone. £299 at Amazon (TechRadar UK, 26 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £362.87, up from £299.00 when we last checked, so wait for a drop unless you need it for Christmas. Google's latest, with Fitbit health tracking built in; best with a Pixel or other Android phone. £299 at Amazon (TechRadar UK, 26 November)."
     },
     {
       "name": "Apple Watch Series 12 (42mm, GPS)",
@@ -93,11 +92,11 @@
     {
       "name": "Garmin Venu 4 (45mm)",
       "retailer": "Amazon",
-      "price": 348.32,
+      "price": 337.52,
       "url": "https://www.amazon.co.uk/s?k=Garmin+Venu+4+45mm",
-      "verdict": "Lowest price",
+      "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "A smart-looking everyday Garmin with AMOLED screen and much longer battery life than an Apple Watch. £348.32 at Amazon, its lowest in two years on PriceSpy (26 November). The 41mm is £339 at Very."
+      "note": "Amazon price on 4 Dec: £337.52, down from £348.32 when we last checked. A smart-looking everyday Garmin with AMOLED screen and much longer battery life than an Apple Watch. £348.32 at Amazon, its lowest in two years on PriceSpy (26 November). The 41mm is £339 at Very."
     },
     {
       "name": "Garmin fēnix 8 AMOLED (47mm)",

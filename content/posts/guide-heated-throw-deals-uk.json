@@ -6,41 +6,46 @@
   "title": "Heated throw deals UK: today's best prices and which to buy",
   "seoTitle": "Heated Throw Deals UK: Best Prices and Which to Buy",
   "description": "Today's UK heated throw prices, from a £26.50 Slumberdown at Amazon to the Silentnight Super Cosy at £45.49, plus running costs and target prices.",
-  "tags": ["winter", "home", "gifts", "black-friday"],
+  "tags": [
+    "winter",
+    "home",
+    "gifts",
+    "black-friday"
+  ],
   "intro": "**The best heated throw deal today is the Silentnight Luxury Super Cosy Heated Throw at £45.49 on Amazon, down from £59.99 and in line with the cheapest big retailers.** If you just want something warm for the sofa on a budget, the Slumberdown Luxury Heated Throw is £26.50 at Amazon, the same price it was earlier this month.\n\nA heated throw costs about 2.5–4p an hour to run on full power, far less than heating the room. Prices below were checked on PriceSpy on 19 November 2026, the day [Amazon Black Friday Week](/guides/amazon-black-friday-2026-uk/) started.",
   "deals": [
     {
       "name": "Silentnight Luxury Super Cosy Heated Throw, chunky knit jacquard fleece, 120 x 160cm (Charcoal)",
       "retailer": "Amazon",
-      "price": 45.49,
+      "price": 49.99,
       "was": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Silentnight+Luxury+Super+Cosy+Heated+Throw+Charcoal",
-      "verdict": "Good price",
-      "verdictLevel": "great",
-      "note": "The best-known throw on the market: nine heat settings, a two-hour auto-off and machine washable. Amazon's price runs to 30 November and is within pennies of the cheapest seller; Boots has it at £49.99 and Silentnight's own site at £51."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £49.99, up from £45.49 when we last checked, so wait for a drop unless you need it for Christmas. The best-known throw on the market: nine heat settings, a two-hour auto-off and machine washable. Amazon's price runs to 30 November and is within pennies of the cheapest seller; Boots has it at £49.99 and Silentnight's own site at £51."
     },
     {
       "name": "Slumberdown Luxury Heated Throw Blanket, 130 x 160cm (Brown or Grey)",
       "retailer": "Amazon",
-      "price": 26.50,
+      "price": 57.99,
       "url": "https://www.amazon.co.uk/s?k=Slumberdown+Luxury+Heated+Throw+130x160",
-      "verdict": "Good price",
-      "verdictLevel": "great",
-      "note": "The cheapest brand-name throw we found from a big retailer. A good pick for a first throw or a gift; the price has held at £26.50 since early November."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £57.99, up from £26.50 when we last checked, so wait for a drop unless you need it for Christmas. The cheapest brand-name throw we found from a big retailer. A good pick for a first throw or a gift; the price has held at £26.50 since early November."
     },
     {
       "name": "Sensio Home Luxury Heated Throw Electric Blanket with remote, 160 x 120cm (Grey)",
       "retailer": "Amazon",
-      "price": 29.99,
+      "price": 36.39,
       "url": "https://www.amazon.co.uk/s?k=SENSIOHOME+Luxury+Heated+Throw+Grey",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Cheaper than the same throw on eBay and OnBuy, where it's £41–£47. The cream version is £39.99, so stick with grey if you're not fussy about colour."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £36.39, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. Cheaper than the same throw on eBay and OnBuy, where it's £41–£47. The cream version is £39.99, so stick with grey if you're not fussy about colour."
     },
     {
       "name": "Carmen Core Fleece Luxury Electric Heated Throw C81148 (Grey)",
       "retailer": "Amazon",
-      "price": 40.00,
+      "price": 40.0,
       "url": "https://www.amazon.co.uk/s?k=Carmen+C81148+heated+throw",
       "verdict": "Good price",
       "verdictLevel": "good",
@@ -49,7 +54,7 @@
     {
       "name": "Silentnight Luxury Heated Throw, 9 heat settings (Navy, Natural, Blush Pink or Olive Green)",
       "retailer": "Boots",
-      "price": 45.00,
+      "price": 45.0,
       "url": "https://www.boots.com/search?text=silentnight%20luxury%20heated%20throw",
       "verdict": "Good price",
       "verdictLevel": "good",

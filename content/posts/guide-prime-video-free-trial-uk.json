@@ -26,52 +26,47 @@
     {
       "name": "Amazon Fire TV Stick HD",
       "retailer": "Amazon",
-      "price": 17.99,
-      "was": 59.99,
+      "price": 59.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+HD",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "The cheapest way to put Prime Video on an older or bedroom TV. HD only, so pick a 4K stick for a big 4K set. £17.99 at Amazon (TechRadar, 24 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £59.99, up from £17.99 when we last checked, so wait for a drop unless you need it for Christmas. The cheapest way to put Prime Video on an older or bedroom TV. HD only, so pick a 4K stick for a big 4K set. £17.99 at Amazon (TechRadar, 24 November)."
     },
     {
       "name": "Amazon Fire TV Stick 4K Select",
       "retailer": "Amazon",
-      "price": 21.99,
-      "was": 64.99,
+      "price": 64.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K+Select",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "4K and HDR for about £22. Fine for streaming apps on a 4K TV, though it's slower to navigate than the 4K and 4K Max. TechRadar, 24 November."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £64.99, up from £21.99 when we last checked, so wait for a drop unless you need it for Christmas. 4K and HDR for about £22. Fine for streaming apps on a 4K TV, though it's slower to navigate than the 4K and 4K Max. TechRadar, 24 November."
     },
     {
       "name": "Amazon Fire TV Stick 4K (2026)",
       "retailer": "Amazon",
-      "price": 31.99,
-      "was": 69.99,
+      "price": 79.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K+2026",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Our pick for most people: 4K, Dolby Vision and Atmos, and quick enough for every app. Its lowest price so far, £31.99 at Amazon (TechRadar, 24 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. Our pick for most people: 4K, Dolby Vision and Atmos, and quick enough for every app. Its lowest price so far, £31.99 at Amazon (TechRadar, 24 November)."
     },
     {
       "name": "Amazon Fire TV Stick 4K Max (newest generation)",
       "retailer": "Amazon",
-      "price": 46.99,
-      "was": 99.99,
+      "price": 99.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K+Max",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "The fastest stick, with Wi-Fi 6E and more storage for apps and games. Worth the extra £15 if your router is in another room. TechRadar, 24 November."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £99.99, up from £46.99 when we last checked, so wait for a drop unless you need it for Christmas. The fastest stick, with Wi-Fi 6E and more storage for apps and games. Worth the extra £15 if your router is in another room. TechRadar, 24 November."
     },
     {
       "name": "Amazon Ember 50-inch 4-Series 4K TV",
       "retailer": "Amazon",
-      "price": 269.99,
-      "was": 499.99,
+      "price": 499.99,
       "url": "https://www.amazon.co.uk/s?k=Amazon+Ember+50+inch+4-Series",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A 4K TV with Fire TV built in, so Prime Video is on the home screen from day one. A sensible spare-room or first-flat TV at £269.99 (TechRadar Amazon UK list, updated 25 November)."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £499.99, up from £269.99 when we last checked, so wait for a drop unless you need it for Christmas. A 4K TV with Fire TV built in, so Prime Video is on the home screen from day one. A sensible spare-room or first-flat TV at £269.99 (TechRadar Amazon UK list, updated 25 November)."
     },
     {
       "name": "LG C6 65-inch OLED TV (OLED65C6)",

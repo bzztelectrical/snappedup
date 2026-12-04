@@ -59,21 +59,20 @@
     {
       "name": "Lego Star Wars Advent Calendar 2026 (75456)",
       "retailer": "Amazon",
-      "price": 22.99,
+      "price": 38.87,
       "url": "https://www.amazon.co.uk/s?k=Lego+Star+Wars+Advent+Calendar+2026+75456",
-      "was": 29.99,
-      "verdict": "Below RRP",
-      "verdictLevel": "good",
-      "note": "£7 under the £29.99 list price. Usually the first Lego calendar to go."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £38.87, up from £22.99 when we last checked, so wait for a drop unless you need it for Christmas. £7 under the £29.99 list price. Usually the first Lego calendar to go."
     },
     {
       "name": "Lego Marvel Advent Calendar 2026 (76340)",
       "retailer": "Amazon",
-      "price": 23.99,
+      "price": 40.59,
       "url": "https://www.amazon.co.uk/s?k=Lego+Marvel+Advent+Calendar+2026+76340",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Superhero mini-figures and builds for Marvel fans."
+      "verdict": "Price went up",
+      "verdictLevel": "wait",
+      "note": "Amazon price on 4 Dec: £40.59, up from £23.99 when we last checked, so wait for a drop unless you need it for Christmas. Superhero mini-figures and builds for Marvel fans."
     },
     {
       "name": "Hotel Chocolat Grand Advent Calendar",
