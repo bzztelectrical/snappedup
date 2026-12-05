@@ -8,6 +8,14 @@
 - **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
 - **Traffic sources:** Google first (fresh pages + price refreshes every day), TikTok/Instagram reels 1/day. Pinterest 1 pin/day (owner 4 Dec; 55 impressions, 2 clicks in 30 days).
 
+## CHATGPT PLAN (owner 5 Dec 20:15: "get loads more from ChatGPT whilst Google and stuff builds")
+**Evidence:** ChatGPT is ~90% of visits (5 Dec 24h: /src/chatgpt/ 209 of 233). It lands people on single-product "X deals" pages: PS5 49 views, Switch 2 34, AirPods 25, Ninja Double Stack 18, TV. Mostly iPhone ChatGPT app. ChatGPT search leans on Bing's index, so Bing coverage = ChatGPT eligibility.
+**Every day, without fail:**
+1. **Bing URL Submission, 100 URLs** (bing.com/webmasters/submiturl, quota resets daily): new/updated pages first, then the rest of the guides. Set the textarea via the native value setter + input event, trim to 100 lines, Submit.
+2. **Rebuild 4 pages from the CHATGPT QUEUE (GUIDES_PLAN.md)** in the "ChatGPT-ready" format (the 5 Dec Switch 2/PS5/TV/Ninja/iPad rebuilds are the template): Amazon-only cards with today's API prices (/api/amz), stale non-Amazon cards and "wait" padding removed, bold first-line "Short answer (checked <weekday date>): the best X deal on Amazon is … at £…", a "which to buy" list, 3 FAQs phrased as people ask ChatGPT ("Is X worth it?", "Will X be cheaper at Boxing Day?", "What is the best X deal right now?"), seoTitle "X Deals UK Today: <model> £<price> …", updated: today. Then request Google indexing for them and put them top of the next Bing submission.
+3. **New product pages for gift-season product questions** we don't cover yet, but only when the API returns a sane price (reject marketplace mismatches: wrong model, absurd price).
+4. **Judge by:** /src/chatgpt/ visits per day (5 Dec: 209). Target 500/day by 12 Dec, 1,000/day by 24 Dec. Check which paths ChatGPT lands on each morning and rebuild the next ones in the queue first.
+
 ## GOOGLE PLAN (4 Dec 2026, owner: "a strong strat to get google up… traffic 100 fold")
 
 **Evidence (GSC 28 days to 1 Dec):** 12 clicks, 2,070 impressions, average position 39.9. 376 queries. Only 67 of 174 pages get any impressions.

@@ -1,3 +1,22 @@
+## CHATGPT QUEUE (5 Dec 2026; rebuild 4 a day in the ChatGPT-ready format, STRATEGY.md → CHATGPT PLAN)
+- [x] nintendo-switch-2-black-friday-deals-2026 (5 Dec)
+- [x] ps5-black-friday-deals-2026 (5 Dec)
+- [x] tv-black-friday-deals-2026 (5 Dec)
+- [x] ninja-double-stack-deals-uk (5 Dec)
+- [x] ipad-deals-uk (5 Dec)
+- [x] apple-watch-deals-uk (5 Dec, prices only — finish format)
+- [ ] airpods-black-friday-deals-2026 (ChatGPT #3 lander; AirPods 4 + Max still "wait")
+- [ ] kindle-black-friday-deals-2026 (6 of 7 "wait": lead with what's worth buying now)
+- [ ] echo-dot-deals-uk (all "wait": Echo Pop £59.55, Dot £94.99 today)
+- [ ] fire-tv-stick-deals-uk (John Lewis cards stale; 4K Select £64.99, 4K Max £99.99)
+- [ ] dyson-black-friday-deals-2026 / dyson-v15-deals-uk
+- [ ] lego-black-friday-deals-2026
+- [ ] air-fryer-deals-uk + air-fryer-black-friday-deals-2026
+- [ ] ninja-black-friday-deals-2026, ninja-creami-deals-uk, ninja-slushi-deals-uk
+- [ ] ring-doorbell-black-friday-deals-2026 (Ring Battery 2K £79.99), home-security-deals-uk (Blink Outdoor 4 £189.99)
+- [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, garmin, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
+- [ ] NEW: xbox-deals-uk, meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
+
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
 Owner: "we need to align with what's being searched on Google to increase the traffic." Work top to bottom, 3 a day (Google run + morning run). Title = the exact search + "UK 2026". Amazon picks with today's prices. Tick when done.
 - [x] christmas gifts for women 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-women-2026/ (10 Amazon cards, 4 Dec Creators API prices), linked from for-her-under-50
