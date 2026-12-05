@@ -1,33 +1,42 @@
 {
   "type": "guide",
   "date": "2026-10-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "slug": "ps5-black-friday-deals-2026",
-  "title": "PS5 deals for Christmas 2026 UK: consoles, controllers and games",
-  "seoTitle": "PS5 Deals for Christmas 2026 UK: Stock & Controllers",
-  "description": "PS5 deals for Christmas 2026: which PS5 bundles are in stock in the UK today, delivery times, and the best prices on DualSense pads, headsets and games.",
+  "title": "PS5 deals for Christmas 2026 UK: best bundle, games and controllers today",
+  "seoTitle": "PS5 Deals UK Today: Bundle £559.99, Games From £22 (Christmas 2026)",
+  "description": "The best PS5 deals for Christmas 2026 on Amazon UK, checked 5 December: Disc Edition + two controllers £559.99, EA FC 26 £32.98, Black Ops 7 £22, DualSense under £50.",
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: the easiest PS5 to get for Christmas is the PS5 Digital Edition + GTA VI bundle at £579 at Currys, in stock on 1 December with 3–5 day delivery.** Amazon's PS5 Disc Edition with two controllers is £609.99, but it's quoted at one to two months for delivery, so it won't arrive in time.\n\nBlack Friday and Cyber Monday have ended and there were no big console discounts this year: GTA VI demand cleared most stock. The real savings are still on accessories and games: the **DualSense is £42.99** at Amazon and Argos, **PS VR2 £299** at Currys and **Astro Bot £29.99** at Amazon. Prices checked on 30 November and 1 December 2026 (TechRadar UK PS5 live blog). More presents in our [gifts for gamers](/guides/gifts-for-gamers-uk/) guide and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer (checked Saturday 5 December 2026): the best PS5 deal on Amazon for Christmas is the PS5 Disc Edition with two DualSense controllers at £559.99, down £50 since Black Friday.** For games, EA SPORTS FC 26 is £32.98, Call of Duty: Black Ops 7 is £22 and Hogwarts Legacy is £23.25. A spare DualSense is under £50.\n\nAlready got a PS5? The best gifts are games, a second controller or the PlayStation Portal (£219). Amazon prices on each card refresh every morning.",
   "deals": [
-    {
-      "name": "PS5 Digital Edition + GTA VI bundle",
-      "retailer": "Currys",
-      "price": 579,
-      "url": "https://www.currys.co.uk/search?q=ps5%20gta%206%20bundle",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£579 at Currys and in stock on Tuesday morning with 3–5 day delivery (TechRadar UK PS5 live blog, 1 December, 9:17am). No discount, but the safest way to get a console for Christmas."
-    },
     {
       "name": "PS5 Disc Edition + two DualSense controllers",
       "retailer": "Amazon",
       "price": 559.99,
       "url": "https://www.amazon.co.uk/s?k=PS5+Disc+Edition+two+DualSense+controllers+bundle",
-      "verdict": "Cheaper now",
+      "verdict": "Best console deal",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £559.99, down from £609.99 when we last checked. £609.99 at Amazon (TechRadar UK, 1 December), but delivery is quoted at one to two months, so it won't arrive for Christmas. Buy the Currys bundle if it's a present."
+      "note": "The disc console with a second controller, so two people can play on Christmas Day. Amazon price on 4 Dec 2026: £559.99, down from £609.99."
+    },
+    {
+      "name": "EA SPORTS FC 26 (PS5)",
+      "retailer": "Amazon",
+      "price": 32.98,
+      "url": "https://www.amazon.co.uk/dp/B0FGKC8PKQ",
+      "verdict": "Top seller",
+      "verdictLevel": "great",
+      "note": "The football game every teenager asks for, at a third off launch price. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Call of Duty: Black Ops 7 (PS5)",
+      "retailer": "Amazon",
+      "price": 22,
+      "url": "https://www.amazon.co.uk/dp/B0FN4BNPVL",
+      "verdict": "Cheap gift",
+      "verdictLevel": "great",
+      "note": "£22 for the disc. Rated 18, so check who it's for. Amazon price checked 5 Dec 2026."
     },
     {
       "name": "Sony DualSense Wireless Controller",
@@ -35,99 +44,64 @@
       "price": 49.8,
       "was": 64.99,
       "url": "https://www.amazon.co.uk/s?k=DualSense+wireless+controller",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £49.80, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. £42.99 at Amazon and Argos after Cyber Monday (TechRadar UK, 1 December). The best-value PS5 gift under £50."
-    },
-    {
-      "name": "PlayStation VR2",
-      "retailer": "Currys",
-      "price": 299,
-      "was": 389,
-      "url": "https://www.currys.co.uk/search?q=playstation%20vr2",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£299 at Currys (TechRadar UK PS5 live blog, 30 November, 11:25pm). £90 off Sony's VR headset."
-    },
-    {
-      "name": "PlayStation Pulse Elite Wireless Headset",
-      "retailer": "PlayStation Direct",
-      "price": 89.99,
-      "was": 129.99,
-      "url": "https://direct.playstation.com/en-gb/",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£89.99 at PlayStation Direct (TechRadar UK PS5 live blog, 30 November, 11:25pm). £40 off Sony's own wireless headset."
-    },
-    {
-      "name": "Razer BlackShark V3 Gaming Headset",
-      "retailer": "Amazon",
-      "price": 89.99,
-      "was": 149.99,
-      "url": "https://www.amazon.co.uk/s?k=Razer+BlackShark+V3",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £89.99, up from £86.02 when we last checked, so wait for a drop unless you need it for Christmas. £86.02 at Amazon (TechRadar UK PS5 live blog, 30 November), about £64 off. A comfortable wired-or-wireless headset."
-    },
-    {
-      "name": "Turtle Beach Stealth Pro 2 Wireless Headset",
-      "retailer": "Amazon",
-      "price": 299.0,
-      "url": "https://www.amazon.co.uk/s?k=Turtle+Beach+Stealth+Pro+2",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £299.00, up from £229.99 when we last checked, so wait for a drop unless you need it for Christmas. £229.99 at Amazon (TechRadar UK PS5 live blog, 30 November, 4:30pm), £70 off. A premium noise-cancelling gaming headset."
-    },
-    {
-      "name": "PlayStation Portal (Midnight Black)",
-      "retailer": "EE",
-      "price": 205,
-      "was": 219.99,
-      "url": "https://shop.ee.co.uk/",
-      "verdict": "Good price",
+      "verdict": "Cheapest controller",
       "verdictLevel": "good",
-      "note": "£205 at EE (TechRadar UK PS5 live blog, 30 November, 3:27pm), the cheapest Portal we've found. Plays your PS5 games over Wi-Fi."
+      "note": "The standard black or white DualSense, under £50. Amazon price checked 4 Dec 2026."
+    },
+    {
+      "name": "Ghost of Yōtei Complete Edition (PS5)",
+      "retailer": "Amazon",
+      "price": 54.99,
+      "url": "https://www.amazon.co.uk/dp/B0HFCVLHRR",
+      "verdict": "Big new game",
+      "verdictLevel": "good",
+      "note": "Sony's samurai adventure with its add-ons included. Amazon price checked 5 Dec 2026."
     },
     {
       "name": "Astro Bot (PS5)",
       "retailer": "Amazon",
-      "price": 50.36,
-      "was": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Astro+Bot+PS5",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £50.36, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar UK PS5 live blog, 30 November). The best family game on PS5."
+      "price": 45.96,
+      "url": "https://www.amazon.co.uk/dp/B0D6BZ7HHW",
+      "verdict": "Best for families",
+      "verdictLevel": "good",
+      "note": "Award-winning, all-ages platformer. It was £29.99 in the Black Friday sale, so it's worth a look in January if you can wait. Amazon price checked 5 Dec 2026."
     },
     {
-      "name": "Clair Obscur: Expedition 33 (PS5)",
+      "name": "Hogwarts Legacy (PS5)",
       "retailer": "Amazon",
-      "price": 26,
-      "was": 49.99,
-      "url": "https://www.amazon.co.uk/s?k=Clair+Obscur+Expedition+33+PS5",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£26 at Amazon (TechRadar UK PS5 live blog, 30 November). One of the best-reviewed RPGs of recent years."
+      "price": 23.25,
+      "url": "https://www.amazon.co.uk/dp/B0B9YQB919",
+      "verdict": "Under £25",
+      "verdictLevel": "good",
+      "note": "A big open-world game for Harry Potter fans. Amazon price checked 5 Dec 2026."
     },
     {
-      "name": "NBA 2K27 (PS5)",
-      "retailer": "Argos",
-      "price": 26.99,
-      "was": 57.99,
-      "url": "https://www.argos.co.uk/search/nba-2k27-ps5/",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£26.99 at Argos (TechRadar UK PS5 live blog, 30 November)."
-    },
-    {
-      "name": "Hell Is Us (PS5)",
+      "name": "Minecraft (PS5, disc)",
       "retailer": "Amazon",
-      "price": 18.48,
-      "was": 39.99,
-      "url": "https://www.amazon.co.uk/s?k=Hell+Is+Us+PS5",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£18.48 at Amazon (TechRadar UK PS5 live blog, 30 November), over half off a well-reviewed action adventure."
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B0DCPC2N86",
+      "verdict": "For younger gamers",
+      "verdictLevel": "good",
+      "note": "The safe pick for 7–12 year olds. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "PlayStation Portal remote player (White)",
+      "retailer": "Amazon",
+      "price": 219,
+      "url": "https://www.amazon.co.uk/dp/B0CJJCZMKJ",
+      "verdict": "Big gift",
+      "verdictLevel": "good",
+      "note": "Plays your PS5 over home Wi-Fi when the TV is taken. Needs a PS5. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "PS5 DualSense charging station",
+      "retailer": "Amazon",
+      "price": 15.89,
+      "url": "https://www.amazon.co.uk/dp/B08S3FMVV7",
+      "verdict": "Stocking filler",
+      "verdictLevel": "good",
+      "note": "Charges two controllers at once. Amazon price checked 5 Dec 2026."
     }
   ],
-  "body": "## PS5 prices to aim for this Christmas\n\nPS5 prices went up in April 2026: the Digital Edition from £429.99 to £519.99, the disc model from £479.99 to £569.99 and the PS5 Pro from £699.99 to £789.99. That makes last year's deals a less direct guide, but they show how far Sony is willing to go.\n\n- **Black Friday 2025:** Sony's own promotion cut the Digital Edition to £294.99, the disc model to £389.99 and the PS5 Pro to £609.99, and most big retailers matched it. Argos went further on the Pro, selling it for £569.99.\n- **Lowest prices in the last six months (Which?):** about £375 for the Digital Edition, £442 for the disc model and £570 for the Pro.\n- **Our targets for 2026:** under £400 for the Digital Edition, under £450 for the disc model and under £650 for the PS5 Pro. Any of those is a good deal at the new prices.\n\n## Which PS5 should you buy?\n\n**PS5 Digital Edition:** the cheapest way in. Games are bought as downloads from the PlayStation Store, which means no second-hand games. You can add Sony's disc drive later if you change your mind, but it costs extra.\n\n**PS5 with disc drive:** worth the extra if you buy games on disc, trade them in or borrow them, or want to play 4K Blu-rays. Over a few years, cheaper second-hand games can cover the price difference.\n\n**PS5 Pro:** sharper picture and smoother frame rates on a good 4K TV. It doesn't come with a disc drive. Only worth the big premium if you play a lot and have a TV that shows the difference.\n\n**Certified Refurbished:** sold by Sony with a warranty, and £90 to £120 less than new. A sensible choice while new consoles are scarce.\n\n## Will the PS5 get cheaper before Christmas?\n\nUpdate, 28 November: no. Grand Theft Auto VI came out on 19 November and sold in huge numbers, and many people bought a PS5 to play it. TechRadar says most UK PS5 bundles have now sold out and PS5 Pro stock is almost non-existent, and resellers have pushed prices up sharply.\n\nPlayStation Direct had the PS5 Digital Edition at £519.99 on Black Friday afternoon, but by Sunday 29 November consoles were sold out across the UK. What to do: buy only from a big retailer at or near Sony's prices (£519.99 Digital, £569.99 disc, £789.99 Pro), set stock alerts at Argos and Amazon, and accept a bundle if that's all that's in stock. On 1 December the Currys PS5 Digital + GTA VI bundle at £579 is the one we could confirm in stock with quick delivery. Accessories and games are the genuine PS5 deals: the DualSense is £42.99 at Amazon and Argos, the Pulse Elite headset £89.99 at PlayStation Direct and big games like Astro Bot are half price. [Check Amazon's DualSense prices](https://www.amazon.co.uk/s?k=DualSense+wireless+controller).\n\n### Why is the PS5 out of stock in the UK?\n\nDemand jumped when GTA VI launched on 19 November, just before Black Friday. Most shops have sold out of consoles and bundles; PlayStation Direct has been the most reliable place to find the Digital Edition at Sony's price when it restocks.\n\n### Is it worth buying a PS5 now or waiting for a Christmas deal?\n\nIf you find a PS5 in stock at a big retailer at Sony's normal price with delivery before Christmas, buy it: with stock this short, waiting is more likely to leave you without one. Never pay a reseller hundreds over the normal price; stock usually recovers after the Christmas rush.\n\n### Are PS5 Black Friday deals still on?\n\nBlack Friday and Cyber Monday ended on 30 November. Bundle deals started in mid-November, but most sold out after GTA VI's launch on 19 November, so this year the savings are on games, controllers, headsets and PlayStation Store credit rather than consoles.\n\n### Should I buy a PS5 Digital Edition or the disc version?\n\nDigital if you're happy buying all your games online. Disc if you like second-hand games or lending games to friends, as the savings on games add up.\n\n### Is a refurbished PS5 worth it?\n\nSony's Certified Refurbished consoles are checked and come with a warranty, so they're a safe buy. The Digital Edition was £429.99 when we checked on 22 October; we couldn't confirm today's price, and it may have gone up. With new consoles scarce this year, refurbished is worth a look.\n\nSee also our [Christmas live deals](/guides/black-friday-2026-live-deals-uk/), [gifts for gamers](/guides/gifts-for-gamers-uk/), [Nintendo Switch 2](/guides/nintendo-switch-2-black-friday-deals-2026/) and [Lego](/guides/lego-black-friday-deals-2026/), and [what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/)."
+  "body": "## What to buy for Christmas\n\n- **Console:** PS5 Disc Edition + two DualSense controllers, £559.99. A second controller is the thing most families end up buying anyway.\n- **Games under £35:** EA FC 26 (£32.98), Black Ops 7 (£22), Hogwarts Legacy (£23.25), Minecraft (£22.99).\n- **Bigger games:** Ghost of Yōtei Complete Edition (£54.99), Astro Bot (£45.96).\n- **Extras:** a spare DualSense (under £50), a two-controller charging station (£15.89) or the PlayStation Portal (£219).\n\n## Is now a good time to buy a PS5?\n\nFor Christmas, yes. The two-controller bundle is £50 cheaper than it was during Black Friday week. Some games (Astro Bot, for example) were cheaper during Black Friday, so if a game isn't needed by the 25th, January is worth waiting for.\n\n### What is the best PS5 deal in the UK right now?\n\nOn Amazon, the PS5 Disc Edition with two DualSense controllers at £559.99 (5 December 2026).\n\n### What are the best cheap PS5 games for Christmas?\n\nEA FC 26 (£32.98), Call of Duty: Black Ops 7 (£22, rated 18), Hogwarts Legacy (£23.25) and Minecraft (£22.99) on Amazon.\n\n### Is the PlayStation Portal worth it?\n\nIf someone in your house often can't use the TV, yes: it streams your PS5 to a handheld screen over home Wi-Fi. It needs a PS5 to work.\n\nSee also: [Nintendo Switch 2 deals](/guides/nintendo-switch-2-black-friday-deals-2026/), [gifts for gamers](/guides/gifts-for-gamers-uk/) and [gifts for teenage boys](/guides/gifts-for-teenage-boys-2026/)."
 }
