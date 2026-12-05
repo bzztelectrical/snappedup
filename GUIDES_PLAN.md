@@ -4,9 +4,9 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 - [x] christmas gifts for men 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-men-2026/ (10 Amazon cards), linked from for-him-under-50
 - [x] stocking fillers for kids → DONE 4 Dec Google run: /guides/stocking-fillers-for-kids/ (10 Amazon cards, all under £21), linked from kids-under-20 and stocking-fillers-under-5
 - [x] stocking fillers for men → /guides/stocking-fillers-for-men/ (5 Dec)
-- [ ] stocking fillers for women (no page)
-- [ ] what to get my husband for christmas (no page)
-- [ ] best christmas gifts for wife 2026 (no page)
+- [x] stocking fillers for women → DONE 5 Dec Google run: /guides/stocking-fillers-for-women/ (10 Amazon cards, 5 Dec prices), linked from stocking-fillers-for-adults-uk + christmas-gifts-for-women-2026
+- [x] what to get my husband for christmas → DONE 5 Dec Google run: /guides/what-to-get-my-husband-for-christmas/ (10 Amazon cards), linked from christmas-gifts-for-men-2026
+- [x] best christmas gifts for wife 2026 → DONE 5 Dec Google run: /guides/best-christmas-gifts-for-wife-2026/ (10 Amazon cards, Airwrap Origin lead), linked from christmas-gifts-for-women-2026
 - [ ] secret santa gifts for women (have only "under £10")
 - [ ] secret santa gifts for men
 - [ ] secret santa gifts for coworkers / funny
