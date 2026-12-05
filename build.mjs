@@ -275,7 +275,10 @@ function eventNotice(p) {
   return "";
 }
 
-const deals = (list = []) => (list.length ? `<div class="deals" id="deals">${list.map(dealCard).join("\n")}</div>` : "");
+// 5 Dec: price-went-up / sold-out cards sink below the products worth buying today (stable order otherwise),
+// so the top of every page is a buy, not a "wait". Clicks per visit halved after 400 cards were relabelled.
+const rankDeal = (d) => (d.soldOut ? 3 : d.verdictLevel === "wait" ? 2 : 0);
+const deals = (list = []) => (list.length ? `<div class="deals" id="deals">${list.map((d, i) => [d, i]).sort((a, b) => rankDeal(a[0]) - rankDeal(b[0]) || a[1] - b[1]).map(([d]) => d).map(dealCard).join("\n")}</div>` : "");
 
 // Sitewide Amazon bar: filled in once posts are loaded (see "sitewide Amazon ticker" below).
 let topBanner = "";

@@ -1,18 +1,18 @@
 {
   "type": "guide",
   "date": "2026-10-21",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "slug": "nintendo-switch-2-black-friday-deals-2026",
-  "title": "Nintendo Switch 2 deals for Christmas 2026 UK: console and bundle prices",
-  "seoTitle": "Switch 2 Deals for Christmas 2026 UK: Bundle Prices",
-  "description": "Nintendo Switch 2 deals for Christmas 2026, checked 1 December: Mario Kart World bundle £439 at Amazon, Argos and Currys, Sports Resort bundle from £399.",
+  "title": "Nintendo Switch 2 deals for Christmas 2026 UK: best bundle, games and accessories today",
+  "seoTitle": "Nintendo Switch 2 Deals UK Today: Bundle £439, Games From £37.95",
+  "description": "The best Nintendo Switch 2 deals for Christmas 2026 on Amazon UK, checked 5 December: Mario Kart World bundle £439, console £389.99, Pokémon Legends Z-A £37.95.",
   "tags": [
     "black-friday",
     "gaming",
     "christmas",
     "gifts"
   ],
-  "intro": "**Short answer: after Black Friday, the best Switch 2 deal for Christmas is the Mario Kart World bundle at £439, the same price at Amazon, Argos and Currys, £20.99 under its £459.99 RRP.** If you'd rather have Switch Sports Resort, that bundle is £399 at Amazon and £399.99 at Currys, and the console on its own is £389.99 at Argos, Currys and Very.\n\nBlack Friday and Cyber Monday have ended, but these prices were still live on Tuesday 1 December 2026 (PriceSpy and T3, checked at lunchtime). Argos, Currys and Very say their sales end tonight, so the non-Amazon prices may change tomorrow. For everything else still on offer, see our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer (checked Saturday 5 December 2026): the best Switch 2 deal for Christmas is the Mario Kart World bundle at £439 on Amazon, £20.99 under RRP. The console alone is £389.99.** The standout game deal is Pokémon Legends: Z-A (Switch 2 Edition) at £37.95, nearly half its £69.99 RRP, and Donkey Kong Bananza is £49.99.\n\nIf it's a Christmas present, add a microSD Express card (the Switch 2 doesn't take ordinary microSD cards for games) and, for families, a second Joy-Con 2 pair or a Pro Controller. Amazon prices on each card are refreshed every morning.",
   "deals": [
     {
       "name": "Nintendo Switch 2 + Mario Kart World bundle",
@@ -20,70 +20,97 @@
       "price": 439,
       "was": 459.99,
       "url": "https://www.amazon.co.uk/dp/B0HLP9TSYK",
-      "verdict": "£21 off",
+      "verdict": "Best bundle",
       "verdictLevel": "great",
-      "note": "£439 and in stock at Amazon on 1 December (PriceSpy), matched by Argos and Currys. The bundle most families want for Christmas; the game is a download code, not a cartridge."
-    },
-    {
-      "name": "Nintendo Switch 2 + Switch Sports Resort bundle",
-      "retailer": "Amazon",
-      "price": 399,
-      "was": 439.99,
-      "url": "https://www.amazon.co.uk/s?k=Nintendo+Switch+2+Sports+Resort+bundle",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£399 at Amazon on 30 November (Creative Bloq). Less than the console's £419.99 RRP on its own, with a game. Check the price on the button, as Amazon's bundle stock has come and gone."
-    },
-    {
-      "name": "Nintendo Switch 2 + Switch Sports Resort bundle",
-      "retailer": "Currys",
-      "price": 399.99,
-      "was": 449.99,
-      "url": "https://www.currys.co.uk/search?q=nintendo+switch+2+sports+resort",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£399.99 at Currys on 1 December (T3). Within £1 of Amazon; Currys says its sale ends tonight."
+      "note": "£20.99 under RRP and the bundle most people want for Christmas. Amazon price checked 5 Dec 2026."
     },
     {
       "name": "Nintendo Switch 2 console",
-      "retailer": "Argos",
+      "retailer": "Amazon",
       "price": 389.99,
       "was": 419.99,
-      "url": "https://www.argos.co.uk/search/nintendo-switch-2-console/",
-      "verdict": "Good price",
+      "url": "https://www.amazon.co.uk/dp/B0HPFMF49X",
+      "verdict": "Console only",
       "verdictLevel": "good",
-      "note": "£389.99 and in stock at Argos, Currys and Very on 1 December (PriceSpy). Console only; the October low was £354.99, so this is good rather than a record. Handy if you want to collect in store."
+      "note": "£30 under RRP if you'd rather choose the games yourself. Amazon price checked 5 Dec 2026."
     },
     {
-      "name": "Nintendo Switch 2 + Switch Sports Resort + Zelda: Ocarina of Time",
-      "retailer": "Very",
-      "price": 449.99,
-      "was": 517,
-      "url": "https://www.very.co.uk/search/nintendo%20switch%202%20sports%20resort%20zelda",
-      "verdict": "Two games",
-      "verdictLevel": "good",
-      "note": "£449.99 at Very, still listed in the early hours of 1 December (Creative Bloq). Two games for £50 more than the Sports Resort bundle; worth it only if you want Ocarina of Time."
-    },
-    {
-      "name": "The Legend of Zelda: Ocarina of Time (Switch 2)",
+      "name": "Pokémon Legends: Z-A (Switch 2 Edition)",
       "retailer": "Amazon",
-      "price": 54.99,
-      "was": 59.99,
-      "url": "https://www.amazon.co.uk/dp/B0HJ8K5MDK",
-      "verdict": "Small saving",
-      "verdictLevel": "good",
-      "note": "£54.99 at Amazon on 30 November (TechRadar). A small saving on the new remake, if you're buying the console without it."
+      "price": 37.95,
+      "was": 69.99,
+      "url": "https://www.amazon.co.uk/dp/B0FBMC37JM",
+      "verdict": "Lowest price",
+      "verdictLevel": "great",
+      "note": "Nearly half price: the best-value Switch 2 game for Christmas right now. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "was": 66.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3NVWM37",
+      "verdict": "£17 off",
+      "verdictLevel": "great",
+      "note": "The big Switch 2 platformer, £17 under RRP. Amazon price checked 5 Dec 2026."
     },
     {
       "name": "Mario Kart World (download code)",
       "retailer": "Amazon",
       "price": 59.99,
       "was": 66.99,
-      "url": "https://www.amazon.co.uk/s?k=Mario+Kart+World+Switch+2",
+      "url": "https://www.amazon.co.uk/dp/B0F9C71XMY",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£59.99 at Amazon on 30 November (TechRadar). Only if you're buying a console-only or Sports Resort bundle; the Mario Kart bundle above is cheaper than buying the two separately."
+      "note": "Only buy this if you're not getting the Mario Kart bundle. The code is emailed, so it's a last-minute gift. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Nintendo Switch 2 Pro Controller",
+      "retailer": "Amazon",
+      "price": 63,
+      "was": 74.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3JR79YY",
+      "verdict": "£12 off",
+      "verdictLevel": "good",
+      "note": "The best add-on for anyone playing on the TV. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Nintendo Switch 2 Joy-Con 2 pair",
+      "retailer": "Amazon",
+      "price": 57.99,
+      "was": 74.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3JM95S4",
+      "verdict": "£17 off",
+      "verdictLevel": "good",
+      "note": "A second pair for family multiplayer on Christmas Day. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "SanDisk microSD Express card 256GB",
+      "retailer": "Amazon",
+      "price": 48,
+      "url": "https://www.amazon.co.uk/dp/B0DFQGVLYF",
+      "verdict": "Needed for storage",
+      "verdictLevel": "good",
+      "note": "Switch 2 only takes microSD Express cards (older microSD cards won't work for Switch 2 games). Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Nintendo Switch 2 carrying case and screen protector",
+      "retailer": "Amazon",
+      "price": 17.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3JT1NT8",
+      "verdict": "Stocking filler",
+      "verdictLevel": "good",
+      "note": "Official case with a screen protector. Amazon price checked 5 Dec 2026."
+    },
+    {
+      "name": "Nintendo Switch Online 12-month membership",
+      "retailer": "Amazon",
+      "price": 17.99,
+      "url": "https://www.amazon.co.uk/dp/B07BB8L9LT",
+      "verdict": "Stocking filler",
+      "verdictLevel": "good",
+      "note": "Needed for online play in Mario Kart World. Emailed code. Amazon price checked 5 Dec 2026."
     }
   ],
-  "body": "## Switch 2 deals for Christmas: what's worth buying now\n\n- **Best bundle:** Mario Kart World bundle, £439 at Amazon, Argos and Currys (RRP £459.99). The same price everywhere, so buy wherever delivery suits you.\n- **Cheapest way in with a game:** Switch Sports Resort bundle, £399 at Amazon or £399.99 at Currys.\n- **Console only:** £389.99 at Argos, Currys and Very. Good, but the October low was £354.99, so it isn't a record.\n- **Two games:** Very's Sports Resort + Ocarina of Time bundle at £449.99. Very's five-game bundle from Black Friday has sold out.\n\n## Prices to compare against\n\n- **Switch 2 console (RRP £419.99):** £354.99 at Amazon during Prime Big Deal Days, 6–7 October 2026, matched by Argos, John Lewis and Smyths. Anything under £370 is a good price.\n- **Mario Kart World bundle (2026 edition, RRP £459.99):** aim for £440 or less. £439 meets that.\n- **Black Friday 2025, for reference:** the original Mario Kart World bundle (RRP £429.99, with a physical game) fell to £404.95 at Amazon.\n\n## Which Switch 2 should you buy?\n\n**Console only:** best if you already know which games you want, or want to buy games second-hand.\n\n**A bundle with a game you'd buy anyway:** the cheapest way in. The Sports Resort bundle at £399 costs less than the console's RRP on its own.\n\n**Mario Kart World bundle:** the one most families want for Christmas. The 2026 bundle comes with a download code linked to your Nintendo account, not a cartridge you can lend or sell, plus 90 days of Nintendo Switch Online.\n\n**Zelda 40th Anniversary Edition:** a special-design console with no game. Only for collectors.\n\n### Will the Switch 2 be cheaper before Christmas?\n\nProbably not by much. Black Friday has ended, and the price rise in September came from rising memory costs. Bundles sometimes reappear on offer in December, and we update this page when they do, but if a bundle at today's price suits you, there's little to gain by waiting. The £354.99 console low may come back in a January sale, with no guarantee.\n\n### Which Switch 2 bundle is the best value?\n\nThe Mario Kart World bundle at £439 if you want Mario Kart, or the Sports Resort bundle at £399 for the cheapest console-and-game combo.\n\n### Does the Mario Kart World bundle come with a physical game?\n\nNot the 2026 version. It comes with a download code. Last year's bundle had a cartridge; if you see one of those still on sale, check the listing carefully.\n\n### Will a Switch 2 arrive before Christmas?\n\nAmazon, Argos and Currys showed the console and Mario Kart bundle in stock on 1 December. Retailers publish their Christmas delivery cut-offs in early December, and we add them to our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/). For a big present, ordering in the first half of December is the safe choice.\n\n### Is the Switch 2 a good Christmas present?\n\nYes, for families and anyone who plays on the sofa and on the go. Add a game they'll play together, such as Mario Kart World, and a microSD Express card if they'll download a lot of games.\n\nSee also our [PS5 deals for Christmas](/guides/ps5-black-friday-deals-2026/), [gifts for gamers](/guides/gifts-for-gamers-uk/) and all our [Christmas gift guides](/christmas-gifts/)."
+  "body": "## What to buy for Christmas\n\n- **Best bundle:** Switch 2 + Mario Kart World, £439. It's the game everyone plays on Christmas Day.\n- **Best value game:** Pokémon Legends: Z-A at £37.95 (RRP £69.99).\n- **For families:** a Joy-Con 2 pair (£57.99) for four-player Mario Kart, or a Pro Controller (£63) for TV play.\n- **Don't forget storage:** Switch 2 needs a **microSD Express** card; a 256GB SanDisk is £48.\n- **Stocking fillers:** official case + screen protector (£17.99) and a 12-month Switch Online code (£17.99).\n\n## Is now a good time to buy a Switch 2?\n\nYes if it's for Christmas. The Mario Kart bundle has been £439 since Black Friday and hasn't gone lower at any big UK retailer. Nintendo rarely cuts the console itself, so the saving comes from bundles and games.\n\n### What is the cheapest Nintendo Switch 2 deal in the UK?\n\nThe console alone is £389.99 on Amazon (5 December 2026). The best-value bundle is Mario Kart World at £439.\n\n### Do I need a memory card for Switch 2?\n\nNot straight away (it has 256GB built in), but games are big. Switch 2 only accepts microSD Express cards for game storage; a 256GB SanDisk is £48 on Amazon.\n\n### Will the Switch 2 be cheaper on Boxing Day?\n\nPossibly by a little, but stock of the Mario Kart bundle is the bigger risk before Christmas. If you need it on the 25th, buy now.\n\n### Does Switch 2 play Switch 1 games?\n\nYes, almost all Switch 1 games work on Switch 2.\n\nSee also: [PS5 deals for Christmas](/guides/ps5-black-friday-deals-2026/), [gifts for gamers](/guides/gifts-for-gamers-uk/) and [Christmas gifts for teenage boys](/guides/gifts-for-teenage-boys-2026/)."
 }
