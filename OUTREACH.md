@@ -40,3 +40,15 @@ Flow (owner 4 Dec: "can you not just send them"): research the batch → create 
 ## Next action (5 Dec morning run): research 15–20 named UK journalists who wrote about Black Friday prices/deals in Nov–Dec 2026 (bylines on the outlets above; public contact emails only, from their author pages, outlet "contact" pages or their own public profiles; no guessing addresses), log them in the table below, and create personalised Gmail drafts.
 | Outlet | Journalist | Public email/source | Draft? | Sent | Link won |
 |---|---|---|---|---|---|
+| Mirror | Graham Hiscott (Business & Consumer Editor) | graham.hiscott@mirror.co.uk — mirror.co.uk/authors/graham-hiscott | awaiting owner yes | | |
+| Mirror | Kate Lally (Content Editor, money/shopping) | kate.lally@reachplc.com — mirror.co.uk/authors/kate-lally | awaiting owner yes | | |
+| Mirror | Harriet Morphy-Morris (Commerce Content Editor) | harriet.morphymorris@reachplc.com — mirror.co.uk/authors/harriet-morphy-morris | awaiting owner yes | | |
+| Mirror | Jake Hackney (Senior Affiliates Multimedia Writer, tech deals) | jake.hackney@reachplc.com — mirror.co.uk/authors/jake-hackney | awaiting owner yes | | |
+| Mirror | Ellen Jenne (Senior U35 writer; supermarket prices) | ellen.jenne@reachplc.com — mirror.co.uk/authors/ellen-jenne | awaiting owner yes | | |
+| Mirror | Andrew Nuttall (U35 Lifestyle Writer; savings stories) | andrew.nuttall@reachplc.com — mirror.co.uk/authors/andrew-nuttall | awaiting owner yes | | |
+| Express | Katie Elliott (Consumer and Money Editor) | Katie.Elliott@reachplc.com — express.co.uk/journalist/…/Katie-Elliott | awaiting owner yes | | |
+| Express/Reach | Steven Smith (Content Editor, Money & Lifestyle) | steven.smith@reachplc.com — express.co.uk journalist page | awaiting owner yes | | |
+| Express | Emily Wright (Aldi Christmas prices story) | emily.wright@reachplc.com — express.co.uk journalist page | awaiting owner yes | | |
+| Manchester Evening News | Dianne Bourne (Lifestyle Editor; shoppers stories) | dianne.bourne@reachplc.com — manchestereveningnews.co.uk/authors/dianne-bourne | awaiting owner yes | | |
+| Manchester Evening News | Kieran Isgin (Tech & gaming affiliate writer) | kieran.isgin@reachplc.com — manchestereveningnews.co.uk/authors/kieran-isgin | awaiting owner yes | | |
+| Daily Post (North Wales) | Elle May Rice (U35 Lifestyle & Money editor) | elle.mayrice@reachplc.com — dailypost.co.uk/authors/elle-may-rice | awaiting owner yes | | |
