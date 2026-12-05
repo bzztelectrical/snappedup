@@ -3,7 +3,7 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 - [x] christmas gifts for women 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-women-2026/ (10 Amazon cards, 4 Dec Creators API prices), linked from for-her-under-50
 - [x] christmas gifts for men 2026 → DONE 4 Dec Google run: /guides/christmas-gifts-for-men-2026/ (10 Amazon cards), linked from for-him-under-50
 - [x] stocking fillers for kids → DONE 4 Dec Google run: /guides/stocking-fillers-for-kids/ (10 Amazon cards, all under £21), linked from kids-under-20 and stocking-fillers-under-5
-- [ ] stocking fillers for men (no page)
+- [x] stocking fillers for men → /guides/stocking-fillers-for-men/ (5 Dec)
 - [ ] stocking fillers for women (no page)
 - [ ] what to get my husband for christmas (no page)
 - [ ] best christmas gifts for wife 2026 (no page)

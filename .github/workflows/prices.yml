@@ -2,6 +2,7 @@ name: Daily Amazon prices
 on:
   schedule:
     - cron: "11 5 * * *"
+    - cron: "47 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
