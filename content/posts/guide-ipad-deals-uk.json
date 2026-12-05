@@ -1,36 +1,35 @@
 {
   "type": "guide",
   "date": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-05",
   "slug": "ipad-deals-uk",
   "title": "iPad deals UK: cheapest prices today and which iPad to buy",
-  "seoTitle": "iPad Deals UK: Cheapest Prices and Which iPad to Buy",
-  "description": "Today's cheapest UK prices on the iPad, iPad Air, iPad mini and iPad Pro, which model suits you, and the price worth waiting for. Checked 18 November 2026.",
+  "seoTitle": "iPad Deals UK Today: iPad 11-inch £399 on Amazon (Christmas 2026)",
+  "description": "Best iPad deals on Amazon UK, checked 5 Dec 2026: iPad 11-inch (A16, 128GB) £399, Apple Pencil USB-C £59, plus iPad Air and mini prices.",
   "tags": [
     "apple",
     "tablets",
     "black-friday"
   ],
-  "intro": "**The cheapest new iPad in the UK right now is the iPad (A16) 128GB at £399 on Amazon, £30 under Apple's £429 price.** That's a fair price, not a great one: Apple put iPad prices up by £100 to £200 in June 2026, and so far Black Friday discounts are small, mostly £30 to £50.\n\nFor most people the basic iPad is still the one to buy. Get the iPad Air if you want a faster chip and Apple Pencil Pro support, and the outgoing iPad mini (A17 Pro) is now £100 cheaper than its replacement. Prices were reported on 17 November 2026 from Macworld's UK price check; Amazon's Black Friday Week starts on 19 November, so check back.",
+  "intro": "**Short answer (checked Saturday 5 December 2026): the best iPad deal on Amazon is the 11-inch iPad (A16, 128GB) at £399.** It's the right iPad for most people. Add the USB-C Apple Pencil for £59 if they draw or take notes.\n\nGet the iPad Air if you want a faster chip and Apple Pencil Pro support. The daily price bot refreshes the Air, mini and Pro prices on each card every morning.",
   "deals": [
     {
-      "name": "Apple iPad (A16, 11-inch, 128GB, Wi-Fi)",
+      "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
       "retailer": "Amazon",
-      "price": 425.88,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+A16+128GB+Wi-Fi",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £425.88, up from £399.00 when we last checked, so wait for a drop unless you need it for Christmas. The best iPad for most people: fine for streaming, browsing, homework and light games. £30 off is modest, so wait for Black Friday Week unless you need it now."
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
+      "verdict": "Best iPad to buy",
+      "verdictLevel": "great",
+      "note": "The standard iPad at £399, down from £425.88 last week. Enough for streaming, homework and drawing. Amazon price checked 5 Dec 2026."
     },
     {
-      "name": "Apple iPad (A16, 11-inch, 256GB, Wi-Fi)",
+      "name": "Apple Pencil (USB-C)",
       "retailer": "Amazon",
-      "price": 499,
-      "was": 529,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+A16+256GB+Wi-Fi",
-      "verdict": "Good price",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
+      "verdict": "Add-on",
       "verdictLevel": "good",
-      "note": "Worth the extra £100 if you download lots of films for travel or keep a big photo library on it. Also £30 off."
+      "note": "Works with the A16 iPad. The cheapest Apple Pencil. Amazon price checked 5 Dec 2026."
     },
     {
       "name": "Apple iPad Air 11-inch (M4, 256GB, Wi-Fi)",
