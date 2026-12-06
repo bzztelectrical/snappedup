@@ -1,55 +1,108 @@
 {
   "type": "guide",
   "date": "2026-10-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "slug": "lego-black-friday-deals-2026",
-  "title": "LEGO deals for Christmas 2026 UK: what's a good price?",
-  "description": "LEGO deals for Christmas 2026 in the UK: the sets still at Black Friday prices today, a good price for each, and where to buy for Christmas delivery.",
-  "intro": "**Short answer: the best LEGO deal still live for Christmas is the Star Trek U.S.S. Enterprise (10356) at a record-low £279.99 at Amazon.** The Death Star UCS is back in stock at £808.99, the LEGO Game Boy is £36.90 at Argos with code EXTRA10 (today only) and the Classic Large Creative Brick Box is £29.99.\n\nBlack Friday and Cyber Monday have ended, and we've taken off sets we couldn't re-confirm on 1 December (Pikachu, WALL-E, the play-size Millennium Falcon, Bikini Bottom and others); we'll add them back as prices are confirmed. Argos says its last Millennium Falcon stock is selling now. Prices checked on Tuesday 1 December 2026 (T3 and TechRadar UK). For grown-up sets see [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), and for more toys our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "tags": [
+    "lego",
+    "christmas",
+    "gifts"
+  ],
+  "title": "LEGO deals for Christmas 2026 UK: Game Boy £40.99, Hogwarts £111.99",
+  "seoTitle": "LEGO Deals UK Today: Game Boy £40.99, Technic Ferrari £34.99",
+  "description": "LEGO prices on Amazon UK checked 6 December 2026: Game Boy £40.99, Technic Ferrari FXX K £34.99, Hogwarts Castle and Grounds £111.99, Enterprise £349.99.",
+  "intro": "**Short answer (checked Sunday 6 December 2026): the best LEGO deal on Amazon UK today is the LEGO Game Boy (72046) at £40.99; for kids, the Technic Ferrari FXX K (42212) is £34.99.** The big Black Friday deal has gone: the Star Trek Enterprise (10356) is back up to £349.99 from £279.99.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
-      "name": "LEGO Icons Star Trek U.S.S. Enterprise NCC-1701-D (10356)",
+      "name": "LEGO Super Mario Game Boy (72046)",
       "retailer": "Amazon",
-      "price": 347.26,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+10356+Enterprise",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £347.26, up from £279.99 when we last checked, so wait for a drop unless you need it for Christmas. Still £279.99 at Amazon and in stock on 1 December (T3 live blog, 8:05am), £70 off and a record low. 3,600 pieces."
-    },
-    {
-      "name": "LEGO Star Wars Death Star UCS (75419)",
-      "retailer": "Amazon",
-      "price": 808.99,
-      "was": 899.99,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+75419+Death+Star",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Back in stock at Amazon at £808.99 after selling out (T3 live blog, 1 December, 7:08am). The biggest Star Wars set for a serious collector."
-    },
-    {
-      "name": "LEGO Game Boy (72046)",
-      "retailer": "Argos",
-      "price": 36.9,
-      "was": 55,
-      "url": "https://www.argos.co.uk/search/lego-game-boy/",
-      "verdict": "Lowest price",
+      "price": 40.99,
+      "url": "https://www.amazon.co.uk/s?k=Lego+Game+Boy+72046",
+      "verdict": "Best adult gift",
       "verdictLevel": "great",
-      "note": "£36.90 at Argos with code EXTRA10, which expires at the end of 1 December (TechRadar UK, 1 December)."
+      "note": "A life-size Game Boy build with swappable screens. One of the most-wanted adult sets this Christmas. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Technic Ferrari FXX K (42212)",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0DWDRX69Q",
+      "verdict": "Best for 10+",
+      "verdictLevel": "great",
+      "note": "A detailed Technic supercar for under £35. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Speed Champions Back to the Future Time Machine (77256)",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B0FPXDXXYR",
+      "verdict": "Best under £15",
+      "verdictLevel": "great",
+      "note": "The DeLorean for £14.99. A great stocking filler for film fans of any age. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Botanicals Japanese Red Maple Bonsai (10348)",
+      "retailer": "Amazon",
+      "price": 35.49,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Botanicals+Japanese+Red+Maple+Bonsai",
+      "verdict": "For grown-ups",
+      "verdictLevel": "good",
+      "note": "A relaxing evening build that looks good on a shelf afterwards. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Icons The Lord of the Rings: Sauron's Helmet (11373)",
+      "retailer": "Amazon",
+      "price": 43.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Sauron's+Helmet",
+      "verdict": "Display piece",
+      "verdictLevel": "good",
+      "note": "A striking display model for Tolkien fans. Amazon price checked 6 Dec 2026."
     },
     {
       "name": "LEGO Classic Large Creative Brick Box (10698)",
       "retailer": "Amazon",
       "price": 32.99,
-      "was": 44.99,
       "url": "https://www.amazon.co.uk/s?k=LEGO+Classic+Large+Creative+Brick+Box",
+      "verdict": "Best for 4+",
+      "verdictLevel": "good",
+      "note": "790 bricks for free building. The set every LEGO family uses for years. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO DUPLO Classic Deluxe Brick Box (10914)",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B07WLMV14S",
+      "verdict": "Best for toddlers",
+      "verdictLevel": "good",
+      "note": "Big DUPLO bricks for ages 1 and up. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Harry Potter Hogwarts Castle and Grounds (76419)",
+      "retailer": "Amazon",
+      "price": 111.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Hogwarts+Castle+and+Grounds",
+      "verdict": "Big build",
+      "verdictLevel": "good",
+      "note": "A compact micro-scale Hogwarts with the grounds, for adult Potter fans. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Icons SpongeBob SquarePants: Bikini Bottom (11386)",
+      "retailer": "Amazon",
+      "price": 144.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Icons+SpongeBob+Bikini+Bottom",
+      "verdict": "Fun big set",
+      "verdictLevel": "good",
+      "note": "A colourful adult build. Was £124.99 at the end of November, so not a deal today. Amazon price checked 6 Dec 2026."
+    },
+    {
+      "name": "LEGO Icons Star Trek U.S.S. Enterprise NCC-1701-D (10356)",
+      "retailer": "Amazon",
+      "price": 349.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+10356+Enterprise",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £32.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. £29.99 at Amazon after Cyber Monday (TechRadar UK Amazon round-up, 1 December). A third off the basic box every LEGO family needs."
+      "note": "Was £279.99 on Black Friday. Wait for the next sale unless it's a must-have for Christmas. Amazon price checked 6 Dec 2026."
     }
   ],
-  "body": "## What counts as a good Lego price?\n\nLego rarely goes below about 30% off on popular sets, so use these rough rules:\n\n- **20% off:** fair, but not special.\n- **25–30% off:** a good price, roughly what Lego.com offered on Star Wars, Technic, Icons and Ideas sets at Black Friday 2025.\n- **40% off or more:** usually only on older or less popular sets, often ones about to retire.\n\nWhich? suggests another check: price per brick. Around 10p a piece is typical. Licensed sets (Star Wars, Harry Potter, Marvel) often cost 11–12p, while Lego's own themes like City and Friends are nearer 7–8p.\n\nFor price history, Brickfact and Bricksleuth compare UK retailers, PriceSpy shows a three-month history, and the Keepa or CamelCamelCamel browser extensions show Amazon's.\n\n## Are the Lego Black Friday deals over?\n\nBlack Friday 2026 was on **Friday 27 November**, and LEGO.com's dates are:\n\n- **Insiders Weekend, 21–22 November (over):** members-only deals and gifts with purchase.\n- **Black Friday to Cyber Monday, 27–30 November (now ended):** discounts on selected sets plus gifts with purchase. Some sets, including the Enterprise, went on back order.\n\nArgos and Very end their sales on 1 December; Amazon has kept some prices, including the Enterprise. Amazon is cheapest on most of the sets above today. LEGO.com wins when you want the free gift or Insiders points, so add those into the sums on bigger orders.\n\n## Which Lego sets are retiring in 2026?\n\nLego retires sets in two waves, with the big one at the end of December. Once a set is retired, prices usually go up, not down. Sets reported to be retiring at the end of 2026 include:\n\n- Star Wars UCS Millennium Falcon (75192), Jabba's Sail Barge (75397) and Rebel U-wing (75399)\n- Technic Porsche GT4 e-Performance (42176)\n- Icons Natural History Museum (10326)\n- Botanicals Poinsettia (10370) and Flower Arrangement (10345)\n- Harry Potter Hogwarts Castle: Flying Lessons (76447) and The Burrow Collectors' Edition (76437)\n- City Police Station (60316)\n\nLego doesn't publish exact dates and stock can run out early. When we checked PriceSpy on 28 October, the Natural History Museum and Jabba's Sail Barge were no longer listed by any of the big UK retailers, only by eBay and OnBuy sellers. If one of these is on your list, buy it when you see a fair price.\n\n### Are there still good Lego deals for Christmas?\n\nYes: on 29 November TechRadar listed more than a dozen sets at record lows at Amazon, from the £21.99 Minecraft Creeper to the £279.99 Star Trek Enterprise. If a set you want is at a fair price, buy it before Monday night, because the best-selling ones go out of stock in December.\n\n### Where is Lego cheapest in the UK?\n\nAmazon is often cheapest on big sets, but John Lewis, Very, Argos, Sainsbury's and Smyths all undercut it from time to time. Use a price comparison site before buying.\n\n### When did the LEGO Cyber Monday deals end?\n\nLEGO.com's ended on Monday 30 November at midnight. Argos and Very run to the end of 1 December, and some Amazon prices are still live after that. Expect more LEGO offers through December and in the Boxing Day sales.\n\n### Is Lego.com ever the cheapest?\n\nRarely on price alone, but its Black Friday free gifts and double Insiders points can make it the best value on a large order.\n\n### When should I buy Lego advent calendars?\n\nNow, so they arrive by 1 December. They sell out rather than getting cheaper. Our [Lego advent calendar 2026](/guides/lego-advent-calendar-2026/) guide lists every set this year and where each is cheapest.\n\nSee also our [Pokémon Elite Trainer Box deals UK](/guides/pokemon-elite-trainer-box-deals-uk/) guide [Black Friday 2026: what to buy now and what to wait for](/spotlight/black-friday-2026-buy-now-or-wait/), and our [Christmas gift guides](/christmas-gifts/).\n\nShopping at Hamleys? See what's already half price in our [Hamleys Black Friday 2026 guide](/guides/hamleys-black-friday-2026/).",
-  "seoTitle": "LEGO Deals for Christmas 2026 UK: Best Prices Today",
-  "tags": [
-    "black-friday"
-  ]
+  "body": "## Which LEGO set should I buy?\n\n- **Adults, under £50:** LEGO Game Boy £40.99, Sauron's Helmet £43.99, Red Maple Bonsai £35.49.\n- **Kids 9+:** Technic Ferrari FXX K £34.99, Back to the Future Time Machine £14.99.\n- **Ages 4+:** Classic Large Creative Brick Box £32.99.\n- **Toddlers:** DUPLO Classic Deluxe Brick Box £29.99.\n- **Big adult builds:** Hogwarts Castle and Grounds £111.99. The Enterprise (£349.99) and Bikini Bottom (£144.99) are both dearer than a week ago.\n\n## Frequently asked questions\n\n### What is the best LEGO deal right now?\n\nOn Sunday 6 December 2026, the LEGO Game Boy at £40.99 on Amazon UK is the best-value popular set, and the Speed Champions Back to the Future Time Machine at £14.99 is the best cheap LEGO gift.\n\n### Will LEGO be cheaper on Boxing Day?\n\nSome sets will be. LEGO prices on Amazon move most in Black Friday week and again in the January sales, and big adult sets like the Enterprise usually come back down. Popular sets for Christmas Day (Game Boy, Technic, Botanicals) are more likely to sell out than get cheaper, so buy those now.\n\n### Is LEGO cheaper on Amazon or at the LEGO Store?\n\nAmazon is usually cheaper on current sets because the LEGO Store sells at full price. The LEGO Store gives VIP points and has exclusive sets that Amazon doesn't sell.\n\n### When should I order LEGO for Christmas?\n\nAim for around 18 December for standard delivery; Prime next-day usually runs to 22 or 23 December. See our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/).\n\nSee also: [LEGO sets for adults](/guides/lego-gifts-for-adults-uk/), [stocking fillers for kids](/guides/stocking-fillers-for-kids/) and our [Christmas gift guides](/christmas-gifts/)."
 }

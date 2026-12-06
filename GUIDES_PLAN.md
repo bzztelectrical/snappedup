@@ -8,10 +8,10 @@
 - [x] airpods-black-friday-deals-2026 (6 Dec) (ChatGPT #3 lander; AirPods 4 + Max still "wait")
 - [x] kindle-black-friday-deals-2026 (6 Dec) (6 of 7 "wait": lead with what's worth buying now)
 - [x] echo-dot-deals-uk (6 Dec) (all "wait": Echo Pop £59.55, Dot £94.99 today)
-- [ ] fire-tv-stick-deals-uk (John Lewis cards stale; 4K Select £64.99, 4K Max £99.99)
-- [ ] dyson-black-friday-deals-2026 / dyson-v15-deals-uk
-- [ ] lego-black-friday-deals-2026
-- [ ] air-fryer-deals-uk + air-fryer-black-friday-deals-2026
+- [x] fire-tv-stick-deals-uk (6 Dec evening: 5 Amazon cards, 4K Select £64.99 lead)
+- [x] dyson-black-friday-deals-2026 / dyson-v15-deals-uk (6 Dec evening: 9 + 5 Amazon cards; NO V15 price in API: find a V15 Detect ASIN and add it)
+- [x] lego-black-friday-deals-2026 (6 Dec evening: 10 Amazon cards, Game Boy £40.99 lead; Death Star UCS dropped, no API price)
+- [x] air-fryer-deals-uk + air-fryer-black-friday-deals-2026 (6 Dec evening: all brands / Ninja-only split, Crispi £95.04 lead)
 - [ ] ninja-black-friday-deals-2026, ninja-creami-deals-uk, ninja-slushi-deals-uk
 - [ ] ring-doorbell-black-friday-deals-2026 (Ring Battery 2K £79.99), home-security-deals-uk (Blink Outdoor 4 £189.99)
 - [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, garmin, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
@@ -26,7 +26,7 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 - [x] stocking fillers for women → DONE 5 Dec Google run: /guides/stocking-fillers-for-women/ (10 Amazon cards, 5 Dec prices), linked from stocking-fillers-for-adults-uk + christmas-gifts-for-women-2026
 - [x] what to get my husband for christmas → DONE 5 Dec Google run: /guides/what-to-get-my-husband-for-christmas/ (10 Amazon cards), linked from christmas-gifts-for-men-2026
 - [x] best christmas gifts for wife 2026 → DONE 5 Dec Google run: /guides/best-christmas-gifts-for-wife-2026/ (10 Amazon cards, Airwrap Origin lead), linked from christmas-gifts-for-women-2026
-- [ ] secret santa gifts for women (have only "under £10")
+- [x] secret santa gifts for women → DONE 6 Dec evening: /guides/secret-santa-gifts-for-women/ (10 Amazon cards £8–£19.95), linked from secret-santa-gifts-under-10 + stocking-fillers-for-women
 - [ ] secret santa gifts for men
 - [ ] secret santa gifts for coworkers / funny
 - [ ] stocking fillers for teenage boys / teenage girls
