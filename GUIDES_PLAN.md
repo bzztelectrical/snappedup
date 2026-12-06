@@ -5,9 +5,9 @@
 - [x] ninja-double-stack-deals-uk (5 Dec)
 - [x] ipad-deals-uk (5 Dec)
 - [x] apple-watch-deals-uk (5 Dec, prices only — finish format)
-- [ ] airpods-black-friday-deals-2026 (ChatGPT #3 lander; AirPods 4 + Max still "wait")
-- [ ] kindle-black-friday-deals-2026 (6 of 7 "wait": lead with what's worth buying now)
-- [ ] echo-dot-deals-uk (all "wait": Echo Pop £59.55, Dot £94.99 today)
+- [x] airpods-black-friday-deals-2026 (6 Dec) (ChatGPT #3 lander; AirPods 4 + Max still "wait")
+- [x] kindle-black-friday-deals-2026 (6 Dec) (6 of 7 "wait": lead with what's worth buying now)
+- [x] echo-dot-deals-uk (6 Dec) (all "wait": Echo Pop £59.55, Dot £94.99 today)
 - [ ] fire-tv-stick-deals-uk (John Lewis cards stale; 4K Select £64.99, 4K Max £99.99)
 - [ ] dyson-black-friday-deals-2026 / dyson-v15-deals-uk
 - [ ] lego-black-friday-deals-2026
