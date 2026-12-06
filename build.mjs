@@ -600,12 +600,15 @@ fs.cpSync(path.join(ROOT, "static"), OUT, { recursive: true });
 function postTeaser(p) {
   const n = (p.deals || []).length;
   const pic = (p.deals || []).find((d) => amzAttr(d) && !d.soldOut);
-  return `<a class="teaser ${p.type}${pic ? " has-pic" : ""}" href="${postUrl(p)}"${pic ? amzAttr(pic) : ""}>
+  // 6 Dec (owner): every card offers "take me to the Amazon deal" straight away, or read the article.
+  const go = topAmazonPick(p.deals) || pic;
+  const btns = go ? `<div class="teaser-btns"><a class="btn btn-amz" href="${esc(affiliate(go.url))}" rel="sponsored nofollow noopener" target="_blank">Take me to the Amazon deal →</a><a class="btn btn-read" href="${postUrl(p)}">Read the ${p.type === "guide" ? "guide" : "article"}</a></div>` : "";
+  return `<div class="teaser-wrap${go ? " has-btns" : ""}"><a class="teaser ${p.type}${pic ? " has-pic" : ""}" href="${postUrl(p)}"${pic ? amzAttr(pic) : ""}>
   ${pic ? `<span class="teaser-img" aria-hidden="true"></span>` : ""}
   <span class="teaser-meta">${LABEL[p.type] || "Daily deals"} · ${p.type === "guide" ? "Updated " + shortDate(p.updated || p.date) : shortDate(p.date)}${n ? ` · ${n} picks` : ""}</span>
   <span class="teaser-title">${esc(p.title)}</span>
   <span class="teaser-desc">${esc(p.description)}</span>
-</a>`;
+</a>${btns}</div>`;
 }
 
 // Related guides: score by shared title words, newest-updated first
