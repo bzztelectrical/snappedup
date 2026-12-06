@@ -8,6 +8,12 @@
 - **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
 - **Traffic sources:** Google first (fresh pages + price refreshes every day), TikTok/Instagram reels 1/day. Pinterest 1 pin/day (owner 4 Dec; 55 impressions, 2 clicks in 30 days).
 
+## THE ONE METRIC ON THE PAGE (owner 6 Dec 09:37)
+"The content of the website is the mechanism to get traffic to the website; once they're on the website we don't really care what they look at — the objective is to get them into Amazon so we get the buying window of anything they buy."
+- Every page's job is a click into Amazon (any product, or Amazon's deals page): the 24-hour cookie earns on the whole basket.
+- Measure: Amazon clicks ÷ visits (Associates clicks vs Cloudflare visits). 5 Dec: 72/241 = 30%. Target 60%+.
+- Built 6 Dec: clickable product names, a sticky "Top pick … View on Amazon" bar on every page (generic "Amazon deals today" off guides), "Amazon deals today" header button, and a "See all X on Amazon / Today's Amazon deals" block after every guide's cards. All links tagged, labelled and rel="sponsored"; no cookie stuffing, no hidden or automatic redirects.
+
 ## CHATGPT PLAN (owner 5 Dec 20:15: "get loads more from ChatGPT whilst Google and stuff builds")
 **Evidence:** ChatGPT is ~90% of visits (5 Dec 24h: /src/chatgpt/ 209 of 233). It lands people on single-product "X deals" pages: PS5 49 views, Switch 2 34, AirPods 25, Ninja Double Stack 18, TV. Mostly iPhone ChatGPT app. ChatGPT search leans on Bing's index, so Bing coverage = ChatGPT eligibility.
 **Every day, without fail:**

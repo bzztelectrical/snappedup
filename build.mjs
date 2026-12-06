@@ -168,7 +168,7 @@ function dealCard(d) {
     <span class="retailer">${esc(d.retailer || "")}</span>
     ${d.verdict ? `<span class="verdict v-${esc((d.verdictLevel || "good").toLowerCase())}">${esc(d.verdict)}</span>` : ""}
   </div>
-  <h3 class="deal-name">${esc(d.name)}</h3>
+  <h3 class="deal-name"><a href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${esc(d.name)}</a></h3>
   ${d.liveNote ? `<p class="deal-live">${esc(d.liveNote)}</p>` : d.checked ? `<p class="deal-live ok">✓ Amazon price checked ${esc(d.checked)}</p>` : ""}
   ${d.note ? `<p class="deal-note">${inline(d.note)}</p>` : ""}
   <div class="deal-bottom">
@@ -329,6 +329,25 @@ const signupBox = (where) => site.email && site.email.kitFormId ? `<aside class=
 </aside>` : "";
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
 
+// 6 Dec (owner): "the content is the mechanism to get traffic… the objective is to get them into Amazon so we get the
+// buying window of anything they buy". Every page gets clearly labelled, genuine routes into Amazon (tagged links only).
+const AMZ_DEALS = affiliate("https://www.amazon.co.uk/deals");
+const amzSearch = (q) => affiliate(`https://www.amazon.co.uk/s?k=${encodeURIComponent(q).replace(/%20/g, "+")}`);
+function topAmazonPick(list = []) {
+  return list.filter((d) => /amazon\.co\.uk/.test(d.url || "") && !d.soldOut && d.verdictLevel !== "wait" && typeof d.price === "number")[0];
+}
+function stickyAmazon(p) {
+  const t = p && topAmazonPick(p.deals);
+  const href = t ? affiliate(t.url) : AMZ_DEALS;
+  const label = t ? `<span class="sa-name">Top pick: ${esc(t.name)}</span><span class="sa-price">${gbp(t.price)}</span>` : `<span class="sa-name">Amazon's deals today</span>`;
+  return `<a class="sticky-amz" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${label}<span class="sa-btn">View on Amazon →</span></a>`;
+}
+function amazonMore(p) {
+  const q = p.amazonQuery || String(p.slug || "").replace(/^guide-/, "").split("-").filter((w) => !/^(black|friday|cyber|monday|deals?|uk|20\d\d|best|cheapest|prices?|today|sale|sales|vs|review|free|trial|when|is|the|guide)$/.test(w)).join(" ").trim();
+  const skipQ = /^(after|amazon|argos|boots|currys|very|hamleys|broadband|full fibre broadband|sim only|christmas last posting dates|amazon boxing day|boxing day|amazon prime|prime student|prime video|amazon music unlimited|audible|audible kindle unlimited|kindle unlimited)$/.test(q);
+  return `<div class="amz-more"><p><strong>Not quite what you're after?</strong> Amazon's prices change through the day.</p><div class="amz-more-btns">${q && !skipQ ? `<a class="btn btn-amz" href="${esc(amzSearch(q))}" rel="sponsored nofollow noopener" target="_blank">See all ${esc(q)} on Amazon →</a>` : ""}<a class="btn btn-amz-alt" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank">Today's Amazon deals →</a></div></div>`;
+}
+
 function layout({ title, seoTitle, description, pathname, body, type = "website", jsonld, image }) {
   const fullTitle = seoTitle ? seoTitle : title ? (title.length > 48 ? title : `${title} | ${site.name}`) : `${site.name} | ${site.tagline}`;
   const ogImage = image || `${site.url}/og.png`;
@@ -364,7 +383,7 @@ ${topBanner}
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span>Snapped&nbsp;Up</a>
-    ${site.email && site.email.kitFormId && !NO_SIGNUP.includes(pathname) ? `<a class="nav-cta" href="#signup">${iconSvg("mail", 18)}<span>Free deals email</span></a>` : ""}
+    <a class="nav-cta nav-amz" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank"><span>Amazon deals today →</span></a>
     <nav>
       <a href="/deals/">Daily deals</a>
 ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK)).map((h) => `      <a href="/${h.slug}/">${esc(h.navLabel || h.title)}</a>`).join("\n")}
@@ -429,6 +448,7 @@ if(r.indexOf('snappedupdeals')>=0)return;var s=
 r?'other-site':m?'other-app':/iPhone|iPad/.test(u)?'direct-iphone':/Android/.test(u)?'direct-android':'direct-desktop';
 sessionStorage.setItem('su_src',s);var f=document.createElement('iframe');f.src='/src/'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;(document.body||document.documentElement).appendChild(f);}catch(e){}})();
 </script>
+${body.includes('class="sticky-amz"') ? "" : stickyAmazon(null)}
 </body>
 </html>`;
 }
@@ -611,6 +631,8 @@ for (const p of posts) {
   <div class="prose lede">${md(p.intro || "")}</div>
   ${(p.__ads = bountyAds(p)).top}
   ${deals(p.deals)}
+  ${p.type === "guide" ? amazonMore(p) : ""}
+  ${stickyAmazon(p.type === "guide" ? p : null)}
   ${p.type === "guide" ? signupBox("post") : ""}
   ${p.body ? `<div class="prose">${md(p.body)}</div>` : ""}
   ${p.__ads.bottom}
