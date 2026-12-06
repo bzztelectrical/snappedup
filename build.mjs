@@ -393,6 +393,15 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
     </nav>
   </div>
 </header>
+<div class="amz-strip"><div class="wrap amz-strip-in">
+  <form class="amz-search" action="https://www.amazon.co.uk/s" method="get" target="_blank" rel="sponsored">
+    <input type="hidden" name="tag" value="${esc((site.affiliate || {}).amazonTag || "")}">
+    <input type="search" name="k" placeholder="Search Amazon…" aria-label="Search Amazon" required>
+    <button type="submit">Search Amazon</button>
+  </form>
+  <a class="xmas-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank"><span class="xd"></span> Free one-day delivery with a Prime free trial →</a>
+</div></div>
+<script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?'🎄 '+n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
 ${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}

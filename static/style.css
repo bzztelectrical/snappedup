@@ -379,3 +379,13 @@ body{padding-bottom:76px}
 .teaser-btns{display:flex;gap:8px;padding:0 18px 16px;flex-wrap:wrap}
 .teaser-btns .btn{flex:1 1 auto;justify-content:center;text-align:center;font-size:.92rem;padding:.6rem .8rem}
 .btn-read{background:transparent;color:var(--ink)!important;border:1.5px solid var(--line)}
+
+/* 6 Dec: Amazon search box + Prime trial strip under the header on every page */
+.amz-strip{background:#232f3e;color:#fff;padding:8px 0}
+.amz-strip-in{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.amz-search{display:flex;flex:1 1 320px;min-width:0;border-radius:10px;overflow:hidden;background:#fff}
+.amz-search input[type=search]{flex:1;min-width:0;border:0;padding:.6rem .8rem;font-size:1rem;color:#0f1111;background:#fff;outline:none}
+.amz-search button{border:0;background:#febd69;color:#0f1111;font-weight:800;padding:0 .9rem;cursor:pointer;white-space:nowrap}
+.xmas-prime{color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;white-space:nowrap}
+.xmas-prime:hover{text-decoration:underline;color:#ffd814}
+@media(max-width:640px){.xmas-prime{font-size:.82rem;white-space:normal}}
