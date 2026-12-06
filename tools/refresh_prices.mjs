@@ -26,7 +26,14 @@ for (const k of [...keys].sort()) {
   try {
     const r = await fetch(`https://snappedupdeals.co.uk/api/amz?${t}=${encodeURIComponent(v)}`, { headers: { "User-Agent": "Mozilla/5.0 (SnappedUp price refresh)" } });
     const j = await r.json();
-    if (j.ok && j.price != null) { out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80) }; ok++; }
+    if (j.ok && j.price != null) {
+      // 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
+      const day = new Date().toISOString().slice(0, 10);
+      const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
+      h.push([day, j.price]);
+      out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || (out[k] && out[k].asin) || undefined, h: h.slice(-30) };
+      ok++;
+    }
     else { fail++; if (/paused|rate/.test(j.error || "")) { console.log("stopping:", j.error); break; } }
   } catch (e) { fail++; }
   await new Promise((r) => setTimeout(r, 1200));

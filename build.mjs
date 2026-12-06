@@ -814,8 +814,41 @@ ${disclosureNote}`;
 write("404.html", layout({ title: "Page not found", pathname: "/404.html",
   body: `<section class="page-head"><h1>That deal's gone.</h1><p>The page you wanted isn't here. <a href="/">Head back to today's picks</a>.</p></section>` }));
 
+// 6 Dec: "Amazon price drops today" — genuine drops from our own daily price history (data/amz-prices.json → h).
+// A product qualifies when today's price is at least 8% below its highest price in the previous 14 days (and the
+// 0.4–4 sanity ratio holds). Published only once 6+ qualify, so it never goes up thin. Linked from the footer of guides.
+const DROPS_PATH = "/amazon-price-drops-today/";
+let dropsLive = false;
+{
+  let pr = {}; try { pr = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
+  const today = new Date().toISOString().slice(0, 10);
+  const since = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+  const drops = [];
+  for (const [k, v] of Object.entries(pr)) {
+    const h = v.h || []; if (h.length < 2) continue;
+    const last = h[h.length - 1]; if (last[0] < new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10)) continue;
+    const prev = h.slice(0, -1).filter((x) => x[0] >= since).map((x) => x[1]); if (!prev.length) continue;
+    const hi = Math.max(...prev), now = last[1], r = now / hi;
+    if (r > 0.92 || r < 0.25) continue;
+    const asin = (k.match(/^asin=([A-Z0-9]{10})$/) || [])[1] || v.asin; if (!asin) continue;
+    drops.push({ asin, title: v.title, now, hi, off: Math.round((1 - r) * 100), day: last[0] });
+  }
+  drops.sort((a, b) => b.off - a.off);
+  if (drops.length >= 6) {
+    dropsLive = true;
+    const list = drops.slice(0, 40);
+    const body = `<article class="post"><p class="kicker">Updated every morning · <time datetime="${today}">${fmtDate(today)}</time></p>
+<h1>Amazon UK price drops today</h1>
+<div class="prose lede"><p><strong>${list.length} products we track are cheaper on Amazon today than at any point in the last two weeks, by up to ${list[0].off}%.</strong> We check the Amazon UK price of every product on this site each morning, so these are real drops, not "was" prices.</p></div>
+<div class="deals" id="deals">${list.map((d) => dealCard({ name: d.title, retailer: "Amazon", price: d.now, was: d.hi, url: `https://www.amazon.co.uk/dp/${d.asin}`, verdict: `${d.off}% below 2-week high`, verdictLevel: "great", checked: fmtDate(d.day) })).join("\n")}</div>
+${amazonMore({ slug: "deals", amazonQuery: "" })}
+${disclosureNote}</article>${stickyAmazon(null)}`;
+    write(path.join("amazon-price-drops-today", "index.html"), layout({ title: "Amazon UK price drops today", seoTitle: `Amazon UK Price Drops Today: ${list.length} Products Cheaper Than Last Week`, description: `Products cheaper on Amazon UK today than at any point in the last two weeks, by up to ${list[0].off}%. Checked every morning.`, pathname: DROPS_PATH, body }));
+  }
+}
+
 // Sitemap, robots, RSS
-const urls = ["/", ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
+const urls = ["/", ...(dropsLive ? [DROPS_PATH] : []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
 write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);

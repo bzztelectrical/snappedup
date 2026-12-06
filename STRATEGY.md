@@ -8,6 +8,21 @@
 - **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
 - **Traffic sources:** Google first (fresh pages + price refreshes every day), TikTok/Instagram reels 1/day. Pinterest 1 pin/day (owner 4 Dec; 55 impressions, 2 clicks in 30 days).
 
+## WORKING STYLE (owner 6 Dec 21:12)
+"Stop asking me for approval, that slows things down" and "you're meant to be the pinnacle of intelligence and I seem to be the one coming up with most of the ideas".
+- Decide and ship. Report what was done, not options. The only thing that still needs the owner's yes is sending emails or messages to other people (one yes per outreach batch, kept to a single line).
+- Every daily run must ship at least ONE new idea of our own aimed at the weakest number, from the IDEAS PIPELINE below, and add a fresh idea to it.
+
+## IDEAS PIPELINE (Claude's own; execute, don't ask)
+- [x] 6 Dec: Amazon search box under the header on every page (tagged search; any purchase after it earns).
+- [x] 6 Dec: Christmas countdown + Prime free trial strip (Prime trial bounty; free one-day delivery is the December hook).
+- [x] 6 Dec: daily price history in data/amz-prices.json → auto page /amazon-price-drops-today/ (goes live by itself once 6+ genuine drops ≥8% vs 14-day high exist). Then: add to nav, submit to Bing/GSC, pin it, make it the "Take me to the deal" target for daily posts.
+- [ ] Amazon app-friendly links for iPhone visitors (most traffic is iPhone ChatGPT app): test whether amazon.co.uk/dp links open the app from the ChatGPT in-app browser; if not, add a "Open in Amazon app" link variant.
+- [ ] "Best X under £Y" and "X vs Y" pages for the products ChatGPT already sends us (PS5 vs Switch 2, AirPods 5 vs Pro 3, Kindle vs Paperwhite exists) — comparison questions are what people ask ChatGPT.
+- [ ] Gift-finder page: "gifts for [who] under £[budget]" quick picker, every result an Amazon link (high-intent December traffic, one tap to Amazon).
+- [ ] Weekly "Amazon's top 10 gifts this week" from Movers & Shakers, refreshed every Monday (fresh, citable, ChatGPT/Bing-friendly).
+- [ ] Re-cut the stocking-fillers reel with current prices; every new reel built from same-day API prices.
+
 ## THE ONE METRIC ON THE PAGE (owner 6 Dec 09:37)
 "The content of the website is the mechanism to get traffic to the website; once they're on the website we don't really care what they look at — the objective is to get them into Amazon so we get the buying window of anything they buy."
 - Every page's job is a click into Amazon (any product, or Amazon's deals page): the 24-hour cookie earns on the whole basket.
