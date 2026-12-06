@@ -1,91 +1,117 @@
 {
   "type": "guide",
   "date": "2026-11-07",
-  "updated": "2026-11-07",
+  "updated": "2026-12-06",
   "slug": "christmas-gifts-for-him-under-50",
-  "seoTitle": "Christmas Gifts for Him Under £50 UK 2026: 8 Ideas",
+  "seoTitle": "Christmas Gifts for Him Under £50 UK 2026: 11 Ideas",
   "tags": [
-    "gifts"
+    "gifts",
+    "christmas"
   ],
-  "title": "Christmas gifts for him under £50: 8 checked ideas for 2026",
-  "description": "Eight Christmas 2026 gifts for him under £50, from a half-price Versace aftershave to a Philips OneBlade, with prices checked on 6 November.",
-  "intro": "**Our top Christmas gift for him under £50 is Versace L'Homme 100ml eau de toilette at £39, half its usual £78 at LOOKFANTASTIC.** For something practical, the Philips OneBlade 360 is £39.34 on Amazon, and a JBL Go 5 speaker is £34 at Currys.\n\nEvery price below comes from sources dated 6 November 2026. Aftershave and gift sets tend to sell out rather than get cheaper, so buy those now. Tech and gadgets may dip a little on Black Friday (27 November), and we've said where it's worth waiting.",
+  "title": "Christmas gifts for him under £50: 11 ideas checked today (2026)",
+  "description": "11 Christmas gifts for him under £50, from Sony earbuds at £29.99 to a LEGO Sauron's Helmet at £43.99, with Amazon prices checked 6 December 2026.",
+  "intro": "**Our top Christmas gift for him under £50 is Sony's WF-C510 wireless earbuds at £29.99 on Amazon.** For a film or fantasy fan, LEGO's Sauron's Helmet is £43.99, about a third off; for a gamer, an Xbox Wireless Controller is £49.99; and for a stocking filler, the LEGO Back to the Future Time Machine is £14.99.\n\nEvery price below is Amazon's on 6 December 2026. Black Friday has ended, so we've only kept gifts at a fair price today; Prime gets you faster delivery in the run-up to Christmas. Want a bigger budget? See our full [Christmas gifts for men 2026](/guides/christmas-gifts-for-men-2026/) list.",
   "deals": [
     {
-      "name": "Versace L'Homme eau de toilette 100ml",
-      "retailer": "LOOKFANTASTIC",
-      "price": 39,
-      "was": 78,
-      "url": "https://www.lookfantastic.com/p/versace-l-homme-eau-de-toilette-100ml/11429114/",
+      "name": "Sony WF-C510 Wireless Earbuds",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/s?k=Sony+WF-C510",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£29.99 at Amazon on 6 December. Small, light earbuds from a brand he'll recognise, with a long battery life. The safest tech gift under £30."
+    },
+    {
+      "name": "LEGO Icons The Lord of the Rings: Sauron's Helmet (11373)",
+      "retailer": "Amazon",
+      "price": 43.99,
+      "was": 64.99,
+      "url": "https://www.amazon.co.uk/s?k=LEGO+Sauron's+Helmet",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Half price on a big 100ml bottle of a classic, slightly powdery men's scent. A safe pick for a dad or older brother who likes something smart rather than sporty."
+      "note": "£43.99 at Amazon on 6 December, about a third off. A one-evening build that ends up on a shelf, for any Tolkien fan."
     },
     {
-      "name": "Philips OneBlade 360",
+      "name": "Xbox Wireless Controller (Carbon Black)",
       "retailer": "Amazon",
-      "price": 54.99,
-      "url": "https://www.amazon.co.uk/s?k=Philips+OneBlade+360",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £54.99, up from £39.34 when we last checked, so wait for a drop unless you need it for Christmas. One tool that trims, edges and shaves, with a flexible head that follows the jaw. Good for anyone who keeps stubble or a short beard."
-    },
-    {
-      "name": "Montblanc Explorer Platinum eau de parfum",
-      "retailer": "Very",
-      "price": 31,
-      "url": "https://www.very.co.uk/montblanc-explorer-platinum-eau-de-parfum/1600883689.prd",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/s?k=Xbox+Wireless+Controller",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "A fresh, woody scent from a name people recognise, for £31. Our source didn't give the bottle size at this price, so check it on the page before you buy."
+      "note": "£49.99 at Amazon on 6 December. Works with Xbox and Windows PCs, so it's a safe pick for a PC gamer too. A second pad means he can play with someone else."
     },
     {
-      "name": "JBL Go 5 portable Bluetooth speaker",
-      "retailer": "Currys",
-      "price": 34,
-      "was": 39.99,
-      "url": "https://www.currys.co.uk/search?q=JBL+Go+5",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Pocket-sized and waterproof, for the shower, the garage or a weekend away. It's only a small saving, so it could dip further on Black Friday."
-    },
-    {
-      "name": "Renpho massage gun",
+      "name": "LEGO Technic Ferrari FXX K (42212)",
       "retailer": "Amazon",
-      "price": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Renpho+massage+gun",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £32.24 when we last checked, so wait for a drop unless you need it for Christmas. For runners, gym-goers or anyone with stiff shoulders from a desk job. Renpho sells a few models, so check the one you pick is the £32.24 deal."
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0DWDRX69Q",
+      "verdict": "Gift pick",
+      "verdictLevel": "good",
+      "note": "£34.99 at Amazon on 6 December. A proper Technic supercar build for under £35; good for a car fan who used to love LEGO."
     },
     {
-      "name": "LEGO Marvel Advent Calendar",
+      "name": "UGREEN Nexode 100W 4-port USB-C Charger",
       "retailer": "Amazon",
-      "price": 40.59,
-      "url": "https://www.amazon.co.uk/s?k=Lego+Marvel+Advent+Calendar",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £40.59, up from £23.99 when we last checked, so wait for a drop unless you need it for Christmas. 24 small Marvel builds for a grown-up fan, given before 1 December. Lego calendars sell out, so don't wait for Black Friday."
-    },
-    {
-      "name": "Calvin Klein CK IN2U Him eau de toilette 150ml",
-      "retailer": "Very",
-      "price": 21,
-      "url": "https://www.very.co.uk/calvin-klein-ck-in2u-him-150ml-eau-de-toilette/1600296982.prd",
+      "price": 32.99,
+      "url": "https://www.amazon.co.uk/s?k=Ugreen+100W+charger",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "A light, easy everyday scent in a large bottle for £21. Good for a younger brother, a teenager or a Secret Santa with a bigger budget."
+      "note": "£32.99 at Amazon on 6 December. One plug that charges a laptop, phone and earbuds at once, so the drawer of old chargers can go. Unexciting to unwrap, used every day."
     },
     {
-      "name": "JLab Go Air Pop wireless earbuds",
-      "retailer": "Argos",
-      "price": 19.99,
-      "was": 29.99,
-      "url": "https://www.argos.co.uk/search/jlab-go-air-pop/",
+      "name": "INIU 20000mAh 45W Power Bank",
+      "retailer": "Amazon",
+      "price": 27.54,
+      "url": "https://www.amazon.co.uk/s?k=INIU+20000mAh+45W+power+bank",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Basic, light earbuds for the gym or commute, for under £20. Not for audiophiles, but a sensible spare pair that won't matter if they get lost."
+      "note": "£27.54 at Amazon on 6 December. Enough to charge a phone four or five times, and fast enough for a small laptop. For commuters, festival-goers and anyone whose phone dies by 4pm."
+    },
+    {
+      "name": "TriggerPoint GRID Foam Roller (33cm)",
+      "retailer": "Amazon",
+      "price": 34.14,
+      "url": "https://www.amazon.co.uk/s?k=TriggerPoint+GRID+foam+roller+33cm",
+      "verdict": "Gift pick",
+      "verdictLevel": "good",
+      "note": "£34.14 at Amazon on 6 December. The foam roller physios recommend, for runners, gym-goers and anyone with tight legs or back. More in [gifts for runners](/guides/gifts-for-runners-uk/)."
+    },
+    {
+      "name": "Oral-B iO2 Electric Toothbrush (Night Black)",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO2+Night+Black",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£34.99 at Amazon on 6 December, with a travel case. A real upgrade from a manual brush, and a present he'll use twice a day."
+    },
+    {
+      "name": "Ticket to Ride Europe board game",
+      "retailer": "Amazon",
+      "price": 30,
+      "url": "https://www.amazon.co.uk/s?k=Ticket+to+Ride+Europe+board+game",
+      "verdict": "Gift pick",
+      "verdictLevel": "good",
+      "note": "£30 at Amazon on 6 December. One of the best family board games for Christmas afternoon: easy to learn, 2 to 5 players."
+    },
+    {
+      "name": "Xact Men's Quarter-Zip Reindeer Christmas Jumper (Ecru)",
+      "retailer": "Amazon",
+      "price": 27.99,
+      "url": "https://www.amazon.co.uk/dp/B08JMB4MDC",
+      "verdict": "Seasonal pick",
+      "verdictLevel": "good",
+      "note": "£27.99 at Amazon on 6 December. A smarter-than-usual Christmas jumper he can wear all December, including Christmas Jumper Day on Thursday 10 December. Check the size on the listing."
+    },
+    {
+      "name": "LEGO Speed Champions Back to the Future Time Machine (77256)",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B0FPXDXXYR",
+      "verdict": "Gift pick",
+      "verdictLevel": "good",
+      "note": "£14.99 at Amazon on 6 December. The DeLorean as a small LEGO build: a perfect stocking filler for a film fan."
     }
   ],
-  "body": "**New for 4 December:** our full list of [Christmas gifts for men 2026](/guides/christmas-gifts-for-men-2026/), from Sony noise-cancelling headphones to a Garmin running watch, with Amazon prices checked daily.\n\n## How to choose a gift for him under £50\n\nStart with what he already uses. A man who has worn the same aftershave for ten years will be happier with a bigger bottle of it than with something new. Someone who shaves or trims every day will use a better grooming tool far more than a gadget that sits in a drawer. If you don't know his tastes, go for something with a clear use: a speaker, earbuds or a massage gun.\n\nUnder £50 is the price band where brand names matter most. Half-price designer aftershave looks far more generous than its price, while cheap no-name gadgets often look cheap. That's why most of our picks are recognisable brands at a reduced price, not budget alternatives.\n\n## Which gifts are worth buying now\n\n**Aftershave:** buy now. Big-name men's fragrances are already 25% to 50% off at LOOKFANTASTIC, Boots, The Perfume Shop and Very, and the most popular sizes go out of stock in December. Versace L'Homme at £39 for 100ml and Burberry Hero eau de parfum at £53 for 50ml (a little over budget, at Boots) are both strong prices. Our [perfume gift set guide](/guides/perfume-gift-sets-black-friday-2026/) covers boxed sets too.\n\n**Grooming:** the Philips OneBlade 360 at just under £40 is a good price. It has sometimes been a few pounds cheaper in big sales, so it's fine to wait for Black Friday if you're not in a rush, but the saving will be small.\n\n**Tech:** small speakers and earbuds get modest Black Friday cuts. The JBL Go 5 at £34 and JLab earbuds at £19.99 are fair now. If you'd like to spend a bit more, our [AirPods Black Friday guide](/guides/airpods-black-friday-deals-2026/) has the target prices.\n\n**Advent calendars:** buy now. They're only useful before 1 December and sell out quickly. See our [Lego advent calendar 2026 guide](/guides/lego-advent-calendar-2026/).\n\n## Good prices to aim for\n\n- Designer aftershave, 100ml eau de toilette: under £45 is good, under £40 is excellent\n- Philips OneBlade 360: under £40\n- JBL Go 5: £30 to £35\n- Lego Marvel advent calendar: under £24\n\n## When prices usually drop\n\nMost gift prices bottom out in the week before Black Friday (27 November) and over Cyber Monday (30 November). After that, fragrance and gift sets start selling out, and prices on what's left often go back up until the Boxing Day sales. Our [when is Black Friday 2026 guide](/guides/when-is-black-friday-2026-uk/) lists every retailer's sale dates, and the [Christmas gift guides](/christmas-gifts/) hub has ideas for everyone else on your list, including [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n### What is a good Christmas gift for a man under £50?\n\nA bottle of designer aftershave he already likes is hard to beat, as many are half price in November. Practical grooming tools, like the Philips OneBlade, and small Bluetooth speakers are also popular.\n\n### Should I buy Christmas presents before Black Friday?\n\nFor things that sell out, like fragrance, gift sets and advent calendars, yes. For gadgets and electricals, waiting until the week of 27 November may save a few pounds, especially at Amazon.\n\n### Is half-price aftershave genuine?\n\nAt big retailers like Boots, LOOKFANTASTIC, The Perfume Shop and John Lewis, yes. Avoid marketplace sellers with prices far below everyone else, as fakes are common.\n\n### When is the last order date for Christmas delivery?\n\nRetailers usually publish these in early December, with standard delivery cut-offs around 18 to 20 December. Order sooner for anything that's selling well."
+  "body": "## How to choose a gift for him under £50\n\nStart with what he already does. Someone who goes running will use a foam roller more than a gadget that sits in a drawer; a gamer always needs another controller; a man with a dead phone by mid-afternoon will thank you for a power bank. If you don't know his tastes, pick something with a clear use, like earbuds or a charger, or something to do on Christmas Day, like a board game or a LEGO build.\n\nUnder £50 is the price band where brand names matter most. A Sony, LEGO or Oral-B box looks more generous than its price, while cheap no-name gadgets often look cheap. That's why every pick here is a brand people recognise.\n\n## Gift ideas by type\n\n**Tech:** the **Sony WF-C510** earbuds (£29.99) are the safest choice. The **UGREEN 100W charger** (£32.99) and **INIU 20000mAh power bank** (£27.54) are practical presents that get used daily. For gamers, the **Xbox Wireless Controller** (£49.99) works with PCs as well as Xbox. More ideas in [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n**LEGO for grown-ups:** **Sauron's Helmet** (£43.99) and the **Technic Ferrari FXX K** (£34.99) are display pieces he can build on Boxing Day. The **Back to the Future Time Machine** (£14.99) is the stocking filler. See [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/).\n\n**Health and fitness:** the **TriggerPoint GRID foam roller** (£34.14) for runners and gym-goers, and the **Oral-B iO2** toothbrush (£34.99) for everyone else.\n\n**Christmas Day:** **Ticket to Ride Europe** (£30) for the family and an Xact **quarter-zip Christmas jumper** (£27.99) for the man who'll actually wear one.\n\n**Aftershave:** big-name fragrances make strong under-£50 gifts, but prices change daily and the best sizes sell out; our [perfume gift set guide](/guides/perfume-gift-sets-black-friday-2026/) has the sets. For readers and commuters, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift.\n\n## Good prices to aim for\n\n- Sony WF-C510 earbuds: £30 or less\n- Xbox Wireless Controller: under £50 (it is sometimes £40 in big sales)\n- 20000mAh fast-charging power bank from a known brand: under £30\n- Oral-B iO2: under £40\n\n## When to buy\n\nNow, if it's a Christmas present. After Black Friday most prices went back up a little, and they rarely fall again before the Boxing Day sales. Popular sizes and colours start selling out in mid-December. Check our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) before you leave it late, and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/) for today's biggest price drops. The [Christmas gift guides](/christmas-gifts/) hub has ideas for everyone else on your list, including [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n### What is a good Christmas gift for a man under £50?\n\nSomething he'll use: wireless earbuds like the Sony WF-C510 (£29.99), a fast charger or power bank, a games controller, or a LEGO set for adults like Sauron's Helmet (£43.99).\n\n### What can I get my boyfriend for Christmas under £50?\n\nLEGO for adults, good earbuds or a board game you can play together all work well. See our [gifts for boyfriend guide](/guides/gifts-for-boyfriend-christmas-2026/) for more.\n\n### Are Black Friday prices still on for Christmas?\n\nA few. Black Friday ended on 30 November and most prices went back up slightly, but Sauron's Helmet and the Sony earbuds are still at or near their sale prices.\n\n### When is the last order date for Christmas delivery?\n\nRoyal Mail recommends posting by Friday 18 December for 2nd Class and Monday 21 December for 1st Class. Shops set their own cut-offs; our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) lists them.\n"
 }
