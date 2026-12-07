@@ -26,7 +26,8 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 - Generator: tools/new_pages_1207.py is the template (page() helper: short answer, which-to-buy list, FAQs, see-also, Amazon cards). Copy it to tools/new_pages_<MMDD>.py with that day's pages.
 - New pages go straight into Bing URL submission (100/day) and get linked from 1–2 related existing pages.
 - 7 Dec: 20 new pages shipped (PlayStation Portal, Quest 3S, Beats, Sony, Bose, Nespresso, Shark FlexStyle, toothbrushes, straighteners, LEGO Star Wars, LEGO Harry Potter, Squishmallows, Stanley, Switch 2 games, PS5 games, JBL, Galaxy Buds, AirTag, PS5 vs Switch 2, AirPods 5 vs Pro 3).
-- Next ideas: Xbox, Kindle Scribe, Apple iPhone cases/chargers, Garmin/Fitbit, Ninja Creami vs Slushi, Dyson vs Shark (exists), LEGO Technic, LEGO Icons flowers, Barbie, Hot Wheels, Nerf, Pokémon cards, perfume for him/her, Jo Malone, Charlotte Tilbury, Sol de Janeiro, Hotel Chocolat, Lindt, whisky gifts, gin gifts, slippers (Ugg), Ugg boots, North Face, Crocs, robe/dressing gowns, electric blankets (exists), heated clothes airer (exists), car gadgets, dashcams, Ring vs Blink, Fire TV vs Roku, Echo Show vs Nest Hub, Tile vs AirTag, Kindle vs Kobo, best tablet for kids, best headphones for kids, gifts for 13 year olds, gifts for 16 year olds, gifts for nurses, gifts for teachers.
+- 7 Dec evening: 13 more (whisky, drinks, chocolate, aftershave, perfume, board games, LEGO Botanicals, Echo Show, Kindle Scribe, Kindle vs Kobo, kids' tablets, dash cams, Xbox gifts).
+- Next ideas: Xbox consoles (need real ASINs), Apple iPhone cases/chargers, Garmin/Fitbit, Ninja Creami vs Slushi, Dyson vs Shark (exists), LEGO Technic, LEGO Icons flowers, Barbie, Hot Wheels, Nerf, Pokémon cards, perfume for him/her, Jo Malone, Charlotte Tilbury, Sol de Janeiro, Hotel Chocolat, Lindt, whisky gifts, gin gifts, slippers (Ugg), Ugg boots, North Face, Crocs, robe/dressing gowns, electric blankets (exists), heated clothes airer (exists), car gadgets, dashcams, Ring vs Blink, Fire TV vs Roku, Echo Show vs Nest Hub, Tile vs AirTag, Kindle vs Kobo, best tablet for kids, best headphones for kids, gifts for 13 year olds, gifts for 16 year olds, gifts for nurses, gifts for teachers.
 
 ## WORKING STYLE (owner 6 Dec 21:12)
 "Stop asking me for approval, that slows things down" and "you're meant to be the pinnacle of intelligence and I seem to be the one coming up with most of the ideas".
@@ -41,6 +42,9 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 - [ ] "Best X under £Y" and "X vs Y" pages for the products ChatGPT already sends us (PS5 vs Switch 2, AirPods 5 vs Pro 3, Kindle vs Paperwhite exists) — comparison questions are what people ask ChatGPT.
 - [ ] Gift-finder page: "gifts for [who] under £[budget]" quick picker, every result an Amazon link (high-intent December traffic, one tap to Amazon).
 - [ ] Weekly "Amazon's top 10 gifts this week" from Movers & Shakers, refreshed every Monday (fresh, citable, ChatGPT/Bing-friendly).
+- [ ] "Amazon's top toys 2026" page mirroring Amazon's list item by item with live prices (7 Dec evening).
+- [ ] Price-watch block for December basket-fillers (Baileys, Quality Street, Celebrations: today vs last week) on hamper/gift pages (7 Dec evening).
+- [ ] Homepage "biggest /price/ drops today" strip so the 891+ price pages get internal links (7 Dec evening).
 - [ ] Re-cut the stocking-fillers reel with current prices; every new reel built from same-day API prices.
 
 ## THE ONE METRIC ON THE PAGE (owner 6 Dec 09:37)

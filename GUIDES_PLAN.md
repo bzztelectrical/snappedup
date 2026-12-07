@@ -13,11 +13,11 @@
 - [x] lego-black-friday-deals-2026 (6 Dec evening: 10 Amazon cards, Game Boy £40.99 lead; Death Star UCS dropped, no API price)
 - [x] air-fryer-deals-uk + air-fryer-black-friday-deals-2026 (6 Dec evening: all brands / Ninja-only split, Crispi £95.04 lead)
 - [x] ninja-black-friday-deals-2026 (7 Dec)
-- [ ] ninja-creami-deals-uk, ninja-slushi-deals-uk
+- [x] ninja-creami-deals-uk, ninja-slushi-deals-uk (7 Dec evening: Amazon-only, Deluxe £179.99 / FS301UK £170.98 lead)
 - [x] ring-doorbell-black-friday-deals-2026 (7 Dec)
 - [ ] home-security-deals-uk (Blink Outdoor 4 £189.99)
 - [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, garmin, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
-- [ ] NEW: xbox-deals-uk, meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
+- [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
 Owner: "we need to align with what's being searched on Google to increase the traffic." Work top to bottom, 3 a day (Google run + morning run). Title = the exact search + "UK 2026". Amazon picks with today's prices. Tick when done.
