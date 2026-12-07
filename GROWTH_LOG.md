@@ -201,3 +201,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - New (search demand queue): /guides/secret-santa-gifts-for-women/ ("secret santa gifts for women"), 10 Amazon cards £8–£19.95, linked from secret-santa-gifts-under-10 and stocking-fillers-for-women.
 - SKIPPED: Bing URL Submission and GSC indexing requests. This run had no Chrome/browser tools (cloud-only session), so the rebuilt pages rely on IndexNow on deploy. The next run with Chrome should put these 7 URLs first in the Bing submission and request GSC indexing.
 - Judge by: /src/chatgpt/ visits per day (5 Dec: 209). Target 500/day by 12 Dec, 1,000/day by 24 Dec. Also Amazon clicks on Fire TV/Dyson/LEGO/air fryer pages in Associates by 9 Dec.
+
+## 7 Dec 2026: weekly social verdict
+- 7 days: /src/chatgpt/ 489 visits; social (/tt, /ig, /pin) under 10 visits/week combined again. ChatGPT (and the AirPods/Switch 2/PS5/OLED pages it lands on) is the business; social is brand presence only.
+- Decision (owner 4 Dec): 1 post a day each on Pinterest, Instagram, TikTok, nothing more. Pinterest's 1/day is done by the 08:31 review; the old "15 pins/day" instruction is retired.
+- Week 7–13 Dec: 7 reels (tiktok/carousel/w1207, same video per channel with /tt or /ig), no prices on slides; budgets in hooks verified against Amazon API prices of 6 Dec; all picks Amazon. Posted each evening by one 19:00 job (Instagram then TikTok).
+- Judge: /src/tiktok/ + /src/instagram/ + /tt + /ig visits next Monday; if still <10, cut social build time to 30 minutes a week (reuse one template).

@@ -1,0 +1,44 @@
+{
+ "kicker": "CHRISTMAS GIFTS FOR MUM",
+ "hook": "3 gifts for mum that aren't another candle",
+ "sub": "Cosy, calm and clever",
+ "countup": true,
+ "picks": [
+  {
+   "label": "COSY",
+   "shop": "Amazon",
+   "big": "WARM",
+   "name": "Electric heated throw",
+   "line": "Warm on the sofa without heating the whole house."
+  },
+  {
+   "label": "CALM",
+   "shop": "Amazon",
+   "big": "ORCHID",
+   "name": "LEGO Botanicals Orchid",
+   "line": "An evening build that ends up as a flower that never dies."
+  },
+  {
+   "label": "CLEVER",
+   "shop": "Amazon",
+   "big": "ALEXA",
+   "name": "Echo Pop",
+   "line": "Radio, timers and reminders by voice, for the kitchen."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Make it hers",
+  "rows": [
+   "Throw: check it has an auto shut-off",
+   "LEGO Botanicals suit adults who've never built LEGO",
+   "Echo needs home Wi-Fi"
+  ]
+ },
+ "endq": "What's the best gift your mum ever got?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

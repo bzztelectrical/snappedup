@@ -1,0 +1,44 @@
+{
+ "kicker": "GIFTS FOR TEENS",
+ "hook": "3 gifts for teens under £25 they won't roll their eyes at",
+ "sub": "Amazon picks, checked this week",
+ "countup": true,
+ "picks": [
+  {
+   "label": "FOR THE BUS",
+   "shop": "Amazon",
+   "big": "BASS",
+   "name": "Soundcore P20i earbuds",
+   "line": "Wireless earbuds from Anker that sound far better than the price."
+  },
+  {
+   "label": "FOR THE 1% PHONE",
+   "shop": "Amazon",
+   "big": "10K",
+   "name": "Anker 10,000mAh power bank",
+   "line": "Two full phone charges in a pocket-sized brick."
+  },
+  {
+   "label": "FOR THE GAMER",
+   "shop": "Amazon",
+   "img": "../img/dualsense.png",
+   "name": "Minecraft for PS5",
+   "line": "The game every 8 to 15 year old still plays. Disc version."
+  }
+ ],
+ "tip": {
+  "label": "TEEN RULES",
+  "title": "Don't guess the cool thing",
+  "rows": [
+   "Useful beats trendy: chargers and earbuds get used",
+   "Check their console before buying a game",
+   "Gift receipt in the card, always"
+  ]
+ },
+ "endq": "What did you want for Christmas at 15?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

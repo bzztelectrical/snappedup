@@ -1,0 +1,44 @@
+{
+ "kicker": "CHRISTMAS GIFTS FOR DAD",
+ "hook": "3 gifts for dad under £25 he'll actually use",
+ "sub": "Amazon picks, checked this week",
+ "countup": true,
+ "picks": [
+  {
+   "label": "EVERY MORNING",
+   "shop": "Amazon",
+   "img": "../img/oneblade.png",
+   "name": "Philips OneBlade",
+   "line": "Trims, edges and shaves with one tool."
+  },
+  {
+   "label": "NEVER LOSE KEYS",
+   "shop": "Amazon",
+   "big": "AIRTAG",
+   "name": "Apple AirTag",
+   "line": "Clip it to his keys. Finds them with an iPhone."
+  },
+  {
+   "label": "ONE FOR HIM",
+   "shop": "Amazon",
+   "big": "FACE",
+   "name": "Bulldog skincare set",
+   "line": "Face wash, moisturiser and scrub. He'll use it, he just won't buy it."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Check two things",
+  "rows": [
+   "AirTag needs an iPhone",
+   "OneBlade blades last about 4 months",
+   "Gift receipt in the card"
+  ]
+ },
+ "endq": "What does your dad say he wants? (Nothing.)",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

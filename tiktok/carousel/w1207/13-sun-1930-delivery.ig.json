@@ -1,0 +1,44 @@
+{
+ "kicker": "12 DAYS TO CHRISTMAS",
+ "hook": "Don't get caught out by Christmas delivery",
+ "sub": "3 things to do this week",
+ "countup": true,
+ "picks": [
+  {
+   "label": "THIS WEEK",
+   "shop": "Any shop",
+   "big": "ORDER",
+   "name": "Order the big gifts now",
+   "line": "Delivery slows every year in the last week before Christmas."
+  },
+  {
+   "label": "PRIME TRIAL",
+   "shop": "Amazon",
+   "big": "FREE",
+   "name": "30-day Prime free trial",
+   "line": "Free one-day delivery on Prime items. Cancel before it ends if you don't want it."
+  },
+  {
+   "label": "JUST IN CASE",
+   "shop": "Any shop",
+   "big": "RECEIPT",
+   "name": "Ask for gift receipts",
+   "line": "Christmas returns usually run into January."
+  }
+ ],
+ "tip": {
+  "label": "GOOD TO KNOW",
+  "title": "Before you order",
+  "rows": [
+   "Check the delivery date on the product page",
+   "Prime trial: set a reminder to cancel",
+   "Gift wrap costs extra: wrap it yourself"
+  ]
+ },
+ "endq": "Are you done with your Christmas shopping?",
+ "endsub": "Christmas gifts that arrive in time",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

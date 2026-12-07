@@ -63,3 +63,6 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 | 4 Dec 19:05 | REEL 05-fri-1930-him50 (12s, 9:16, original soundtrack) | posted on time. |
 | 5 Dec 2026 19:10 | Reel | 06-sat-1930-her (3 gifts for her, 17s, own soundtrack 'deck', original 9:16) | shared ✓ |
 | 6 Dec 2026 21:10 | Reel | 07-sun-1930-stocking NOT posted: the video says 'Fire TV Stick HD… under £20' but Amazon is £59.99 today (API 6 Dec); JLab £14.99, Anker £9.99 still fine. Carousel has the same claim. Re-cut with a current pick before posting. | skipped |
+
+## Week 7–13 Dec (reels, 19:00 daily via send_later; files tiktok/carousel/w1207/reels/*.ig.mp4, also Desktop\snapped-up\w1207)
+07 teens · 08 mum · 09 audible (ends 17 Dec) · 10 dad · 11 secret santa £10 · 12 kids £20 · 13 delivery + Prime trial
