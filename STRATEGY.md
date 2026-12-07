@@ -8,6 +8,19 @@
 - **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
 - **Traffic sources:** Google first (fresh pages + price refreshes every day), TikTok/Instagram reels 1/day. Pinterest 1 pin/day (owner 4 Dec; 55 impressions, 2 clicks in 30 days).
 
+## HUNT WHAT'S HOT, EVERY RUN (owner 7 Dec 10:08: "you should be looking for what's hot on ChatGPT and Google and matching these… the daily critical review should be coming up with ideas constantly")
+Sources, checked every morning and evening, each feeding new pages the same day:
+1. **Bing Webmaster → AI Performance → Grounding queries**: the actual questions Copilot/ChatGPT-style answers used our site for. Every query there gets a page that answers it exactly, and its neighbours get pages too.
+2. **Google Trends, Shopping, UK, past 24h** (trends.google.com/trending?geo=GB&hours=24&category=16) + **Google autocomplete** (suggestqueries.google.com/complete/search?client=firefox&hl=en-GB&gl=uk&q=<seed>) for seeds "best … uk", "… deals", "… vs", "gifts for", "what to buy".
+3. **Amazon UK Movers & Shakers / Best Sellers** (gift categories): every riser goes into data/track.json (so it gets a /price/ page next morning) and, if it's a real trend, a guide.
+4. **Cloudflare paths from /src/chatgpt/ visits**: which pages ChatGPT lands people on → build 3 neighbouring pages around each winner (vs, under-£X, accessories, alternatives).
+5. **GSC queries at position 8–30**: page exists but isn't winning → add a section/FAQ that answers the exact query.
+Output each run: list the 5 hottest topics found, the pages shipped for them, and 3 new ideas for the IDEAS PIPELINE.
+
+## CONTENT AT SCALE (7 Dec)
+- /price/<product>-<asin>/ pages: one per tracked Amazon product, rebuilt every morning from the API (today's price, lowest/highest tracked, buy-now verdict, history, related). data/track.json lists extra products to track; add 50+ a day (Movers & Shakers, trends, every product mentioned anywhere). Target: 2,000 price pages by 24 Dec.
+- Guide cards already refresh daily from the API (prices bot → build) and are re-checked in the browser on page load.
+
 ## VOLUME RULE (owner 7 Dec 09:47: "you need to be adding more and more content not just amending")
 - Every day ships at least 10 NEW pages (not rebuilds), each a real search/ChatGPT question with Amazon prices checked that day: "<product/brand> deals UK", "<A> vs <B>", "best <thing> under £<budget>", "gifts for <who>", game/console add-ons. Rebuilds are extra, never instead.
 - Generator: tools/new_pages_1207.py is the template (page() helper: short answer, which-to-buy list, FAQs, see-also, Amazon cards). Copy it to tools/new_pages_<MMDD>.py with that day's pages.
