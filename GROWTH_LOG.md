@@ -207,3 +207,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Decision (owner 4 Dec): 1 post a day each on Pinterest, Instagram, TikTok, nothing more. Pinterest's 1/day is done by the 08:31 review; the old "15 pins/day" instruction is retired.
 - Week 7–13 Dec: 7 reels (tiktok/carousel/w1207, same video per channel with /tt or /ig), no prices on slides; budgets in hooks verified against Amazon API prices of 6 Dec; all picks Amazon. Posted each evening by one 19:00 job (Instagram then TikTok).
 - Judge: /src/tiktok/ + /src/instagram/ + /tt + /ig visits next Monday; if still <10, cut social build time to 30 minutes a week (reuse one template).
+
+## 7 Dec 2026: mirror — conversion fixed, traffic is now the bottleneck
+- Sun 6 Dec: 74 Amazon clicks → 25 items, £18.79 (Sat: 72 → 4, £1.18). The on-page Amazon routes (sticky bar, card buttons, search box, buyable-first) shipped 6 Dec are the likely cause; judge over 7 days (target: ≥15 items/day average, clicks/visit ≥35%).
+- Visits 188/24h. At ~£18/day we'd be ~£130/week (13% of target): the gap is traffic ×7. ChatGPT pages + Bing coverage remain the lever; Google waits on links (no journalist replies yet).
+- Shipped: Ninja and Ring pages rebuilt (ChatGPT format, 7 Dec prices), Bing submission of 9 changed URLs, 1 pin.
