@@ -8,6 +8,13 @@
 - **Bounty ads (built 2 Dec):** every post shows up to two labelled Amazon bounty ads (site.json bountyAds): Audible (£20/sign-up to 17 Dec) on gift/audio/book pages, then Music Unlimited, Prime Student (£10 Young Adults promo), Baby List, and Prime free trial (£3/sign-up) everywhere else as the second ad.
 - **Traffic sources:** Google first (fresh pages + price refreshes every day), TikTok/Instagram reels 1/day. Pinterest 1 pin/day (owner 4 Dec; 55 impressions, 2 clicks in 30 days).
 
+## VOLUME RULE (owner 7 Dec 09:47: "you need to be adding more and more content not just amending")
+- Every day ships at least 10 NEW pages (not rebuilds), each a real search/ChatGPT question with Amazon prices checked that day: "<product/brand> deals UK", "<A> vs <B>", "best <thing> under £<budget>", "gifts for <who>", game/console add-ons. Rebuilds are extra, never instead.
+- Generator: tools/new_pages_1207.py is the template (page() helper: short answer, which-to-buy list, FAQs, see-also, Amazon cards). Copy it to tools/new_pages_<MMDD>.py with that day's pages.
+- New pages go straight into Bing URL submission (100/day) and get linked from 1–2 related existing pages.
+- 7 Dec: 20 new pages shipped (PlayStation Portal, Quest 3S, Beats, Sony, Bose, Nespresso, Shark FlexStyle, toothbrushes, straighteners, LEGO Star Wars, LEGO Harry Potter, Squishmallows, Stanley, Switch 2 games, PS5 games, JBL, Galaxy Buds, AirTag, PS5 vs Switch 2, AirPods 5 vs Pro 3).
+- Next ideas: Xbox, Kindle Scribe, Apple iPhone cases/chargers, Garmin/Fitbit, Ninja Creami vs Slushi, Dyson vs Shark (exists), LEGO Technic, LEGO Icons flowers, Barbie, Hot Wheels, Nerf, Pokémon cards, perfume for him/her, Jo Malone, Charlotte Tilbury, Sol de Janeiro, Hotel Chocolat, Lindt, whisky gifts, gin gifts, slippers (Ugg), Ugg boots, North Face, Crocs, robe/dressing gowns, electric blankets (exists), heated clothes airer (exists), car gadgets, dashcams, Ring vs Blink, Fire TV vs Roku, Echo Show vs Nest Hub, Tile vs AirTag, Kindle vs Kobo, best tablet for kids, best headphones for kids, gifts for 13 year olds, gifts for 16 year olds, gifts for nurses, gifts for teachers.
+
 ## WORKING STYLE (owner 6 Dec 21:12)
 "Stop asking me for approval, that slows things down" and "you're meant to be the pinnacle of intelligence and I seem to be the one coming up with most of the ideas".
 - Decide and ship. Report what was done, not options. The only thing that still needs the owner's yes is sending emails or messages to other people (one yes per outreach batch, kept to a single line).
