@@ -12,8 +12,10 @@
 - [x] dyson-black-friday-deals-2026 / dyson-v15-deals-uk (6 Dec evening: 9 + 5 Amazon cards; NO V15 price in API: find a V15 Detect ASIN and add it)
 - [x] lego-black-friday-deals-2026 (6 Dec evening: 10 Amazon cards, Game Boy £40.99 lead; Death Star UCS dropped, no API price)
 - [x] air-fryer-deals-uk + air-fryer-black-friday-deals-2026 (6 Dec evening: all brands / Ninja-only split, Crispi £95.04 lead)
-- [ ] ninja-black-friday-deals-2026, ninja-creami-deals-uk, ninja-slushi-deals-uk
-- [ ] ring-doorbell-black-friday-deals-2026 (Ring Battery 2K £79.99), home-security-deals-uk (Blink Outdoor 4 £189.99)
+- [x] ninja-black-friday-deals-2026 (7 Dec)
+- [ ] ninja-creami-deals-uk, ninja-slushi-deals-uk
+- [x] ring-doorbell-black-friday-deals-2026 (7 Dec)
+- [ ] home-security-deals-uk (Blink Outdoor 4 £189.99)
 - [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, garmin, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
 - [ ] NEW: xbox-deals-uk, meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 

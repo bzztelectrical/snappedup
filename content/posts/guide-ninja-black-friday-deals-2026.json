@@ -1,109 +1,76 @@
 {
   "type": "guide",
   "date": "2026-10-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "slug": "ninja-black-friday-deals-2026",
-  "title": "Ninja deals for Christmas 2026 UK: Slushi, air fryers and blenders",
-  "description": "Ninja deals for Christmas 2026, checked 1 December: Slushi at a record-low £170.98, AF300UK air fryer £119.99, Crispi £99 and Blast Max £56 at Amazon.",
-  "intro": "**Short answer: the best Ninja deal for Christmas right now is the Ninja Slushi at a record-low £170.98 at Amazon, and the AF300UK dual-zone air fryer is still £119.99.** Black Friday and Cyber Monday have ended, but Amazon has kept most of its Ninja prices: the Crispi is £99, the Blast Max portable blender a record-low £56 and the bigger Foodi MAX Dual Zone £149.\n\nPrices were re-checked on Tuesday 1 December 2026 (TechRadar UK's post-Cyber Monday kitchen round-up and live blog, and T3). We've taken off the Perfect Temperature Kettle and the StaySharp knife block, which we couldn't re-confirm today. More live offers on our [Christmas deals page](/guides/black-friday-2026-live-deals-uk/), and gift ideas in [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/).",
+  "title": "Ninja deals for Christmas 2026 UK: SLUSHi, CREAMi and air fryers today",
+  "description": "Ninja prices on Amazon UK, checked 7 December 2026: SLUSHi £170.98, CREAMi £189, Foodi Dual Zone AF300UK £200, CRISPi £130 and more.",
+  "intro": "**Short answer (checked Monday 7 December 2026): the Ninja SLUSHi is £170.98 on Amazon, the CREAMi ice cream maker £189 and the Foodi Dual Zone air fryer £200.** For a smaller kitchen, the glass CRISPi air fryer is £130.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
-      "name": "Ninja Slushi Frozen Drink Maker",
+      "name": "Ninja SLUSHi frozen drinks maker (FS301UK)",
       "retailer": "Amazon",
       "price": 170.98,
-      "was": 309.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Slushi",
-      "verdict": "Lowest price",
+      "url": "https://www.amazon.co.uk/dp/B0DKXXSTJ1",
+      "verdict": "Gift of the year",
       "verdictLevel": "great",
-      "note": "A record low at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), well under last year's £224 Black Friday price. The big family present of the year. More in our [Ninja Slushi guide](/guides/ninja-slushi-deals-uk/)."
+      "note": "Slushies, frappés and frozen cocktails at home. The Ninja everyone's asking for this Christmas. Amazon price checked 7 Dec 2026."
     },
     {
-      "name": "Ninja Foodi Dual Zone 7.6L Air Fryer (AF300UK)",
+      "name": "Ninja CREAMi ice cream maker (NC300UK)",
       "retailer": "Amazon",
-      "price": 194.89,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+AF300UK",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £194.89, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. Still £119.99 at Amazon after Cyber Monday (TechRadar UK, 1 December), below last year's £125–£128 Black Friday price. Two drawers that finish together."
-    },
-    {
-      "name": "Ninja CRISPi 4-in-1 portable glass air fryer",
-      "retailer": "Amazon",
-      "price": 99,
-      "was": 149.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi",
-      "verdict": "Good price",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B09BZS5RCD",
+      "verdict": "For dessert fans",
       "verdictLevel": "good",
-      "note": "£99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), below last year's £117. TechRadar isn't sure it lasts much longer. Glass dishes go from fridge to air fryer to table."
+      "note": "Turns frozen fruit, protein shakes or custard into ice cream. Amazon price checked 7 Dec 2026."
     },
     {
-      "name": "Ninja Blast Max Portable Blender",
+      "name": "Ninja Foodi Dual Zone 7.6L air fryer (AF300UK)",
       "retailer": "Amazon",
-      "price": 77.55,
-      "was": 89.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Blast+Max",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £77.55, up from £56.00 when we last checked, so wait for a drop unless you need it for Christmas. A record low at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Cordless and rechargeable; a good stocking-filler-sized present for smoothie fans."
-    },
-    {
-      "name": "Ninja Foodi MAX Dual Zone Air Fryer",
-      "retailer": "Amazon",
-      "price": 239.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Foodi+MAX+Dual+Zone",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £239.99, up from £149.00 when we last checked, so wait for a drop unless you need it for Christmas. £149 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December); Currys has the DZ901UK version at the same £149 (T3, 1 December). The bigger 9.5L dual-drawer model for families."
-    },
-    {
-      "name": "Ninja BlendBoss",
-      "retailer": "Amazon",
-      "price": 118.02,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+BlendBoss",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £118.02, up from £79.99 when we last checked, so wait for a drop unless you need it for Christmas. £79.99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). A full-size blender that crushes ice and frozen fruit."
-    },
-    {
-      "name": "Ninja Blender with Auto-iQ and 700ml cup",
-      "retailer": "Amazon",
-      "price": 59.99,
-      "was": 104.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Blender+Auto-iQ",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£59.99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), £45 off."
-    },
-    {
-      "name": "Ninja Luxe Café Mini",
-      "retailer": "Amazon",
-      "price": 369,
-      "was": 479.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Luxe+Cafe+Mini",
-      "verdict": "Good price",
+      "price": 200,
+      "url": "https://www.amazon.co.uk/dp/B08CN3G4N9",
+      "verdict": "Best Ninja air fryer",
       "verdictLevel": "good",
-      "note": "£369 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Ninja's guided espresso machine with a built-in grinder, in a smaller body."
+      "note": "Two drawers that finish at the same time. The one most families should buy. Amazon price checked 7 Dec 2026."
     },
     {
-      "name": "Ninja Crispi DualZone",
+      "name": "Ninja CRISPi 3.8L glass air fryer",
       "retailer": "Amazon",
-      "price": 249,
-      "was": 299.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi+DualZone",
-      "verdict": "Good price",
+      "price": 130,
+      "url": "https://www.amazon.co.uk/dp/B0DK258XN4",
+      "verdict": "Small kitchens",
       "verdictLevel": "good",
-      "note": "£249 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Two glass dishes that cook at once; only worth the jump from the £99 Crispi if you cook for three or more."
+      "note": "Glass dish you can cook, serve and store in. Good for one or two people. Amazon price checked 7 Dec 2026."
     },
     {
-      "name": "Ninja Slushi Twist",
+      "name": "Ninja Foodi 3-in-1 toaster, grill and panini press",
       "retailer": "Amazon",
-      "price": 409.0,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Slushi+Twist",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £409.00, up from £309.00 when we last checked, so wait for a drop unless you need it for Christmas. £309 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Adds frozen-drink swirl options, but the original Slushi at £170.98 is the better buy."
+      "price": 149,
+      "url": "https://www.amazon.co.uk/dp/B0B4NSZL8M",
+      "verdict": "Breakfast",
+      "verdictLevel": "good",
+      "note": "Toasts, grills and presses in one machine. Amazon price checked 7 Dec 2026."
+    },
+    {
+      "name": "Ninja Blast Max portable blender",
+      "retailer": "Amazon",
+      "price": 84,
+      "url": "https://www.amazon.co.uk/dp/B0DM6DJC7Y",
+      "verdict": "Stocking-size Ninja",
+      "verdictLevel": "good",
+      "note": "Rechargeable, blends smoothies on the go. Amazon price checked 7 Dec 2026."
+    },
+    {
+      "name": "Ninja Woodfire electric BBQ grill & smoker",
+      "retailer": "Amazon",
+      "price": 259,
+      "url": "https://www.amazon.co.uk/dp/B0BS753P4H",
+      "verdict": "For the garden",
+      "verdictLevel": "good",
+      "note": "Real wood-smoke flavour from an electric grill. A big summer gift. Amazon price checked 7 Dec 2026."
     }
   ],
-  "body": "## Ninja prices to compare against (last Black Friday's lows)\n\nThese are the prices Ninja products hit during last year's Black Friday and Cyber Monday sales (late November to early December 2025). If you see something at or below this figure, it's a genuinely good deal.\n\n- **Ninja Slushi frozen drinks maker:** £224 (beaten: £170.98 at Amazon on 1 December)\n- **Ninja Creami Scoop & Swirl:** £273 (usually £349.99)\n- **Ninja Crispi portable air fryer:** £117 (beaten: £99 at Amazon on 1 December)\n- **Ninja Foodi MAX Dual Zone (AF400UK):** £143 (usually £229)\n- **Ninja Foodi 4-in-1 air fryer (AF200UK):** £99.99 (matched at Argos on 17 November)\n- **Ninja Double Stack XL air fryer:** £188 (usually £269.99; £199.99 at Ninja on 16 November)\n- **Ninja Combi 12-in-1 multi-cooker:** £179.99 (usually £279.99)\n- **Ninja Foodi 11-in-1 SmartLid multi-cooker:** £179.99 (usually £279.99)\n- **Ninja Blast portable blender:** £39.99 (usually £49.99)\n\n## Which Ninja is worth buying?\n\n**Air fryers:** for most households, a dual-drawer model is the one to get, because you can cook a main and a side at the same time. The Foodi MAX Dual Zone is the best value at its Black Friday price. The Double Stack XL fits the same capacity into a narrower footprint, which matters in a small kitchen. The Crispi suits one or two people, or anyone who wants to cook and store food in the same glass dish.\n\n**Creami vs Slushi:** the Creami makes proper scoopable ice cream from a base you freeze the day before. The Slushi makes slushies and frozen drinks on demand. If it's a family gift, the Slushi gets more use in summer and the Creami gets more use all year.\n\n**Kettles and blenders:** these get smaller discounts than the air fryers, so don't rush. If you want a Ninja coffee machine, compare our [coffee machine deals for Christmas](/guides/coffee-machine-black-friday-deals-2026/) first.\n\n## When do Ninja prices drop?\n\nBlack Friday (27 November) and Cyber Monday (30 November) 2026 have ended, but Amazon has kept most of its Ninja prices into December, and the Slushi and Blast Max have actually gone lower. Prices can rise without warning before Christmas, so if a model is at or below the figures above, buying now is the safe choice. The next big drop is the Boxing Day sale. Amazon, Argos and Currys usually match each other, and Ninja's own website is rarely the cheapest.\n\n### Will Ninja prices drop again before Christmas?\n\nSometimes, but don't count on it. The AF300UK, Crispi and Slushi are already below last year's Black Friday lows, so waiting for Boxing Day risks paying more or missing Christmas delivery.\n\n### Are Ninja Christmas deals real discounts?\n\nMostly. Ninja's \"was\" prices are its standard prices, and the brand rarely inflates them before a sale. Even so, check the price against the target list above before you buy.\n\n### Where is cheapest for Ninja this Christmas?\n\nAmazon is cheapest or level on every model above today. Argos and Currys usually match within hours, and we re-check prices here through December.\n\nSee also our [air fryer deals for Christmas](/guides/air-fryer-black-friday-deals-2026/), [Christmas gift guides](/christmas-gifts/), the [Shark Black Friday deals 2026](/guides/shark-black-friday-deals-2026/), the [Dyson Black Friday guide](/guides/dyson-black-friday-deals-2026/) and [every Black Friday 2026 guide](/black-friday/).",
-  "seoTitle": "Ninja Deals for Christmas 2026 UK: Slushi & Air Fryers"
+  "body": "## Which Ninja should I buy for Christmas?\n\n- **The one they're asking for:** Ninja SLUSHi, £170.98.\n- **Most useful day to day:** Foodi Dual Zone AF300UK air fryer, £200.\n- **For dessert lovers:** CREAMi, £189.\n- **Small kitchen or one person:** CRISPi glass air fryer, £130.\n- **Under £100:** Blast Max portable blender, £84.\n\n### Is the Ninja SLUSHi worth it?\n\nIf they'll use it more than a few times a year, yes: it makes proper slush in about 15 minutes from juice or fizzy drinks. It's big, so check cupboard space.\n\n### Will Ninja be cheaper in the Boxing Day sale?\n\nOften by 10–20%. If it's a Christmas present, today's price is the one that arrives in time.\n\nSee also: [Ninja Double Stack deals](/guides/ninja-double-stack-deals-uk/), [Ninja CREAMi deals](/guides/ninja-creami-deals-uk/), [Ninja SLUSHi deals](/guides/ninja-slushi-deals-uk/) and [air fryer deals](/guides/air-fryer-deals-uk/).",
+  "seoTitle": "Ninja Deals UK Today: SLUSHi £170.98, CREAMi £189, Dual Zone £200 (Christmas 2026)"
 }
