@@ -19,6 +19,8 @@ for (const f of fs.readdirSync(dir)) {
     if (q) keys.add("q=" + q);
   }
 }
+// 7 Dec: plus the extra product list in data/track.json (feeds the /price/ pages).
+try { for (const q of JSON.parse(fs.readFileSync("data/track.json", "utf8")).queries || []) keys.add("q=" + q); } catch {}
 const out = fs.existsSync("data/amz-prices.json") ? JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")) : {};
 let ok = 0, fail = 0;
 for (const k of [...keys].sort()) {

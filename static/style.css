@@ -389,3 +389,11 @@ body{padding-bottom:76px}
 .xmas-prime{color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;white-space:nowrap}
 .xmas-prime:hover{text-decoration:underline;color:#ffd814}
 @media(max-width:640px){.xmas-prime{font-size:.82rem;white-space:normal}}
+
+/* 7 Dec: price tracker pages */
+.price-hist{width:100%;max-width:420px;border-collapse:collapse;margin:.5rem 0 1.5rem}
+.price-hist th,.price-hist td{padding:.45rem .6rem;border-bottom:1px solid var(--line);text-align:left}
+.price-index{columns:2 320px;list-style:none;padding:0}
+.price-index li{break-inside:avoid;padding:.3rem 0;border-bottom:1px solid var(--line)}
+.price-index span{color:var(--muted,#666);font-weight:700;margin-left:.3rem}
+.crumbs{font-size:.9rem;margin-bottom:.6rem}
