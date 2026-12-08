@@ -38,6 +38,10 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 - [x] 6 Dec: Amazon search box under the header on every page (tagged search; any purchase after it earns).
 - [x] 6 Dec: Christmas countdown + Prime free trial strip (Prime trial bounty; free one-day delivery is the December hook).
 - [x] 6 Dec: daily price history in data/amz-prices.json → auto page /amazon-price-drops-today/ (goes live by itself once 6+ genuine drops ≥8% vs 14-day high exist). Then: add to nav, submit to Bing/GSC, pin it, make it the "Take me to the deal" target for daily posts.
+- [x] 8 Dec: live price tokens {{p:ASIN}} / {{checked}} in titles, intros and descriptions — page text now updates with the cards every morning (generator tools/new_pages_1208.py uses them).
+- [ ] Age-by-age gift pages 1–16 ("best gifts for N year old boy/girl") — Google autocomplete shows these every day; generate all 32 from one template with tracked products per age band.
+- [ ] "Last-minute gifts" + "next-day delivery gifts" page set from 14 Dec, each card flagged with Prime delivery; refresh daily to 23 Dec.
+- [ ] Retrofit {{p:ASIN}} tokens into every older guide intro that hard-codes a price (script: find '£x.xx' near a deal name and swap to the card's ASIN token).
 - [ ] Amazon app-friendly links for iPhone visitors (most traffic is iPhone ChatGPT app): test whether amazon.co.uk/dp links open the app from the ChatGPT in-app browser; if not, add a "Open in Amazon app" link variant.
 - [ ] "Best X under £Y" and "X vs Y" pages for the products ChatGPT already sends us (PS5 vs Switch 2, AirPods 5 vs Pro 3, Kindle vs Paperwhite exists) — comparison questions are what people ask ChatGPT.
 - [ ] Gift-finder page: "gifts for [who] under £[budget]" quick picker, every result an Amazon link (high-intent December traffic, one tap to Amazon).

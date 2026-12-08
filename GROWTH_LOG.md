@@ -222,3 +222,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Tracking:** +158 queries in data/track.json (606 total): Amazon top toys, Botanicals range, 25 spirits, 10 chocolate boxes, 20 fragrances, console add-ons, dash cams, e-readers, board games, winter wear. Price pages live now: 891 → need ~1,100 more by 24 Dec (≈65/day; tomorrow's bot should add most of the 158).
 - **Judge by:** /src/chatgpt/ visits/day (target 500 by 12 Dec, 1,000 by 24 Dec); Amazon clicks/visit ≥35%; Associates clicks on the drinks/chocolate pages (low-ticket but huge December basket-fillers).
 - **3 new ideas (IDEAS PIPELINE):** (1) "Amazon's top toys 2026" page mirroring Amazon's own list item-by-item with live prices (journalists cite it; ChatGPT gets asked "what are the top toys this Christmas"). (2) Alcohol/chocolate "price watch" block on hamper and gift pages: Baileys/Quality Street/Celebrations price today vs last week (these are the most-searched December price questions). (3) A "price page of the day" strip on the homepage linking the 10 biggest /price/ drops, so the 891 price pages get internal links and crawl.
+
+## 8 Dec 2026: mirror
+- Numbers: 178 visits/24h (ChatGPT 163). Mon 7 Dec: 71 clicks, 9 items, £16.94. MTD £80.57. ~£72/week (7% of target).
+- Hot topics: Christmas Jumper Day 2026 (Google Trends +200%, 2K+, Thursday), Secret Santa for work/men (autocomplete), best gifts for 1 and 2 year olds and 6 year old girls (autocomplete), ChatGPT landing on iPad/PS5/Apple Watch/Airwrap.
+- Shipped: 6 new pages (Secret Santa men + work, gifts for 1yo, 2yo, 6yo girls, Apple Watch SE 3 vs Series 11); live price tokens so intros/titles follow the daily price; +65 tracked products (671 queries; price pages grow tomorrow); Bing 23 URLs; 1 pin.
+- Honest cause of flat traffic: the volume shipped 7–8 Dec isn't indexed by Bing yet, so ChatGPT can't cite it. Judge on 10–12 Dec: /src/chatgpt/ ≥250/day and ≥10 different landing pages.
+- New ideas: age-by-age gift pages 1–16; last-minute/next-day gift set from 14 Dec; retrofit price tokens into older intros.
