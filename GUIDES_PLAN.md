@@ -15,8 +15,9 @@
 - [x] ninja-black-friday-deals-2026 (7 Dec)
 - [x] ninja-creami-deals-uk, ninja-slushi-deals-uk (7 Dec evening: Amazon-only, Deluxe £179.99 / FS301UK £170.98 lead)
 - [x] ring-doorbell-black-friday-deals-2026 (7 Dec)
-- [ ] home-security-deals-uk (Blink Outdoor 4 £189.99)
-- [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, garmin, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
+- [x] home-security-deals-uk (8 Dec evening: 8 Amazon cards, Ring Indoor Cam 2-pack £69.99 lead; Argos cards removed)
+- [x] garmin-deals-uk (8 Dec evening: 9 Amazon cards, Forerunner 165 £137.99 lead; live price tokens)
+- [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
@@ -29,11 +30,11 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 - [x] what to get my husband for christmas → DONE 5 Dec Google run: /guides/what-to-get-my-husband-for-christmas/ (10 Amazon cards), linked from christmas-gifts-for-men-2026
 - [x] best christmas gifts for wife 2026 → DONE 5 Dec Google run: /guides/best-christmas-gifts-for-wife-2026/ (10 Amazon cards, Airwrap Origin lead), linked from christmas-gifts-for-women-2026
 - [x] secret santa gifts for women → DONE 6 Dec evening: /guides/secret-santa-gifts-for-women/ (10 Amazon cards £8–£19.95), linked from secret-santa-gifts-under-10 + stocking-fillers-for-women
-- [ ] secret santa gifts for men
-- [ ] secret santa gifts for coworkers / funny
+- [x] secret santa gifts for men (8 Dec)
+- [x] secret santa gifts for coworkers / funny (8 Dec: secret-santa-gifts-for-work)
 - [ ] stocking fillers for teenage boys / teenage girls
-- [ ] toys for 1 year old / christmas presents for 1 year old
-- [ ] toys for 2 year olds / christmas presents for 2 year old
+- [x] toys for 1 year old (8 Dec: best-gifts-for-1-year-olds-2026)
+- [x] toys for 2 year olds (8 Dec: best-gifts-for-2-year-olds-2026)
 - [ ] toys for 4 year old boys
 - [ ] christmas gifts under £10 / under £5
 - [ ] christmas hamper ideas (DIY hamper fillers from Amazon) → link from christmas-hampers-2026

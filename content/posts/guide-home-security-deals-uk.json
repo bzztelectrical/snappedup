@@ -1,92 +1,89 @@
 {
   "type": "guide",
   "date": "2026-11-03",
-  "updated": "2026-11-28",
+  "updated": "2026-12-08",
   "slug": "home-security-deals-uk",
-  "seoTitle": "Home Security Deals UK: SimpliSafe vs Ring 2026",
   "tags": [
-    "black-friday",
-    "home"
+    "home",
+    "tech"
   ],
-  "title": "Home security deals UK: SimpliSafe vs Ring, and prices to pay",
-  "description": "Home security deals UK: Ring doorbells from £29.99 and cameras from £24.99 for Black Friday, plus SimpliSafe vs Ring and which to buy.",
-  "intro": "**The best home security deals live this Black Friday weekend are on Ring doorbells and cameras at Amazon: the Ring Battery Video Doorbell 2K is £39.99 (half price), the Wired Doorbell 2K £29.99 and the Indoor Camera Plus £24.99.** If you want a full alarm that someone else watches, SimpliSafe is the better system thanks to its professional monitoring; Ring is cheaper to buy and run and works with your Ring doorbell.\n\nBlack Friday was on 27 November and Amazon's sale runs until Cyber Monday, 30 November, so these prices should hold until Monday night. We couldn't confirm a dated Black Friday price for the Ring Alarm kits this weekend, so [check Ring Alarm prices on Amazon](https://www.amazon.co.uk/s?k=Ring+Alarm+2nd+Gen) before you buy. Prices last checked on 28 November 2026 (TechRadar's Ring deals page, 27 November, and T3, 28 November).",
+  "title": "Home security deals UK today: Ring and Blink prices",
+  "seoTitle": "Home Security Deals UK Today: Ring Doorbell 2K {{p:B0FHJ91JY5}}, Blink Outdoor 4 & Cameras (Amazon)",
+  "description": "Home security deals on Amazon UK, checked every morning: Ring Battery and Wired Doorbell 2K, Ring Indoor Camera 2-pack, Ring Pan-Tilt, Blink Outdoor 4 and Ring Alarm. Plus SimpliSafe vs Ring.",
+  "intro": "**Short answer (checked {{checked}}): the best home security deal on Amazon today is the Ring Indoor Camera 2-pack at {{p:B0C22B3M2J}}; the Ring Battery Video Doorbell 2K is {{p:B0FHJ91JY5}} and the Wired Doorbell 2K {{p:B0FJJM9R3Z}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Doorbell, no wiring:** Ring Battery Video Doorbell 2K.\n- **Doorbell, wired:** Ring Wired Video Doorbell 2K.\n- **Indoor:** Ring Indoor Camera 2-pack or Pan-Tilt 2K.\n- **Outdoor, no subscription:** Blink Outdoor 4 bundle.\n- **Outdoor, Ring:** Outdoor Camera Battery.\n- **Full alarm:** Ring Alarm Pack XL.\n\n### What is the best home security deal right now?\n\nThe Ring Indoor Camera 2-pack for inside, and the Ring Battery Doorbell 2K for the front door.\n\n### Will Ring be cheaper on Boxing Day?\n\nRing and Blink are usually cut in Amazon's big sales; if you want it before Christmas, these are today's prices.\n\n### SimpliSafe or Ring?\n\nSimpliSafe offers professional monitoring (a centre checks alarms). Ring is self-monitored and cheaper to buy and run. Both are DIY.\n\nSee also: [Ring vs Blink](/guides/ring-vs-blink-uk/), [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/), [smart home gifts](/guides/smart-home-gifts-uk/).",
   "deals": [
+    {
+      "name": "Ring Indoor Camera (2nd gen), 2-pack",
+      "retailer": "Amazon",
+      "price": 69.99,
+      "url": "https://www.amazon.co.uk/dp/B0C22B3M2J",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "Two plug-in cameras. Amazon price refreshed every morning."
+    },
     {
       "name": "Ring Battery Video Doorbell 2K",
       "retailer": "Amazon",
       "price": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar and T3, 27 November). Battery-powered, so no wiring; the easiest first step into home security."
+      "url": "https://www.amazon.co.uk/dp/B0FHJ91JY5",
+      "verdict": "Doorbell",
+      "verdictLevel": "good",
+      "note": "No wiring needed. Amazon price refreshed every morning."
     },
     {
       "name": "Ring Wired Video Doorbell 2K",
       "retailer": "Amazon",
       "price": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Wired+Video+Doorbell+2K",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £59.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. £29.99 at Amazon (TechRadar, 27 November). The cheapest Ring doorbell if you already have doorbell wiring; it never needs charging."
-    },
-    {
-      "name": "Ring Battery Video Doorbell 2K + Chime",
-      "retailer": "Amazon",
-      "price": 99.99,
-      "was": 109.98,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K+Chime",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £99.99, up from £49.99 when we last checked, so wait for a drop unless you need it for Christmas. £49.99 at Amazon (TechRadar, 27 November). Adds a plug-in chime so you hear the bell anywhere in the house."
-    },
-    {
-      "name": "Ring Wired Video Doorbell 4K Pro",
-      "retailer": "Amazon",
-      "price": 229.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Wired+Video+Doorbell+4K+Pro",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £229.99, up from £129.99 when we last checked, so wait for a drop unless you need it for Christmas. £129.99 at Amazon (TechRadar, 27 November), £90 off. Ring's sharpest doorbell, for wired homes that want the best picture; John Lewis has it at the same price with a plug-in adapter."
-    },
-    {
-      "name": "Ring Indoor Camera Plus",
-      "retailer": "Amazon",
-      "price": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Indoor+Camera+Plus",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £24.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar, 27 November). A small plug-in camera for the hallway or living room."
+      "url": "https://www.amazon.co.uk/dp/B0FJJM9R3Z",
+      "verdict": "Wired",
+      "verdictLevel": "good",
+      "note": "Uses existing wiring. Amazon price refreshed every morning."
     },
     {
       "name": "Ring Pan-Tilt Indoor Camera 2K",
       "retailer": "Amazon",
       "price": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Pan-Tilt+Indoor+Camera+2K",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £59.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at Amazon (TechRadar, 27 November). Turns from your phone to see the whole room, handy for keeping an eye on pets."
+      "url": "https://www.amazon.co.uk/dp/B0GZLL4THW",
+      "verdict": "360° indoor",
+      "verdictLevel": "good",
+      "note": "Auto tracking. Amazon price refreshed every morning."
     },
     {
-      "name": "Ring Outdoor Camera Battery (2-pack)",
-      "retailer": "Argos",
+      "name": "Ring Outdoor Camera Battery (Stick Up Cam)",
+      "retailer": "Amazon",
+      "price": 79.99,
+      "url": "https://www.amazon.co.uk/dp/B0C5QXCP7Z",
+      "verdict": "Outdoor",
+      "verdictLevel": "good",
+      "note": "Wireless. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Blink Outdoor 4 + free Blink Mini 2K+",
+      "retailer": "Amazon",
+      "price": 134.99,
+      "url": "https://www.amazon.co.uk/dp/B0FTSRCZ38",
+      "verdict": "No subscription",
+      "verdictLevel": "good",
+      "note": "Sync Module Core included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ring Spotlight Cam Pro Battery",
+      "retailer": "Amazon",
       "price": 89.99,
-      "was": 179.99,
-      "url": "https://www.argos.co.uk/search/ring-outdoor-camera-battery-2-pack/",
-      "verdict": "Big drop",
+      "url": "https://www.amazon.co.uk/dp/B09DRCXV4C",
+      "verdict": "Spotlight",
       "verdictLevel": "good",
-      "note": "Half price at Argos (TechRadar, 27 November). Two wireless outdoor cameras for the front and back of the house."
+      "note": "2K with 3D motion. Amazon price refreshed every morning."
     },
     {
-      "name": "Blink Whole Home Security Kit",
-      "retailer": "Argos",
-      "price": 64.99,
-      "was": 98.99,
-      "url": "https://www.argos.co.uk/search/blink-whole-home-security-kit/",
-      "verdict": "Good price",
+      "name": "Ring Alarm Pack XL with outdoor siren",
+      "retailer": "Amazon",
+      "price": 389.99,
+      "url": "https://www.amazon.co.uk/dp/B092BBK1GF",
+      "verdict": "Full alarm",
       "verdictLevel": "good",
-      "note": "£64.99 at Argos (T3, 28 November), £34 off. Blink is Amazon's cheaper camera brand with free local storage options, a good pick if you don't want a monthly plan."
+      "note": "Self-monitored alarm. Amazon price refreshed every morning."
     }
-  ],
-  "body": "## SimpliSafe vs Ring: the short version\n\nBoth are DIY wireless alarms you fit yourself in an hour or so, with door and window sensors, motion detectors, a keypad and an app. The big difference is who responds when the alarm goes off.\n\n- **SimpliSafe** offers professional monitoring. On its Pro Premium plan, a monitoring centre checks the alarm is real and can send a Securitas guard. You don't have to watch your phone.\n- **Ring** is self-monitored. With a Ring plan, Alarm Calls phone up to three people you choose, and the base station keeps working on mobile data if your broadband drops. Ring doesn't offer professional monitoring in the UK.\n\nSo if you're often away, or you want the alarm watched when you can't answer your phone, buy SimpliSafe. If you mainly want a loud siren, app alerts and a camera, and you already have a Ring doorbell, Ring is cheaper to buy and to run.\n\n## What SimpliSafe costs to run\n\nSimpliSafe has no contract: you can pause, cancel or restart monitoring at any time. Its current UK plans are:\n\n- **Pro Standard, 66p a day (about £20 a month):** professional monitoring and a two-year extended warranty.\n- **Pro Premium, 93p a day (about £28 a month):** adds verified alarms with guard response, fire response, unlimited camera recording with 30 days of cloud storage, up to £350 towards your insurance excess (conditions apply) and 20% off future hardware.\n\nThe first month is free. Its Starter kit includes a base station, keypad, entry sensor, motion sensor and indoor camera. SimpliSafe says its systems start from under £200, and every package is on [SimpliSafe's packages page](https://simplisafe.co.uk/home-security-shop-packages). Plan prices are as we last checked them in November; we couldn't confirm a Black Friday kit price, so SimpliSafe isn't in the deal cards above. Check its packages page for any weekend offer.\n\n## What Ring costs to run\n\nYou can use a Ring Alarm with no subscription for the siren, sensors and basic app alerts. A Ring plan unlocks remote arming and disarming, Alarm Calls and mobile-data backup. Ring now sells two levels: Solo (one device) and Multi (every Ring device at one address). New alarm kits come with a 30-day free trial, so you can see whether you need it before you pay.\n\n## Which kit size to buy\n\n- **Flat or small house:** a five-piece kit (base station, keypad, one or two door sensors, a motion detector) covers the front door and main room. Ring's basic five-piece kit is the one to start with.\n- **Three-bed house:** go for Ring's M or L pack, or SimpliSafe's mid-sized packages. You'll want a sensor on every outside door and a motion detector downstairs.\n- **Big house or outbuildings:** Ring's XL pack (with an outdoor siren) or a SimpliSafe package with an external bell box. An outside bell box also shows would-be burglars the house is alarmed.\n\nIf you're hoping for a cheaper home insurance quote, ask your insurer first whether it recognises a DIY alarm, as policies differ.\n\n## Prices to aim for this Black Friday weekend\n\n- **Ring Battery Video Doorbell 2K:** £39.99 is the price to pay (half price, Amazon).\n- **Ring indoor cameras:** £24.99 to £29.99 is half price, so don't pay more before Cyber Monday.\n- **Ring Alarm five-piece kit:** about £180 or less is a good price, based on PriceSpy's lowest seen.\n\nRing is owned by Amazon, so Amazon's Black Friday Week (running to 30 November) has the lowest Ring prices; many need Prime, and a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers the rest of the sale. See our [Amazon Black Friday 2026 guide](/guides/amazon-black-friday-2026-uk/), our [Ring doorbell Black Friday deals guide](/guides/ring-doorbell-black-friday-deals-2026/), today's [Black Friday live deals](/guides/black-friday-2026-live-deals-uk/) and every brand guide on our [Black Friday 2026 hub](/black-friday/).\n\n## FAQs\n\n### Is SimpliSafe better than Ring?\n\nFor most people who want an alarm someone else watches, yes. SimpliSafe has professional monitoring with guard response, while Ring only alerts you and the people you choose. Ring is cheaper and works better if you already use Ring cameras or a doorbell.\n\n### Do you have to pay a monthly fee for a Ring Alarm?\n\nNo. The siren, sensors and basic app alerts work without a plan. You need a Ring plan for remote arming, Alarm Calls and mobile-data backup.\n\n### Is SimpliSafe tied to a contract?\n\nNo. SimpliSafe's monitoring is a rolling plan you can pause or cancel at any time, and the first month is free.\n\n### How much does Ring cost?\n\nThis Black Friday weekend, Ring doorbells start at £29.99 (Wired Doorbell 2K) and indoor cameras at £24.99 at Amazon. A Ring plan is optional and adds video history, remote alarm control and Alarm Calls.\n\n### When is the best time to buy a home alarm?\n\nNow: Amazon's Black Friday Week runs until Cyber Monday, 30 November, and Ring doorbells and cameras are at half price. After Monday, prices usually go back up until the January sales.\n"
+  ]
 }
