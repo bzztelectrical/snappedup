@@ -515,6 +515,15 @@ for (const p of posts) {
     }
   }
   if (n) console.log(`daily prices: ${n} cards updated`);
+  // 8 Dec: live price tokens in page text. {{p:ASIN}} → today's Amazon price for that product (else the card's price);
+  // {{checked}} → the weekday + date prices were last checked. Lets intros/titles stay in step with the cards.
+  for (const p of posts) {
+    const cardPrice = (a) => { const d = (p.deals || []).find((x) => String(x.url || "").includes(`/dp/${a}`)); return d && typeof d.price === "number" ? d.price : null; };
+    const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}`; };
+    const chk = p.pricesChecked || p.updated || p.date;
+    const day = new Date(chk + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
+    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = p[f].replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => pr(a)).replace(/\{\{checked\}\}/g, day);
+  }
 }
 
 // ---------- sitewide Amazon ticker ----------

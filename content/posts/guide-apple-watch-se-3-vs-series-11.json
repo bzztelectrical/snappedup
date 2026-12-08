@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "slug": "apple-watch-se-3-vs-series-11",
+  "tags": [
+    "tech",
+    "christmas"
+  ],
+  "title": "Apple Watch SE 3 vs Series 11: which to buy (UK, Christmas 2026)",
+  "seoTitle": "Apple Watch SE 3 vs Series 11: Which Should You Buy? (UK Prices Today)",
+  "description": "Apple Watch SE 3 or Series 11? Today's Amazon UK prices and the real differences: always-on display, health sensors, battery.",
+  "intro": "**Short answer (checked {{checked}}): buy the SE 3 ({{p:B0HJ9SC198}} on Amazon) for a first Apple Watch or a teenager; buy the Series 11 ({{p:B0FQFNPWC8}}) if they want the always-on display and the extra health features.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **First Apple Watch, kids and teens:** SE 3.\n- **Health tracking and a nicer screen:** Series 11.\n\n### What's the difference between Apple Watch SE 3 and Series 11?\n\nThe Series 11 has a brighter always-on display, more health sensors (including blood-oxygen readings) and faster charging. The SE 3 covers fitness, notifications, Apple Pay and crash detection.\n\n### Does Apple Watch work with Android?\n\nNo, it needs an iPhone.\n\nSee also: [Apple Watch deals](/guides/apple-watch-deals-uk/), [smartwatch deals](/guides/smartwatch-deals-uk/), [AirPods 5 vs Pro 3](/guides/airpods-5-vs-airpods-pro-3/).",
+  "deals": [
+    {
+      "name": "Apple Watch SE 3 (GPS, 40mm)",
+      "retailer": "Amazon",
+      "price": 219,
+      "url": "https://www.amazon.co.uk/dp/B0HJ9SC198",
+      "verdict": "Best value",
+      "verdictLevel": "good",
+      "note": "Everything most people use. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Series 11 (GPS, 42mm)",
+      "retailer": "Amazon",
+      "price": 319,
+      "url": "https://www.amazon.co.uk/dp/B0FQFNPWC8",
+      "verdict": "Best features",
+      "verdictLevel": "good",
+      "note": "Always-on display, more health sensors. Amazon price refreshed every morning."
+    }
+  ]
+}
