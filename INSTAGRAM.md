@@ -66,3 +66,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 
 ## Week 7–13 Dec (reels, 19:00 daily via send_later; files tiktok/carousel/w1207/reels/*.ig.mp4, also Desktop\snapped-up\w1207)
 07 teens · 08 mum · 09 audible (ends 17 Dec) · 10 dad · 11 secret santa £10 · 12 kids £20 · 13 delivery + Prime trial
+| 8 Dec 2026 07:20 (7 Dec slot ran late) | Reel | 07-mon-1930-teens (budget re-checked: P20i £15.32, Anker £17.99, Minecraft £22.99) | shared ✓ |

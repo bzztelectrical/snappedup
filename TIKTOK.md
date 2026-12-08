@@ -140,3 +140,4 @@ NOT AVAILABLE (26 Nov): the account is already Business, but TikTok won't let th
 Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130/specs.py (renders .tt and .ig versions; render.sh pads IG to 1080x1350), captions.json has caption_tt / caption_ig. Studio flow unchanged; /tiktokstudio/upload?tab=photo opens the Photos tab directly; JS-click the "Add sound" button; dates 1–5 Dec are on the November calendar grid, 6 Dec needs the next-month arrow (552,308).
 
 ## Week 7–13 Dec: reels (video, own soundtrack) posted at ~19:00 by the same daily job as Instagram, via TikTok Studio upload (Post now; Branded content ON; no "Add sound" needed). Files tiktok/carousel/w1207/reels/*.tt.mp4. Slides carry /tt.
+| 8 Dec 2026 07:22 (7 Dec slot ran late) | Video | 07-mon-1930-teens, own soundtrack, Disclose post content → Your brand | posted (under review) |
