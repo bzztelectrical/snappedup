@@ -68,3 +68,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 07 teens · 08 mum · 09 audible (ends 17 Dec) · 10 dad · 11 secret santa £10 · 12 kids £20 · 13 delivery + Prime trial
 | 8 Dec 2026 07:20 (7 Dec slot ran late) | Reel | 07-mon-1930-teens (budget re-checked: P20i £15.32, Anker £17.99, Minecraft £22.99) | shared ✓ |
 | 8 Dec 2026 19:25 | Reel | 08-tue-1930-mum | shared ✓ |
+| 9 Dec 2026 19:05 | Reel | 09-wed-1930-audible (offer confirmed to 17 Dec) | shared ✓ |

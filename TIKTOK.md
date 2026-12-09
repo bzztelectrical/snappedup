@@ -142,3 +142,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 ## Week 7–13 Dec: reels (video, own soundtrack) posted at ~19:00 by the same daily job as Instagram, via TikTok Studio upload (Post now; Branded content ON; no "Add sound" needed). Files tiktok/carousel/w1207/reels/*.tt.mp4. Slides carry /tt.
 | 8 Dec 2026 07:22 (7 Dec slot ran late) | Video | 07-mon-1930-teens, own soundtrack, Disclose post content → Your brand | posted (under review) |
 | 8 Dec 2026 19:28 | Video | 08-tue-1930-mum, Your brand disclosure | posted (under review) |
+| 9 Dec 2026 19:08 | Video | 09-wed-1930-audible, Your brand disclosure | posted (processing) |
