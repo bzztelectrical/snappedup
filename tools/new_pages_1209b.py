@@ -9,7 +9,7 @@ def chk(deals):
         assert abs(L["p"] - d[2]) < 0.01, (d, L["p"])
 def pg(*a, **k):
     chk(a[8]); src = open("tools/new_pages_1209.py").read()
-    page(*a, **k)
+    page(*a[:9], **k)  # a[9] is the intro note, not tags (fixed 9 Dec evening)
     fp = f"content/posts/guide-{a[0]}.json"; p = json.load(open(fp))
     p["intro"] = p["intro"].replace("Amazon prices on each card refresh every morning.", a[9] if len(a) > 9 else "Amazon prices on each card refresh every morning.")
     open(fp, "w").write(json.dumps(p, indent=2, ensure_ascii=False))

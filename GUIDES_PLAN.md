@@ -17,7 +17,9 @@
 - [x] ring-doorbell-black-friday-deals-2026 (7 Dec)
 - [x] home-security-deals-uk (8 Dec evening: 8 Amazon cards, Ring Indoor Cam 2-pack £69.99 lead; Argos cards removed)
 - [x] garmin-deals-uk (8 Dec evening: 9 Amazon cards, Forerunner 165 £137.99 lead; live price tokens)
-- [ ] robot-vacuum, laptop, gaming-monitor, smartwatch, noise-cancelling-headphones, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
+- [x] robot-vacuum-deals-uk (9 Dec evening: 10 Amazon ASIN cards, Dreame L40 Ultra AE £299 lead; Dreame X60 £1,299 rejected as a jump from £849)
+- [x] noise-cancelling-headphones-deals-uk (9 Dec evening: 10 Amazon ASIN cards, Sony XM5 £199 lead; Bose QC Earbuds '5.3 Lifestyle' £99.95 rejected as a lookalike)
+- [ ] laptop, gaming-monitor, smartwatch, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
