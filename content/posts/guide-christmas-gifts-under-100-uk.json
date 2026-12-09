@@ -5,12 +5,12 @@
   "slug": "christmas-gifts-under-100-uk",
   "title": "Christmas gifts under £100 UK 2026: 12 ideas at their best prices",
   "seoTitle": "Christmas Gifts Under £100 UK 2026: 12 Best Ideas",
-  "description": "The best Christmas gifts under £100 in the UK: Bose earbuds, Nespresso, Fitbit, Echo and LEGO at prices checked on 1 December 2026.",
+  "description": "The best Christmas gifts under £100 in the UK: Bose earbuds, Nespresso, Fitbit, Echo and LEGO at prices checked on {{checked}}.",
   "tags": [
     "gifts",
     "christmas"
   ],
-  "intro": "**The best Christmas gift under £100 right now is the Bose QuietComfort Earbuds at £99 on Amazon, down from £179.95. Best cheap pick: the LEGO Classic Large Creative Brick Box at £29.99. Best for the kitchen: the Nespresso Vertuo Pop at half price, £49.**\n\nEvery price below was listed in TechRadar's round-up of Amazon UK deals published on 1 December 2026, the day after Cyber Monday. TechRadar says many of these offers were scheduled to end at midnight, so check the price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, £99\n- **Best cheap:** LEGO Classic Large Creative Brick Box, £29.99\n- **Best for a coffee drinker:** Nespresso Vertuo Pop, £49\n- **Best for fitness:** Fitbit Charge 6, £74.99",
+  "intro": "**The best Christmas gift under £100 right now is the Bose QuietComfort Earbuds at £99 on Amazon, down from £179.95. Best cheap pick: the LEGO Classic Large Creative Brick Box at {{d:10}}. Best for the kitchen: the Nespresso Vertuo Pop at half price, £49.**\n\nEvery price below was listed in TechRadar's round-up of Amazon UK deals published on 1 December 2026, the day after Cyber Monday. Amazon cards are re-checked every morning and show today's price if it has changed. TechRadar says many of these offers were scheduled to end at midnight, so check the price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, £99\n- **Best cheap:** LEGO Classic Large Creative Brick Box, {{d:10}}\n- **Best for a coffee drinker:** Nespresso Vertuo Pop, {{d:5}}\n- **Best for fitness:** Fitbit Charge 6, {{d:2}}",
   "deals": [
     {
       "name": "Bose QuietComfort Earbuds",

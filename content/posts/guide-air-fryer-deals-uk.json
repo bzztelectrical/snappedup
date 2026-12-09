@@ -9,10 +9,10 @@
     "ninja",
     "christmas"
   ],
-  "title": "Air fryer deals UK for Christmas 2026: Ninja Crispi £95.04, Tower 9L £124.99",
-  "seoTitle": "Air Fryer Deals UK Today: Ninja Crispi £95.04, Tower 9L £124.99",
-  "description": "Air fryer prices on Amazon UK checked 6 December 2026: Ninja Crispi £95.04, Tower Vortx 9L £124.99, Tefal XXL 11L £159.99, Ninja AF300UK £200.",
-  "intro": "**Short answer (checked Sunday 6 December 2026): the best air fryer deal on Amazon UK today is the Ninja Crispi 3.8L glass air fryer at £95.04 (Cyberspace Blue). For a family, the cheapest dual-basket pick is the Tower Vortx 9L at £124.99.** The Ninja AF300UK is back up to £200 after its £119.99 Black Friday price.\n\nAmazon prices on each card refresh every morning.",
+  "title": "Air fryer deals UK for Christmas 2026: Ninja Crispi {{d:0}}, Tower 9L {{d:1}}",
+  "seoTitle": "Air Fryer Deals UK Today: Ninja Crispi {{d:0}}, Tower 9L {{d:1}}",
+  "description": "Air fryer prices on Amazon UK checked {{checked}}: Ninja Crispi {{d:0}}, Tower Vortx 9L {{d:1}}, Tefal XXL 11L {{d:2}}, Ninja AF300UK {{d:4}}.",
+  "intro": "**Short answer (checked Sunday 6 December 2026): the best air fryer deal on Amazon UK today is the Ninja Crispi 3.8L glass air fryer at {{d:0}} (Cyberspace Blue). For a family, the cheapest dual-basket pick is the Tower Vortx 9L at {{d:1}}.** The Ninja AF300UK is back up to £200 after its £119.99 Black Friday price.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Ninja Crispi 3.8L Glass Air Fryer (FN101UK, Cyberspace Blue)",

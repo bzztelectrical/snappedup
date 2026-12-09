@@ -5,13 +5,13 @@
   "slug": "wireless-earbuds-deals-uk",
   "title": "Wireless earbuds deals UK: Bose, AirPods, Sony and Technics prices",
   "seoTitle": "Wireless Earbuds Deals UK 2026: Bose, AirPods & Sony",
-  "description": "The best wireless earbuds deals in the UK: Bose QC Earbuds £99, Sony WF-C510 £30, AirPods Pro 3 £174 and more, checked 1 December 2026.",
+  "description": "The best wireless earbuds deals in the UK: Bose QC Earbuds {{d:0}}, Sony WF-C510 {{d:1}}, AirPods Pro 3 {{d:5}} and more, checked {{checked}}.",
   "tags": [
     "gifts",
     "headphones",
     "earbuds"
   ],
-  "intro": "**The best wireless earbuds deal in the UK right now is the Bose QuietComfort Earbuds at £99 on Amazon, down from £179.95. Best cheap pair: the Sony WF-C510 at £30. Best for iPhone: AirPods Pro 3 at £174. Best for sound quality: the Technics EAH-AZ100 at £179.99.**\n\nEvery price below was listed in TechRadar's round-up of Amazon UK deals published on 1 December 2026, the day after Cyber Monday. TechRadar says many offers were scheduled to end at midnight, so check the live price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, £99\n- **Best cheap:** Sony WF-C510, £30\n- **Best for iPhone:** AirPods Pro 3, £174\n- **Best for running:** Beats Powerbeats Pro 2, £159\n- **Best sound:** Technics EAH-AZ100, £179.99",
+  "intro": "**The best wireless earbuds deal in the UK right now is the Bose QuietComfort Earbuds at {{d:0}} on Amazon, down from £179.95. Best cheap pair: the Sony WF-C510 at {{d:1}}. Best for iPhone: AirPods Pro 3 at {{d:5}}. Best for sound quality: the Technics EAH-AZ100 at {{d:6}}.**\n\nEvery price below was listed in TechRadar's round-up of Amazon UK deals published on 1 December 2026, the day after Cyber Monday. Amazon cards are re-checked every morning and show today's price if it has changed. TechRadar says many offers were scheduled to end at midnight, so check the live price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, {{d:0}}\n- **Best cheap:** Sony WF-C510, {{d:1}}\n- **Best for iPhone:** AirPods Pro 3, {{d:5}}\n- **Best for running:** Beats Powerbeats Pro 2, {{d:4}}\n- **Best sound:** Technics EAH-AZ100, {{d:6}}",
   "deals": [
     {
       "name": "Bose QuietComfort Earbuds",

@@ -9,7 +9,7 @@
   "tags": [
     "gifts"
   ],
-  "intro": "**The best stocking fillers for kids this Christmas are the LEGO Speed Champions Back to the Future Time Machine at £14.99, a National Geographic crystal growing kit at £16.99 and the Exploding Kittens card game at £16, all at Amazon today (4 December 2026).** For toddlers, the LEGO DUPLO Number Train is £12.99, and every pick here is under £21.\n\nEvery price below was checked on Amazon UK on 4 December 2026, and each card shows today's price as it changes.",
+  "intro": "**The best stocking fillers for kids this Christmas are the LEGO Speed Champions Back to the Future Time Machine at {{d:0}}, a National Geographic crystal growing kit at £16.99 and the Exploding Kittens card game at {{d:2}}, all at Amazon today (4 December 2026).** For toddlers, the LEGO DUPLO Number Train is {{d:5}}, and every pick here is under £21.\n\nEvery price below was checked on Amazon UK on 4 December 2026, and each card shows today's price as it changes.",
   "deals": [
     {
       "name": "LEGO Speed Champions Back to the Future Time Machine 77256",

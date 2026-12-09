@@ -5,13 +5,13 @@
   "slug": "laptop-deals-uk",
   "title": "Laptop deals for Christmas 2026 UK: best laptops under £500, £800 and £1,000",
   "seoTitle": "Laptop Deals for Christmas 2026 UK",
-  "description": "The best UK laptop deals for Christmas 2026, checked 6 December: MacBook Neo £719.97, Chromebooks from £199 and MacBook Air M5 £1,199, with which to buy.",
+  "description": "The best UK laptop deals for Christmas 2026, checked {{checked}}: MacBook Neo {{d:0}}, Chromebooks from £199 and MacBook Air M5 {{d:4}}, with which to buy.",
   "tags": [
     "laptops",
     "black-friday",
     "christmas"
   ],
-  "intro": "**The best laptop deal for Christmas right now is Apple's MacBook Neo (8GB, 512GB) at £719.97 on Amazon on 6 December, cheaper than it was on Black Friday.** On a tight budget, the Acer Chromebook 315 at £299.99 is the pick, and the MacBook Air 13-inch M5 (16GB, 512GB) is £1,199.\n\n- **Best value:** MacBook Neo (512GB), £719.97\n- **Best cheap:** Acer Chromebook 315, £299.99\n- **Best 2-in-1:** Lenovo Chromebook Plus 2-in-1, £399\n- **Best Mac:** MacBook Air 13-inch M5, £1,199\n- **Best splurge:** MacBook Pro 14-inch M6 (1TB), £1,829.97\n\nBlack Friday has ended and most laptops went back up a little; the £799 Surface Laptop deal has gone, so it's off the list. All prices are Amazon's on 6 December. Buying a present? See our [Christmas gift guides](/christmas-gifts/) and [tech gifts](/guides/tech-gifts-under-50-uk/).",
+  "intro": "**The best laptop deal for Christmas right now is Apple's MacBook Neo (8GB, 512GB) at {{d:0}} on Amazon on 6 December, cheaper than it was on Black Friday.** On a tight budget, the Acer Chromebook 315 at {{d:1}} is the pick, and the MacBook Air 13-inch M5 (16GB, 512GB) is {{d:4}}.\n\n- **Best value:** MacBook Neo (512GB), {{d:0}}\n- **Best cheap:** Acer Chromebook 315, {{d:1}}\n- **Best 2-in-1:** Lenovo Chromebook Plus 2-in-1, {{d:3}}\n- **Best Mac:** MacBook Air 13-inch M5, {{d:4}}\n- **Best splurge:** MacBook Pro 14-inch M6 (1TB), {{d:6}}\n\nBlack Friday has ended and most laptops went back up a little; the £799 Surface Laptop deal has gone, so it's off the list. All prices are Amazon's on 6 December. Buying a present? See our [Christmas gift guides](/christmas-gifts/) and [tech gifts](/guides/tech-gifts-under-50-uk/).",
   "deals": [
     {
       "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",

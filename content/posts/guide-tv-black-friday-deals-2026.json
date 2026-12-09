@@ -4,12 +4,12 @@
   "updated": "2026-12-05",
   "slug": "tv-black-friday-deals-2026",
   "title": "TV deals for Christmas 2026 UK: best 4K, QLED and OLED TVs today",
-  "seoTitle": "TV Deals UK Today: 55\" 4K £349, 65\" £449, OLED £1,099 (Christmas 2026)",
-  "description": "The best TV deals for Christmas 2026 on Amazon UK, checked 5 December: Hisense 55-inch 4K £349, Samsung 65-inch £449, Samsung S90F OLED £1,099, LG C6 OLED £1,195.",
+  "seoTitle": "TV Deals UK Today: 55\" 4K {{d:0}}, 65\" {{d:1}}, OLED £1,099 (Christmas 2026)",
+  "description": "The best TV deals for Christmas 2026 on Amazon UK, checked 5 December: Hisense 55-inch 4K {{d:0}}, Samsung 65-inch {{d:1}}, Samsung S90F OLED £1,099, LG C6 OLED {{d:8}}.",
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer (checked Saturday 5 December 2026): the best cheap TV deal on Amazon is the Hisense 55-inch 4K at £349, the best big screen is Samsung's 65-inch 4K at £449, and the cheapest good 55-inch OLED is the Samsung S90F at £1,099.** The LG C6 55-inch OLED is £1,195.\n\nAmazon prices on each card refresh every morning, so what you see is today's price.",
+  "intro": "**Short answer (checked Saturday 5 December 2026): the best cheap TV deal on Amazon is the Hisense 55-inch 4K at {{d:0}}, the best big screen is Samsung's 65-inch 4K at {{d:1}}, and the cheapest good 55-inch OLED is the Samsung S90F at £1,099.** The LG C6 55-inch OLED is {{d:8}}.\n\nAmazon prices on each card refresh every morning, so what you see is today's price.",
   "deals": [
     {
       "name": "Hisense 55E6 55-inch 4K TV (55E6STUK)",

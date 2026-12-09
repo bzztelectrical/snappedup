@@ -8,10 +8,10 @@
     "ninja",
     "christmas"
   ],
-  "title": "Ninja air fryer deals for Christmas 2026 UK: Crispi £95.04, Double Stack XL £229",
-  "seoTitle": "Ninja Air Fryer Deals UK Today: Crispi £95.04, AF300UK £200",
-  "description": "Ninja air fryer prices on Amazon UK checked 6 December 2026: Crispi £95.04, AF300UK £200, Double Stack XL £229, Crispi Pro XL £213.99.",
-  "intro": "**Short answer (checked Sunday 6 December 2026): the best Ninja air fryer deal on Amazon UK today is the Ninja Crispi 3.8L at £95.04; for a family, the Double Stack XL 9.5L at £229 is better value than the AF300UK (£200) or AF400UK (£239.99).** Black Friday's £119.99 AF300UK price has ended.\n\nAmazon prices on each card refresh every morning.",
+  "title": "Ninja air fryer deals for Christmas 2026 UK: Crispi {{d:0}}, Double Stack XL £229",
+  "seoTitle": "Ninja Air Fryer Deals UK Today: Crispi {{d:0}}, AF300UK {{d:2}}",
+  "description": "Ninja air fryer prices on Amazon UK checked 6 December 2026: Crispi {{d:0}}, AF300UK {{d:2}}, Double Stack XL £229, Crispi Pro XL {{d:5}}.",
+  "intro": "**Short answer (checked Sunday 6 December 2026): the best Ninja air fryer deal on Amazon UK today is the Ninja Crispi 3.8L at {{d:0}}; for a family, the Double Stack XL 9.5L at £229 is better value than the AF300UK ({{d:2}}) or AF400UK ({{d:4}}).** Black Friday's £119.99 AF300UK price has ended.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Ninja Crispi 3.8L Glass Air Fryer (FN101UK, Cyberspace Blue)",

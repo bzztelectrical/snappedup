@@ -3,15 +3,15 @@
   "date": "2026-10-21",
   "updated": "2026-12-06",
   "slug": "airpods-black-friday-deals-2026",
-  "title": "AirPods deals for Christmas 2026 UK: AirPods 5 £109, Pro 3 £189",
-  "seoTitle": "AirPods Deals UK Today: AirPods 5 £109, AirPods Pro 3 £189 (Christmas 2026)",
-  "description": "AirPods deals on Amazon UK, checked 6 December 2026: AirPods 5 £109, AirPods Pro 3 £189 (in stock), AirPods 5 wireless £133.98, plus cheaper alternatives from £19.99.",
+  "title": "AirPods deals for Christmas 2026 UK: AirPods 5 {{d:0}}, Pro 3 {{d:1}}",
+  "seoTitle": "AirPods Deals UK Today: AirPods 5 {{d:0}}, AirPods Pro 3 {{d:1}} (Christmas 2026)",
+  "description": "AirPods deals on Amazon UK, checked {{checked}}: AirPods 5 {{d:0}}, AirPods Pro 3 {{d:1}} (in stock), AirPods 5 wireless {{d:2}}, plus cheaper alternatives from £19.99.",
   "tags": [
     "black-friday",
     "christmas",
     "audio"
   ],
-  "intro": "**Short answer (checked Sunday 6 December 2026): the best AirPods deal on Amazon is the AirPods 5 at £109, and the AirPods Pro 3 are in stock at £189 (£30 under Apple's price).** Buy the Pro 3 if they'll be used on commutes or flights; the AirPods 5 are the better value for everyone else.\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked Sunday 6 December 2026): the best AirPods deal on Amazon is the AirPods 5 at {{d:0}}, and the AirPods Pro 3 are in stock at {{d:1}} (£30 under Apple's price).** Buy the Pro 3 if they'll be used on commutes or flights; the AirPods 5 are the better value for everyone else.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Apple AirPods 5",

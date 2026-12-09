@@ -399,3 +399,11 @@ body{padding-bottom:76px}
 .crumbs{font-size:.9rem;margin-bottom:.6rem}
 
 .deal-hist{margin:.2rem 0 .4rem;font-size:.82rem}.deal-hist a{color:inherit;opacity:.75;text-decoration:underline}
+
+/* 9 Dec: homepage "At their lowest price today" strip */
+.lows .lw-note{font-size:.85rem;opacity:.8;margin:.25rem 0 .75rem}
+.lows-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.lows-list li{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;padding:.6rem .75rem;border:1px solid rgba(127,127,127,.25);border-radius:10px}
+.lows-list .lw-name{flex:1 1 14rem;font-weight:600}
+.lows-list .lw-price s{opacity:.6;font-size:.85em}
+.lows-list .lw-btn{margin-left:auto;padding:.4rem .7rem;border-radius:8px;background:#ff9900;color:#111;font-weight:700;text-decoration:none;white-space:nowrap}

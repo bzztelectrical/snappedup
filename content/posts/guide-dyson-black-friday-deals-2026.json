@@ -7,10 +7,10 @@
     "dyson",
     "christmas"
   ],
-  "title": "Dyson deals for Christmas 2026 UK: Supersonic £199, V10 Konical £394",
-  "seoTitle": "Dyson Deals UK Today: Supersonic £199, Airwrap Origin £272.09",
-  "description": "Dyson prices on Amazon UK checked 6 December 2026: Supersonic £199, Airwrap Origin £272.09, PencilWash £169, V8 Cyclone £288, V10 Konical £394.",
-  "intro": "**Short answer (checked Sunday 6 December 2026): the best Dyson deal on Amazon UK today is the Dyson Supersonic hair dryer at £199.** For a styler, the Airwrap Origin is £272.09; for floors, the PencilWash wet cleaner is £169 and the V8 Cyclone cordless is £288.\n\nAmazon prices on each card refresh every morning.",
+  "title": "Dyson deals for Christmas 2026 UK: Supersonic {{d:0}}, V10 Konical {{d:7}}",
+  "seoTitle": "Dyson Deals UK Today: Supersonic {{d:0}}, Airwrap Origin {{d:1}}",
+  "description": "Dyson prices on Amazon UK checked {{checked}}: Supersonic {{d:0}}, Airwrap Origin {{d:1}}, PencilWash £169, V8 Cyclone {{d:3}}, V10 Konical {{d:7}}.",
+  "intro": "**Short answer (checked {{checked}}): the best Dyson deal on Amazon UK today is the Dyson Supersonic hair dryer at {{d:0}}.** For a styler, the Airwrap Origin is {{d:1}}; for floors, the PencilWash wet cleaner is £169 and the V8 Cyclone cordless is {{d:3}}.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Dyson Supersonic Hair Dryer (Prussian Blue/Rich Copper)",

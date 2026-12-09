@@ -9,9 +9,9 @@
     "christmas"
   ],
   "title": "Dyson V15 deals UK: today's price check and the cheaper Dysons on Amazon",
-  "seoTitle": "Dyson V15 Deals UK Today: Cheaper V10 Konical £394, V8 £288",
-  "description": "Dyson V15 Detect: no Amazon UK price confirmed on 6 December 2026. Cheaper Dyson cordless picks today: V8 Cyclone £288, V10 Konical with Dok £394.",
-  "intro": "**Short answer (checked Sunday 6 December 2026): we couldn't confirm a Dyson V15 Detect price on Amazon UK today, so the best Dyson cordless deal on Amazon is the V10 Konical with its Auto-empty Dok at £394, or the V8 Cyclone at £288 for less.** The V15's Black Friday prices (from £449) ended in November.\n\nAmazon prices on each card refresh every morning.",
+  "seoTitle": "Dyson V15 Deals UK Today: Cheaper V10 Konical {{d:0}}, V8 {{d:1}}",
+  "description": "Dyson V15 Detect: no Amazon UK price confirmed on 6 December 2026. Cheaper Dyson cordless picks today: V8 Cyclone {{d:1}}, V10 Konical with Dok {{d:0}}.",
+  "intro": "**Short answer (checked {{checked}}): we couldn't confirm a Dyson V15 Detect price on Amazon UK today, so the best Dyson cordless deal on Amazon is the V10 Konical with its Auto-empty Dok at {{d:0}}, or the V8 Cyclone at {{d:1}} for less.** The V15's Black Friday prices (from £449) ended in November.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Dyson V10 Konical with Auto-empty Dok",

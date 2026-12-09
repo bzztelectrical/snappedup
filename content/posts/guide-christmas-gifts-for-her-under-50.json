@@ -8,8 +8,8 @@
     "gifts"
   ],
   "title": "Christmas gifts for her under £50: 11 ideas, prices checked today",
-  "description": "Christmas 2026 gifts for her under £50 on Amazon UK, prices checked 8 December: Charlotte Tilbury £21.45, Jo Malone £29.99, a £40 heated throw and more.",
-  "intro": "**Our top Christmas gift for her under £50 this year is the Charlotte Tilbury Mini Pillow Talk Lip Kit at £21.45 at Amazon, a big-name beauty present for about £20.** For something cosy, the Carmen heated throw is £40, and the Jo Malone cologne discovery set is £29.99.\n\nEvery price below is Amazon's own price on 8 December 2026. Black Friday has ended, so these are today's prices, not sale prices that have since gone back up. Royal Mail's last recommended 2nd Class posting date is Friday 18 December.",
+  "description": "Christmas 2026 gifts for her under £50 on Amazon UK, prices checked {{checked}}: Charlotte Tilbury {{d:0}}, Jo Malone {{d:1}}, a {{d:4}} heated throw and more.",
+  "intro": "**Our top Christmas gift for her under £50 this year is the Charlotte Tilbury Mini Pillow Talk Lip Kit at {{d:0}} at Amazon, a big-name beauty present for about £20.** For something cosy, the Carmen heated throw is {{d:4}}, and the Jo Malone cologne discovery set is {{d:1}}.\n\nEvery price below is Amazon's own price on 8 December 2026. Black Friday has ended, so these are today's prices, not sale prices that have since gone back up. Royal Mail's last recommended 2nd Class posting date is Friday 18 December.",
   "deals": [
     {
       "name": "Charlotte Tilbury Mini Pillow Talk Lip Kit",

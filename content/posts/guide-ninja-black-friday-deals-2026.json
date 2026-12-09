@@ -4,8 +4,8 @@
   "updated": "2026-12-07",
   "slug": "ninja-black-friday-deals-2026",
   "title": "Ninja deals for Christmas 2026 UK: SLUSHi, CREAMi and air fryers today",
-  "description": "Ninja prices on Amazon UK, checked 7 December 2026: SLUSHi £170.98, CREAMi £189, Foodi Dual Zone AF300UK £200, CRISPi £130 and more.",
-  "intro": "**Short answer (checked Monday 7 December 2026): the Ninja SLUSHi is £170.98 on Amazon, the CREAMi ice cream maker £189 and the Foodi Dual Zone air fryer £200.** For a smaller kitchen, the glass CRISPi air fryer is £130.\n\nAmazon prices on each card refresh every morning.",
+  "description": "Ninja prices on Amazon UK, checked {{checked}}: SLUSHi {{d:0}}, CREAMi {{d:1}}, Foodi Dual Zone AF300UK {{d:2}}, CRISPi {{d:3}} and more.",
+  "intro": "**Short answer (checked {{checked}}): the Ninja SLUSHi is {{d:0}} on Amazon, the CREAMi ice cream maker {{d:1}} and the Foodi Dual Zone air fryer {{d:2}}.** For a smaller kitchen, the glass CRISPi air fryer is {{d:3}}.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Ninja SLUSHi frozen drinks maker (FS301UK)",
@@ -72,5 +72,5 @@
     }
   ],
   "body": "## Which Ninja should I buy for Christmas?\n\n- **The one they're asking for:** Ninja SLUSHi, £170.98.\n- **Most useful day to day:** Foodi Dual Zone AF300UK air fryer, £200.\n- **For dessert lovers:** CREAMi, £189.\n- **Small kitchen or one person:** CRISPi glass air fryer, £130.\n- **Under £100:** Blast Max portable blender, £84.\n\n### Is the Ninja SLUSHi worth it?\n\nIf they'll use it more than a few times a year, yes: it makes proper slush in about 15 minutes from juice or fizzy drinks. It's big, so check cupboard space.\n\n### Will Ninja be cheaper in the Boxing Day sale?\n\nOften by 10–20%. If it's a Christmas present, today's price is the one that arrives in time.\n\nSee also: [Ninja Double Stack deals](/guides/ninja-double-stack-deals-uk/), [Ninja CREAMi deals](/guides/ninja-creami-deals-uk/), [Ninja SLUSHi deals](/guides/ninja-slushi-deals-uk/) and [air fryer deals](/guides/air-fryer-deals-uk/).",
-  "seoTitle": "Ninja Deals UK Today: SLUSHi £170.98, CREAMi £189, Dual Zone £200 (Christmas 2026)"
+  "seoTitle": "Ninja Deals UK Today: SLUSHi {{d:0}}, CREAMi {{d:1}}, Dual Zone {{d:2}} (Christmas 2026)"
 }

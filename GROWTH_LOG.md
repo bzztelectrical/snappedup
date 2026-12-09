@@ -247,3 +247,36 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Shipped:** 7 pages (tools/new_pages_1209.py; live {{p:ASIN}} tokens, prices from /api/amz today), 11 existing guides linked to them, +81 tracked products (875), "Price history: lowest £X" link under every Amazon card that has a /price/ page, 48 URLs to Bing (13 guides + 35 price pages), 1 pin (Christmas pyjamas).
 - **Spotted:** price-page slugs with uppercase letters (pulse-eliteTM) and over-short names (/price/paw-patrol-b08w5dgl1v/); tidy in the evening run.
 - **3 new ideas:** (1) SHIPPED: price-history link on every card; (2) "last order date for Christmas delivery" banner in the sticky bar from 14 Dec, with a last-minute gifts page; (3) per-age price pages roll-up: /prices/kids/ and /prices/lego/ index pages so ChatGPT can cite a whole category list.
+
+## 9 Dec 2026: WEEKLY GROWTH RUN (Wednesday)
+
+### What's not working (critical review)
+- **Off track, badly.** Latest numbers (9 Dec mirror): ~201 visits/24h, 68 Amazon clicks/day, ~£75/week on 30-day fees = **7.5% of £1,000/week**. Daily targets from 29 Nov/4 Dec: 300 visits by 6 Dec (missed, 67%), 100 clicks/day (missed, 68%), /src/chatgpt/ 500/day by 12 Dec (at ~157, 31%, will be missed). The weekly trend (~£63 → £75/week over 7 days, +19%) compounds to ~£300/week by end Feb, not £1,000. Traffic is flat for 5 days despite ~60 new pages and 1,100+ price pages since 7 Dec.
+- **Can't measure the volume bet yet.** Nothing this week shows the 7–9 Dec page batches being cited by ChatGPT/Bing; this run had no browser, so no Cloudflare, GSC, Bing or Associates reads. The 12 Dec checkpoint (≥250 ChatGPT visits/day, ≥10 landing pages) is the real verdict on the volume strategy. If it fails, stop adding pages at 20/day and put that time into Bing submissions + refreshing the 20 pages that already get cited.
+- **Kill list:** couldn't apply the 0-impressions-after-21-days rule this run (no GSC access in the cloud). Daily posts: already noindexed 4 Dec; no evidence they earn. Social: still <10 visits/week (owner keeps 1/day).
+- **Biggest leak found: our page text contradicted our own cards.** 129 guides hard-coded prices in titles/descriptions/intros dated 19 Nov–6 Dec; the daily bot had already moved **384 cards**, so pages said e.g. "ghd Original £89.40" above a card showing £125, and the January sales page said "Kindle £119.99" over a £156.97 card. ChatGPT quotes the first paragraph, so it was quoting wrong prices from us.
+- **Expired promos still in Google snippets:** 44 evergreen guides (gifts for Mum/Dad/teens/gamers, under £20/£30, LEGO for adults…) still said "at Black Friday prices" in title/description 9 days after the sale, and intros told people to "wait for Black Friday on 27 November" (treadmills, AirPods Pro, Kindle vs Paperwhite).
+- **Seasonal pages not ready:** Boxing Day (x2) and January sales pages still said "this weekend's Black Friday prices (end 30 November)". These are the next peak (searches climb from ~20 Dec).
+- **Non-earning cards first:** 30 guides opened with a card that earns nothing (Argos/Very/Smyths etc.; we have no joined Awin programme for them). 237 non-earning product links site-wide.
+- **Data bug:** /price/ pages merge search-match (q=) history into ASIN history, so some show a false "highest" (SteelSeries Arctis Nova 1 "£99.99" from a different headset). Guarded in the new homepage strip; the price pages themselves still need the fix (next run).
+
+### Leaks fixed this run
+1. **Live prices in page text (129 guides, 879 tokens):** new `{{d:N}}` token (deal N's price after the morning refresh, works for search-link cards too) + `tools/retrofit_tokens.py`: swapped 772 hard-coded prices for tokens where they matched exactly one live-tracked card (by price, or by product name for stale intros), and 96 "checked <date>" phrases for `{{checked}}` only when every price in the field is live. Dated claims ("record-low £X", "down to £X") left alone. Re-runnable.
+2. **Expired Black Friday copy (44 guides):** `tools/fix_bf_copy_1209.py` — "at Black Friday prices" → "with prices checked daily" in titles/descriptions; "wait for Black Friday" advice replaced; every "prices published during Black Friday Week" line now says cards are re-checked every morning.
+3. **Earning cards first:** within the same buy/wait tier, Amazon/joined-Awin cards now sort above non-earning shops on every guide (retailer-specific pages keep their order).
+4. **Audible £20 bounty page:** seoTitle now "Audible Deal UK: 99p a Month for 3 Months + £10 Bonus (Ends 17 Dec)" (offer still live on audible.co.uk today) — urgency for the last 8 days of the bounty.
+
+### Search work
+- **Boxing Day sales 2026, Amazon Boxing Day sale 2026, January sales 2027** rewritten for the exact searches ("when do the Boxing Day sales start", "amazon boxing day sale 2026", "january sales 2027 uk"): answer-first intros, live "today's price" tokens with the 28 Nov Black Friday price as the benchmark, 2 new FAQs worded like searches, stale BF instructions removed, sibling links (Boxing Day ↔ Amazon Boxing Day ↔ January ↔ last-minute gifts ↔ price drops).
+- **New page:** /guides/last-minute-christmas-gifts-uk/ (13 Amazon cards, all 9 Dec API prices asserted in tools/new_pages_1209b.py; by budget; digital gifts that arrive by email; honest delivery wording since Amazon hasn't published 2026 cut-offs). Linked from 7 pages (last posting dates, stocking fillers adults, tech under £50, gifts by age, men, women, Secret Santa under £10).
+- Not done (no browser): GSC near-page-1 query pull, request indexing, Bing URL submission. IndexNow on deploy resubmits the ~135 changed pages.
+
+### Experiments shipped
+1. **Text matches cards (live tokens site-wide).** Why: ChatGPT/Google quote our first paragraph; stale prices lose trust and clicks. Judge: by 16 Dec, /src/chatgpt/ landings on the 20 most-visited guides vs 2–9 Dec, and Amazon clicks/visit (≥35%). Also zero "intro price ≠ card price" in a re-run of the audit.
+2. **Homepage "At their lowest price today" strip** (8 products from our guides at their lowest tracked Amazon price, linking /price/ page + Amazon; max 60% drop guard). Why: homepage is a top-5 landing page and the 1,100+ price pages lack internal links. Judge: by 16 Dec, Cloudflare visits to /price/* (was ~0 from home) and Amazon clicks/day ≥ 75.
+3. **Last-minute gifts page published 5 days before its peak.** Judge: impressions in GSC by 20 Dec; ChatGPT landings on it by 18 Dec.
+
+### Ideas for next week
+1. Fix /price/ history merge (only merge q= points within ±40% of the ASIN's own price) so "highest/lowest we've tracked" is always true; then add "Lowest we've tracked: £X (date)" on every guide card whose price went up — turns 384 "Price went up" dead ends into a reason to click.
+2. Replace the 30 non-earning lead cards (Argos/Very/Smyths) with Amazon equivalents at today's API prices where Amazon sells the same item (stem gifts, kids under £20, heated airer, dehumidifier, heaters, robot vacuum, treadmills).
+3. From 14 Dec: "order by" line on the sticky bar driven by site.json dates (Royal Mail dates we already have), and a Christmas Day "digital gifts" page (Audible/Kindle/Switch Online codes) for 23–25 Dec searches.

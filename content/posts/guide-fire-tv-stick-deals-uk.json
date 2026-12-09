@@ -8,10 +8,10 @@
     "streaming",
     "christmas"
   ],
-  "title": "Fire TV Stick deals UK for Christmas 2026: 4K Select £64.99, 4K Max £99.99",
-  "seoTitle": "Fire TV Stick Deals UK Today: 4K Select £64.99, 4K Max £99.99",
-  "description": "Fire TV Stick prices on Amazon UK checked 6 December 2026: 4K Select £64.99, 4K Plus £79.99, 4K Max £99.99, HD £59.99. Which to buy for Christmas.",
-  "intro": "**Short answer (checked Sunday 6 December 2026): the best Fire TV Stick to buy on Amazon today is the Fire TV Stick 4K Select at £64.99.** The Black Friday prices have ended, so every stick is back at full price: the 4K Max is £99.99 and the HD stick is £59.99, only £5 less than the 4K Select.\n\nAmazon prices on each card refresh every morning.",
+  "title": "Fire TV Stick deals UK for Christmas 2026: 4K Select {{d:0}}, 4K Max {{d:2}}",
+  "seoTitle": "Fire TV Stick Deals UK Today: 4K Select {{d:0}}, 4K Max {{d:2}}",
+  "description": "Fire TV Stick prices on Amazon UK checked {{checked}}: 4K Select {{d:0}}, 4K Plus {{d:1}}, 4K Max {{d:2}}, HD {{d:3}}. Which to buy for Christmas.",
+  "intro": "**Short answer (checked {{checked}}): the best Fire TV Stick to buy on Amazon today is the Fire TV Stick 4K Select at {{d:0}}.** The Black Friday prices have ended, so every stick is back at full price: the 4K Max is {{d:2}} and the HD stick is {{d:3}}, only £5 less than the 4K Select.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Amazon Fire TV Stick 4K Select",

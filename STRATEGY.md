@@ -42,14 +42,14 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 - [x] 8 Dec: live price tokens {{p:ASIN}} / {{checked}} in titles, intros and descriptions — page text now updates with the cards every morning (generator tools/new_pages_1208.py uses them).
 - [ ] Age-by-age gift pages 1–16 ("best gifts for N year old boy/girl") — Google autocomplete shows these every day; generate all 32 from one template with tracked products per age band.
 - [ ] "Last-minute gifts" + "next-day delivery gifts" page set from 14 Dec, each card flagged with Prime delivery; refresh daily to 23 Dec.
-- [ ] Retrofit {{p:ASIN}} tokens into every older guide intro that hard-codes a price (script: find '£x.xx' near a deal name and swap to the card's ASIN token).
+- [x] 9 Dec: retrofit live tokens into older guides: {{d:N}} (deal N's refreshed price) via tools/retrofit_tokens.py — 772 prices + 96 dates on 129 guides. Re-run after any batch of hand-written pages.
 - [ ] Amazon app-friendly links for iPhone visitors (most traffic is iPhone ChatGPT app): test whether amazon.co.uk/dp links open the app from the ChatGPT in-app browser; if not, add a "Open in Amazon app" link variant.
 - [ ] "Best X under £Y" and "X vs Y" pages for the products ChatGPT already sends us (PS5 vs Switch 2, AirPods 5 vs Pro 3, Kindle vs Paperwhite exists) — comparison questions are what people ask ChatGPT.
 - [ ] Gift-finder page: "gifts for [who] under £[budget]" quick picker, every result an Amazon link (high-intent December traffic, one tap to Amazon).
 - [ ] Weekly "Amazon's top 10 gifts this week" from Movers & Shakers, refreshed every Monday (fresh, citable, ChatGPT/Bing-friendly).
 - [ ] "Amazon's top toys 2026" page mirroring Amazon's list item by item with live prices (7 Dec evening).
 - [ ] Price-watch block for December basket-fillers (Baileys, Quality Street, Celebrations: today vs last week) on hamper/gift pages (7 Dec evening).
-- [ ] Homepage "biggest /price/ drops today" strip so the 891+ price pages get internal links (7 Dec evening).
+- [x] 9 Dec: homepage "At their lowest price today" strip (8 guide products at lowest tracked price → /price/ page + Amazon).
 - [ ] "Toy of the week" price card on the homepage: the trending toy with the biggest Amazon drop since yesterday (from data/amz-prices.json h[]), linking its /price/ page and guide (8 Dec evening).
 - [ ] Every new guide auto-links to the /price/ pages of its cards ("price history" link under each card) — 1,088 price pages get internal links from ~250 guides (8 Dec evening).
 - [ ] Brand hub pages (/brands/lego/, /brands/garmin/ …) generated from tags + price pages, so each brand query lands on one page listing every guide and price page (8 Dec evening).
@@ -126,6 +126,8 @@ Every morning: what went backwards, why (evidence), what we ship today to fix it
 - Feb: Valentine's, Pancake Day, half-term, Mother's Day 15 Mar 2027 (by 20 Feb), Easter.
 
 ## Kill / fix list (review weekly)
+- 9 Dec weekly: never hard-code a price or a date in title/description/intro again — use {{p:ASIN}}, {{d:N}}, {{checked}}. Never leave event copy ("Black Friday prices") past the event: run tools/fix_bf_copy_1209.py pattern for the next event (Christmas → Boxing Day, 27 Dec).
+- 12 Dec checkpoint on the volume bet: if /src/chatgpt/ < 250/day and < 10 landing pages, cut new pages to 5/day and spend the time on Bing submission + refreshing cited pages.
 - Edifier/PartnerBoost: ~200 clicks, 0 orders → let it lapse 30 Nov.
 - Daily "deals" posts: check in Search Console whether they ever get Google clicks; if not, cut them to fund more guide refreshes.
 - Any guide with 0 impressions after 21 days: rewrite the title/angle or merge into a stronger page.

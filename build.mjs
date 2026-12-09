@@ -279,7 +279,11 @@ function eventNotice(p) {
 // 5 Dec: price-went-up / sold-out cards sink below the products worth buying today (stable order otherwise),
 // so the top of every page is a buy, not a "wait". Clicks per visit halved after 400 cards were relabelled.
 const rankDeal = (d) => (d.soldOut ? 3 : d.verdictLevel === "wait" ? 2 : 0);
-const deals = (list = []) => (list.length ? `<div class="deals" id="deals">${list.map((d, i) => [d, i]).sort((a, b) => rankDeal(a[0]) - rankDeal(b[0]) || a[1] - b[1]).map(([d]) => d).map(dealCard).join("\n")}</div>` : "");
+// 9 Dec growth run (leak audit): 30 guides opened with a card that earns nothing (Argos/Very/Smyths… with no joined
+// Awin programme). Within the same buy/wait tier, cards that earn (Amazon, joined Awin, eBay) now come first. Retailer-
+// specific pages (slug names the shop) keep their own order.
+const RETAILER_PAGE = /^(argos|currys|very|boots|hamleys|smeg|john-lewis|broadband|full-fibre|sim-only|mattress|rocket|cult-beauty|beauty-advent|advent-calendars)/;
+const deals = (list = [], p) => { const e = p && p.type === "guide" && !RETAILER_PAGE.test(p.slug) ? (d) => (earns(d.url) ? 0 : 1) : () => 0; return list.length ? `<div class="deals" id="deals">${list.map((d, i) => [d, i]).sort((a, b) => rankDeal(a[0]) - rankDeal(b[0]) || e(a[0]) - e(b[0]) || a[1] - b[1]).map(([d]) => d).map(dealCard).join("\n")}</div>` : ""; };
 
 // Sitewide Amazon bar: filled in once posts are loaded (see "sitewide Amazon ticker" below).
 let topBanner = "";
@@ -523,7 +527,9 @@ for (const p of posts) {
     const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}`; };
     const chk = p.pricesChecked || p.updated || p.date;
     const day = new Date(chk + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
-    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = p[f].replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => pr(a)).replace(/\{\{checked\}\}/g, day);
+    // 9 Dec: {{d:N}} → deal N's price after today's live update (works for search-link cards too; tools/retrofit_tokens.py).
+    const dp = (i) => { const d = (p.deals || [])[+i]; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
+    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = p[f].replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => pr(a)).replace(/\{\{d:(\d+)\}\}/g, (_, i) => dp(i)).replace(/\{\{checked\}\}/g, day);
   }
 }
 
@@ -653,7 +659,7 @@ for (const p of posts) {
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${(p.__ads = bountyAds(p)).top}
-  ${deals(p.deals)}
+  ${deals(p.deals, p)}
   ${p.type === "guide" ? amazonMore(p) : ""}
   ${stickyAmazon(p.type === "guide" ? p : null)}
   ${p.type === "guide" ? signupBox("post") : ""}
@@ -735,6 +741,7 @@ ${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
   <span class="spot-title">${esc(latestSpot.title)}</span>
   <span class="spot-cta">Read the guide →</span>
 </a>` : ""}
+<!--lows-->
 ${posts.some((p) => p.type === "guide") ? `<section class="more">
   <div class="section-head"><h2>Buying guides</h2><a href="/guides/">All guides →</a></div>
   <div class="teasers">${posts.filter((p) => p.type === "guide").sort((x, y) => (y.updated || y.date).localeCompare(x.updated || x.date)).slice(0, 8).map(postTeaser).join("")}</div>
@@ -914,6 +921,20 @@ ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") 
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" }] })}`;
     const jsonld = { "@context": "https://schema.org", "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } };
     write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. Price history and whether to buy now.`, pathname: `/price/${pp.slug}/`, body, jsonld }));
+  }
+  // 9 Dec growth experiment: homepage strip "At their lowest price today" — products in our guides whose Amazon price
+  // today is the lowest we've tracked (3+ days of history, and below their recent high). Each row links the /price/
+  // page (internal links for crawl/ChatGPT) and Amazon (a click that earns). Judge: Amazon clicks from / and /price/ visits.
+  {
+    const lows = PRICE_PAGES.filter((pp) => pp.guides.length && pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6 && pp.at >= yesterdayUK)
+      .sort((a, b) => (b.hi - b.p) / b.hi - (a.hi - a.p) / a.hi).slice(0, 8);
+    const f = path.join(OUT, "index.html");
+    if (lows.length >= 3 && fs.existsSync(f)) {
+      const rows = lows.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">View on Amazon →</a></li>`).join("");
+      const html = `<section class="more lows"><div class="section-head"><h2>At their lowest price today</h2><a href="/prices/">Price tracker →</a></div><p class="lw-note">Lowest Amazon UK price we've tracked for these gifts, checked ${esc(fmtDate(lows[0].at))}. Struck-through price = highest we've seen recently, not a "was" price.</p><ol class="lows-list">${rows}</ol></section>`;
+      fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--lows-->", html));
+      console.log(`homepage lows strip: ${lows.length}`);
+    }
   }
   if (PRICE_PAGES.length) {
     const body = `<section class="page-head"><h1>Amazon UK price tracker</h1><p>${PRICE_PAGES.length} products we check on Amazon UK every morning, with today's price, the lowest we've seen and whether to buy now.</p></section>

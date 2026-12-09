@@ -4,8 +4,8 @@
   "updated": "2026-12-08",
   "slug": "shark-black-friday-deals-2026",
   "title": "Shark vacuum deals for Christmas 2026 UK: today's Amazon prices",
-  "description": "Shark vacuum prices on Amazon UK checked 8 December: PowerPro Pet £199, PowerDetect robot £319.99, Stratos and the Glossi, with target prices.",
-  "intro": "**Short answer: the best-value Shark vacuum on Amazon today (8 December) is the Shark PowerPro Pet cordless (IZ380UKT) at £199.** The Shark PowerDetect Robot Vacuum with its 60-day self-emptying base is £319.99, but the top-of-range Shark Stratos cordless is back to £399.99, double the £199 it hit at Currys in Black Friday week, so wait for the Boxing Day sales unless it's a Christmas present.\n\nBlack Friday and Cyber Monday have ended and most Shark prices have gone back up. Every price below is Amazon's own price on 8 December 2026. For every other brand still discounted, see our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "description": "Shark vacuum prices on Amazon UK checked {{checked}}: PowerPro Pet {{d:0}}, PowerDetect robot {{d:1}}, Stratos and the Glossi, with target prices.",
+  "intro": "**Short answer: the best-value Shark vacuum on Amazon today ({{checked}}) is the Shark PowerPro Pet cordless (IZ380UKT) at {{d:0}}.** The Shark PowerDetect Robot Vacuum with its 60-day self-emptying base is {{d:1}}, but the top-of-range Shark Stratos cordless is back to £399.99, double the {{d:0}} it hit at Currys in Black Friday week, so wait for the Boxing Day sales unless it's a Christmas present.\n\nBlack Friday and Cyber Monday have ended and most Shark prices have gone back up. Every price below is Amazon's own price on 8 December 2026. For every other brand still discounted, see our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
   "deals": [
     {
       "name": "Shark PowerPro Pet Cordless Stick Vacuum (IZ380UKT)",

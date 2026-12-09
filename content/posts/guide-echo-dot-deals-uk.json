@@ -3,16 +3,16 @@
   "date": "2026-11-27",
   "updated": "2026-12-06",
   "slug": "echo-dot-deals-uk",
-  "title": "Echo deals for Christmas 2026 UK: Echo Pop £59.55, Echo Show 8 £110.87",
-  "seoTitle": "Echo Dot Deals UK Today: Echo Pop £59.55, Echo Show 8 £110.87 (Christmas 2026)",
-  "description": "Amazon Echo deals checked 6 December 2026: Echo Pop £59.55, Echo Show 8 (3rd gen) £110.87, Echo Show 5 £99.99, Echo Dot £94.99.",
+  "title": "Echo deals for Christmas 2026 UK: Echo Pop {{d:0}}, Echo Show 8 {{d:1}}",
+  "seoTitle": "Echo Dot Deals UK Today: Echo Pop {{d:0}}, Echo Show 8 {{d:1}} (Christmas 2026)",
+  "description": "Amazon Echo deals checked {{checked}}: Echo Pop {{d:0}}, Echo Show 8 (3rd gen) {{d:1}}, Echo Show 5 {{d:2}}, Echo Dot {{d:3}}.",
   "tags": [
     "amazon-devices",
     "smart-home",
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer (checked Sunday 6 December 2026): the Black Friday Echo Dot price (£49.99) has ended, so the best Echo to buy now is the Echo Pop at £59.55, or the Echo Show 8 (3rd gen) at £110.87 if you want a screen.** The Echo Dot is back to £94.99.\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Black Friday Echo Dot price ({{d:3}}) has ended, so the best Echo to buy now is the Echo Pop at {{d:0}}, or the Echo Show 8 (3rd gen) at {{d:1}} if you want a screen.** The Echo Dot is back to £94.99.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Amazon Echo Pop",
