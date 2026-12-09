@@ -171,6 +171,7 @@ function dealCard(d) {
   <h3 class="deal-name"><a href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${esc(d.name)}</a></h3>
   ${d.liveNote ? `<p class="deal-live">${esc(d.liveNote)}</p>` : d.checked ? `<p class="deal-live ok">✓ Amazon price checked ${esc(d.checked)}</p>` : ""}
   ${d.note ? `<p class="deal-note">${inline(d.note)}</p>` : ""}
+  ${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--PH:${m[1]}-->` : ""; })()}
   <div class="deal-bottom">
     <div class="tag" aria-label="Price">
       <span class="price">${gbp(d.price)}</span>
@@ -919,6 +920,13 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
 <div class="prose"><ul class="price-index">${PRICE_PAGES.map((pp) => `<li><a href="/price/${pp.slug}/">${esc(pp.name)}</a> <span>${gbp(pp.p)}${pp.level === "great" ? " · low" : ""}</span></li>`).join("")}</ul></div>${stickyAmazon(null)}`;
     write(path.join("prices", "index.html"), layout({ title: "Amazon UK price tracker", seoTitle: `Amazon UK Price Tracker: ${PRICE_PAGES.length} Products Checked Every Morning`, description: `Today's Amazon UK price for ${PRICE_PAGES.length} popular products, with price history and buy-now verdicts.`, pathname: "/prices/", body }));
   }
+}
+
+// 9 Dec: "Price history" link on every Amazon card that has a /price/ page (internal links into 1,000+ price pages).
+{
+  const bySlug = new Map(PRICE_PAGES.map((pp) => [pp.asin.toUpperCase(), pp]));
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:")) continue; fs.writeFileSync(f, t.replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
+  walk(OUT);
 }
 
 // Sitemap, robots, RSS
