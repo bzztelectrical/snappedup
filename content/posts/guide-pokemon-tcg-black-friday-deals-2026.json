@@ -1,72 +1,82 @@
 {
   "type": "guide",
   "date": "2026-11-13",
-  "updated": "2026-11-13",
+  "updated": "2026-12-09",
   "slug": "pokemon-tcg-black-friday-deals-2026",
-  "seoTitle": "Pokémon TCG Black Friday Deals 2026 UK: What Drops",
-  "title": "Pokémon TCG Black Friday deals 2026 UK: what gets cheaper and what to buy at RRP",
-  "description": "Pokémon TCG Black Friday 2026: Delta Reign and 30th Celebration prices checked today, UK RRPs, stock limits and which products actually drop.",
+  "seoTitle": "Pokémon TCG Deals for Christmas 2026 UK",
+  "title": "Pokémon TCG deals for Christmas 2026 UK: Elite Trainer Boxes, tins and what to pay",
+  "description": "Pokémon TCG Christmas 2026 prices checked today: Delta Reign and 30th Celebration ETBs under RRP at Amazon, tins under £20 and the best first box.",
   "tags": [
     "black-friday",
+    "christmas",
     "gifts",
     "toys"
   ],
-  "intro": "**Don't expect big Pokémon TCG discounts this Black Friday: new sets like Delta Reign and 30th Celebration rarely drop below RRP, so paying £49.99 for an Elite Trainer Box is a good result.** Smyths has both ETBs listed at £49.99, and Amazon has been selling them for £44.99 through invite-only listings.\n\nWhat does get cheaper on Black Friday is older stock: tins, collection boxes, Battle Academy and blister packs from previous sets. Black Friday 2026 is on 27 November. Prices checked on retailers' own pages on 13 November 2026.",
+  "intro": "**The best Pokémon TCG deal for Christmas right now: both new Elite Trainer Boxes, Delta Reign and 30th Celebration, are {{d:0}} at Amazon, £5 under the £49.99 UK RRP.** On a smaller budget, the Mega Moonlit Tin (Mega Gengar ex) is {{d:2}} with four packs, and Battle Academy ({{d:4}}) is the best first box for a child who wants to play.\n\nBlack Friday has ended and, as expected, new Pokémon sets never dropped below RRP, so these prices are as good as it gets before Christmas. Every price below is Amazon's own, checked on {{checked}}; the cards update each morning if Amazon's price changes.",
   "deals": [
     {
       "name": "Pokémon TCG: Mega Evolution Delta Reign Elite Trainer Box",
-      "retailer": "Smyths",
-      "price": 49.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/brand/pokemon/pokemon-trading-card-game-tgc-mega-evolution-delta-reign-elite-trainer-box/p/265001",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/s?k=Pokemon+Mega+Evolution+Elite+Trainer+Box",
       "verdict": "Good price",
       "verdictLevel": "great",
-      "note": "The newest set (out 6 November) at its £49.99 RRP, limited to one per customer. Stock comes in waves, so check often. Independent shops are charging £62 to £70."
+      "note": "£44.99 at Amazon on 9 December, £5 under the £49.99 UK RRP. The newest set's ETB: 9 booster packs, a full-art promo, sleeves and dice. If Amazon shows 'request invitation', request it: you're only charged if picked."
     },
     {
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
-      "retailer": "Smyths",
-      "price": 49.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-elite-trainer-box/p/263924",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/s?k=Pokemon+Elite+Trainer+Box",
       "verdict": "Good price",
       "verdictLevel": "great",
-      "note": "The 30th anniversary ETB at RRP. Zatu is selling the same box for £129.99, so anything near £50 is worth taking."
+      "note": "£44.99 at Amazon on 9 December, also £5 under RRP. The anniversary set, so it's the one most collectors want this Christmas."
     },
     {
-      "name": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "retailer": "Smyths",
-      "price": 24.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-booster-bundle/p/263935",
+      "name": "Pokémon TCG: Mega Moonlit Tin (Mega Gengar ex)",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B0GWK631XY",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Six packs for £24.99, about £4.17 a pack, which is cheaper per pack than buying singles at the £4.29 RRP. A good stocking filler for a collector."
+      "note": "£19.99 at Amazon on 9 December: four booster packs plus a foil promo card in a tin. The best under-£20 Pokémon present."
     },
     {
-      "name": "Pokémon TCG: 30th Celebration Greninja ex Box",
-      "retailer": "Smyths",
-      "price": 21.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-greninja-ex-box/p/263974",
+      "name": "Pokémon TCG: Scarlet & Violet Prismatic Evolutions Booster Bundle (6 packs)",
+      "retailer": "Amazon",
+      "price": 23.94,
+      "url": "https://www.amazon.co.uk/dp/B0DN98RVZM",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£23.94 at Amazon on 9 December, about £1 under the usual £24.99 booster bundle RRP. Prismatic Evolutions is the Eevee set fans still chase."
+    },
+    {
+      "name": "Pokémon TCG Battle Academy (Cinderace V, Pikachu V & Eevee V)",
+      "retailer": "Amazon",
+      "price": 27.96,
+      "url": "https://www.amazon.co.uk/s?k=Pokemon+Battle+Academy",
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "A Greninja ex collection box for under £22, a sensible gift for a younger fan. Spending £29.99 or more on Pokémon TCG at Smyths also gets you a free Groudon promo card while stocks last."
+      "note": "£27.96 at Amazon on 9 December. Three ready-to-play decks and a board that teaches the rules: the best first box for a child who wants to play, not just collect."
     },
     {
-      "name": "Pokémon TCG: 30th Celebration Binder Collection",
-      "retailer": "Smyths",
-      "price": 37.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-binder-collection/p/263934",
-      "verdict": "Wait for BF",
-      "verdictLevel": "wait",
-      "note": "A card binder collection that makes a tidy present for a new collector. Collection boxes are the products most likely to be cut around Black Friday, so wait if you can."
-    },
-    {
-      "name": "Pokémon TCG: 30th Celebration Ultra-Premium Collection (Day Edition)",
-      "retailer": "Smyths",
-      "price": 169.99,
-      "url": "https://www.smythstoys.com/uk/en-gb/toys/action-figures-and-playsets/pokemon-toys/pokemon-trading-card-game-tcg/pokemon-trading-card-game-tcg-30th-celebration-ultra-premium-collection-day-edition/p/264502",
+      "name": "Pokémon Winking Pikachu 8-inch Plush",
+      "retailer": "Amazon",
+      "price": 16.53,
+      "url": "https://www.amazon.co.uk/s?k=Pokemon+Pikachu+plush+8+inch",
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "The big-ticket anniversary box for a serious collector. It's not discounted, but buying from a major retailer avoids the steep markups on resale sites."
+      "note": "£16.53 at Amazon on 9 December. An official plush for younger fans who'd rather cuddle Pikachu than open packs."
+    },
+    {
+      "name": "tonies Toniebox 2 Starter Set with Pokémon Pikachu",
+      "retailer": "Amazon",
+      "price": 79.98,
+      "url": "https://www.amazon.co.uk/dp/B0H9Z4K785",
+      "verdict": "Seasonal pick",
+      "verdictLevel": "good",
+      "note": "£79.98 at Amazon on 9 December. The new Toniebox 2 with a Pikachu Tonie, for Pokémon fans too young for cards; see our [Toniebox 2 guide](/guides/toniebox-2-deals-uk/)."
     }
   ],
-  "body": "## Will Pokémon cards be cheaper on Black Friday 2026?\n\nMostly no, at least not for new sets. Here's what happened last year: Amazon sold the Phantasmal Flames and Mega Evolution Elite Trainer Boxes at their normal price, often by invitation only. The real Black Friday 2025 cuts were on older or bundled products, such as Battle Academy at £16.99 (down from £24.99) and blister packs. Smyths cut its 2025 Holiday Calendar from £49.99 to £20, but only after the December rush.\n\nAs of 13 November, no big UK retailer has announced Pokémon TCG Black Friday offers. Smyths' early Black Friday picks include a Pikachu toy but no trading cards. Expect the same pattern in 2026: discounts on tins, collection boxes and older sets, and RRP at best on Delta Reign and 30th Celebration.\n\n## The current sets and their UK RRPs\n\nThe Mega Evolution era is running, and the three newest sets are:\n\n- **Pitch Black** (July 2026): mostly sold out at Argos and Smyths now.\n- **30th Celebration** (September 2026): the anniversary set, so demand is high.\n- **Delta Reign** (6 November 2026): the newest set. The Build & Battle Box goes on general sale on 20 November.\n\nUK RRPs for Delta Reign, which are typical for a main set:\n\n- **Elite Trainer Box:** £49.99 (the Pokémon Center exclusive is £56.99 with 11 packs).\n- **Booster Bundle:** £24.99.\n- **Three-pack blister:** £13.99.\n- **Single booster pack:** £4.29.\n- **36-pack booster box:** about £154.44.\n\nAnything at or below these is a fair price. Independent shops are currently charging £62 to £70 for Delta Reign ETBs, and resale listings go much higher, so don't pay over RRP for a box you'll open.\n\n## Amazon's invite-only prices\n\nAmazon UK lists several new products below RRP, but you have to request an invitation and wait to be picked. Prices reported on 12 November included the Delta Reign and 30th Celebration ETBs at £44.99, the Delta Reign Booster Bundle at £23.94 and an 18-pack Delta Reign display at £71.82. Request an invitation on any product you'd like: it costs nothing, and you're not charged unless you're chosen. Many Amazon Black Friday prices need [Prime](https://www.amazon.co.uk/amazonprime), so see our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) if you're not a member.\n\n## How to get Pokémon cards at RRP\n\n- **Check Smyths, Argos and Amazon first.** They sell at RRP and limit quantities, which keeps scalpers out. Smyths allows one ETB or Booster Bundle per customer.\n- **Look at Hamleys too.** It stocks Pokémon TCG; see our [Hamleys Black Friday guide](/guides/hamleys-black-friday-2026/) for its sale dates.\n- **Use the free Groudon promo.** Spend £29.99 or more on Pokémon TCG at Smyths, GAME, HMV, The Entertainer and other shops until 31 December, while stocks last, and you get a promo card. Argos, Amazon and the Pokémon Center are excluded.\n- **Skip third-party marketplace sellers** listing new sets at double the price. Restocks come every few weeks.\n\nFor more on ETBs, see our [Pokémon Elite Trainer Box deals guide](/guides/pokemon-elite-trainer-box-deals-uk/). For other present ideas, see our [Christmas gift guides](/christmas-gifts/) and [every Black Friday 2026 guide](/black-friday/).\n\n## What's coming next?\n\nArgos has 30th Celebration mini tins listed at £13 each as \"coming soon\". In the US, 30th Celebration ex Tins and the Unova Heavy Hitters Premium Collection arrive on 4 December, then a Valentine's box in January and the next main set, expected to be Flowing Fists, in February 2027. UK dates usually match or follow closely.\n\n## Pokémon TCG Black Friday FAQs\n\n### Does Pokémon TCG go on sale for Black Friday?\n\nOlder products do: tins, collection boxes, Battle Academy and blister packs from past sets. New sets such as Delta Reign usually stay at RRP, so buying them at RRP is the realistic target.\n\n### What's a good price for an Elite Trainer Box in 2026?\n\n£49.99 is the UK RRP for a standard ETB, and Amazon's invite-only price of £44.99 is the lowest reported price for the newest sets. Avoid paying £60 or more unless the set is long sold out.\n\n### Is there a Pokémon TCG advent calendar for 2026?\n\nNone had been announced by 10 November. Earlier calendars launched in late summer. John Lewis's listing is no longer available online, and the 2025 edition is out of stock at most shops.\n\n### Where can I buy Pokémon cards at RRP in the UK?\n\nSmyths, Argos, Amazon (often by invitation), Hamleys, GAME and the Pokémon Center UK all sell at or near RRP. Specialist shops like Zatu and Magic Madhouse sometimes charge RRP but sell out quickly.\n\n### Are Pokémon cards a good Christmas present?\n\nYes, for a fan. A booster bundle or a small collection box under £25 is a safe pick. Leave very expensive boxes to collectors who've asked for them.\n\n**More guides:** [Pokémon gifts UK 2026](/guides/pokemon-gifts-uk/)."
+  "body": "## Did Pokémon cards get cheaper on Black Friday?\n\nNot the new sets. Delta Reign and 30th Celebration stayed at or near RRP through Black Friday and Cyber Monday, just as the 2025 sets did. The deals were on older stock: tins, collection boxes, Battle Academy and blister packs. That pattern holds for Christmas too, so paying RRP or a little under for a new-set box is a good result.\n\n## The current sets and their UK RRPs\n\nThe Mega Evolution era is running, and the three newest sets are:\n\n- **Pitch Black** (July 2026): mostly sold out at the big shops.\n- **30th Celebration** (September 2026): the anniversary set, so demand is high.\n- **Delta Reign** (6 November 2026): the newest set.\n\nUK RRPs for a main set like Delta Reign:\n\n- **Elite Trainer Box:** £49.99 (the Pokémon Center exclusive is £56.99 with 11 packs).\n- **Booster Bundle:** £24.99.\n- **Three-pack blister:** £13.99.\n- **Single booster pack:** £4.29.\n\nAnything at or below these is a fair price. Independent shops and marketplace sellers often charge £60 or more for new ETBs, so don't pay over RRP for a box that's going to be opened on Christmas morning.\n\n## What to buy for which fan\n\n- **Collector (teen or adult):** an Elite Trainer Box. 30th Celebration is the one to get if they don't have it; Delta Reign if they want the newest cards.\n- **Child who wants to play:** Battle Academy. Three decks and a play mat that teach the rules properly.\n- **Stocking filler:** a tin (four packs) or a booster bundle (six packs). Both are around £20–£24.\n- **Young fan:** a Pikachu plush, or the Toniebox 2 Pikachu starter set for under-5s.\n\nMany Amazon Christmas prices come with free fast delivery for [Prime](https://www.amazon.co.uk/amazonprime) members, so a free trial is worth it if you're ordering close to Christmas. Check our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) too.\n\n## How to get Pokémon cards at RRP\n\n- **Check Amazon, Smyths and Argos first.** They sell at RRP and limit quantities, which keeps scalpers out.\n- **Request Amazon invitations.** Some new-set listings are invitation-only. Requesting costs nothing, and you're only charged if you're picked.\n- **Look at Hamleys too.** It stocks Pokémon TCG; see our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n- **Skip third-party marketplace sellers** listing new sets at double the price. Restocks come every few weeks.\n\nFor more, see our [Pokémon Elite Trainer Box deals guide](/guides/pokemon-elite-trainer-box-deals-uk/), [Pokémon gifts UK 2026](/guides/pokemon-gifts-uk/), [today's live Christmas deals](/guides/black-friday-2026-live-deals-uk/) and all our [Christmas gift guides](/christmas-gifts/).\n\n## Pokémon TCG Christmas FAQs\n\n### Are Pokémon cards cheaper at Christmas?\n\nNew sets rarely drop below RRP at any time of year. Amazon's £44.99 for both new Elite Trainer Boxes is £5 under RRP and the lowest price from a major UK shop.\n\n### What's a good price for an Elite Trainer Box in 2026?\n\n£49.99 is the UK RRP for a standard ETB, so £44.99 is a good price. Avoid paying £60 or more unless the set is long sold out.\n\n### Did Pokémon TCG go on sale for Black Friday?\n\nOnly older products: tins, collection boxes, Battle Academy and blister packs. New sets such as Delta Reign stayed at RRP.\n\n### Where can I buy Pokémon cards at RRP in the UK?\n\nAmazon (sometimes by invitation), Smyths, Argos, Hamleys, GAME and the Pokémon Center UK all sell at or near RRP.\n\n### Are Pokémon cards a good Christmas present?\n\nYes, for a fan. A tin or booster bundle around £20 is a safe pick; leave expensive boxes to collectors who've asked for them.\n"
 }
