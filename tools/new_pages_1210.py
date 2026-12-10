@@ -1,0 +1,108 @@
+# 10 Dec 2026 (generator copied from 1209): pages for today's hot topics (Google autocomplete UK: secret santa for men/work, best gifts for 1/2 year olds,
+# 6 year old girl; ChatGPT landing on Apple Watch). Prices are live tokens {{p:ASIN}} so text stays in step with the cards.
+import json
+T="Amazon price refreshed every morning."
+A=lambda a:f"https://www.amazon.co.uk/dp/{a}"
+def page(slug,title,seo,desc,short,buy,faqs,see,deals,tags=("christmas",)):
+    ds=[{"name":n,"retailer":"Amazon","price":p,"url":A(a),"verdict":v,"verdictLevel":l,"note":f"{note} {T}"} for (n,a,p,v,l,note) in deals]
+    body="## Which to buy\n\n"+"\n".join(f"- {b}" for b in buy)+"\n\n"+"\n\n".join(f"### {q}\n\n{a}" for q,a in faqs)+"\n\nSee also: "+", ".join(f"[{t}](/guides/{s}/)" for t,s in see)+"."
+    p={"type":"guide","date":"2026-12-10","updated":"2026-12-10","slug":slug,"tags":list(tags),"title":title,"seoTitle":seo,"description":desc,
+       "intro":f"**Short answer (checked {{{{checked}}}}): {short}**\n\nAmazon prices on each card refresh every morning.","body":body,"deals":ds}
+    json.dump(p,open(f"content/posts/guide-{slug}.json","w"),indent=2,ensure_ascii=False)
+P=lambda a:"{{p:"+a+"}}"
+
+
+K=("christmas","kids")
+page("gifts-for-10-year-old-boys-uk","Gifts for 10 year old boys UK 2026",
+ "Best Gifts for 10 Year Old Boys UK 2026: 8 Ideas He'll Love (Prices Checked Today)",
+ "Gifts for 10 year old boys on Amazon UK: LEGO Technic Ford GT40, 4K mini drone, pop-up football goal, transforming RC car, Pokémon cards, walkie talkies and Nerf. Prices checked every morning.",
+ f"the best gift for a 10 year old boy is a LEGO Technic Ford GT40 ({P('B0FPXDNT2N')}) or a camera mini drone ({P('B0F3JBCF7L')}); under £20, a transforming RC car is {P('B0F9Z52RS1')} and a Pokémon booster bundle {P('B0BZZ8ZNQ8')}.",
+ ["**Builder:** LEGO Technic 1966 Ford GT40 (42223).","**Gadget:** Q1 mini drone with camera (ages 8–12).","**Football mad:** pop-up garden football goal.","**Under £20:** transforming RC car, Pokémon booster bundle.","**Outdoors with mates:** rechargeable walkie talkies.","**Active:** Nerf Elite 2.0 Ranger."],
+ [("What do 10 year old boys want for Christmas 2026?","LEGO Technic, drones, football kit, Pokémon cards and Nerf top the lists; tech without a phone contract is the safe 'grown-up' gift."),("Is a drone OK for a 10 year old?","Small indoor-style mini drones like this are designed for 8–12; fly them in the garden or a park, away from people.")],
+ [("gifts for 10 year old girls","gifts-for-10-year-old-girls-uk"),("best gifts for 10 year olds","best-gifts-for-10-year-olds-2026"),("gifts for teenage boys","gifts-for-teenage-boys-2026")],
+ [("LEGO Technic 1966 Ford GT40 MKII 42223","B0FPXDNT2N",44.74,"Builder","great","Collectible Technic race car."),
+  ("Q1 mini drone with 4K camera (ages 8–12)","B0F3JBCF7L",38.24,"Gadget","good","LED lights, easy controls."),
+  ("CATCHLUCK pop-up kids football goal","B0DT6CBGXD",29.99,"Football","good","Folds flat for the garden."),
+  ("Transforming RC car / robot, 2.4GHz","B0F9Z52RS1",16.99,"Under £20","good","Car that turns into a robot."),
+  ("Pokémon TCG booster pack bundle","B0BZZ8ZNQ8",12.99,"Pokémon","good","Includes an ultra rare."),
+  ("Kids walkie talkies, rechargeable 2-pack","B0CH9NS2VH",22.99,"Outdoors","great","Long range."),
+  ("Nerf Elite 2.0 Ranger PD-5","B09D7CWQ3R",23.3,"Active","good","Five-barrel blaster.")],K)
+page("gifts-for-10-year-old-girls-uk","Gifts for 10 year old girls UK 2026",
+ "Best Gifts for 10 Year Old Girls UK 2026: 8 Ideas She'll Love (Prices Checked Today)",
+ "Gifts for 10 year old girls on Amazon UK: Instax Mini 12 camera, diary with lock, nail art kit, bracelet making kit, Squishmallow, LEGO Friends, lip balm kit, karaoke machine. Prices checked every morning.",
+ f"the most-wanted gift for a 10 year old girl is an Instax Mini 12 instant camera ({P('B0BV6JGPTG')}); under £20, a bracelet making kit is {P('B0BN2SLWY1')} and a 12-inch Squishmallow {P('B0G26PSFJ4')}.",
+ ["**Big gift:** Instax Mini 12 instant camera (buy a film pack too).","**Secrets:** password diary with lock.","**Pamper:** peel-off nail art kit.","**Crafty:** bracelet making kit or lip balm making kit.","**Cuddly:** 12-inch Squishmallow.","**Builder:** LEGO Friends Creative Flower Shop.","**Performer:** mini karaoke machine."],
+ [("What do 10 year old girls want for Christmas 2026?","Instant cameras, craft and pamper kits, Squishmallows and LEGO Friends are the most-asked-for; a password diary is a cheap hit."),("Does the Instax Mini 12 come with film?","Usually not; add an Instax Mini film pack or the camera can't be used on Christmas Day.")],
+ [("gifts for 10 year old boys","gifts-for-10-year-old-boys-uk"),("best gifts for 10 year olds","best-gifts-for-10-year-olds-2026"),("gifts for teenage girls","gifts-for-teenage-girls-2026")],
+ [("instax mini 12 instant camera","B0BV6JGPTG",68.98,"Big gift","great","Prints photos instantly."),
+  ("JIALILI password diary with lock","B0D8PNCR9F",24.99,"Secrets","good","Electronic password lock."),
+  ("Tacobear kids nail art kit","B0D97VQ7MJ",29.99,"Pamper","good","Peel-off polish, ages 5–11."),
+  ("Hysagtek bracelet making kit, 66 pieces","B0BN2SLWY1",13.98,"Crafty","great","Charms in a gift box."),
+  ("Squishmallows 12-inch Hyde the wolf","B0G26PSFJ4",12.69,"Cuddly","good","Original 12-inch plush."),
+  ("LEGO Friends Creative Flower Shop 42693","B0FPXFGX19",18.74,"Builder","good","7+ build."),
+  ("Lip balm making kit (8+)","B0967XW5XX",13.29,"Crafty","good","Make three balms."),
+  ("Mini karaoke machine with 2 mics","B0CB42KN5W",15.29,"Performer","good","Bluetooth with lights.")],K)
+page("gifts-for-5-year-old-boys-uk","Gifts for 5 year old boys UK 2026",
+ "Best Gifts for 5 Year Old Boys UK 2026: 7 Toys He'll Play With (Prices Checked Today)",
+ "Gifts for 5 year old boys on Amazon UK: Hot Wheels T-Rex Garage, remote control dinosaur, Paw Patrol Dino Cruiser, magnetic tiles, LEGO City, kids microscope. Prices checked every morning.",
+ f"the big gift for a 5 year old boy is the Hot Wheels City T-Rex Garage ({P('B0G43R2F1C')}) or a remote control dinosaur ({P('B0GF83GL33')}); under £15, the Paw Patrol Dino Rescue Cruiser is {P('B0FR9B3JSF')}.",
+ ["**Cars:** Hot Wheels City Ultimate T-Rex Garage.","**Dinosaur fan:** RC dinosaur with spray, light and roar.","**Paw Patrol:** Chase's Dino Rescue Cruiser.","**Builder:** 100-piece magnetic tiles.","**Curious:** handheld digital microscope.","**First LEGO:** LEGO City Police Boat Chase."],
+ [("What are the best toys for a 5 year old boy?","Car tracks, dinosaurs and building toys; magnetic tiles get the most play over the year."),("Are LEGO City sets OK at 5?","Most small City sets say 5+ or 6+; help with the first build.")],
+ [("gifts for 5 year old girls","gifts-for-5-year-old-girls-uk"),("best toys for 5 year olds","best-toys-for-5-year-olds-2026"),("gifts for 6 year old boys","gifts-for-6-year-old-boys-uk")],
+ [("Hot Wheels City Ultimate T-Rex Garage","B0G43R2F1C",69.98,"Big gift","good","Track set with 2 cars."),
+  ("Sunrad remote control dinosaur","B0GF83GL33",28.25,"Dinosaurs","great","Spray, light and roar, rechargeable."),
+  ("PAW Patrol Dino Rescue Cruiser","B0FR9B3JSF",10.48,"Under £15","great","Spring-loaded launcher."),
+  ("Kaysaitoy magnetic tiles, 100 pieces","B0DRJPBDY3",24.98,"Builder","great","Open-ended building."),
+  ("1000x handheld digital microscope","B0FFSSWTB6",25.25,"Curious","good","Built-in screen."),
+  ("LEGO City Police Boat Chase 60456","B0DWDQGXLF",14.5,"First LEGO","good","Small build.")],K)
+page("gifts-for-5-year-old-girls-uk","Gifts for 5 year old girls UK 2026",
+ "Best Gifts for 5 Year Old Girls UK 2026: 7 Ideas (Prices Checked Today)",
+ "Gifts for 5 year old girls on Amazon UK: Play-Doh Sizzlin' Kitchen, Gabby's Dollhouse playset, Barbie, magnetic tiles, karaoke machine, Crayola tracing pad, nail art kit. Prices checked every morning.",
+ f"top picks for a 5 year old girl are the Play-Doh Super Sizzlin' Kitchen ({P('B0G2TC2HG8')}), a Gabby's Dollhouse Kitty Care playset ({P('B0DBLS4RXG')}) or a Barbie ({P('B0BRSH5YJG')}).",
+ ["**Pretend play:** Play-Doh Super Sizzlin' Kitchen.","**Gabby fan:** Kitty Care playset with 4 figures.","**Dolls:** Barbie beach fashion doll.","**Performer:** karaoke machine with 2 mics.","**Drawer:** Crayola light-up tracing pad.","**Builder:** magnetic tiles."],
+ [("What do 5 year old girls like?","Pretend play, dolls and characters from TV (Gabby's Dollhouse, Bluey), plus craft and music toys."),("Is a nail art kit OK at 5?","The Tacobear kit says 5+ with peel-off polish; supervise.")],
+ [("gifts for 5 year old boys","gifts-for-5-year-old-boys-uk"),("best gifts for 6 year old girls","best-gifts-for-6-year-old-girls-2026"),("best gifts for 4 year olds","best-gifts-for-4-year-olds-2026")],
+ [("Play-Doh Super Sizzlin' Kitchen","B0G2TC2HG8",29.99,"Pretend play","great","Pretend cooking with dough."),
+  ("Gabby's Dollhouse Kitty Care playset","B0DBLS4RXG",14.91,"Gabby fan","great","17 pieces, 4 figures."),
+  ("Barbie beach fashion doll","B0BRSH5YJG",12.99,"Dolls","good","Doll with accessories."),
+  ("Mini karaoke machine with 2 mics","B0CB42KN5W",15.29,"Performer","good","Bluetooth with lights."),
+  ("Crayola light-up tracing pad","B00EC6NOFQ",11.25,"Drawer","great","LED tracing."),
+  ("Kaysaitoy magnetic tiles, 100 pieces","B0DRJPBDY3",24.98,"Builder","great","Open-ended building."),
+  ("Tacobear kids nail art kit (5+)","B0D97VQ7MJ",29.99,"Pamper","good","Peel-off polish.")],K)
+page("gifts-for-6-year-old-boys-uk","Gifts for 6 year old boys UK 2026",
+ "Best Gifts for 6 Year Old Boys UK 2026: 7 Ideas (Prices Checked Today)",
+ "Gifts for 6 year old boys on Amazon UK: LEGO City Fire Station, Scalextric Law Enforcer, RC dinosaur, transforming RC car, Paw Patrol Dino Cruiser, kids microscope. Prices checked every morning.",
+ f"the big gift for a 6 year old boy is the LEGO City Fire Station ({P('B0CFWMZQ3Y')}) or a Scalextric set ({P('B07XDV8MB8')}); under £20, a transforming RC car is {P('B0F9Z52RS1')}.",
+ ["**LEGO fan:** LEGO City Fire Station with fire engine (6+).","**Racing:** Scalextric Law Enforcer set.","**Dinosaurs:** RC dinosaur with spray and roar.","**Under £20:** transforming RC car or Paw Patrol Dino Cruiser.","**Curious:** digital microscope."],
+ [("What's a good present for a 6 year old boy?","LEGO City, Scalextric and remote control toys; they're old enough to build and race on their own."),("Is Scalextric OK at 6?","The G1149M set is for younger racers; adults set up the track.")],
+ [("gifts for 5 year old boys","gifts-for-5-year-old-boys-uk"),("best gifts for 7 year olds","best-gifts-for-7-year-olds-2026"),("best toys for 8 year olds","best-toys-for-8-year-olds-2026")],
+ [("LEGO City Fire Station 60414","B0CFWMZQ3Y",57.5,"LEGO fan","great","Station plus fire engine."),
+  ("Scalextric Law Enforcer racing set G1149M","B07XDV8MB8",45.36,"Racing","good","Mains-powered starter set."),
+  ("Sunrad remote control dinosaur","B0GF83GL33",28.25,"Dinosaurs","great","Spray, light and roar."),
+  ("Transforming RC car / robot","B0F9Z52RS1",16.99,"Under £20","good","2.4GHz."),
+  ("PAW Patrol Dino Rescue Cruiser","B0FR9B3JSF",10.48,"Paw Patrol","good","Spring-loaded launcher."),
+  ("1000x handheld digital microscope","B0FFSSWTB6",25.25,"Curious","good","Built-in screen.")],K)
+page("christmas-gifts-for-aunt-uk","Christmas gifts for your aunt UK 2026",
+ "Christmas Gifts for Aunts UK 2026: 6 Ideas Under £25 (Prices Checked Today)",
+ "Christmas gifts for an aunt or auntie on Amazon UK: Hotel Chocolat Selectors, Sanctuary Spa set, Yankee Candle Christmas votives, champagne flutes, 'best auntie' gift. Prices checked every morning.",
+ f"the safest gift for an aunt is a Hotel Chocolat Selectors box ({P('B0HGYMSZ9X')}) or a Sanctuary Spa gift set ({P('B0CW1W968T')}); under £15, Yankee Candle Christmas votives are {P('B0FH63DNM8')}.",
+ ["**Chocolate:** Hotel Chocolat Selectors Collection.","**Pamper:** Sanctuary Spa Signature Treats.","**Cosy:** Yankee Candle Christmas mini votives.","**Fizz fan:** champagne flutes.","**From the kids:** 'best auntie' gift."],
+ [("What do you get an aunt for Christmas?","Something she'll use up: chocolate, a spa set or candles; a 'from your niece/nephew' gift if the kids are giving it."),("How much should I spend on an aunt?","£10–£25 is typical.")],
+ [("Christmas gifts for Nan","christmas-gifts-for-nan-uk"),("Christmas gifts for women","christmas-gifts-for-women-2026"),("gifts for women who have everything","gifts-for-women-who-have-everything-uk")],
+ [("Hotel Chocolat The Selectors Collection","B0HGYMSZ9X",24.97,"Chocolate","great","Amazon exclusive selection."),
+  ("Sanctuary Spa Signature Treats gift set","B0CW1W968T",15,"Pamper","great","Vegan bath and body set."),
+  ("Yankee Candle Christmas votives gift set","B0FH63DNM8",13.45,"Cosy","good","4 mini votives."),
+  ("LAV Empire champagne flutes","B087RMB6WL",17.99,"Fizz fan","good","Set of glasses."),
+  ("'Best Auntie' gift from niece/nephew","B09FTGFKGC",11.04,"From the kids","good","Keepsake gift.")],("christmas",))
+page("gifts-for-anime-lovers-uk","Gifts for anime lovers UK 2026",
+ "Gifts for Anime Fans UK 2026: Manga, Funko Pops and Hoodies (Prices Checked Today)",
+ "Gifts for anime lovers on Amazon UK: One Piece manga box set, Spy x Family vol 1, Naruto Funko Pop, Demon Slayer mystery minis, Death Note hoodie. Prices checked every morning.",
+ f"the big gift for an anime fan is the One Piece Box Set 1 (vols 1–23, {P('1421560747')}); under £20, a Naruto Funko Pop is {P('B0D4B664KV')} and Spy x Family vol 1 {P('1974715469')}.",
+ ["**Superfan:** One Piece Box Set 1 (volumes 1–23).","**Starter manga:** Spy x Family vol. 1.","**Collector:** Naruto Shippuden Funko Pop.","**Stocking:** Demon Slayer Funko Mystery Mini.","**Wearable:** Death Note hoodie."],
+ [("What do you buy someone who loves anime?","Manga from a series they watch, a figure of their favourite character, or merch they can wear."),("Is One Piece a good first manga?","Yes, and the box set is the cheapest way to get the first 23 volumes.")],
+ [("gifts for teenage boys","gifts-for-teenage-boys-2026"),("gifts for teenage girls","gifts-for-teenage-girls-2026"),("gifts for gamers","gifts-for-gamers-uk")],
+ [("One Piece Box Set 1: East Blue and Baroque Works","1421560747",115.03,"Superfan","good","Volumes 1–23 with extras."),
+  ("Spy x Family, Vol. 1","1974715469",7.65,"Starter","great","Easy first manga."),
+  ("Funko Pop: Naruto Shippuden – Naruto","B0D4B664KV",18.33,"Collector","good","Official vinyl figure."),
+  ("Funko Mystery Mini: Demon Slayer","B09V85SB23",5.99,"Stocking","great","1 of 12, styles vary."),
+  ("Death Note black hoodie","B0BDRZPCGZ",26.99,"Wearable","good","Anime pullover.")],("christmas",))

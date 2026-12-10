@@ -419,6 +419,7 @@ ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
   <div class="wrap">
     <p class="foot-brand">Snapped Up</p>
     <p>${esc(site.tagline)}</p>
+    <p class="foot-links foot-popular">Popular: <a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a></p>
     <p class="foot-links"><a href="/disclosure/">Affiliate disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
     <p class="small">As an Amazon Associate, Snapped Up earns from qualifying purchases. Prices and availability change quickly, so always check the retailer's page before you buy.</p>
   </div>
