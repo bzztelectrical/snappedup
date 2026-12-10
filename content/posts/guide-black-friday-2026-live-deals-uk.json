@@ -1,16 +1,16 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "slug": "black-friday-2026-live-deals-uk",
   "title": "Christmas Deals 2026 UK: Best Live Deals (Updated Today)",
   "seoTitle": "Christmas Deals 2026 UK: Best Live Deals Today",
-  "description": "The best UK Christmas deals still live, checked three times a day: AirPods Pro 3 {{d:0}}, Shark Stratos {{d:1}}, Galaxy Watch Ultra {{d:2}}.",
+  "description": "The best UK Christmas deals still live, checked three times a day: AirPods Pro 3 {{d:0}}, Apple Watch Series 11 {{d:1}}, Le Creuset {{d:2}}.",
   "tags": [
     "black-friday",
     "christmas"
   ],
-  "intro": "**Last checked: Wednesday 9 December, 1pm.** The three standouts right now: **AirPods Pro 3 down to {{d:0}}**, their lowest since the Black Friday deal sold out, the **Shark Stratos Pet Pro cordless vacuum at {{d:1}}** (it was £399.99 on Monday), and Samsung's **Galaxy Watch Ultra at {{d:2}}**, £300 off. All at Amazon.\n\nBlack Friday prices have ended. Still live at (or below) their Black Friday level: the Ninja Slushi ({{d:4}}), Galaxy Watch 8 ({{d:3}}), Nespresso Vertuo Pop ({{d:16}}), Dyson Supersonic ({{d:14}}), Oral-B iO3 ({{d:23}}) and the Switch 2 + Mario Kart World bundle ({{d:19}}). New today: the ghd Helios dryer at {{d:5}}, Marshall Emberton III speaker at {{d:6}}, Philips Sonicare DiamondClean 9000 at {{d:7}}, Ninja's temperature kettle at {{d:10}} and the Lumie Sunrise Alarm at {{d:15}}. Gone back up, so off the list: the B&W Px7 S2e (back to £329), Ninja Crispi (£130) and the Le Creuset 24cm casserole (£201). Christmas Jumper Day is tomorrow, Thursday 10 December. Royal Mail's last recommended posting date for 2nd Class is Friday 18 December; see our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/). Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
+  "intro": "**Last checked: Thursday 10 December, 1pm.** The three standouts right now: **AirPods Pro 3 at {{d:0}}**, still their lowest since the Black Friday deal sold out, the **Apple Watch Series 11 (42mm GPS) at {{d:1}}**, £50 less than yesterday, and **Le Creuset's 27cm oval casserole at {{d:2}}**, down from £325. All at Amazon.\n\n**Next Christmas cut-off: Friday 18 December**, Royal Mail's last recommended 2nd Class posting date (and Evri's last courier collection). Amazon hasn't published 2026 last order dates, so check the delivery date on each product page; our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) has every carrier.\n\nBlack Friday prices have ended. Still at (or below) their Black Friday level: the Ninja Slushi ({{d:7}}), Nespresso Vertuo Pop ({{d:20}}), Dyson Supersonic ({{d:16}}) and the Switch 2 + Mario Kart World bundle ({{d:23}}). New today: YSL Libre 90ml at {{d:6}}, the Dyson Airwrap i.d. back to {{d:5}}, Dyson Airstrait at {{d:11}}, Exploding Kittens at {{d:9}} and a 600g box of Lindt Lindor at {{d:10}}. Gone back up, so off the list: Galaxy Watch 8 (now £196), Apple Watch Ultra 3 (£619) and LEGO Hogwarts Castle. Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
   "deals": [
     {
       "name": "Apple AirPods Pro 3",
@@ -20,17 +20,36 @@
       "url": "https://www.amazon.co.uk/dp/B0FQF32239",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£175 at Amazon on 9 December, £14 less than yesterday and £44 under Apple's own price. The lowest we've seen since the £155.98 Black Friday deal sold out; more in our [AirPods deals guide](/guides/airpods-black-friday-deals-2026/)."
+      "note": "Still £175 at Amazon on 10 December, £44 under Apple's own price and the lowest since the £155.98 Black Friday deal sold out. More in our [AirPods deals guide](/guides/airpods-black-friday-deals-2026/)."
     },
     {
-      "name": "Shark Stratos Cordless Stick Vacuum Pet Pro (Charcoal/Brass)",
+      "name": "Apple Watch Series 11 (GPS, 42mm, Space Grey)",
       "retailer": "Amazon",
       "price": 269,
+      "url": "https://www.amazon.co.uk/dp/B0FQFNPWC8",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£269 at Amazon on 10 December, down from £319 yesterday. The lowest we've tracked for the 42mm GPS model; compare it with the SE 3 in our [Apple Watch deals guide](/guides/apple-watch-deals-uk/)."
+    },
+    {
+      "name": "Le Creuset Signature Cast Iron Oval Casserole 27cm (Nuit)",
+      "retailer": "Amazon",
+      "price": 211.25,
+      "was": 325,
+      "url": "https://www.amazon.co.uk/s?k=Le+Creuset+Signature+oval+casserole+27cm+Nuit",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£211.25 at Amazon on 10 December; it was £325 all week until today. A 4.1-litre pot that lasts decades; more in our [Le Creuset Christmas deals](/guides/le-creuset-black-friday-deals-2026/)."
+    },
+    {
+      "name": "Shark Stratos Cordless Stick Vacuum Pet Pro",
+      "retailer": "Amazon",
+      "price": 269.99,
       "was": 399.99,
       "url": "https://www.amazon.co.uk/s?k=Shark+Stratos",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£269 at Amazon on 9 December, down from £399.99 on 7 December. Shark's best cordless vacuum with anti hair-wrap brush and odour control; see our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
+      "note": "£269.99 at Amazon on 10 December, £130 under its price on Monday. Pet tool and anti-hair-wrap brushroll; see our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
     },
     {
       "name": "Samsung Galaxy Watch Ultra (2025, Titanium, Marine Band)",
@@ -40,17 +59,25 @@
       "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+Ultra+2",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£348.99 at Amazon on 9 December, £300 under the £649 it cost on 7 December. Samsung's toughest watch with up to 100 hours of battery; more in [smartwatch deals](/guides/smartwatch-deals-uk/)."
+      "note": "Still £348.99 at Amazon on 10 December, £300 under the £649 it cost on Monday. Titanium case and up to 100 hours' battery; more in our [smartwatch deals](/guides/smartwatch-deals-uk/)."
     },
     {
-      "name": "Samsung Galaxy Watch 8",
+      "name": "Dyson Airwrap i.d. Straight/Wavy (Plum Copper)",
       "retailer": "Amazon",
-      "price": 154.99,
-      "was": 349,
-      "url": "https://www.amazon.co.uk/s?k=Samsung+Galaxy+Watch+8+40mm",
-      "verdict": "Lowest price",
+      "price": 349,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap",
+      "verdict": "Good price",
       "verdictLevel": "great",
-      "note": "£154.99 at Amazon on 9 December, the lowest price we've tracked and £44 under its £198.99 Black Friday price. The Android-phone answer to the Apple Watch."
+      "note": "Back to £349 at Amazon on 10 December after a day at £479. That's £130 off overnight; our [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/) has the cheaper Origin too."
+    },
+    {
+      "name": "YSL Libre Eau de Parfum 90ml",
+      "retailer": "Amazon",
+      "price": 97.9,
+      "url": "https://www.amazon.co.uk/dp/B0C6H16JQD",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£97.90 at Amazon on 10 December, down from £140 on Tuesday and £117.60 yesterday. A big 90ml bottle for under £100; more in our [perfume deals](/guides/perfume-deals-uk/)."
     },
     {
       "name": "Ninja Slushi Frozen Drink Maker",
@@ -60,37 +87,44 @@
       "url": "https://www.amazon.co.uk/s?k=Ninja+Slushi",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still at its record low of £170.98 (first seen 1 December), Amazon price checked 9 December. The slushie machine teenagers will actually want for Christmas."
+      "note": "Still £170.98 at Amazon on 10 December, the lowest we've tracked. The gadget of the year for families; see [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/)."
     },
     {
       "name": "ghd Helios Hair Dryer (Plum)",
       "retailer": "Amazon",
-      "price": 125.4,
+      "price": 125,
       "was": 189,
       "url": "https://www.amazon.co.uk/s?k=ghd+Helios+hair+dryer",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£125.40 at Amazon on 9 December, down from £189 yesterday. ghd's lightweight, fast dryer in Plum; more in our [ghd deals guide](/guides/ghd-black-friday-deals-2026/)."
+      "note": "£125 at Amazon on 10 December, down from £189 last week. ghd's lighter, quieter dryer; more in our [ghd deals guide](/guides/ghd-black-friday-deals-2026/)."
     },
     {
-      "name": "Marshall Emberton III Portable Bluetooth Speaker",
+      "name": "Exploding Kittens Original Edition card game",
       "retailer": "Amazon",
-      "price": 89.99,
-      "was": 149,
-      "url": "https://www.amazon.co.uk/s?k=Marshall+Emberton+III",
+      "price": 9.99,
+      "url": "https://www.amazon.co.uk/dp/B010TQY7A8",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£89.99 at Amazon on 9 December, £59 under the £149 it was on 7 December. Rugged IP67 speaker with 32+ hours of battery; see [Bluetooth speaker deals](/guides/bluetooth-speaker-deals-uk/)."
+      "note": "£9.99 at Amazon on 10 December, down from £16.99 yesterday. A Secret Santa and stocking-filler favourite for ages 7+; more ideas in our [family board games](/guides/board-games-for-families-uk/)."
     },
     {
-      "name": "Philips Sonicare DiamondClean 9000 Special Edition",
+      "name": "Lindt Lindor Silver Assorted Truffles 600g",
       "retailer": "Amazon",
-      "price": 99,
-      "was": 177.95,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Sonicare+DiamondClean+9000",
+      "price": 12.79,
+      "url": "https://www.amazon.co.uk/dp/B0CFTYNC77",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£99 at Amazon on 9 December, down from £143.99 yesterday and £177.95 on 7 December. Philips' premium brush with a charging glass, at a mid-range price."
+      "note": "£12.79 at Amazon on 10 December, down from £19.39 yesterday. About 48 truffles; our [Lindt Lindor deals](/guides/lindt-lindor-deals-uk/) page tracks every size."
+    },
+    {
+      "name": "Dyson Airstrait Wet to Dry Straightener (Plum Copper)",
+      "retailer": "Amazon",
+      "price": 270.63,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Airstrait",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£270.63 at Amazon on 10 December, down from £349.99 yesterday. Dries and straightens at once, with no hot plates; see our [Dyson deals](/guides/dyson-black-friday-deals-2026/)."
     },
     {
       "name": "Sennheiser Momentum 4 Wireless",
@@ -100,7 +134,7 @@
       "url": "https://www.amazon.co.uk/s?k=Sennheiser+Momentum+4+Wireless",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £179 at Amazon on 9 December. Up to 60 hours of battery, warm sound and strong noise cancelling; more in [noise-cancelling headphones deals](/guides/noise-cancelling-headphones-deals-uk/)."
+      "note": "Still £179 at Amazon on 10 December. Class-leading 60-hour battery and strong noise cancelling; compare in our [noise-cancelling headphones guide](/guides/noise-cancelling-headphones-deals-uk/)."
     },
     {
       "name": "De'Longhi Magnifica Evo Next bean-to-cup",
@@ -110,7 +144,7 @@
       "url": "https://www.amazon.co.uk/s?k=De'Longhi+Magnifica+Evo+Next",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £379 at Amazon on 9 December, £86 under its 4 December price. Grinds fresh beans and makes milky drinks at the touch of a button; see [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
+      "note": "Still £379 at Amazon on 10 December. Bean-to-cup with an automatic milk system; more in our [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
     },
     {
       "name": "Ninja Perfect Temperature 1.7L Kettle (KT200UK)",
@@ -120,17 +154,7 @@
       "url": "https://www.amazon.co.uk/s?k=Ninja+Perfect+Temperature+Kettle",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£69.99 at Amazon on 9 December, down from £99 yesterday. Five temperature settings for tea, coffee and baby formula, and a keep-warm mode; see our [Ninja deals](/guides/ninja-black-friday-deals-2026/)."
-    },
-    {
-      "name": "Technics EAH-AZ80 Wireless Earbuds",
-      "retailer": "Amazon",
-      "price": 129,
-      "was": 259,
-      "url": "https://www.amazon.co.uk/s?k=Technics+EAH-AZ80",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Still £129 at Amazon on 9 December, £10 under the Black Friday price we listed. Award-winning noise-cancelling earbuds that connect to three devices at once."
+      "note": "Still £69.99 at Amazon on 10 December, down from £99 earlier in the week. Five temperature settings for tea, coffee and formula."
     },
     {
       "name": "ELEMIS Pro-Collagen Marine Cream SPF30 (50ml)",
@@ -139,17 +163,7 @@
       "url": "https://www.amazon.co.uk/s?k=ELEMIS+Pro-Collagen+Marine+Cream+SPF30+50ml",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £60 at Amazon on 9 December. A luxury skincare present that looks far dearer than it is; see [Christmas gifts for women](/guides/christmas-gifts-for-her-under-50/)."
-    },
-    {
-      "name": "Apple Watch Ultra 3 (GPS + Cellular, 49mm)",
-      "retailer": "Amazon",
-      "price": 432.39,
-      "was": 749,
-      "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Ultra+3",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Still £432.39 at Amazon on 9 December, close to its £429 low. Apple's toughest watch with the longest battery; more in [Apple Watch deals](/guides/apple-watch-deals-uk/)."
+      "note": "Still £60 at Amazon on 10 December. A luxury skincare present that looks far dearer than it is; see [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/)."
     },
     {
       "name": "Dyson Supersonic Hair Dryer (Prussian Blue/Rich Copper)",
@@ -159,7 +173,27 @@
       "url": "https://www.amazon.co.uk/s?k=Dyson+Supersonic+hair+dryer",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £199 at Amazon on 9 December, £100 under the usual £299. One of the best-value Dyson presents this Christmas."
+      "note": "Still £199 at Amazon on 10 December, £100 under its usual price. More in our [Dyson deals guide](/guides/dyson-black-friday-deals-2026/)."
+    },
+    {
+      "name": "Marshall Emberton III Portable Bluetooth Speaker",
+      "retailer": "Amazon",
+      "price": 99,
+      "was": 149,
+      "url": "https://www.amazon.co.uk/s?k=Marshall+Emberton+III",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£99 at Amazon on 10 December, up from Tuesday's £89.99 but still £50 under its usual £149. More in our [Bluetooth speaker deals](/guides/bluetooth-speaker-deals-uk/)."
+    },
+    {
+      "name": "Philips Sonicare DiamondClean 9000 Special Edition",
+      "retailer": "Amazon",
+      "price": 111.74,
+      "was": 177.95,
+      "url": "https://www.amazon.co.uk/s?k=Philips+Sonicare+DiamondClean+9000",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£111.74 at Amazon on 10 December, up from £99 yesterday but well under the £177.95 it cost on Monday."
     },
     {
       "name": "Lumie Sunrise Alarm",
@@ -168,7 +202,7 @@
       "url": "https://www.amazon.co.uk/s?k=Lumie+Sunrise+Alarm",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£29.99 at Amazon on 9 December, down from £49 yesterday. A wake-up light that brightens slowly on dark winter mornings: a thoughtful present under £30."
+      "note": "Still £29.99 at Amazon on 10 December, down from £49 earlier in the week. A gentle wake-up light for dark winter mornings."
     },
     {
       "name": "Nespresso Vertuo Pop",
@@ -178,7 +212,7 @@
       "url": "https://www.amazon.co.uk/s?k=Nespresso+Vertuo+Pop",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still £47 at Amazon on 9 December, the low it hit after Cyber Monday. Less than half its usual price."
+      "note": "Still £47 at Amazon on 10 December, its Black Friday price. An easy Secret Santa upgrade for coffee drinkers."
     },
     {
       "name": "Roborock Qrevo S Pro Robot Vacuum and Mop",
@@ -188,7 +222,7 @@
       "url": "https://www.amazon.co.uk/s?k=Roborock+Qrevo+S+Pro",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £319.99 at Amazon on 9 December. Self-emptying, self-washing robot that vacuums and mops; more in [robot vacuum deals](/guides/robot-vacuum-deals-uk/)."
+      "note": "Still £319.99 at Amazon on 10 December. Vacuums and mops, and empties itself; more in our [robot vacuum deals](/guides/robot-vacuum-deals-uk/)."
     },
     {
       "name": "LEGO Botanicals Japanese Red Maple Bonsai (10348)",
@@ -197,7 +231,7 @@
       "url": "https://www.amazon.co.uk/s?k=LEGO+Botanicals+Japanese+Red+Maple+Bonsai",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£35.99 at Amazon on 9 December, back down from £46.74 earlier this week. A relaxing build for adults that looks good on a shelf; more in [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/)."
+      "note": "Still £35.99 at Amazon on 10 December. A calm grown-up build; more in [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/)."
     },
     {
       "name": "Nintendo Switch 2 + Mario Kart World bundle",
@@ -207,17 +241,7 @@
       "url": "https://www.amazon.co.uk/dp/B0HLP9TSYK",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Still £439 at Amazon on 9 December, the same as at Black Friday. The bundle most families are after; see [Switch 2 deals](/guides/nintendo-switch-2-black-friday-deals-2026/)."
-    },
-    {
-      "name": "LEGO Icons The Lord of the Rings: Sauron's Helmet",
-      "retailer": "Amazon",
-      "price": 43.99,
-      "was": 64.99,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+Sauron's+Helmet",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£43.99 at Amazon (checked 8 December), about a third off. A one-evening display build for Tolkien fans."
+      "note": "£439 at Amazon (checked 9 December), £20 under the usual bundle price. Consoles rarely drop further before Christmas; see our [Switch 2 deals](/guides/nintendo-switch-2-black-friday-deals-2026/)."
     },
     {
       "name": "Sonos Ace Headphones",
@@ -227,37 +251,8 @@
       "url": "https://www.amazon.co.uk/s?k=Sonos+Ace+headphones",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £199 at Amazon on 9 December, £150 off. Sonos's noise-cancelling headphones, which also work with a Sonos soundbar."
-    },
-    {
-      "name": "Sony WH-1000XM6",
-      "retailer": "Amazon",
-      "price": 298,
-      "was": 349,
-      "url": "https://www.amazon.co.uk/s?k=Sony+WH-1000XM6",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Still £298 at Amazon on 9 December. Sony's best noise-cancelling headphones, £51 under full price."
-    },
-    {
-      "name": "Oral-B iO3 Electric Toothbrush",
-      "retailer": "Amazon",
-      "price": 50,
-      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+3",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£50 at Amazon on 9 December, level with its Black Friday price. Ignore the high 'was' figures: £50 is a genuinely good price for the iO3; see [Oral-B deals](/guides/oral-b-black-friday-deals-2026/)."
-    },
-    {
-      "name": "LEGO Harry Potter Hogwarts Castle and Grounds (76419)",
-      "retailer": "Amazon",
-      "price": 111.98,
-      "was": 149.99,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+Hogwarts+Castle+and+Grounds",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Still £111.98 at Amazon on 9 December, £38 off. A big adult LEGO present that isn't £300."
+      "note": "£199 at Amazon (checked 9 December), £150 off. Excellent sound and comfort; compare in our [noise-cancelling headphones guide](/guides/noise-cancelling-headphones-deals-uk/)."
     }
   ],
-  "body": "## Tech\n\nThe big news today is the **AirPods Pro 3** at £175, £14 less than yesterday. Watches are strong too: Samsung's **Galaxy Watch Ultra** is £348.99 (it was £649 on Monday), the **Galaxy Watch 8** is still at its £154.99 low and the **Apple Watch Ultra 3** (Cellular) is £432.39.\n\nAudio: the **Marshall Emberton III** speaker has dropped to £89.99, the **Sennheiser Momentum 4** headphones are £179, **Technics EAH-AZ80** earbuds £129, the **Sonos Ace** £199 and the **Sony WH-1000XM6** £298. The B&W Px7 S2e is back to £329, so it's off the list. Gamers: the **Switch 2 + Mario Kart World bundle** is still £439.\n\nAmazon's own Kindle and Echo devices are back at full price, so wait for the next sale unless it's a present; our [Kindle deals guide](/guides/kindle-black-friday-deals-2026/) tracks them.\n\nMore: [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [wireless earbuds](/guides/wireless-earbuds-deals-uk/), [Bluetooth speakers](/guides/bluetooth-speaker-deals-uk/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nThe **Shark Stratos Pet Pro** cordless vacuum is down to £269, £131 under its price on Monday, and the **Roborock Qrevo S Pro** robot vacuum and mop is £319.99. The **Ninja Slushi** is still at its record-low £170.98 and Ninja's **Perfect Temperature kettle** has dropped to £69.99. For coffee, the **De'Longhi Magnifica Evo Next** is £379 and the **Nespresso Vertuo Pop** £47. The Ninja Crispi (now £130) and Le Creuset 24cm casserole (£201) have gone back up.\n\nFor dark mornings, the **Lumie Sunrise Alarm** is £29.99, down from £49.\n\nMore: [Shark deals](/guides/shark-black-friday-deals-2026/), [Dyson deals](/guides/dyson-black-friday-deals-2026/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/), [heated throws](/guides/heated-throw-deals-uk/) and [the cheapest heater to run](/guides/cheapest-heater-to-run-uk/).\n\n## Beauty\n\nghd has two new drops today: the **ghd Helios** dryer is £125.40 in Plum and the **ghd Curve** curling wand is £113, both down from £189 yesterday. The **Dyson Supersonic** is still £199 and **ELEMIS Pro-Collagen Marine Cream SPF30** is £60. For teeth, the **Philips Sonicare DiamondClean 9000** is £99 and the **Oral-B iO3** £50. For smaller presents, see our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) and [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/).\n\nMore: [ghd deals](/guides/ghd-black-friday-deals-2026/), [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [Oral-B deals](/guides/oral-b-black-friday-deals-2026/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nLEGO for grown-ups: the **Red Maple Bonsai** is back down to £35.99, **Sauron's Helmet** is £43.99 and **Hogwarts Castle and Grounds** £111.98, all at Amazon. Pokémon fans: both new Elite Trainer Boxes are £44.99 at Amazon; see our refreshed [Pokémon TCG Christmas deals](/guides/pokemon-tcg-black-friday-deals-2026/). Christmas Jumper Day is tomorrow: our [Christmas jumper guide](/guides/christmas-jumper-day-2026-uk/) has picks from £12.90. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/) (refreshed today), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [toys for 3-year-olds](/guides/best-toys-for-3-year-olds-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday; Amazon prices on this page come from Amazon's own price feed, checked on 9 December. We compare each one with what it sold for on Black Friday and leave out deals where the 'was' price is inflated or the price has gone back up. When Amazon matches the cheapest shop, we link Amazon. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended. Many prices went back up last week, especially on Amazon's own devices, but the ones above are still at, or below, their Black Friday price today.\n\n### Will prices drop again before Christmas?\n\nSome will. Amazon and the big shops usually run more deals through December, and the next big sale is Boxing Day. If something here is at its Black Friday low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRoyal Mail recommends posting by Friday 18 December for 2nd Class and Monday 21 December for 1st Class. Shops publish their own cut-offs in the first half of December; from 10 December we list the next one at the top of this page, and our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget."
+  "body": "## Tech\n\nThe **AirPods Pro 3** are holding at £175, and Apple's **Watch Series 11** (42mm GPS) has dropped to £269 today, £50 less than yesterday. Samsung's **Galaxy Watch Ultra** is still £348.99, £300 under its price on Monday. The Galaxy Watch 8 (£196) and Apple Watch Ultra 3 (£619) have gone back up, so they're off the list.\n\nAudio: the **Sennheiser Momentum 4** headphones are £179, the **Sonos Ace** £199 and the **Marshall Emberton III** speaker £99 (up £9 from Tuesday, still £50 off). Gamers: the **Switch 2 + Mario Kart World bundle** is still £439.\n\nAmazon's own Kindle and Echo devices are back at full price, so wait for the next sale unless it's a present; our [Kindle deals guide](/guides/kindle-black-friday-deals-2026/) tracks them.\n\nMore: [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [wireless earbuds](/guides/wireless-earbuds-deals-uk/), [Bluetooth speakers](/guides/bluetooth-speaker-deals-uk/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nThe big drop today is **Le Creuset's 27cm Signature oval casserole** in Nuit at £211.25; it was £325 every day this week. The **Shark Stratos Pet Pro** cordless vacuum is £269.99 and the **Roborock Qrevo S Pro** robot vacuum and mop £319.99. The **Ninja Slushi** is still at its record-low £170.98 and Ninja's **Perfect Temperature kettle** is £69.99. For coffee, the **De'Longhi Magnifica Evo Next** is £379 and the **Nespresso Vertuo Pop** £47.\n\nFor dark mornings, the **Lumie Sunrise Alarm** is £29.99, down from £49.\n\nMore: [Le Creuset deals](/guides/le-creuset-black-friday-deals-2026/), [Shark deals](/guides/shark-black-friday-deals-2026/), [Dyson deals](/guides/dyson-black-friday-deals-2026/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/) and [heated throws](/guides/heated-throw-deals-uk/).\n\n## Beauty\n\nDyson hair tools are the story today: the **Airwrap i.d.** (Straight/Wavy, Plum Copper) is back to £349 after a day at £479, the **Airstrait** has dropped to £270.63 and the **Supersonic** is still £199. **YSL Libre** in the big 90ml bottle is £97.90, down from £140 on Tuesday. The **ghd Helios** dryer is £125 and **ELEMIS Pro-Collagen Marine Cream SPF30** is £60. For teeth, the **Philips Sonicare DiamondClean 9000** is £111.74. For smaller presents, see our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) and [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/).\n\nMore: [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [perfume deals](/guides/perfume-deals-uk/), [ghd deals](/guides/ghd-black-friday-deals-2026/), [Oral-B deals](/guides/oral-b-black-friday-deals-2026/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nTwo cheap wins today: **Exploding Kittens** is £9.99 (from £16.99 yesterday), a perfect Secret Santa, and a 600g box of **Lindt Lindor** truffles is £12.79 (from £19.39). For grown-up builders, the **LEGO Red Maple Bonsai** is £35.99. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [family board games](/guides/board-games-for-families-uk/), [Lindt Lindor deals](/guides/lindt-lindor-deals-uk/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday; Amazon prices on this page come from Amazon's own price feed, checked on 10 December (a few on 9 December, marked on the card). We compare each one with what it sold for earlier in the week and leave out deals where the 'was' price is inflated or the price has gone back up. When Amazon matches the cheapest shop, we link Amazon. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended. Many prices went back up, especially on Amazon's own devices, but the ones above are at, or below, their Black Friday price today or are new drops this week.\n\n### Will prices drop again before Christmas?\n\nSome will: Amazon prices move daily, as the Airwrap and Apple Watch show this week. The next big sale is Boxing Day. If something here is at its low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRoyal Mail recommends posting by Friday 18 December for 2nd Class and Monday 21 December for 1st Class. Amazon hadn't published its 2026 cut-offs when we checked on 10 December, so go by the delivery date shown on each product page. Our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget.\n"
 }
