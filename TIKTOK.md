@@ -143,3 +143,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 8 Dec 2026 07:22 (7 Dec slot ran late) | Video | 07-mon-1930-teens, own soundtrack, Disclose post content → Your brand | posted (under review) |
 | 8 Dec 2026 19:28 | Video | 08-tue-1930-mum, Your brand disclosure | posted (under review) |
 | 9 Dec 2026 19:08 | Video | 09-wed-1930-audible, Your brand disclosure | posted (processing) |
+| 10 Dec 2026 22:50 | Video | 10-thu-1930-dad SKIPPED: OneBlade now £30, hook says under £25 | not posted |

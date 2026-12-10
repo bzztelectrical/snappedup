@@ -69,3 +69,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 | 8 Dec 2026 07:20 (7 Dec slot ran late) | Reel | 07-mon-1930-teens (budget re-checked: P20i £15.32, Anker £17.99, Minecraft £22.99) | shared ✓ |
 | 8 Dec 2026 19:25 | Reel | 08-tue-1930-mum | shared ✓ |
 | 9 Dec 2026 19:05 | Reel | 09-wed-1930-audible (offer confirmed to 17 Dec) | shared ✓ |
+| 10 Dec 2026 22:50 | Reel | 10-thu-1930-dad SKIPPED: 'under £25' hook no longer true (Philips OneBlade B0BY5G7Z6H £30 on 10 Dec, was £25.91; cheapest OneBlade tracked £30) | not posted |
