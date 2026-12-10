@@ -17,6 +17,8 @@ Sources, checked every morning and evening, each feeding new pages the same day:
 5. **GSC queries at position 8–30**: page exists but isn't winning → add a section/FAQ that answers the exact query.
 Output each run: list the 5 hottest topics found, the pages shipped for them, and 3 new ideas for the IDEAS PIPELINE.
 
+- (10 Dec) Age × gender grid for every age 3–12 (boys and girls) built from tracked prices; age quick-picker chips on every age page; Popular footer links (shipped 10 Dec).
+
 ## CONTENT AT SCALE (7 Dec)
 - /price/<product>-<asin>/ pages: one per tracked Amazon product, rebuilt every morning from the API (today's price, lowest/highest tracked, buy-now verdict, history, related). data/track.json lists extra products to track; add 50+ a day (Movers & Shakers, trends, every product mentioned anywhere). Target: 2,000 price pages by 24 Dec.
 - Guide cards already refresh daily from the API (prices bot → build) and are re-checked in the browser on page load.
