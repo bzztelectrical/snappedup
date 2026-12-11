@@ -308,3 +308,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Shipped:** 10 pages (tools/new_pages_1211.py): gifts for 7 year old girls, 8/9/12 year old boys and girls, uncle, brother, sister. "Shop by age" row (every age page 1–12, boys/girls, teens) on all 21 age pages + the hub. +112 tracked products (1,167). 79 URLs to Bing. 1 pin (12 year old girls).
 - **Rejected:** "switch 2 mario kart world" query returned Super Mario 3D World (wrong product); "echo pop" returned Echo Spot (used as Echo Spot only in tracking); Leatherman (no result).
 - **3 new ideas:** (1) SHIPPED: Shop-by-age row; (2) price-page landing boost: since price pages now land ChatGPT traffic, add a "Best price this week" FAQ block (cheapest date, % below 30-day high) to every /price/ page so ChatGPT can quote it; (3) usage-limit insurance: make the morning run always check last night's evening-run status first and double up automatically when it failed.
+
+## 11 Dec 2026 afternoon: harder review, actions
+- **Google Search Console (first check since ~7 Dec):** last 7 days 3 clicks, 196 impressions, avg position 60.8; top queries are stale Black Friday broadband/advent ones. Google is effectively zero; ChatGPT (via Bing) is ~all traffic.
+- **Requested Google indexing** for 7 money pages: gifts-by-age hub, Secret Santa for men, 10yo boys, 10yo girls, Christmas pyjamas, sister, 8yo boys (12yo girls errored once).
+- **Shipped:** quick-answer FAQs on every /price/ page (lowest tracked price and date, vs last week, buy now or wait for Boxing Day) with FAQPage schema, so ChatGPT/Bing can quote a direct answer. Judge: /price/ landing paths in Cloudflare by 14 Dec.
+- **Outreach:** follow-up sent to Graham Hiscott only; the other 8 are blocked pending an explicit owner yes (see OUTREACH.md).
+- **Review process:** STRATEGY.md now makes GSC, indexing requests, all trend sources and the 3-day page rule part of every morning run.

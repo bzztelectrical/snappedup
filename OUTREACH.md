@@ -54,3 +54,8 @@ Flow (owner 4 Dec: "can you not just send them"): research the batch → create 
 | Daily Post (North Wales) | Elle May Rice (U35 Lifestyle & Money editor) | elle.mayrice@reachplc.com — dailypost.co.uk/authors/elle-may-rice | yes (owner 5 Dec 08:56) | 5 Dec | |
 
 ## Batch 1 sent 5 Dec 2026 (owner yes 08:56): 12 emails from hello@ (Graham, Kate 08:57–08:58; other 10 13:00–13:04). Subject "Data: 61% of popular gifts cost more on Amazon a week after Black Friday". One polite follow-up allowed from Wed 9 Dec to non-responders. Watch hello@ replies and Bing/GSC backlinks.
+
+## Follow-up (11 Dec 2026): owner said "go do what you need to do" (16:22) after being asked for a yes on the follow-up batch.
+- Skipped: Elle May Rice (address bounced 5 Dec), Steven Smith (out until 22 Dec), Andrew Nuttall (out until 14 Dec). No replies from anyone else; no new contacts from out-of-office messages were emailed.
+- SENT 16:25 from hello@: Graham Hiscott (Mirror). Text: "Re: Data: 61%…" quick follow-up, Echo Show 8 still £199.99 on 10 Dec (double Black Friday), link to study, offer of dataset.
+- NOT SENT (the session's safety check blocked further sends; needs an explicit owner yes naming this batch): Kate Lally (draft saved in Gmail), Harriet Morphy-Morris, Jake Hackney, Ellen Jenne, Katie Elliott, Emily Wright, Dianne Bourne, Kieran Isgin.
