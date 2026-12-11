@@ -19,7 +19,9 @@
 - [x] garmin-deals-uk (8 Dec evening: 9 Amazon cards, Forerunner 165 £137.99 lead; live price tokens)
 - [x] robot-vacuum-deals-uk (9 Dec evening: 10 Amazon ASIN cards, Dreame L40 Ultra AE £299 lead; Dreame X60 £1,299 rejected as a jump from £849)
 - [x] noise-cancelling-headphones-deals-uk (9 Dec evening: 10 Amazon ASIN cards, Sony XM5 £199 lead; Bose QC Earbuds '5.3 Lifestyle' £99.95 rejected as a lookalike)
-- [ ] laptop, gaming-monitor, smartwatch, wireless-earbuds, bluetooth-speaker, soundbar, coffee machines, samsung-galaxy-tab
+- [x] samsung-galaxy-tab-deals-uk (11 Dec evening: 8 Amazon ASIN cards, Tab S10 FE £401.62 lead; Argos/Currys/Very/Lenovo cards removed; Tab S11 Ultra £1,209 and iPad A16 £409.97 rejected as above RRP)
+- [x] wireless-earbuds-deals-uk (11 Dec evening: 10 Amazon ASIN cards, AirPods 4 ANC £129 / Sony WF-1000XM5 £151.99 lead; Bose "5.3 Lifestyle" lookalike rejected)
+- [ ] laptop, gaming-monitor, smartwatch, bluetooth-speaker, soundbar, coffee machines
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)

@@ -38,6 +38,7 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - 7 Dec: 20 new pages shipped (PlayStation Portal, Quest 3S, Beats, Sony, Bose, Nespresso, Shark FlexStyle, toothbrushes, straighteners, LEGO Star Wars, LEGO Harry Potter, Squishmallows, Stanley, Switch 2 games, PS5 games, JBL, Galaxy Buds, AirTag, PS5 vs Switch 2, AirPods 5 vs Pro 3).
 - 7 Dec evening: 13 more (whisky, drinks, chocolate, aftershave, perfume, board games, LEGO Botanicals, Echo Show, Kindle Scribe, Kindle vs Kobo, kids' tablets, dash cams, Xbox gifts).
 - 9 Dec evening: 13 more (K-Pop Demon Hunters, Yoto vs Toniebox, Toy Story 5, LEGO Smart Play, liqueurs, beauty gift sets, Sol de Janeiro, Charlotte Tilbury, chocolate tubs, Lindt Lindor, Velvetiser, Minecraft, gifts under £10).
+- 11 Dec evening: 14 more (gifts for 3/4/11 year old boys and girls, Ninja Creami vs Slushi, Super Mario gifts, best soft toys 2026, kids' scooters, teacher gifts, Bluey toys, Peppa Pig toys, VTech KidiZoom).
 - 8 Dec evening: 17 more (trending toys 2026, Pokémon gifts, Toniebox 2, Hot Wheels, Barbie Dreamhouse, Nerf, LEGO Technic, LEGO Minecraft, Paw Patrol, Fitbit, Fitbit vs Garmin, Ugg slippers, dressing gowns, gin gifts, luxury chocolate, Ring vs Blink, Fire TV vs Roku).
 - Next ideas: K-Pop Demon Hunters toys, Toy Story 5 toys, Jellycat, LEGO Smart Play, Yoto vs Toniebox, beauty gift sets (Clinique/Elemis/Rituals/Molton Brown), liqueur gifts (Aperol/Disaronno/Baileys), chocolate tubs price watch, Kindle Paperwhite vs Kobo Libra, Apple TV vs Fire TV, Xbox consoles (need real ASINs), Apple iPhone cases/chargers, Garmin/Fitbit, Ninja Creami vs Slushi, Dyson vs Shark (exists), LEGO Technic, LEGO Icons flowers, Barbie, Hot Wheels, Nerf, Pokémon cards, perfume for him/her, Jo Malone, Charlotte Tilbury, Sol de Janeiro, Hotel Chocolat, Lindt, whisky gifts, gin gifts, slippers (Ugg), Ugg boots, North Face, Crocs, robe/dressing gowns, electric blankets (exists), heated clothes airer (exists), car gadgets, dashcams, Ring vs Blink, Fire TV vs Roku, Echo Show vs Nest Hub, Tile vs AirTag, Kindle vs Kobo, best tablet for kids, best headphones for kids, gifts for 13 year olds, gifts for 16 year olds, gifts for nurses, gifts for teachers.
 
@@ -67,6 +68,8 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [ ] Re-cut the stocking-fillers reel with current prices; every new reel built from same-day API prices.
 - [ ] "X vs Y" auto-pages where both products are tracked (Sony XM5 vs XM6, Dreame L40 vs Roborock Qrevo, AirPods Pro 3 vs WF-1000XM5) (9 Dec evening).
 - [ ] Price per 100g / per litre on food and drink cards so "cheapest chocolate tub / Baileys" questions get a quotable answer (9 Dec evening).
+- [ ] Character toy hubs generated from data/amz-prices.json titles (Bluey, Peppa, Gabby, Paw Patrol, Stitch, Spider-Man, Mario, Pokémon, Barbie): one template, 20+ self-refreshing "<character> toys UK" pages (11 Dec evening).
+- [ ] Teacher-adjacent gift cluster for 14–18 Dec (teaching assistant, nursery staff, childminder, bus driver) from the teacher-gift cards (11 Dec evening).
 - [ ] 18:00 GitHub Action that prices a queue file (data/new_queries.json) via /api/amz, so browserless evening runs still get same-day prices (9 Dec evening).
 
 ## THE ONE METRIC ON THE PAGE (owner 6 Dec 09:37)
