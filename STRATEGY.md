@@ -19,6 +19,8 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 
 - (10 Dec) Age × gender grid for every age 3–12 (boys and girls) built from tracked prices; age quick-picker chips on every age page; Popular footer links (shipped 10 Dec).
 
+- (11 Dec) Shop-by-age row on every age page (shipped). Next: "best price this week" FAQ block on every /price/ page (price pages now land ChatGPT traffic); morning run checks last night's evening-run status and doubles up when it failed.
+
 ## CONTENT AT SCALE (7 Dec)
 - /price/<product>-<asin>/ pages: one per tracked Amazon product, rebuilt every morning from the API (today's price, lowest/highest tracked, buy-now verdict, history, related). data/track.json lists extra products to track; add 50+ a day (Movers & Shakers, trends, every product mentioned anywhere). Target: 2,000 price pages by 24 Dec.
 - Guide cards already refresh daily from the API (prices bot → build) and are re-checked in the browser on page load.
