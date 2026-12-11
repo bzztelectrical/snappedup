@@ -871,6 +871,7 @@ ${disclosureNote}</article>${stickyAmazon(null)}`;
 // prices bot, which now keeps a 30-day history). Each page: today's price, lowest/highest we've seen, a buy-now verdict,
 // the history table, related guides and products. Grows automatically as data/track.json and the guides add products.
 const PRICE_PAGES = [];
+const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 {
   let pr = {}; try { pr = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
   const byAsin = new Map();
@@ -909,6 +910,13 @@ const PRICE_PAGES = [];
     const relPages = [...new Set(rel)].map((a) => PRICE_PAGES.find((x) => x.asin === a)).filter(Boolean).slice(0, 6);
     const card = dealCard({ name: pp.name, retailer: "Amazon", price: pp.p, url: `https://www.amazon.co.uk/dp/${pp.asin}`, verdict: pp.verdict, verdictLevel: pp.level, note: `Amazon UK price on ${fmtDate(pp.at)}.`, checked: fmtDate(pp.at) });
     const histRows = pp.hist.slice(-14).reverse().map((x) => `<tr><td>${fmtDate(x[0])}</td><td>${gbp(x[1])}</td></tr>`).join("");
+    // 11 Dec: "best price this week" FAQs so ChatGPT/Bing can quote a direct answer (price pages now land ChatGPT traffic).
+    const wk = pp.hist.filter((x) => x[0] <= addDays(pp.at, -7)).slice(-1)[0];
+    const pfaq = [];
+    if (pp.hist.length >= 3) pfaq.push([`What is the lowest price for the ${pp.name} on Amazon UK?`, `The lowest Amazon UK price we've tracked is ${gbp(pp.lo)} (${pp.loDay === pp.at ? "earlier the same day" : fmtDate(pp.loDay)}), over our last ${pp.hist.length} daily checks. Today (${fmtDate(pp.at)}) it is ${gbp(pp.p)}${pp.p <= pp.lo + 0.005 ? ", which matches that low" : `, ${gbp(pp.p - pp.lo)} above that low`}.`]);
+    if (wk) pfaq.push([`Is the ${pp.name} cheaper than last week?`, Math.abs(pp.p - wk[1]) < 0.01 ? `No change: it was ${gbp(wk[1])} on ${fmtDate(wk[0])} and is ${gbp(pp.p)} today (${fmtDate(pp.at)}).` : pp.p < wk[1] ? `Yes: ${gbp(pp.p)} today (${fmtDate(pp.at)}) against ${gbp(wk[1])} on ${fmtDate(wk[0])}, ${gbp(wk[1] - pp.p)} cheaper.` : `No: ${gbp(pp.p)} today (${fmtDate(pp.at)}) against ${gbp(wk[1])} on ${fmtDate(wk[0])}, ${gbp(pp.p - wk[1])} dearer.`]);
+    pfaq.push([`Should I buy the ${pp.name} now or wait for the Boxing Day sale?`, pp.level === "great" ? `Buy now if you want it: today's ${gbp(pp.p)} is at or near the lowest we've tracked.` : pp.level === "wait" ? `Wait if you can: ${gbp(pp.p)} is at the top of its recent range (low ${gbp(pp.lo)}), and Amazon prices often drop again in the Boxing Day sale.` : `It's at a normal price (${gbp(pp.p)}; low ${gbp(pp.lo)}). Buy now if it's a Christmas present; otherwise the Boxing Day sale may be cheaper.`]);
+    const pfaqHtml = `<h2>${esc(pp.name)} price: quick answers</h2>${pfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}`;
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
 <p class="kicker">Amazon UK price · checked ${fmtDate(pp.at)}</p>
 <h1>${esc(pp.name)} price UK today</h1>
@@ -916,11 +924,12 @@ const PRICE_PAGES = [];
 <div class="deals" id="deals">${card}</div>
 <h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${histRows}</tbody></table>
 <h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks, and in the Boxing Day sale." : "It's at a normal price. If it's a Christmas present, buy in time for delivery; otherwise the Boxing Day sale may be cheaper."}</p>
+${pfaqHtml}
 ${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
 ${relPages.length ? `<h2>Related prices</h2><ul>${relPages.map((r) => `<li><a href="/price/${r.slug}/">${esc(r.name)}</a>: ${gbp(r.p)}</li>`).join("")}</ul>` : ""}
 ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" }] })}`;
-    const jsonld = { "@context": "https://schema.org", "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } };
+    const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } }, { "@type": "FAQPage", mainEntity: pfaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
     write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. Price history and whether to buy now.`, pathname: `/price/${pp.slug}/`, body, jsonld }));
   }
   // 9 Dec growth experiment: homepage strip "At their lowest price today" — products in our guides whose Amazon price
