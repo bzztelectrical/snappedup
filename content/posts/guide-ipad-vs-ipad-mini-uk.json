@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "slug": "ipad-vs-ipad-mini-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "iPad vs iPad mini UK 2026: which should you buy?",
+  "seoTitle": "iPad vs iPad mini UK 2026: Which to Buy? (Prices Checked {{checked}})",
+  "description": "iPad (A16, 11-inch) vs iPad mini (A17 Pro, 8.3-inch): screen, chip, Apple Pencil support and today's Amazon UK prices compared.",
+  "intro": "**Short answer (checked {{checked}}): on Amazon UK today the iPad 11-inch (A16) is {{p:B0DZ77X9FQ}} and the iPad mini (A17 Pro) is {{p:B0FH2X4BHH}}. Get the iPad for a bigger screen for streaming and schoolwork; get the mini if you want it to fit in a bag or coat pocket, and for its faster A17 Pro chip and Apple Pencil Pro support.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Bigger screen:** Apple iPad 11-inch (A16, 128GB, Wi-Fi).\n- **Portable:** Apple iPad mini (A17 Pro, 128GB, Wi-Fi).\n- **Pencil for either:** Apple Pencil (USB-C).\n- **Pencil Pro (mini only):** Apple Pencil Pro.\n- **Cheap case:** Fintie slim case for iPad A16 11-inch.\n\n### Is the iPad mini faster than the iPad?\n\nYes. The mini's A17 Pro is faster than the iPad's A16 and supports Apple Intelligence; the A16 iPad does not.\n\n### Which is better for kids?\n\nThe 11-inch iPad: bigger screen and usually cheaper. Add a sturdy case.\n\n### Which Apple Pencil do they use?\n\niPad A16: Apple Pencil USB-C. iPad mini A17 Pro: Apple Pencil Pro or USB-C.\n\nSee also: [iPad deals UK](/guides/ipad-deals-uk/), [Apple Pencil deals](/guides/apple-pencil-deals-uk/), [Apple deals UK today](/guides/apple-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 391.97,
+      "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
+      "verdict": "Bigger screen",
+      "verdictLevel": "good",
+      "note": "11-inch, A16, USB-C Pencil. ('tech',)"
+    },
+    {
+      "name": "Apple iPad mini (A17 Pro, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 409.01,
+      "url": "https://www.amazon.co.uk/dp/B0FH2X4BHH",
+      "verdict": "Portable",
+      "verdictLevel": "great",
+      "note": "8.3-inch, A17 Pro, Pencil Pro. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "retailer": "Amazon",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
+      "verdict": "Pencil for either",
+      "verdictLevel": "great",
+      "note": "Works with both. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "Pencil Pro (mini only)",
+      "verdictLevel": "good",
+      "note": "Not for the iPad A16. ('tech',)"
+    },
+    {
+      "name": "Fintie slim case for iPad A16 11-inch",
+      "retailer": "Amazon",
+      "price": 6.99,
+      "url": "https://www.amazon.co.uk/dp/B0BKZJVS5V",
+      "verdict": "Cheap case",
+      "verdictLevel": "good",
+      "note": "For the iPad A16. ('tech',)"
+    }
+  ]
+}

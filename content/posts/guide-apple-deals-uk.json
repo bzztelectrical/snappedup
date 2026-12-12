@@ -1,0 +1,106 @@
+{
+  "type": "guide",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "slug": "apple-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Apple deals UK today: AirPods, AirTag, Apple Watch, iPad",
+  "seoTitle": "Apple Deals UK Today: AirPods, AirTag, Watch & iPad Prices (Checked {{checked}})",
+  "description": "Today's Apple prices on Amazon UK: AirTag, AirPods 4 and AirPods Pro 3, Apple Watch SE 3 and Series 11, iPad mini, Apple Pencil, MagSafe. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): today on Amazon UK: AirTag {{p:B0GJTCB2QM}}, AirPods 4 with ANC {{p:B0DGHYDYJL}}, AirPods Pro 3 {{p:B0FQF32239}}, Apple Watch SE 3 {{p:B0HJ9SC198}}, iPad mini (A17 Pro) {{p:B0FH2X4BHH}} and Apple Pencil Pro {{p:B0D3J7CKFR}}. Each links to its price history.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Under £25:** Apple AirTag (2nd generation).\n- **Family pack:** Apple AirTag 4-pack (2nd generation).\n- **Earbuds:** Apple AirPods 4 with Active Noise Cancellation.\n- **Best earbuds:** Apple AirPods Pro 3.\n- **Watch:** Apple Watch SE 3 GPS 40mm.\n- **Best watch:** Apple Watch Series 11 GPS 46mm.\n- **iPad:** Apple iPad mini (A17 Pro, 128GB, Wi-Fi).\n- **Pencil:** Apple Pencil Pro.\n- **Charger:** Apple MagSafe Charger (1m).\n- **Plug:** Apple 20W USB-C power adapter.\n\n### Does Amazon UK sell genuine Apple products?\n\nYes, Apple sells through Amazon UK; check the seller says 'Amazon' or 'Apple' and avoid 'Renewed' listings unless you want refurbished.\n\n### When are Apple products cheapest on Amazon?\n\nBlack Friday and Prime Day, then the Boxing Day sale. Our price pages show the lowest we've tracked for each.\n\nSee also: [iPad deals UK](/guides/ipad-deals-uk/), [Apple Watch deals UK](/guides/apple-watch-deals-uk/), [AirTag deals UK](/guides/airtag-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirTag (2nd generation)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "Under £25",
+      "verdictLevel": "great",
+      "note": "2nd generation. ('tech',)"
+    },
+    {
+      "name": "Apple AirTag 4-pack (2nd generation)",
+      "retailer": "Amazon",
+      "price": 77,
+      "url": "https://www.amazon.co.uk/dp/B0GJTMMWRS",
+      "verdict": "Family pack",
+      "verdictLevel": "good",
+      "note": "Four trackers. ('tech',)"
+    },
+    {
+      "name": "Apple AirPods 4 with Active Noise Cancellation",
+      "retailer": "Amazon",
+      "price": 129,
+      "url": "https://www.amazon.co.uk/dp/B0DGHYDYJL",
+      "verdict": "Earbuds",
+      "verdictLevel": "good",
+      "note": "With noise cancelling. ('tech',)"
+    },
+    {
+      "name": "Apple AirPods Pro 3",
+      "retailer": "Amazon",
+      "price": 175,
+      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "verdict": "Best earbuds",
+      "verdictLevel": "great",
+      "note": "AirPods Pro 3. ('tech',)"
+    },
+    {
+      "name": "Apple Watch SE 3 GPS 40mm",
+      "retailer": "Amazon",
+      "price": 219,
+      "url": "https://www.amazon.co.uk/dp/B0HJ9SC198",
+      "verdict": "Watch",
+      "verdictLevel": "great",
+      "note": "Watch SE 3. ('tech',)"
+    },
+    {
+      "name": "Apple Watch Series 11 GPS 46mm",
+      "retailer": "Amazon",
+      "price": 280.33,
+      "url": "https://www.amazon.co.uk/dp/B0FQFM22W2",
+      "verdict": "Best watch",
+      "verdictLevel": "good",
+      "note": "Series 11, 46mm. ('tech',)"
+    },
+    {
+      "name": "Apple iPad mini (A17 Pro, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 409.01,
+      "url": "https://www.amazon.co.uk/dp/B0FH2X4BHH",
+      "verdict": "iPad",
+      "verdictLevel": "great",
+      "note": "iPad mini A17 Pro. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "Pencil",
+      "verdictLevel": "great",
+      "note": "Apple Pencil Pro. ('tech',)"
+    },
+    {
+      "name": "Apple MagSafe Charger (1m)",
+      "retailer": "Amazon",
+      "price": 28.99,
+      "url": "https://www.amazon.co.uk/dp/B0DGHXKNVD",
+      "verdict": "Charger",
+      "verdictLevel": "good",
+      "note": "MagSafe 1m. ('tech',)"
+    },
+    {
+      "name": "Apple 20W USB-C power adapter",
+      "retailer": "Amazon",
+      "price": 19,
+      "url": "https://www.amazon.co.uk/dp/B0CX23VR2L",
+      "verdict": "Plug",
+      "verdictLevel": "good",
+      "note": "20W USB-C. ('tech',)"
+    }
+  ]
+}

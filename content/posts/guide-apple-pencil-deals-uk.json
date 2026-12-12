@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "slug": "apple-pencil-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Apple Pencil deals UK: which one fits your iPad",
+  "seoTitle": "Apple Pencil Deals UK: Which Pencil for Which iPad? (Prices Checked {{checked}})",
+  "description": "Apple Pencil deals on Amazon UK today: Apple Pencil Pro, Apple Pencil USB-C and 2nd generation, with which iPad each one works with. Prices checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): Apple Pencil Pro is {{p:B0D3J7CKFR}} and works with iPad Air (M2 and later), iPad Pro (M4 and later) and iPad mini (A17 Pro); the Apple Pencil USB-C is {{p:B0CL7DZXB2}} and works with every current iPad, including the iPad A16. Only buy the 2nd generation ({{p:B0DX253H7T}}) for an older iPad Air or Pro that needs it.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **iPad Air M2/M3, iPad Pro M4/M5, iPad mini A17 Pro:** Apple Pencil Pro.\n- **iPad A16 and budget pick:** Apple Pencil (USB-C).\n- **Older iPad Air/Pro only:** Apple Pencil (2nd generation).\n\n### Which Apple Pencil works with the iPad A16?\n\nThe Apple Pencil USB-C (and the 1st generation). The Pencil Pro does not work with the iPad A16.\n\n### Is the Apple Pencil Pro worth the extra?\n\nOn an iPad Air, Pro or mini, yes if you draw or annotate a lot: it adds pressure sensitivity, squeeze and Find My. For notes only, the USB-C Pencil is fine.\n\n### Which Pencil works with the iPad mini A17 Pro?\n\nApple Pencil Pro and Apple Pencil USB-C.\n\nSee also: [iPad deals UK](/guides/ipad-deals-uk/), [iPad vs iPad mini](/guides/ipad-vs-ipad-mini-uk/), [Apple deals UK today](/guides/apple-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "iPad Air M2/M3, iPad Pro M4/M5, iPad mini A17 Pro",
+      "verdictLevel": "great",
+      "note": "Squeeze, haptics, Find My. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "retailer": "Amazon",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
+      "verdict": "iPad A16 and budget pick",
+      "verdictLevel": "great",
+      "note": "Works with every current iPad; no pressure sensitivity. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil (2nd generation)",
+      "retailer": "Amazon",
+      "price": 129,
+      "url": "https://www.amazon.co.uk/dp/B0DX253H7T",
+      "verdict": "Older iPad Air/Pro only",
+      "verdictLevel": "wait",
+      "note": "Only buy for an older iPad that needs it. ('tech',)"
+    }
+  ]
+}
