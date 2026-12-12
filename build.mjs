@@ -419,7 +419,7 @@ ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
   <div class="wrap">
     <p class="foot-brand">Snapped Up</p>
     <p>${esc(site.tagline)}</p>
-    <p class="foot-links foot-popular">Popular: <a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a></p>
+    <p class="foot-links foot-popular">Popular: <a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a> · <a href="/brands/">Deals by brand</a></p>
     <p class="foot-links"><a href="/disclosure/">Affiliate disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
     <p class="small">As an Amazon Associate, Snapped Up earns from qualifying purchases. Prices and availability change quickly, so always check the retailer's page before you buy.</p>
   </div>
@@ -905,6 +905,56 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
   }
   PRICE_PAGES.sort((a, b) => a.name.localeCompare(b.name));
   { const seen = new Map(); for (const pp of PRICE_PAGES) { const k = pp.name.toLowerCase(); seen.set(k, (seen.get(k) || 0) + 1); } for (const pp of PRICE_PAGES) if (seen.get(pp.name.toLowerCase()) > 1) pp.name = `${pp.name} (${pp.asin})`; }
+  // 12 Dec: auto brand hubs (/brand/<x>/) from every tracked product: ChatGPT lands on brand/product deal pages
+  // (Apple, PS5, iPad, AirTag), so each brand with 5+ live price pages gets a daily-updated "<Brand> deals UK today" page.
+  const BRAND_ALIAS = { "all-new": null, new: null, "2024": null, "2025": null, "2026": null, the: null, official: null, original: null, genuine: null, echo: "Amazon", kindle: "Amazon", fire: "Amazon", ring: "Ring", blink: "Blink", playstation: "PlayStation", ps5: "PlayStation", sony: "Sony", "de'longhi": "De'Longhi", delonghi: "De'Longhi", lindt: "Lindt", cadbury: "Cadbury", "hot": null };
+  const SKIP_BRAND = /^(kids|men|mens|women|womens|ladies|girls|boys|baby|christmas|xmas|family|set|pack|funny|personalised|electric|wireless|portable|mini|large|small|premium|luxury|gift|gifts|bluetooth|smart|led|handheld|cordless|for|matching|cozy|cosy|2|3|4|5|6|10|12|100|1000x)$/i;
+  const brandOf = (title) => {
+    const words = String(title).replace(/[®™]/g, "").split(/\s+/).slice(0, 3);
+    for (const w0 of words) {
+      const w = w0.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w'&-]/g, "").toLowerCase();
+      if (!w) continue;
+      const MULTI = { paw: "PAW Patrol", hotel: "Hotel Chocolat", jo: "Jo Malone", le: "Le Creuset", charlotte: "Charlotte Tilbury", north: "The North Face", sol: "Sol de Janeiro", pop: "Funko Pop", funko: "Funko Pop", pokemon: "Pokémon", "pokémon": "Pokémon" };
+      if (w in MULTI) return MULTI[w];
+      if (w === "hot" && /wheels/i.test(words.join(" "))) return "Hot Wheels";
+      if (w in BRAND_ALIAS) { if (BRAND_ALIAS[w]) return BRAND_ALIAS[w]; continue; }
+      if (SKIP_BRAND.test(w) || w.length < 2) return null;
+      if (w === "hot" ) return null;
+      return w0.replace(/[^\w'&-]/g, "").replace(/^./, (c) => c.toUpperCase()).replace(/^Lego$/i, "LEGO").replace(/^Jbl$/i, "JBL").replace(/^Ghd$/i, "ghd").replace(/^Vtech$/i, "VTech").replace(/^Hp$/i, "HP");
+    }
+    return null;
+  };
+  const BRANDS = new Map();
+  for (const pp of PRICE_PAGES) { const b = brandOf(pp.title); pp.brand = b; if (b) { if (!BRANDS.has(b)) BRANDS.set(b, []); BRANDS.get(b).push(pp); } }
+  for (const [b, list] of [...BRANDS]) if (list.length < 5) { for (const pp of list) pp.brand = null; BRANDS.delete(b); }
+  const brandSlug = (b) => b.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w\s-]/g, "").replace(/[\s_]+/g, "-");
+  globalThis.BRAND_URLS = [];
+  for (const [b, list] of BRANDS) {
+    const bs = brandSlug(b);
+    const sorted = [...list].sort((x, y) => (y.level === "great") - (x.level === "great") || (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi);
+    const drops = sorted.filter((pp) => pp.hist.length >= 3 && pp.p < pp.hi * 0.97 && pp.hi <= pp.p * 1.6 && pp.lo >= pp.p * 0.6).slice(0, 3);
+    const day = sorted.map((pp) => pp.at).sort().pop();
+    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td><strong>${gbp(pp.p)}</strong></td><td>${pp.hist.length >= 3 ? gbp(pp.lo) : "–"}</td><td>${esc(pp.verdict)}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">Amazon →</a></td></tr>`).join("");
+    const lede = `<p><strong>We track ${list.length} ${esc(b)} products on Amazon UK and check every price each morning (last checked ${fmtDate(day)}).</strong> ${drops.length ? `Biggest drops below their recent high right now: ${drops.map((pp) => `${esc(pp.name)} at ${gbp(pp.p)} (was up to ${gbp(pp.hi)})`).join("; ")}.` : `No big drops right now: most ${esc(b)} prices are at their normal level.`}</p>`;
+    const faq = [[`Are there any ${b} deals on Amazon UK today?`, drops.length ? `Yes: ${drops.map((pp) => `${pp.name} is ${gbp(pp.p)}, below its recent high of ${gbp(pp.hi)}`).join("; ")} (checked ${fmtDate(day)}).` : `Not big ones: most of the ${list.length} ${b} products we track are at their usual price (checked ${fmtDate(day)}).`], [`When are ${b} products cheapest?`, `Usually Black Friday and Prime Day, then the Boxing Day and January sales. Each product's page below shows the lowest price we've tracked.`]];
+    const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a> › <a href="/brands/">Brands</a></nav>
+<p class="kicker">Amazon UK prices · checked ${fmtDate(day)}</p><h1>${esc(b)} deals UK today</h1>
+<div class="prose lede">${lede}</div>
+<div class="prose"><table class="price-hist brand-table"><thead><tr><th>Product</th><th>Today</th><th>Lowest tracked</th><th>Verdict</th><th></th></tr></thead><tbody>${rows}</tbody></table>
+<h2>${esc(b)} deals: quick answers</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</div>
+${amazonMore({ slug: "x", amazonQuery: b })}
+${disclosureNote}</article>${stickyAmazon({ deals: sorted.slice(0, 1).map((pp) => ({ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" })) })}`;
+    const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: `${b} deals UK`, itemListElement: sorted.slice(0, 30).map((pp, i) => ({ "@type": "ListItem", position: i + 1, url: `${site.url}/price/${pp.slug}/`, name: pp.name })) }, { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
+    write(path.join("brand", bs, "index.html"), layout({ title: `${b} deals UK today`, seoTitle: `${b} Deals UK Today: ${list.length} Amazon Prices Checked ${fmtDate(day)}`.slice(0, 120), description: `${b} deals on Amazon UK today: ${list.length} products with today's price, the lowest we've tracked and whether to buy now. Checked ${fmtDate(day)}.`, pathname: `/brand/${bs}/`, body, jsonld }));
+    globalThis.BRAND_URLS.push(`/brand/${bs}/`);
+    for (const pp of list) pp.brandUrl = `/brand/${bs}/`;
+  }
+  if (BRANDS.size) {
+    const items = [...BRANDS].sort((x, y) => y[1].length - x[1].length).map(([b, l]) => `<li><a href="/brand/${brandSlug(b)}/">${esc(b)}</a> <span>${l.length} products</span></li>`).join("");
+    write(path.join("brands", "index.html"), layout({ title: "Brands we track on Amazon UK", seoTitle: `Amazon UK Deals by Brand: ${BRANDS.size} Brands, Prices Checked Daily`, description: `Today's Amazon UK prices for ${BRANDS.size} brands, from Apple and LEGO to Ninja and Dyson, checked every morning.`, pathname: "/brands/", body: `<section class="page-head"><h1>Deals by brand</h1><p>${BRANDS.size} brands we track on Amazon UK every morning.</p></section><div class="prose"><ul class="price-index">${items}</ul></div>${stickyAmazon(null)}` }));
+    globalThis.BRAND_URLS.unshift("/brands/");
+    console.log(`brand pages: ${BRANDS.size}`);
+  }
   for (const pp of PRICE_PAGES) {
     const rel = pp.guides.flatMap((g) => (g.deals || []).map((d) => ((String(d.url).match(/\/dp\/([A-Z0-9]{10})/) || [])[1]))).filter((a) => a && a !== pp.asin);
     const relPages = [...new Set(rel)].map((a) => PRICE_PAGES.find((x) => x.asin === a)).filter(Boolean).slice(0, 6);
@@ -925,6 +975,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
 <h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${histRows}</tbody></table>
 <h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks, and in the Boxing Day sale." : "It's at a normal price. If it's a Christmas present, buy in time for delivery; otherwise the Boxing Day sale may be cheaper."}</p>
 ${pfaqHtml}
+${pp.brandUrl ? `<p><a href="${pp.brandUrl}">All ${esc(pp.brand)} prices today →</a></p>` : ""}
 ${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
 ${relPages.length ? `<h2>Related prices</h2><ul>${relPages.map((r) => `<li><a href="/price/${r.slug}/">${esc(r.name)}</a>: ${gbp(r.p)}</li>`).join("")}</ul>` : ""}
 ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
@@ -947,7 +998,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
     }
   }
   if (PRICE_PAGES.length) {
-    const body = `<section class="page-head"><h1>Amazon UK price tracker</h1><p>${PRICE_PAGES.length} products we check on Amazon UK every morning, with today's price, the lowest we've seen and whether to buy now.</p></section>
+    const body = `<section class="page-head"><h1>Amazon UK price tracker</h1><p><a href="/brands/">Browse by brand →</a></p><p>${PRICE_PAGES.length} products we check on Amazon UK every morning, with today's price, the lowest we've seen and whether to buy now.</p></section>
 <div class="prose"><ul class="price-index">${PRICE_PAGES.map((pp) => `<li><a href="/price/${pp.slug}/">${esc(pp.name)}</a> <span>${gbp(pp.p)}${pp.level === "great" ? " · low" : ""}</span></li>`).join("")}</ul></div>${stickyAmazon(null)}`;
     write(path.join("prices", "index.html"), layout({ title: "Amazon UK price tracker", seoTitle: `Amazon UK Price Tracker: ${PRICE_PAGES.length} Products Checked Every Morning`, description: `Today's Amazon UK price for ${PRICE_PAGES.length} popular products, with price history and buy-now verdicts.`, pathname: "/prices/", body }));
   }
@@ -961,11 +1012,19 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
 }
 
 // Sitemap, robots, RSS
-const urls = ["/", ...(dropsLive ? [DROPS_PATH] : []), ...(PRICE_PAGES.length ? ["/prices/", ...PRICE_PAGES.map((pp) => `/price/${pp.slug}/`)] : []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
+const urls = ["/", ...(dropsLive ? [DROPS_PATH] : []), ...(PRICE_PAGES.length ? ["/prices/", ...PRICE_PAGES.map((pp) => `/price/${pp.slug}/`)] : []), ...(globalThis.BRAND_URLS || []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
+// 12 Dec: split sitemaps so Search Console shows index rates per page type (Google had only read the 5 Dec sitemap: 151 URLs).
+{
+  const sm = (list) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.join("\n")}\n</urlset>\n`;
+  const lm = (u) => { const p = posts.find((q) => postUrl(q) === u); return p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""; };
+  const guideUrls = urls.filter((u) => !u.startsWith("/price/"));
+  write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
+  write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
+}
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
 write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
-write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\n`);
+write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).

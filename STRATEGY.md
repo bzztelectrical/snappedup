@@ -1,5 +1,35 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## PATH TO £1,000/WEEK (owner 12 Dec: "I don't see the strategy to get to the £1000 target… it needs to be a critical analysis… every day needs to be massive improvements")
+**The maths (from our own numbers, 12 Dec):**
+- £1,000/week = **£143/day**.
+- Earnings per Amazon click (EPC): 30 days £393.58 / 1,589 clicks = **£0.25**. Last 2 days ~£0.30 (Christmas baskets).
+- Clicks per visit: ~141 clicks / ~300 visits = **0.47**.
+- So today one visit is worth ~£0.12. At that rate £143/day needs **~1,200 visits/day**. We have ~280 (23%). Current run-rate ~£38/day ≈ **£265/week (27%)**; 30-day average £92/week.
+**The three levers and targets (each multiplies the others):**
+| Lever | Now (12 Dec) | 24 Dec | 31 Jan | 28 Feb | How |
+|---|---|---|---|---|---|
+| Visits/day | 280 | 600 | 900 | 1,200 | ChatGPT/Bing (product + brand + price pages) + Google from January |
+| Clicks per visit | 0.47 | 0.55 | 0.55 | 0.60 | first card Amazon, sticky bar, price-history links, brand tables |
+| £ per click | £0.25 | £0.30 | £0.22 (Jan dip) | £0.25 | higher-ticket tech/Apple pages, January sales |
+| **£/day** | **~£38** | **~£99** | **~£109** | **~£180** | 1,200 × 0.60 × £0.25 = £180/day = **£1,260/week** |
+**Critical risks (be honest about these every day):**
+1. **Seasonal cliff on 25 Dec.** ~70% of our pages are Christmas gift lists that die after Christmas. If we don't build evergreen traffic now, January starts from near zero. → From 14 Dec every day ships at least 2 evergreen pages (product/brand deals, X vs Y, "best X 2027", price pages) for every Christmas page. Boxing Day/January sales pages live by 20 Dec; Valentine's by 10 Jan; Mother's Day (14 Mar 2027) by 1 Feb.
+2. **Google is ~zero and getting worse** (28 days to 1 Dec: 12 clicks, 2,070 impressions, pos 39.9 → 7 days to 10 Dec: 2 clicks, 180 impressions, pos 62.5). See GOOGLE PLAN v2. Google can't carry Christmas; it has to carry February.
+3. **One source**: ~90% of visits come via ChatGPT (fed by Bing). One change at OpenAI or Bing and we lose it. Google + returning visitors are the hedge.
+4. **Volume vs quality**: thousands of similar generated pages help Bing/ChatGPT but can make Google judge the whole site low quality (115 pages "crawled, not indexed"). Every page must carry something unique (live price, our price history, a verdict, a clear answer).
+**Every daily review must show (owner 12 Dec):** a PATH TO £1,000 table row — today's visits, clicks/visit, £/click, £/day, vs the next milestone, the gap in each lever, and which lever today's work moves and by how much it should move it. If a lever has not moved in 3 days, the review must change the approach, not repeat it.
+
+## GOOGLE PLAN v2 (12 Dec)
+**Diagnosis (GSC 12 Dec):** 51 pages indexed; 115 "crawled – currently not indexed" (Google read them and chose not to index them: quality/duplication/authority signal), 7 discovered not indexed, 29 redirects. Google last read our sitemap on 5 Dec (151 URLs); we now have ~1,900. The index report itself lags (data to ~29 Nov). Impressions have fallen ~65% since November because the Black Friday/hamper queries we ranked for have expired.
+**Causes, in order:** (1) no backlinks: a 7-week-old domain with no other site linking to it; (2) many near-identical generated pages (same template, same products recycled across gift lists); (3) the queries we ranked for were seasonal and are gone; (4) Google hasn't seen most new pages (old sitemap).
+**Actions:**
+1. DONE 12 Dec: split sitemaps (sitemap-guides.xml, sitemap-prices.xml) in robots.txt and submitted in GSC so we can see the index rate per page type; brand hubs added to the sitemap.
+2. Daily: request indexing for up to 10 money pages (quota ~10/rolling day), newest first; track indexed count weekly.
+3. Backlinks (the biggest Google lever, needs the owner's yes for each email batch): the price-data studies (Prices after Black Friday; next: Boxing Day vs Black Friday on 27 Dec, January sales tracker 2–5 Jan) pitched to UK consumer/money journalists; follow-ups to batch 1 still waiting on the owner's yes.
+4. Make every page unique: lead with a dated price and a verdict, our 30-day price history, and an answer no other page on the site gives; merge or noindex near-duplicates (daily posts already noindex after 7 days).
+5. Target low-competition exact questions Google can rank a new site for ("<product> price UK today", "is <product> cheaper than last week", "<A> vs <B> UK", "<retailer> <thing> 2026") — the hamper pages proved these reach the top 10 within days.
+6. Judge: GSC indexed pages 51 → 200 by 31 Dec → 600 by 31 Jan; Google clicks 28d 12 → 300 by 31 Jan → 1,500 by 28 Feb.
 
 ## THE STRATEGY IN ONE LINE (owner, 2 Dec 2026)
 **Get more people onto the site and flowing through to Amazon.** Everything we do is judged by: (1) more visitors, mostly from Google; (2) more of them clicking through to Amazon (every Amazon visit can earn on anything they buy for 24h); (3) Amazon bounty ads earning on top.

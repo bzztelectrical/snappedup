@@ -34,7 +34,7 @@ jobs:
           urls = []
           for m in re.finditer(r"<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?</url>", xml):
               loc, lm = m.group(1), m.group(2)
-              if "${{ github.event.inputs.all }}" == "yes" or lm in keep or "/price/" in loc or "/prices/" in loc or loc.rstrip("/").endswith(host):
+              if "${{ github.event.inputs.all }}" == "yes" or lm in keep or "/price/" in loc or "/prices/" in loc or "/brand" in loc or loc.rstrip("/").endswith(host):
                   urls.append(loc)
           print(len(urls), "URLs")
           if urls:
