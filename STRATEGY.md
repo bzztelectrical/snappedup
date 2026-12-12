@@ -22,10 +22,12 @@ Output each run: list the 5 hottest topics found, the pages shipped for them, an
 - (11 Dec) Shop-by-age row on every age page (shipped). Next: "best price this week" FAQ block on every /price/ page (price pages now land ChatGPT traffic); morning run checks last night's evening-run status and doubles up when it failed.
 
 DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part of every morning run):
-- Google Search Console every morning (https://search.google.com/u/1/search-console/performance/search-analytics?resource_id=sc-domain%3Asnappedupdeals.co.uk&num_of_days=7): 7-day clicks, impressions, avg position, top queries. Baseline 11 Dec: 3 clicks, 196 impressions, avg position 60.8. Then request Google indexing for up to 10 money pages (newest pages + top ChatGPT landings): inspect box (600,26) → URL → Enter → wait 13s → REQUEST INDEXING (1182,286) → wait 30s → Dismiss (932,448). "Oops" = retry once later.
+- Google Search Console every morning (https://search.google.com/u/1/search-console/performance/search-analytics?resource_id=sc-domain%3Asnappedupdeals.co.uk&num_of_days=7): 7-day clicks, impressions, avg position, top queries. Baseline 11 Dec: 3 clicks, 196 impressions, avg position 60.8. Then request Google indexing for up to 10 money pages (newest pages + top ChatGPT landings): inspect box (600,26) → URL → Enter → wait 13s → REQUEST INDEXING (1182,286) → wait 30s → Dismiss (932,448). "Oops" = retry once later. Quota is about 10 requests per rolling day ("Quota exceeded" = stop for the day).
 - Use ALL trend sources (autocomplete, Bing AI Performance, Google Trends, Cloudflare landing paths), not only autocomplete.
 - 3-day rule: every new page is judged 3 days after its Bing submission. If it isn't a ChatGPT/Cloudflare landing path by then, rework its title/short answer to match the exact autocomplete wording, or fold it into a hub.
 - Ideas must be judged by expected visits/clicks, not effort; at least one idea a day aimed at traffic volume (new page types, price pages, indexing), not cosmetics.
+
+- (12 Dec) Apple deals hub (shipped). Next: last-minute gifts for wife/him/mum/dad pages from 14 Dec with delivery dates; X-vs-Y pages for every Apple/tablet pair from tracked prices.
 
 ## CONTENT AT SCALE (7 Dec)
 - /price/<product>-<asin>/ pages: one per tracked Amazon product, rebuilt every morning from the API (today's price, lowest/highest tracked, buy-now verdict, history, related). data/track.json lists extra products to track; add 50+ a day (Movers & Shakers, trends, every product mentioned anywhere). Target: 2,000 price pages by 24 Dec.
