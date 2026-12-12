@@ -428,9 +428,9 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
 <script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?'🎄 '+n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
+${whatnotPoster(pathname)}
 ${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}
 ${body.replace("<!--ad-->", pageAds(pathname, body.replace("<!--ad-->", "")).top)}
-${whatnotPoster(pathname)}
 ${pageAds(pathname, body).bottom}
 ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </main>
