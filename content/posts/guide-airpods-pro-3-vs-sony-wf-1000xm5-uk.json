@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "slug": "airpods-pro-3-vs-sony-wf-1000xm5-uk",
+  "tags": [
+    "tech",
+    "headphones"
+  ],
+  "title": "AirPods Pro 3 vs Sony WF-1000XM5 UK: which to buy?",
+  "seoTitle": "AirPods Pro 3 vs Sony WF-1000XM5 UK: Which Is Better? (Prices Checked {{checked}})",
+  "description": "AirPods Pro 3 vs Sony WF-1000XM5: noise cancelling, sound, phone compatibility and today's Amazon UK prices compared.",
+  "intro": "**Short answer (checked {{checked}}): on Amazon UK today AirPods Pro 3 are {{p:B0FQF32239}} and Sony WF-1000XM5 are {{p:B0C4TLFZSZ}}. With an iPhone, get AirPods Pro 3 (seamless switching, Find My, Live Translation); with Android, get the Sony.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **iPhone owners:** Apple AirPods Pro 3 ({{p:B0FQF32239}}).\n- **Android owners:** Sony WF-1000XM5 ({{p:B0C4TLFZSZ}}).\n\n### Which has better noise cancelling?\n\nBoth are top tier; most reviewers rate them close, so choose by your phone.\n\n### Do AirPods Pro 3 work with Android?\n\nYes for music and calls, but you lose most of the Apple features.\n\n### Which is cheaper right now?\n\nSee the cards: prices update every morning.\n\nSee also: [AirPods Pro deals](/guides/airpods-pro-deals-uk/), [wireless earbuds deals](/guides/wireless-earbuds-deals-uk/), [Sony XM5 vs XM6](/guides/sony-wh-1000xm5-vs-xm6-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirPods Pro 3",
+      "retailer": "Amazon",
+      "price": 175,
+      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "verdict": "iPhone owners",
+      "verdictLevel": "great",
+      "note": "Heart-rate sensing, Live Translation. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony WF-1000XM5",
+      "retailer": "Amazon",
+      "price": 151.99,
+      "url": "https://www.amazon.co.uk/dp/B0C4TLFZSZ",
+      "verdict": "Android owners",
+      "verdictLevel": "great",
+      "note": "Excellent noise cancelling, LDAC. Amazon price refreshed every morning."
+    }
+  ]
+}

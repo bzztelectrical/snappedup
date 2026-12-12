@@ -21,7 +21,9 @@
 - [x] noise-cancelling-headphones-deals-uk (9 Dec evening: 10 Amazon ASIN cards, Sony XM5 £199 lead; Bose QC Earbuds '5.3 Lifestyle' £99.95 rejected as a lookalike)
 - [x] samsung-galaxy-tab-deals-uk (11 Dec evening: 8 Amazon ASIN cards, Tab S10 FE £401.62 lead; Argos/Currys/Very/Lenovo cards removed; Tab S11 Ultra £1,209 and iPad A16 £409.97 rejected as above RRP)
 - [x] wireless-earbuds-deals-uk (11 Dec evening: 10 Amazon ASIN cards, AirPods 4 ANC £129 / Sony WF-1000XM5 £151.99 lead; Bose "5.3 Lifestyle" lookalike rejected)
-- [ ] laptop, gaming-monitor, smartwatch, bluetooth-speaker, soundbar, coffee machines
+- [x] bluetooth-speaker-deals-uk (12 Dec evening: 10 Amazon ASIN cards, Bose SoundLink Flex 2 / JBL Flip 7 lead; search-link cards replaced; Tribit Micro 2 query now returns Micro 3)
+- [x] soundbar-deals-uk (12 Dec evening: 7 Amazon ASIN cards, Sonos Beam Gen 2 / Sony HT-S2000 lead; Currys LG and Very Samsung cards dropped, no Amazon price)
+- [ ] laptop, gaming-monitor, smartwatch, coffee machines
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)
@@ -36,7 +38,7 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 - [x] secret santa gifts for women → DONE 6 Dec evening: /guides/secret-santa-gifts-for-women/ (10 Amazon cards £8–£19.95), linked from secret-santa-gifts-under-10 + stocking-fillers-for-women
 - [x] secret santa gifts for men (8 Dec)
 - [x] secret santa gifts for coworkers / funny (8 Dec: secret-santa-gifts-for-work)
-- [ ] stocking fillers for teenage boys / teenage girls
+- [x] stocking fillers for teenage boys / teenage girls (12 Dec evening: stocking-fillers-for-teenage-boys-uk + stocking-fillers-for-teenage-girls-uk)
 - [x] toys for 1 year old (8 Dec: best-gifts-for-1-year-olds-2026)
 - [x] toys for 2 year olds (8 Dec: best-gifts-for-2-year-olds-2026)
 - [ ] toys for 4 year old boys

@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "slug": "roborock-vs-dreame-uk",
+  "tags": [
+    "home",
+    "tech"
+  ],
+  "title": "Roborock vs Dreame UK: which robot vacuum to buy?",
+  "seoTitle": "Roborock vs Dreame UK 2026: Which Robot Vacuum? (Prices Checked {{checked}})",
+  "description": "Roborock vs Dreame robot vacuums compared with today's Amazon UK prices: Dreame L40 Ultra AE, Roborock Qrevo S Pro, Dreame L10s Ultra Gen 3, Roborock Q7 M5, Saros 20.",
+  "intro": "**Short answer (checked {{checked}}): for most homes the best value is the Dreame L40 Ultra AE ({{p:B0FJ2FWR8B}}); the closest Roborock is the Qrevo S Pro ({{p:B0GHJVJWDH}}). Under £200, the Roborock Q7 M5 is {{p:B0HN76YSJQ}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value all-rounder:** Dreame L40 Ultra AE robot vacuum and mop ({{p:B0FJ2FWR8B}}).\n- **Roborock pick:** Roborock Qrevo S Pro robot vacuum and mop ({{p:B0GHJVJWDH}}).\n- **Cheapest Ultra dock:** Dreame L10s Ultra Gen 3 ({{p:B0G1BFSX3M}}).\n- **Under £200:** Roborock Q7 M5 ({{p:B0HN76YSJQ}}).\n- **Flagship:** Roborock Saros 20 ({{p:B0G52DYFVW}}).\n\n### Is Roborock or Dreame better?\n\nBoth make excellent robots; Dreame usually gives more suction and dock features for the money, Roborock has the more polished app.\n\n### Do I need a self-emptying dock?\n\nIf you want to forget about it for weeks, yes; the Ultra docks also wash and dry the mops.\n\nSee also: [robot vacuum deals](/guides/robot-vacuum-deals-uk/), [Shark vs Dyson cordless](/guides/shark-vs-dyson-cordless/), [smart home gifts](/guides/smart-home-gifts-uk/).",
+  "deals": [
+    {
+      "name": "Dreame L40 Ultra AE robot vacuum and mop",
+      "retailer": "Amazon",
+      "price": 299,
+      "url": "https://www.amazon.co.uk/dp/B0FJ2FWR8B",
+      "verdict": "Best value all-rounder",
+      "verdictLevel": "great",
+      "note": "19,000Pa, self-emptying dock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Roborock Qrevo S Pro robot vacuum and mop",
+      "retailer": "Amazon",
+      "price": 319.99,
+      "url": "https://www.amazon.co.uk/dp/B0GHJVJWDH",
+      "verdict": "Roborock pick",
+      "verdictLevel": "great",
+      "note": "18,500Pa, mop-washing dock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dreame L10s Ultra Gen 3",
+      "retailer": "Amazon",
+      "price": 289,
+      "url": "https://www.amazon.co.uk/dp/B0G1BFSX3M",
+      "verdict": "Cheapest Ultra dock",
+      "verdictLevel": "good",
+      "note": "25,000Pa. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Roborock Q7 M5",
+      "retailer": "Amazon",
+      "price": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B0HN76YSJQ",
+      "verdict": "Under £200",
+      "verdictLevel": "good",
+      "note": "10,000Pa vacuum and mop. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Roborock Saros 20",
+      "retailer": "Amazon",
+      "price": 749,
+      "url": "https://www.amazon.co.uk/dp/B0G52DYFVW",
+      "verdict": "Flagship",
+      "verdictLevel": "good",
+      "note": "36,000Pa. Amazon price refreshed every morning."
+    }
+  ]
+}
