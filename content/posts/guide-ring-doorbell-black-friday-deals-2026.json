@@ -1,70 +1,81 @@
 {
   "type": "guide",
   "date": "2026-10-23",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "slug": "ring-doorbell-black-friday-deals-2026",
-  "title": "Ring doorbell deals for Christmas 2026 UK: today's prices",
-  "seoTitle": "Ring Doorbell Deals UK Today: Battery 2K £79.99, Indoor Cam 2-Pack £69.99 (Christmas 2026)",
-  "description": "Ring and Blink prices on Amazon UK, checked 7 December 2026: Ring Battery Video Doorbell 2K £79.99, Ring Indoor Camera 2-pack £69.99, Blink Outdoor 4 bundle {{d:4}}.",
+  "title": "Ring Doorbell Deals for Christmas 2026 UK: Half Price Again",
+  "seoTitle": "Ring Doorbell Deals for Christmas 2026 UK",
+  "description": "Ring and Blink are cut again on Amazon UK (checked {{checked}}): Ring Battery Video Doorbell 2K {{d:0}}, Indoor Camera 2-pack {{d:2}}, Blink Mini {{d:3}}.",
   "tags": [
-    "black-friday"
+    "black-friday",
+    "christmas",
+    "amazon-devices"
   ],
-  "intro": "**Short answer (checked Monday 7 December 2026): the Ring Battery Video Doorbell 2K is £79.99 on Amazon, and the best-value camera deal is the Ring Indoor Camera 2-pack at £69.99.** If you have doorbell wiring, the Wired Doorbell Plus with chime is {{d:5}}.\n\nRing needs a paid Ring plan to save recordings; Blink can save clips without one. Amazon prices refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): Ring is half price again on Amazon. The Ring Battery Video Doorbell 2K is {{d:0}}, down from £79.99 until Thursday, and for {{d:1}} you get it with an Indoor Camera Plus.** The cuts started on Friday 11 December and cover Ring's indoor and outdoor cameras and Blink too: the Ring Indoor Camera 2-pack is {{d:2}} and the Blink Mini 2K+ {{d:3}}.\n\nThese are close to the Black Friday prices, so if a doorbell or camera is on your Christmas list, this is the time to buy. Ring needs a paid Ring plan to save recordings; Blink can save clips without one. Amazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Ring Battery Video Doorbell 2K (newest gen)",
       "retailer": "Amazon",
-      "price": 79.99,
+      "price": 39.99,
       "url": "https://www.amazon.co.uk/dp/B0FHJ91JY5",
-      "verdict": "Best doorbell",
-      "verdictLevel": "good",
-      "note": "No wiring: fits in minutes with the screws in the box. 2K video and head-to-toe view. Amazon price checked 7 Dec 2026."
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£39.99 at Amazon on 12 December, half the £79.99 it cost until Thursday. No wiring: fits in minutes with the screws in the box, with 2K video and a head-to-toe view."
     },
     {
-      "name": "Ring Outdoor Camera Battery (Stick Up Cam)",
+      "name": "Ring Battery Video Doorbell 2K + Indoor Camera Plus",
       "retailer": "Amazon",
-      "price": 79.99,
-      "url": "https://www.amazon.co.uk/dp/B0C5QXCP7Z",
-      "verdict": "Side or back door",
-      "verdictLevel": "good",
-      "note": "Battery camera you can put anywhere outside. Amazon price checked 7 Dec 2026."
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0GTZJCSK5",
+      "verdict": "Best bundle",
+      "verdictLevel": "great",
+      "note": "£44.99 at Amazon on 12 December, down from £119.99 earlier in the week: an indoor camera for £5 more than the doorbell on its own."
     },
     {
       "name": "Ring Indoor Camera (2nd gen), 2-pack",
       "retailer": "Amazon",
-      "price": 69.99,
+      "price": 34.99,
       "url": "https://www.amazon.co.uk/dp/B0C22B3M2J",
-      "verdict": "Indoor pair",
+      "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Two indoor cameras for under £70, with a privacy cover. Amazon price checked 7 Dec 2026."
+      "note": "£34.99 at Amazon on 12 December, down from £69.99. Two plug-in indoor cameras with a privacy cover, about £17.50 each."
     },
     {
       "name": "Blink Mini 2K+ indoor camera",
       "retailer": "Amazon",
-      "price": 69.99,
+      "price": 29.99,
       "url": "https://www.amazon.co.uk/dp/B0F3BQK4R4",
-      "verdict": "Cheapest to run",
-      "verdictLevel": "good",
-      "note": "Blink can save clips locally with a Sync Module, so a subscription is optional. Amazon price checked 7 Dec 2026."
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£29.99 at Amazon on 12 December, down from £69.99. Blink can save clips locally with a Sync Module, so a subscription is optional."
+    },
+    {
+      "name": "Ring Outdoor Camera Battery (Stick Up Cam)",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0C5QXCP7Z",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£34.99 at Amazon on 12 December, down from £79.99. A battery camera you can put anywhere outside, for a side gate or back door."
     },
     {
       "name": "Blink Outdoor 4 + free Blink Mini 2K+ bundle",
       "retailer": "Amazon",
-      "price": 134.99,
+      "price": 64.98,
       "url": "https://www.amazon.co.uk/dp/B0FTSRCZ38",
-      "verdict": "Outdoor + indoor",
-      "verdictLevel": "good",
-      "note": "Two-year battery outdoor camera with an indoor Mini thrown in. Amazon price checked 7 Dec 2026."
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£64.98 at Amazon on 12 December, down from £134.99. A two-year-battery outdoor camera with an indoor Mini thrown in."
     },
     {
       "name": "Ring Wired Video Doorbell Plus + Chime (3rd gen)",
       "retailer": "Amazon",
-      "price": 169.99,
+      "price": 89.99,
       "url": "https://www.amazon.co.uk/dp/B0FR9RHCBQ",
       "verdict": "If you have doorbell wiring",
       "verdictLevel": "good",
-      "note": "Never needs charging; comes with a plug-in chime. Amazon price checked 7 Dec 2026."
+      "note": "£89.99 at Amazon on 12 December, down from £169.99. Never needs charging and comes with a plug-in chime."
     }
   ],
-  "body": "## Which Ring should I buy?\n\n- **Most homes:** Ring Battery Video Doorbell 2K, £79.99. No wiring needed.\n- **Wired doorbell already:** Ring Wired Doorbell Plus + Chime, £169.99.\n- **Inside the house:** Ring Indoor Camera 2-pack, £69.99.\n- **No subscription:** Blink Mini 2K+ (£69.99) or Blink Outdoor 4 bundle (£134.99).\n\n### Do I need a Ring subscription?\n\nFor live view and alerts, no. To save and replay videos you need a paid Ring plan (monthly or yearly). Blink can save clips locally instead.\n\n### Will Ring be cheaper on Boxing Day?\n\nRing is cut in most big Amazon sales. If you need it before Christmas, these are today's prices.\n\nSee also: [home security deals](/guides/home-security-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/) and [Echo deals](/guides/echo-dot-deals-uk/).\n\n**More guides:** [Ring vs Blink UK 2026](/guides/ring-vs-blink-uk/)."
+  "body": "## Which Ring should I buy?\n\n- **Most homes:** Ring Battery Video Doorbell 2K, £39.99. No wiring needed.\n- **Best value:** the same doorbell with an Indoor Camera Plus, £44.99.\n- **Wired doorbell already:** Ring Wired Doorbell Plus + Chime, £89.99.\n- **Inside the house:** Ring Indoor Camera 2-pack, £34.99.\n- **Outside, anywhere:** Ring Outdoor Camera Battery (Stick Up Cam), £34.99.\n- **No subscription:** Blink Mini 2K+ (£29.99) or the Blink Outdoor 4 bundle (£64.98).\n\nAll prices were checked on Amazon on 12 December 2026.\n\n## Is this a good price?\n\nYes. The Battery Doorbell 2K was £79.99 every day from 7 to 10 December and dropped to £39.99 on 11 December, and the cameras and Blink bundles fell by about half on the same day. Amazon cuts its own devices most in Prime Day, Black Friday and short sales like this one, so buy now if it's a present.\n\n## Battery or wired?\n\nA battery doorbell suits most homes and every renter: nothing to wire, and you take it with you when you move. The catch is charging the battery every few months, more often in cold weather or on a busy street. If you already have a doorbell wired to a chime, the Wired Doorbell Plus is the better long-term buy: it never needs charging and still rings your existing chime, and at £89.99 it costs half what it did a week ago.\n\n## Frequently asked questions\n\n### Do I need a Ring subscription?\n\nFor live view and alerts, no. To save and replay videos you need a paid Ring plan (monthly or yearly). Blink can save clips locally instead, with a Sync Module.\n\n### Will Ring be cheaper on Boxing Day?\n\nUnlikely to be much cheaper than this. Ring's biggest cuts come in Amazon's own sales, and today's prices are already around half the usual price. If you need it for Christmas, buy now and check the delivery date on the product page.\n\n### Ring or Blink: which is better?\n\nRing has the better app, sharper doorbells and more accessories; Blink is cheaper to run because it can record without a subscription. Our [Ring vs Blink guide](/guides/ring-vs-blink-uk/) compares them in detail.\n\n### Can I fit a Ring battery doorbell myself?\n\nYes. The battery models screw to the wall with the bracket in the box and connect over Wi-Fi; there's no wiring. Charge the battery every few months.\n\nSee also: [home security deals](/guides/home-security-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [Echo deals](/guides/echo-dot-deals-uk/) and today's [Christmas live deals](/guides/black-friday-2026-live-deals-uk/)."
 }
