@@ -425,7 +425,7 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
   </form>
   <a class="xmas-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank"><span class="xd"></span> Free one-day delivery with a Prime free trial →</a>
 </div></div>
-<script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?'🎄 '+n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
+<script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
 ${whatnotPoster(pathname)}
@@ -725,10 +725,10 @@ write("index.html", layout({
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
   body: `<section class="hero xmas">
-  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">🎄 Christmas is coming</span><span class="chip">📮 Last 2nd class post: Fri 18 Dec</span></p>
+  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">Christmas is coming</span><span class="chip">Last 2nd class post: Fri 18 Dec</span></p>
   <h1>Christmas deals, <span class="hl">actually checked.</span></h1>
   <p>Gift ideas for everyone on your list, with real prices we check every day. No fake "was" prices, no filler.</p>
-  <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent='🎄 '+d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
+  <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent=d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
 </section>
 <section class="cats" aria-label="Shop by person or budget">
 ${[
@@ -744,7 +744,7 @@ ${[
   ["💐", "Mum", "/guides/christmas-gifts-for-mum-2026/", "c10"],
   ["🍺", "Dad", "/guides/christmas-gifts-for-dad-2026/", "c11"],
   ["🧺", "Hampers", "/guides/christmas-hampers-2026/", "c12"],
-].filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-i" aria-hidden="true">${i}</span><span class="cat-l">${esc(l)}</span></a>`).join("\n")}
+].filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
 </section>
 ${(() => {
   const seen = new Set(), hot = [];
@@ -753,7 +753,7 @@ ${(() => {
       if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
       const k = d.name.toLowerCase().split(" ").slice(0, 3).join(" "); if (seen.has(k)) continue; seen.add(k); hot.push(d);
     }
-  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>🔥 Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
+  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
 })()}
 <!--ad-->
 ${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
