@@ -353,6 +353,24 @@ function amazonMore(p) {
   return `<div class="amz-more"><p><strong>Not quite what you're after?</strong> Amazon's prices change through the day.</p><div class="amz-more-btns">${q && !skipQ ? `<a class="btn btn-amz" href="${esc(amzSearch(q))}" rel="sponsored nofollow noopener" target="_blank">See all ${esc(q)} on Amazon →</a>` : ""}<a class="btn btn-amz-alt" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank">Today's Amazon deals →</a></div></div>`;
 }
 
+// 12 Dec (owner): Whatnot referral poster on every page. New users get credit, we get a small credit after their
+// first order is delivered, so it's labelled as an ad with the terms spelled out. Turn off via site.json whatnotPoster.until.
+function whatnotPoster(pathname) {
+  const w = site.whatnotPoster;
+  if (!w || !w.url || w.until < todayUK || NO_SIGNUP.includes(pathname)) return "";
+  return `<aside class="wn-poster" aria-label="Whatnot offer (referral link)">
+  <span class="wn-ad">Ad</span>
+  <div class="wn-coin" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div>
+  <div class="wn-body">
+    <p class="wn-kicker">New to Whatnot?</p>
+    <p class="wn-head">Get <strong>${esc(w.credit)} free</strong> to spend on your first order</p>
+    <p class="wn-sub">The live-shopping app for Pokémon cards, trainers, collectibles and more. Sign up with our link and the credit's added to your account.</p>
+  </div>
+  <a class="wn-btn" href="${esc(w.url)}" rel="sponsored nofollow noopener" target="_blank">Claim ${esc(w.credit)} on Whatnot <span aria-hidden="true">→</span></a>
+  <p class="wn-small">New Whatnot users only. Whatnot's terms apply: the credit can't be used on auctions, offers or shipping. We get a small Whatnot credit when you make your first purchase.</p>
+</aside>`;
+}
+
 function layout({ title, seoTitle, description, pathname, body, type = "website", jsonld, image }) {
   const fullTitle = seoTitle ? seoTitle : title ? (title.length > 48 ? title : `${title} | ${site.name}`) : `${site.name} | ${site.tagline}`;
   const ogImage = image || `${site.url}/og.png`;
@@ -412,6 +430,7 @@ ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
 ${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}
 ${body.replace("<!--ad-->", pageAds(pathname, body.replace("<!--ad-->", "")).top)}
+${whatnotPoster(pathname)}
 ${pageAds(pathname, body).bottom}
 ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </main>

@@ -87,6 +87,11 @@
       "browseSub": "New deals every day"
     }
   ],
+  "whatnotPoster": {
+    "until": "2099-12-31",
+    "url": "https://whatnot.com/invite/the_wolf_of_whynot",
+    "credit": "£25"
+  },
   "edifierBubble": {
     "until": "2026-11-30",
     "guide": "/guides/edifier-black-friday-deals-2026-uk/",

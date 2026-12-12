@@ -407,3 +407,21 @@ body{padding-bottom:76px}
 .lows-list .lw-name{flex:1 1 14rem;font-weight:600}
 .lows-list .lw-price s{opacity:.6;font-size:.85em}
 .lows-list .lw-btn{margin-left:auto;padding:.4rem .7rem;border-radius:8px;background:#ff9900;color:#111;font-weight:700;text-decoration:none;white-space:nowrap}
+
+/* Whatnot referral poster (every page) */
+.wn-poster { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 6px 18px; align-items: center; max-width: 760px; margin: 28px 0; padding: 20px 22px; border-radius: var(--radius); background: linear-gradient(135deg, #ffe45c 0%, #ffc93c 100%); color: #17140f; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.wn-ad { position: absolute; top: 10px; right: 12px; font: 700 11px/1 var(--sans); letter-spacing: .04em; text-transform: uppercase; background: rgba(0,0,0,.12); padding: 4px 6px; border-radius: 4px; }
+.wn-coin { width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 35% 30%, #ffa45c, #e2541c 70%); box-shadow: inset 0 0 0 5px rgba(255,255,255,.25), 0 3px 8px rgba(160,50,0,.35); }
+.wn-body p { margin: 0; }
+.wn-kicker { font: 700 13px/1.2 var(--sans); text-transform: uppercase; letter-spacing: .05em; opacity: .75; }
+.wn-head { font: 800 clamp(20px, 3.2vw, 26px)/1.15 var(--sans); margin: 4px 0 6px !important; }
+.wn-head strong { background: #17140f; color: #ffe45c; padding: 0 6px; border-radius: 6px; }
+.wn-sub { font: 15px/1.45 var(--sans); }
+.wn-btn { justify-self: end; white-space: nowrap; background: #17140f; color: #fff !important; text-decoration: none; font: 700 16px/1 var(--sans); padding: 15px 20px; border-radius: 999px; }
+.wn-btn:hover { background: #000; transform: translateY(-1px); }
+.wn-small { grid-column: 1 / -1; margin: 8px 0 0; font: 12px/1.4 var(--sans); opacity: .72; }
+@media (max-width: 640px) {
+  .wn-poster { grid-template-columns: auto 1fr; padding: 18px 16px; }
+  .wn-coin { width: 50px; height: 50px; }
+  .wn-btn { grid-column: 1 / -1; justify-self: stretch; text-align: center; margin-top: 8px; }
+}
