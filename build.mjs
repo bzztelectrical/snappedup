@@ -353,7 +353,7 @@ function amazonMore(p) {
   return `<div class="amz-more"><p><strong>Not quite what you're after?</strong> Amazon's prices change through the day.</p><div class="amz-more-btns">${q && !skipQ ? `<a class="btn btn-amz" href="${esc(amzSearch(q))}" rel="sponsored nofollow noopener" target="_blank">See all ${esc(q)} on Amazon →</a>` : ""}<a class="btn btn-amz-alt" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank">Today's Amazon deals →</a></div></div>`;
 }
 
-// 12 Dec (owner): Whatnot referral poster on every page. New users get credit, we get a small credit after their
+// 12 Dec (owner): Whatnot referral poster on every page. 13 Dec (owner: "redesign it, move the Whatnot thing"): below the page content so the first screen is the answer + Amazon picks. New users get credit, we get a small credit after their
 // first order is delivered, so it's labelled as an ad with the terms spelled out. Turn off via site.json whatnotPoster.until.
 function whatnotPoster(pathname) {
   const w = site.whatnotPoster;
@@ -428,9 +428,9 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
 <script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
-${whatnotPoster(pathname)}
 ${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}
 ${body.replace("<!--ad-->", pageAds(pathname, body.replace("<!--ad-->", "")).top)}
+${whatnotPoster(pathname)}
 ${pageAds(pathname, body).bottom}
 ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
 </main>

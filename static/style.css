@@ -441,3 +441,21 @@ body{padding-bottom:76px}
 }
 
 .brand-links{margin:1.2rem 0;font-size:.9rem}.brand-links a{text-decoration:underline}
+
+/* 13 Dec redesign (owner: "redesign it"): on phones the first screen must show the H1 + top Amazon picks.
+   Drop the duplicate browse bar (header CTA, top ticker and sticky bottom bar already link to Amazon deals),
+   compress the search/Prime strip and the guide header. */
+@media (max-width: 700px) {
+  .browse-bar { display: none; }
+  .amz-strip { padding: 6px 0; }
+  .amz-strip-in { gap: 4px; }
+  .amz-search input, .amz-search button { padding-top: 8px; padding-bottom: 8px; }
+  .xmas-prime { font-size: .82rem; }
+  .site-head nav { padding-bottom: 6px; }
+  .crumbs { display: none; }
+  .post h1 { font-size: 1.7rem; line-height: 1.15; margin: .3rem 0 .4rem; }
+  .wn-poster { margin-top: 32px; }
+  .post > .kicker, .post .kicker { display: none; }
+  main.wrap { padding-top: 10px; }
+  .post h1 { font-size: 1.55rem; }
+}
