@@ -23,7 +23,9 @@
 - [x] wireless-earbuds-deals-uk (11 Dec evening: 10 Amazon ASIN cards, AirPods 4 ANC £129 / Sony WF-1000XM5 £151.99 lead; Bose "5.3 Lifestyle" lookalike rejected)
 - [x] bluetooth-speaker-deals-uk (12 Dec evening: 10 Amazon ASIN cards, Bose SoundLink Flex 2 / JBL Flip 7 lead; search-link cards replaced; Tribit Micro 2 query now returns Micro 3)
 - [x] soundbar-deals-uk (12 Dec evening: 7 Amazon ASIN cards, Sonos Beam Gen 2 / Sony HT-S2000 lead; Currys LG and Very Samsung cards dropped, no Amazon price)
-- [ ] laptop, gaming-monitor, smartwatch, coffee machines
+- [x] laptop-deals-uk (13 Dec evening: 12 Amazon ASIN cards, MacBook Air M4 £949.99 / ASUS Chromebook Plus £259.99 lead; old search-link cards had mislabelled MacBook Neo/M5 prices, removed — Neo and Air M5 not priced since 6 Dec)
+- [x] smartwatch-deals-uk (13 Dec evening: 11 Amazon ASIN cards, Apple Watch Series 11 £255 / Pixel Watch 4 / Forerunner 165 lead; Argos Ultra 3 card replaced; Galaxy Watch 8 dropped, not priced)
+- [ ] gaming-monitor, coffee machines
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)

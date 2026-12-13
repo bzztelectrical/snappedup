@@ -1,0 +1,71 @@
+{
+  "type": "guide",
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "slug": "which-echo-show-to-buy-uk",
+  "tags": [
+    "tech",
+    "amazon-devices"
+  ],
+  "title": "Echo Show 5 vs 8 vs 11 vs 15: which Echo Show to buy (UK 2026)",
+  "seoTitle": "Echo Show 5 vs 8 vs 11 vs 15 UK: Which to Buy? Show 5 {{p:B09B2R18PG}}, Show 8 {{p:B0BLS36M5R}} (Checked {{checked}})",
+  "description": "Which Echo Show should you buy? Echo Show 5, 8 (2023 and newest), 11 and 15 compared with today's Amazon UK prices: best for bedside, kitchen, video calls and family hubs. Prices checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): for most homes the **Echo Show 8 (3rd gen)** at {{p:B0BLS36M5R}} is the best value; the Echo Show 5 ({{p:B09B2R18PG}}) is the bedside alarm clock pick, and the **Echo Show 11** ({{p:B0DTQM7MHB}}) is the one for the kitchen.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Bedside / alarm clock:** Echo Show 5 (newest gen) ({{p:B09B2R18PG}}).\n- **Kids' rooms:** Echo Show 5 Kids ({{p:B09KJ4ZDD3}}).\n- **Best value:** Echo Show 8 (3rd gen, 2023) ({{p:B0BLS36M5R}}).\n- **Kitchen:** Amazon Echo Show 11 (newest gen) ({{p:B0DTQM7MHB}}).\n- **Newest 8-inch:** Echo Show 8 (newest gen) ({{p:B0DTQFN969}}).\n- **Wall / family hub:** Amazon Echo Show 15 (newest gen) ({{p:B0C7XNR559}}).\n\n### What is the difference between the Echo Show 5 and 8?\n\nThe 8 has a bigger, sharper screen, much better sound and a smart home hub; the 5 is a compact alarm clock with a screen.\n\n### Is the newest Echo Show 8 worth paying more for?\n\nOnly if sound matters most: the 2023 Echo Show 8 does the same things for less today.\n\n### Which Echo Show is best for video calls?\n\nThe Echo Show 11 or 15: bigger screens and wide cameras that follow you around the room.\n\nSee also: [Echo Show deals](/guides/echo-show-deals-uk/), [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/), [smart home gifts](/guides/smart-home-gifts-uk/).",
+  "deals": [
+    {
+      "name": "Echo Show 5 (newest gen)",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Bedside / alarm clock",
+      "verdictLevel": "great",
+      "note": "5.5-inch screen, sunrise alarm. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 5 Kids",
+      "retailer": "Amazon",
+      "price": 109.99,
+      "url": "https://www.amazon.co.uk/dp/B09KJ4ZDD3",
+      "verdict": "Kids' rooms",
+      "verdictLevel": "good",
+      "note": "Includes a year of Amazon Kids+. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 8 (3rd gen, 2023)",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0BLS36M5R",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "8-inch HD, spatial audio, smart home hub. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 11 (newest gen)",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
+      "verdict": "Kitchen",
+      "verdictLevel": "great",
+      "note": "11-inch Full HD, best for recipes and video calls. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 8 (newest gen)",
+      "retailer": "Amazon",
+      "price": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
+      "verdict": "Newest 8-inch",
+      "verdictLevel": "good",
+      "note": "8.7-inch, better speakers. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 15 (newest gen)",
+      "retailer": "Amazon",
+      "price": 239.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7XNR559",
+      "verdict": "Wall / family hub",
+      "verdictLevel": "good",
+      "note": "15.6-inch, built-in Fire TV. Amazon price refreshed every morning."
+    }
+  ]
+}

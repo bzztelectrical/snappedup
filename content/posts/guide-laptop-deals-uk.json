@@ -1,98 +1,126 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "slug": "laptop-deals-uk",
-  "title": "Laptop deals for Christmas 2026 UK: best laptops under £500, £800 and £1,000",
-  "seoTitle": "Laptop Deals for Christmas 2026 UK",
-  "description": "The best UK laptop deals for Christmas 2026, checked {{checked}}: MacBook Neo {{d:0}}, Chromebooks from £199 and MacBook Air M5 {{d:4}}, with which to buy.",
   "tags": [
     "laptops",
     "black-friday",
     "christmas"
   ],
-  "intro": "**The best laptop deal for Christmas right now is Apple's MacBook Neo (8GB, 512GB) at {{d:0}} on Amazon on 6 December, cheaper than it was on Black Friday.** On a tight budget, the Acer Chromebook 315 at {{d:1}} is the pick, and the MacBook Air 13-inch M5 (16GB, 512GB) is {{d:4}}.\n\n- **Best value:** MacBook Neo (512GB), {{d:0}}\n- **Best cheap:** Acer Chromebook 315, {{d:1}}\n- **Best 2-in-1:** Lenovo Chromebook Plus 2-in-1, {{d:3}}\n- **Best Mac:** MacBook Air 13-inch M5, {{d:4}}\n- **Best splurge:** MacBook Pro 14-inch M6 (1TB), {{d:6}}\n\nBlack Friday has ended and most laptops went back up a little; the £799 Surface Laptop deal has gone, so it's off the list. All prices are Amazon's on 6 December. Buying a present? See our [Christmas gift guides](/christmas-gifts/) and [tech gifts](/guides/tech-gifts-under-50-uk/).",
+  "title": "Laptop deals UK 2026: best laptops under £300, £500 and £1,000",
+  "seoTitle": "Laptop Deals UK Today: Chromebooks From {{p:B0DQ8LL4BP}}, MacBook Air M4 {{p:B0F5ZMPCV4}} (Prices Checked {{checked}})",
+  "description": "The best laptop deals on Amazon UK today: Chromebooks from under £300, Windows laptops under £500 (ASUS Vivobook, HP 15, Lenovo IdeaPad Slim 3x), MacBook Air M2 and M4, Acer Nitro V16 gaming and MacBook Pro M6. Prices checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the best laptop deal for most people is the **MacBook Air M4 (13-inch, 16GB)** at {{p:B0F5ZMPCV4}}; the cheapest Mac is the MacBook Air M2 at {{p:B0C7RCT4BM}}. Under £300, the **ASUS Chromebook Plus CX1505** is {{p:B0DQ8LL4BP}}, and the best Windows laptop under £500 is the Lenovo IdeaPad Slim 3x at {{p:B0HTGKLD7W}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best under £300:** ASUS Chromebook Plus CX1505 (Core 3, 8GB, 256GB) ({{p:B0DQ8LL4BP}}).\n- **School / browsing:** Acer Chromebook 315 (8GB, 128GB) ({{p:B0GLP59KM8}}).\n- **Cheapest Windows:** Acer Aspire Go 15 (Snapdragon, 8GB, 128GB) ({{p:B0H6JLJ89Z}}).\n- **Windows under £400:** ASUS Vivobook 15 (Core 5, 8GB, 256GB SSD) ({{p:B0GYFCJN4N}}).\n- **Best 2-in-1:** Lenovo Chromebook Plus 2-in-1 Gen 10 (14-inch touch) ({{p:B0H6Z9CWVG}}).\n- **Most storage under £450:** HP 15 (Core i3, 8GB, 512GB SSD) ({{p:B0HJ67L4P2}}).\n- **Best under £500:** Lenovo IdeaPad Slim 3x Gen 10 (Snapdragon X) ({{p:B0HTGKLD7W}}).\n- **Cheapest Mac:** Apple MacBook Air M2 (13-inch, 8GB, 256GB) ({{p:B0C7RCT4BM}}).\n- **Best for most:** Apple MacBook Air M4 (13-inch, 16GB) ({{p:B0F5ZMPCV4}}).\n- **Bigger screen:** Apple MacBook Air M4 (15-inch, 16GB) ({{p:B0F5Z5TCCB}}).\n- **Gaming:** Acer Nitro V16 (Ryzen 7, RTX 5070, 16GB) ({{p:B089KB12LW}}).\n- **Best splurge:** Apple MacBook Pro 14-inch M6 (16GB, 1TB) ({{p:B0HPGNWFFF}}).\n\n### What is the best laptop deal right now?\n\nThe MacBook Air M4 (13-inch, 16GB) at {{p:B0F5ZMPCV4}} for most people; on a budget, the ASUS Chromebook Plus CX1505 at {{p:B0DQ8LL4BP}}.\n\n### Is 8GB of RAM enough in 2026?\n\nFor browsing, email, school work and Chromebooks, yes. For Windows with lots of tabs or photo editing, get 16GB, which every M4 MacBook Air has.\n\n### Will laptops be cheaper on Boxing Day?\n\nWindows laptops and older MacBooks are often cut in the Boxing Day and January sales; our price pages show each model's lowest tracked price so you can tell if today's is good.\n\nSee also: [MacBook and Apple deals](/guides/apple-deals-uk/), [gaming monitor deals](/guides/gaming-monitor-deals-uk/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/).",
   "deals": [
     {
-      "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",
+      "name": "ASUS Chromebook Plus CX1505 (Core 3, 8GB, 256GB)",
       "retailer": "Amazon",
-      "price": 719.97,
-      "was": 1999,
-      "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Pro+14-inch+M6+16GB+1TB",
-      "verdict": "Cheaper now",
+      "price": 259.99,
+      "url": "https://www.amazon.co.uk/dp/B0DQ8LL4BP",
+      "verdict": "Best under £300",
       "verdictLevel": "great",
-      "note": "£719.97 at Amazon on 6 December, £29 less than its Black Friday price and £79 under Apple's £799. Apple's cheapest MacBook, with a generous 512GB: the easiest way into a Mac for students and iPhone owners."
+      "note": "15.6-inch, Chromebook Plus. Amazon price refreshed every morning."
     },
     {
-      "name": "Acer Chromebook 315 CB315-8H (MediaTek Kompanio 540, 8GB, 128GB, 15.6-inch)",
+      "name": "Acer Chromebook 315 (8GB, 128GB)",
+      "retailer": "Amazon",
+      "price": 279.99,
+      "url": "https://www.amazon.co.uk/dp/B0GLP59KM8",
+      "verdict": "School / browsing",
+      "verdictLevel": "good",
+      "note": "Long battery. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Acer Aspire Go 15 (Snapdragon, 8GB, 128GB)",
       "retailer": "Amazon",
       "price": 299.99,
-      "was": 399.99,
-      "url": "https://www.amazon.co.uk/s?k=Acer+Chromebook+315+CB315-8H",
-      "verdict": "Good price",
+      "url": "https://www.amazon.co.uk/dp/B0H6JLJ89Z",
+      "verdict": "Cheapest Windows",
       "verdictLevel": "good",
-      "note": "£299.99 at Amazon on 6 December (it was £279.99 on Black Friday). 8GB, 128GB and a 15.6-inch screen: a sensible family or homework laptop."
+      "note": "Basic use only: small storage. Amazon price refreshed every morning."
     },
     {
-      "name": "Lenovo Chromebook Plus 2-in-1 Gen 10 (Intel Core 3 N355, 8GB, 128GB, 14-inch)",
+      "name": "ASUS Vivobook 15 (Core 5, 8GB, 256GB SSD)",
       "retailer": "Amazon",
-      "price": 199,
-      "was": 599.99,
-      "url": "https://www.amazon.co.uk/s?k=Lenovo+Chromebook+Plus+2-in-1+Gen+10",
-      "verdict": "Good price",
+      "price": 388,
+      "url": "https://www.amazon.co.uk/dp/B0GYFCJN4N",
+      "verdict": "Windows under £400",
       "verdictLevel": "good",
-      "note": "£199 at Amazon on 6 December (£159.99 on Black Friday). Fine for a child's first laptop, but 4GB of memory will feel slow with lots of tabs."
+      "note": "Full HD 15.6-inch. Amazon price refreshed every morning."
     },
     {
-      "name": "Lenovo Chromebook Plus 2-in-1 Gen 10 (Intel Core 3 N355, 8GB, 128GB, 14-inch)",
+      "name": "Lenovo Chromebook Plus 2-in-1 Gen 10 (14-inch touch)",
       "retailer": "Amazon",
       "price": 399,
-      "was": 599.99,
-      "url": "https://www.amazon.co.uk/s?k=Lenovo+Chromebook+Plus+2-in-1+Gen+10",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£399 at Amazon on 6 December, the same as on Black Friday. A touchscreen that folds back into a tablet, with Chromebook Plus speed: good for a teenager who wants a laptop and a sketchpad in one."
+      "url": "https://www.amazon.co.uk/dp/B0H6Z9CWVG",
+      "verdict": "Best 2-in-1",
+      "verdictLevel": "great",
+      "note": "Folds into a tablet. Amazon price refreshed every morning."
     },
     {
-      "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",
+      "name": "HP 15 (Core i3, 8GB, 512GB SSD)",
       "retailer": "Amazon",
-      "price": 1199,
-      "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Pro+14-inch+M6+16GB+1TB",
-      "verdict": "Good price",
+      "price": 439,
+      "url": "https://www.amazon.co.uk/dp/B0HJ67L4P2",
+      "verdict": "Most storage under £450",
       "verdictLevel": "good",
-      "note": "£1,199 at Amazon on 6 December, £100 under Apple's price (it was £1,149 on Black Friday). The laptop most people should buy if the budget stretches: silent, all-day battery, 16GB and 512GB.",
-      "was": 1299
+      "note": "512GB SSD. Amazon price refreshed every morning."
     },
     {
-      "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",
+      "name": "Lenovo IdeaPad Slim 3x Gen 10 (Snapdragon X)",
       "retailer": "Amazon",
-      "price": 1369.97,
-      "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Pro+14-inch+M6+16GB+1TB",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£1,369.97 at Amazon on 6 December. The same machine as the 13-inch with a larger screen and better speakers.",
-      "was": 1499
+      "price": 499,
+      "url": "https://www.amazon.co.uk/dp/B0HTGKLD7W",
+      "verdict": "Best under £500",
+      "verdictLevel": "great",
+      "note": "All-day battery. Amazon price refreshed every morning."
     },
     {
-      "name": "Apple MacBook Pro 14-inch (M6, 16GB, 1TB)",
+      "name": "Apple MacBook Air M2 (13-inch, 8GB, 256GB)",
+      "retailer": "Amazon",
+      "price": 650,
+      "url": "https://www.amazon.co.uk/dp/B0C7RCT4BM",
+      "verdict": "Cheapest Mac",
+      "verdictLevel": "good",
+      "note": "Still quick for everyday work. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple MacBook Air M4 (13-inch, 16GB)",
+      "retailer": "Amazon",
+      "price": 949.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5ZMPCV4",
+      "verdict": "Best for most",
+      "verdictLevel": "great",
+      "note": "16GB memory as standard. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple MacBook Air M4 (15-inch, 16GB)",
+      "retailer": "Amazon",
+      "price": 1099,
+      "url": "https://www.amazon.co.uk/dp/B0F5Z5TCCB",
+      "verdict": "Bigger screen",
+      "verdictLevel": "good",
+      "note": "15.3-inch, six speakers. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Acer Nitro V16 (Ryzen 7, RTX 5070, 16GB)",
+      "retailer": "Amazon",
+      "price": 1429,
+      "url": "https://www.amazon.co.uk/dp/B089KB12LW",
+      "verdict": "Gaming",
+      "verdictLevel": "good",
+      "note": "RTX 5070 graphics. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple MacBook Pro 14-inch M6 (16GB, 1TB)",
       "retailer": "Amazon",
       "price": 1829.97,
-      "was": 1999,
-      "url": "https://www.amazon.co.uk/s?k=Apple+MacBook+Pro+14-inch+M6+16GB+1TB",
-      "verdict": "Good price",
+      "url": "https://www.amazon.co.uk/dp/B0HPGNWFFF",
+      "verdict": "Best splurge",
       "verdictLevel": "good",
-      "note": "£1,829.97 at Amazon on 6 December, under the £1,999 list price with 1TB of storage. For video editing, coding and photo work; most people will be just as happy with a MacBook Air."
-    },
-    {
-      "name": "Acer Nitro V16 (AMD Ryzen 7, RTX 5070, 16GB, 512GB)",
-      "retailer": "Amazon",
-      "price": 1599.99,
-      "url": "https://www.amazon.co.uk/s?k=Acer+Nitro+V16+RTX+5070",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£1,599.99 at Amazon on 6 December, back up from £1,399.99 on Black Friday. An RTX 5070 gaming laptop; 512GB is tight for modern games, so budget for an extra drive. Wait for Boxing Day unless it's a present.",
-      "was": 1699.99
+      "note": "For video and pro apps. Amazon price refreshed every morning."
     }
-  ],
-  "body": "## How to choose a laptop\n\nStart with what it's for, then the budget. Four specs matter far more than the brand name:\n\n- **Memory (RAM):** 8GB is fine for browsing, email and office work. Get 16GB if you keep lots of tabs open, edit photos or plan to keep the laptop four years or more.\n- **Storage:** 128GB is tight on Windows once updates pile up. 256GB is a sensible minimum and 512GB is comfortable. Chromebooks need less because most things live online.\n- **Chip:** Snapdragon X (Arm) laptops have excellent battery life, but a few older Windows programs, printers and games don't run on them. Check anything you rely on first. Apple's M-series and A18 Pro chips are fast and quiet.\n- **Screen:** 13 to 14 inches is the sweet spot for carrying around; 15 to 16 inches is easier on the eyes at a desk.\n\n## Best laptops under £500\n\nFor schoolwork, browsing and streaming, a Chromebook is the cheapest thing that works well. The **Acer Chromebook 315** at £299.99 has 8GB and a 15.6-inch screen, enough for a family laptop. The £199 **Lenovo Chromebook** is fine for a child's first laptop, but 4GB of memory will feel slow with lots of tabs. The **Lenovo Chromebook Plus 2-in-1** at £399 adds a touchscreen that folds into a tablet.\n\nIf you need Windows (desktop Office apps, specific school software or a printer with Windows-only drivers), check the spec carefully: avoid 128GB storage, which fills up fast with updates. We'll add Windows picks here when a dated Amazon deal is worth it.\n\n## Best laptops under £800 and £1,000\n\nThe **MacBook Neo at £719.97** is the pick: Apple's cheapest laptop, with 512GB, though only 8GB of memory. It's cheaper today than on Black Friday.\n\n## Best MacBooks\n\nFor most people the **MacBook Air 13-inch M5** is the one to buy, at £1,199 with 16GB and 512GB. It has no fan, so it's silent, and the battery comfortably lasts a working day. The 15-inch version is £1,369.97. The **MacBook Pro** is only worth it if you edit video or run heavy software; at £1,829.97 the M6 model with 1TB is a fair price, not a dramatic one.\n\n## Gaming laptops\n\nThe **Acer Nitro V16** with an RTX 5070 is £1,599.99, £200 more than on Black Friday. Gaming laptops are heavy and their batteries don't last long away from the plug, so if you mainly play at a desk, a console or desktop gives more for the money; a [gaming monitor](/guides/gaming-monitor-deals-uk/) is a cheaper upgrade. See our [gifts for gamers](/guides/gifts-for-gamers-uk/) guide for smaller ideas.\n\n## What's a good price?\n\nFrom Black Friday prices: a decent 8GB Chromebook under £300, a Windows laptop with 256GB under £400, 16GB and 512GB under £800, and a MacBook Air M5 under £1,150. Be wary of big \"was\" prices on budget Windows laptops: judge the deal by the spec you get for the money. Prices often dip again on Boxing Day and in the January sales.\n\n## Christmas delivery\n\nPrime gets you faster delivery in the run-up to Christmas; a [free Prime trial](https://www.amazon.co.uk/amazonprime) covers it and you can cancel afterwards. Our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) guide lists shop cut-offs, and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/) has today's best deals across every category. Looking at tablets instead? See [iPad deals UK](/guides/ipad-deals-uk/).\n\n## Laptop deals FAQs\n\n### What is the best laptop deal for Christmas 2026?\n\nRight now, the MacBook Neo with 512GB at £719.97 on Amazon, cheaper than its Black Friday price. On a budget, the Acer Chromebook 315 at £299.99.\n\n### Is a Chromebook or a Windows laptop better for a student?\n\nA Chromebook is cheaper, simpler and faster at the same price, and fine if the school uses Google Classroom or Microsoft 365 online. Choose Windows if a course needs specific desktop software.\n\n### How much RAM do I need in a laptop?\n\n8GB for browsing, email and documents. 16GB if you multitask heavily, edit photos or want the laptop to last.\n\n### Are Black Friday laptop deals still on?\n\nMostly not. Black Friday and Cyber Monday ended on 30 November and most laptops rose by £20 to £200. The MacBook Neo is the exception: it's cheaper now.\n\n### Should I buy a laptop now or wait for Boxing Day?\n\nIf it's a Christmas present, buy now while delivery is reliable. If it's for you, the Boxing Day and January sales often bring prices back to Black Friday levels.\n"
+  ]
 }
