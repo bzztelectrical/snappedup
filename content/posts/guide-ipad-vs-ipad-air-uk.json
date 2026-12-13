@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "slug": "ipad-vs-ipad-air-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "iPad vs iPad Air UK 2026: which should you buy?",
+  "seoTitle": "iPad vs iPad Air UK 2026: Is the Air Worth the Extra? (Prices Checked {{checked}})",
+  "description": "iPad (A16) vs iPad Air (M4): chip, Apple Intelligence, Apple Pencil support and today's Amazon UK prices compared.",
+  "intro": "**Short answer (checked {{checked}}): on Amazon UK today the iPad 11-inch (A16) is {{p:B0DZ77X9FQ}} and the new iPad Air 11-inch (M4) is {{p:B0GQVR53CK}}. Buy the iPad for streaming, browsing and schoolwork; pay for the Air only if you want Apple Intelligence, Apple Pencil Pro support or a much faster chip for drawing, editing or games.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Most people:** Apple iPad 11-inch (A16, 128GB, Wi-Fi).\n- **Power users:** Apple iPad Air 11-inch (M4, 128GB, Wi-Fi).\n- **Pencil for iPad:** Apple Pencil (USB-C).\n- **Pencil for Air:** Apple Pencil Pro.\n\n### What's the difference between the iPad and the iPad Air?\n\nThe Air has the much faster M4 chip, supports Apple Intelligence and the Apple Pencil Pro; the iPad's A16 does neither.\n\n### Is the iPad Air worth it for students?\n\nOnly for heavy note-taking with the Pencil Pro or creative apps; for most schoolwork the iPad is enough.\n\n### Which is better value right now?\n\nCheck the gap: at today's prices it's shown above. If the gap is under about £150, the Air is the better long-term buy.\n\nSee also: [iPad vs iPad mini](/guides/ipad-vs-ipad-mini-uk/), [iPad deals UK](/guides/ipad-deals-uk/), [Apple Pencil deals](/guides/apple-pencil-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 412.97,
+      "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
+      "verdict": "Most people",
+      "verdictLevel": "good",
+      "note": "A16, USB-C Pencil. ('tech',)"
+    },
+    {
+      "name": "Apple iPad Air 11-inch (M4, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 669,
+      "url": "https://www.amazon.co.uk/dp/B0GQVR53CK",
+      "verdict": "Power users",
+      "verdictLevel": "great",
+      "note": "M4, Pencil Pro, Apple Intelligence. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "retailer": "Amazon",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
+      "verdict": "Pencil for iPad",
+      "verdictLevel": "great",
+      "note": "Works with both. ('tech',)"
+    },
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "Pencil for Air",
+      "verdictLevel": "good",
+      "note": "Air only. ('tech',)"
+    }
+  ]
+}

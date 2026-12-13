@@ -1026,7 +1026,9 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
 // 9 Dec: "Price history" link on every Amazon card that has a /price/ page (internal links into 1,000+ price pages).
 {
   const bySlug = new Map(PRICE_PAGES.map((pp) => [pp.asin.toUpperCase(), pp]));
-  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:")) continue; fs.writeFileSync(f, t.replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:")) continue; const bset = new Map(); for (const m of t.matchAll(/<!--PH:([A-Z0-9]{10})-->/g)) { const pp = bySlug.get(m[1]); if (pp && pp.brandUrl) bset.set(pp.brand, pp.brandUrl); }
+          const blinks = bset.size && !f.includes(path.join("brand", "")) ? `<p class="brand-links">Today's Amazon prices by brand: ${[...bset].slice(0, 8).map(([b, u]) => `<a href="${u}">${esc(b)}</a>`).join(" · ")}</p>` : "";
+          fs.writeFileSync(f, t.replace("</article>", blinks + "</article>").replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
   walk(OUT);
 }
 

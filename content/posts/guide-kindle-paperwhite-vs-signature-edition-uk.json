@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "slug": "kindle-paperwhite-vs-signature-edition-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Kindle Paperwhite vs Signature Edition UK 2026",
+  "seoTitle": "Kindle Paperwhite vs Signature Edition UK: Worth the Extra? (Prices Checked {{checked}})",
+  "description": "Kindle Paperwhite vs Paperwhite Signature Edition (and the basic Kindle): storage, light sensor, wireless charging and today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): today the Kindle Paperwhite (16GB) is {{p:B0CFPWLGF2}} and the Signature Edition (32GB) is {{p:B0GV6CHW6V}}; the basic Kindle is {{p:B0CP31T5M6}}. Most readers should buy the Paperwhite: the Signature only adds more storage, an auto-adjusting light and wireless charging.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest:** Kindle (16GB, 2024).\n- **Best value:** Kindle Paperwhite (16GB, 2024).\n- **Premium:** Kindle Paperwhite Signature Edition (32GB).\n\n### Is the Kindle Paperwhite Signature Edition worth it?\n\nOnly if you'll use wireless charging or keep lots of audiobooks; for reading, the standard Paperwhite is the same screen.\n\n### Paperwhite or basic Kindle?\n\nPaperwhite: bigger screen, waterproof, warm light. The basic Kindle is fine for light readers.\n\nSee also: [Kindle vs Kindle Paperwhite](/guides/kindle-vs-kindle-paperwhite/), [Kindle vs Kobo](/guides/kindle-vs-kobo-uk/), [Kindle deals](/guides/kindle-black-friday-deals-2026/).",
+  "deals": [
+    {
+      "name": "Kindle (16GB, 2024)",
+      "retailer": "Amazon",
+      "price": 134.99,
+      "url": "https://www.amazon.co.uk/dp/B0CP31T5M6",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "6-inch, light. ('tech',)"
+    },
+    {
+      "name": "Kindle Paperwhite (16GB, 2024)",
+      "retailer": "Amazon",
+      "price": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "7-inch, waterproof. ('tech',)"
+    },
+    {
+      "name": "Kindle Paperwhite Signature Edition (32GB)",
+      "retailer": "Amazon",
+      "price": 229.99,
+      "url": "https://www.amazon.co.uk/dp/B0GV6CHW6V",
+      "verdict": "Premium",
+      "verdictLevel": "good",
+      "note": "32GB, auto light, wireless charging. ('tech',)"
+    }
+  ]
+}
