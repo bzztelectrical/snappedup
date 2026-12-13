@@ -146,3 +146,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 10 Dec 2026 22:50 | Video | 10-thu-1930-dad SKIPPED: OneBlade now £30, hook says under £25 | not posted |
 | 11 Dec 2026 19:10 | Video | 11-fri-1930-secretsanta10, Your brand disclosure | posted (under review) |
 | 12 Dec 2026 19:10 | Video | 12-sat-1930-kids20, Your brand disclosure | posted (under review) |
+| 13 Dec 2026 19:10 | Video | 13-sun-1930-delivery, Your brand disclosure | posted |
