@@ -23,10 +23,20 @@ for (const f of fs.readdirSync(dir)) {
 try { for (const q of JSON.parse(fs.readFileSync("data/track.json", "utf8")).queries || []) keys.add("q=" + q); } catch {}
 const out = fs.existsSync("data/amz-prices.json") ? JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")) : {};
 let ok = 0, fail = 0;
-for (const k of [...keys].sort()) {
+// 13 Dec: 2,500+ keys at 1.2s each outgrew the workflow's 75-minute limit (12 and 13 Dec runs were cancelled and
+// saved nothing). Now: least-recently-refreshed keys first, a time budget (PRICE_BUDGET_MIN, default 60) and a save
+// every 100 answers, so a long run still commits what it fetched and the next run carries on where it stopped.
+const deadline = Date.now() + (Number(process.env.PRICE_BUDGET_MIN) || 60) * 60e3;
+const save = () => { fs.mkdirSync("data", { recursive: true }); fs.writeFileSync("data/amz-prices.json", JSON.stringify(out, null, 0)); };
+const last = (k) => { const h = out[k] && out[k].h; return h && h.length ? h[h.length - 1][0] : ""; };
+const order = [...keys].sort((a, b) => last(a).localeCompare(last(b)) || a.localeCompare(b));
+let n = 0, saved = 0;
+for (const k of order) {
+  if (Date.now() > deadline) { console.log("time budget reached after", n, "keys"); break; }
+  n++;
   const i = k.indexOf("="), t = k.slice(0, i), v = k.slice(i + 1);
   try {
-    const r = await fetch(`https://snappedupdeals.co.uk/api/amz?${t}=${encodeURIComponent(v)}`, { headers: { "User-Agent": "Mozilla/5.0 (SnappedUp price refresh)" } });
+    const r = await fetch(`https://snappedupdeals.co.uk/api/amz?${t}=${encodeURIComponent(v)}`, { headers: { "User-Agent": "Mozilla/5.0 (SnappedUp price refresh)" }, signal: AbortSignal.timeout(20000) });
     const j = await r.json();
     if (j.ok && j.price != null) {
       // 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
@@ -38,9 +48,9 @@ for (const k of [...keys].sort()) {
     }
     else { fail++; if (/paused|rate/.test(j.error || "")) { console.log("stopping:", j.error); break; } }
   } catch (e) { fail++; }
+  if (ok - saved >= 100) { save(); saved = ok; }
   await new Promise((r) => setTimeout(r, 1200));
 }
-fs.mkdirSync("data", { recursive: true });
-fs.writeFileSync("data/amz-prices.json", JSON.stringify(out, null, 0));
+save();
 console.log(`keys ${keys.size}, ok ${ok}, failed ${fail}`);
 if (ok === 0) process.exit(1);
