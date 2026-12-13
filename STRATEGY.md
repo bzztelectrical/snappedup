@@ -59,6 +59,8 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 
 - (12 Dec) Apple deals hub (shipped). Next: last-minute gifts for wife/him/mum/dad pages from 14 Dec with delivery dates; X-vs-Y pages for every Apple/tablet pair from tracked prices.
 
+- (13 Dec) Brand links from guides (shipped). Next: filter the German bot out of daily visits; winner cloning (3 neighbours for each top-10 ChatGPT landing page, same day).
+
 ## CONTENT AT SCALE (7 Dec)
 - /price/<product>-<asin>/ pages: one per tracked Amazon product, rebuilt every morning from the API (today's price, lowest/highest tracked, buy-now verdict, history, related). data/track.json lists extra products to track; add 50+ a day (Movers & Shakers, trends, every product mentioned anywhere). Target: 2,000 price pages by 24 Dec.
 - Guide cards already refresh daily from the API (prices bot → build) and are re-checked in the browser on page load.
