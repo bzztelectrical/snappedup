@@ -25,7 +25,9 @@
 - [x] soundbar-deals-uk (12 Dec evening: 7 Amazon ASIN cards, Sonos Beam Gen 2 / Sony HT-S2000 lead; Currys LG and Very Samsung cards dropped, no Amazon price)
 - [x] laptop-deals-uk (13 Dec evening: 12 Amazon ASIN cards, MacBook Air M4 £949.99 / ASUS Chromebook Plus £259.99 lead; old search-link cards had mislabelled MacBook Neo/M5 prices, removed — Neo and Air M5 not priced since 6 Dec)
 - [x] smartwatch-deals-uk (13 Dec evening: 11 Amazon ASIN cards, Apple Watch Series 11 £255 / Pixel Watch 4 / Forerunner 165 lead; Argos Ultra 3 card replaced; Galaxy Watch 8 dropped, not priced)
-- [ ] gaming-monitor, coffee machines
+- [x] gaming-monitor-deals-uk (14 Dec evening: 7 Amazon ASIN cards, Dell SE2726HG £89.25 / LG UltraGear 32GS60QC £179 lead; all search-link cards replaced; AOC Agon Pro dropped, last priced 10 Dec)
+- [x] bean-to-cup-coffee-machine-deals-uk (14 Dec evening: 11 Amazon ASIN cards, De'Longhi Magnifica S £239.99 / Evo Next £379 lead; Black Friday copy and search-link cards removed; Ninja AutoBarista and Eletta Ultra dropped, not priced)
+- [ ] NEXT: gifts-for-gamers-uk, tech-gifts-under-50-uk, smart-home-gifts-uk (check for search-link cards first)
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
 ## SEARCH DEMAND QUEUE (4 Dec 2026, from Google UK autocomplete = what people actually type, most-searched first)

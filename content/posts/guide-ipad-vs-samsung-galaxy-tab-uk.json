@@ -19,7 +19,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
       "verdict": "Apple",
       "verdictLevel": "good",
-      "note": "Best apps, long updates. ('tech',)"
+      "note": "Best apps, long updates. Amazon price refreshed every morning."
     },
     {
       "name": "Samsung Galaxy Tab A9+ (64GB)",
@@ -28,7 +28,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FBX6FDL6",
       "verdict": "Budget Android",
       "verdictLevel": "great",
-      "note": "Big screen, low price. ('tech',)"
+      "note": "Big screen, low price. Amazon price refreshed every morning."
     },
     {
       "name": "Samsung Galaxy Tab S10+ (256GB)",
@@ -37,7 +37,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DDQK87TM",
       "verdict": "Premium Android",
       "verdictLevel": "good",
-      "note": "S Pen in the box. ('tech',)"
+      "note": "S Pen in the box. Amazon price refreshed every morning."
     },
     {
       "name": "Apple iPad mini (A17 Pro, 128GB, Wi-Fi)",
@@ -46,7 +46,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FH2X4BHH",
       "verdict": "Small Apple",
       "verdictLevel": "great",
-      "note": "iPad mini A17 Pro. ('tech',)"
+      "note": "iPad mini A17 Pro. Amazon price refreshed every morning."
     }
   ]
 }

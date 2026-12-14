@@ -1,76 +1,82 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "slug": "gaming-monitor-deals-uk",
-  "title": "Gaming monitor deals for Christmas 2026 UK: from £89 to OLED",
-  "seoTitle": "Gaming Monitor Deals for Christmas 2026 UK",
-  "description": "The best UK gaming monitor deals for Christmas 2026, checked 6 December: Dell 27-inch 240Hz {{d:0}}, 45-inch LG OLED £944, and which to buy for PC and PS5.",
   "tags": [
     "monitors",
     "gaming",
-    "black-friday",
     "christmas",
     "gifts"
   ],
-  "intro": "**The best gaming monitor deal for Christmas is the Dell SE2726HG, a 27-inch 240Hz screen for {{d:0}} at Amazon on 6 December, back to its Black Friday price.** For the best picture, the AOC Agon Pro AG276QZD2AM 27-inch OLED is {{d:4}}, and the LG UltraGear 45-inch OLED has dropped to £944.10.\n\n- **Best value:** Dell SE2726HG 27-inch 240Hz, {{d:0}}\n- **Best for most PCs:** Samsung Odyssey G5 32-inch, {{d:1}}\n- **Best ultrawide:** Philips Evnia 34M2C5691QA, {{d:2}}\n- **Best picture:** AOC Agon Pro AG276QZD2AM 27-inch OLED, {{d:4}}\n- **Best splurge:** LG UltraGear OLED 45GX900A, {{d:5}}\n\nBlack Friday has ended and most monitors went back up; the prices above are Amazon's on 6 December. The cheap Philips 24-inch and the AOC U32G4U are no longer at their sale prices, so we've taken them off. Buying a present? See our [Christmas gift guides](/christmas-gifts/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).",
+  "title": "Gaming monitor deals UK 2026: best 1080p, 1440p and ultrawide",
+  "seoTitle": "Gaming Monitor Deals UK Today: 240Hz From {{p:B0GGRHTZQ5}}, 32\" 1440p {{p:B0DCCCR2NG}} (Prices Checked {{checked}})",
+  "description": "The best gaming monitor deals on Amazon UK today: Dell 27-inch 240Hz, Samsung G35H and Odyssey G55H, LG UltraGear 32GS60QC, MSI and Philips 34-inch ultrawides and the LG UltraGear 45-inch OLED. Prices checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the best cheap gaming monitor is the **Dell SE2726HG (27-inch, 240Hz)** at {{p:B0GGRHTZQ5}}. For 1440p, the **LG UltraGear 32GS60QC (32-inch, 180Hz)** is {{p:B0DCCCR2NG}}; for ultrawide, the MSI MPG 346CQRF is {{p:B096Z8B117}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best under £100:** Dell SE2726HG 27-inch 1080p 240Hz ({{p:B0GGRHTZQ5}}).\n- **Curved budget:** Samsung G35H 27-inch 1080p 144Hz curved ({{p:B0HG2NHDJH}}).\n- **Best 1440p value:** LG UltraGear 32GS60QC 32-inch 1440p 180Hz ({{p:B0DCCCR2NG}}).\n- **Samsung 1440p:** Samsung Odyssey G55H 32-inch 1440p 180Hz ({{p:B0HG2R7DX3}}).\n- **Best ultrawide:** MSI MPG 346CQRF X24 34-inch ultrawide 240Hz ({{p:B096Z8B117}}).\n- **Ultrawide alternative:** Philips Evnia 34M2C5691QA 34-inch ultrawide ({{p:B0GYZLYK3R}}).\n- **Best splurge:** LG UltraGear OLED 45GX900A 45-inch ({{p:B0FJNGZ1JG}}).\n\n### What is the best gaming monitor deal right now?\n\nUnder £100 the Dell SE2726HG (240Hz) at {{p:B0GGRHTZQ5}}; for 1440p the LG UltraGear 32GS60QC at {{p:B0DCCCR2NG}}.\n\n### Is 1440p worth it over 1080p?\n\nAt 27 inches and above, yes: sharper text and games, and a PS5 or mid-range PC can drive it at 120Hz+.\n\n### What monitor is best for PS5?\n\nA 1440p or 4K monitor with HDMI 2.0+ and 120Hz; the PS5 outputs 1440p at up to 120Hz. A 1080p 240Hz monitor runs at 120Hz on PS5.\n\nSee also: [laptop deals](/guides/laptop-deals-uk/), [gaming headset deals](/guides/gaming-headset-deals-uk/), [gifts for gamers](/guides/gifts-for-gamers-uk/), [PS5 accessories](/guides/ps5-accessories-uk/).",
   "deals": [
     {
-      "name": "Dell SE2726HG (27-inch, 240Hz, 0.5ms)",
+      "name": "Dell SE2726HG 27-inch 1080p 240Hz",
       "retailer": "Amazon",
-      "price": 89.46,
-      "url": "https://www.amazon.co.uk/s?k=Dell+SE2726HG",
-      "verdict": "Lowest price",
+      "price": 89.25,
+      "url": "https://www.amazon.co.uk/dp/B0GGRHTZQ5",
+      "verdict": "Best under £100",
       "verdictLevel": "great",
-      "note": "£89.46 at Amazon on 6 December, back to its Black Friday price after rising to £119 last week. 240Hz for under £90 is a lot of speed for the money, aimed at fast shooters on PC.",
-      "was": 119
+      "note": "Fast IPS, 240Hz. Amazon price refreshed every morning."
     },
     {
-      "name": "Samsung Odyssey G5 32-inch (1440p, 165Hz, 1000R curve)",
+      "name": "Samsung G35H 27-inch 1080p 144Hz curved",
+      "retailer": "Amazon",
+      "price": 109.99,
+      "url": "https://www.amazon.co.uk/dp/B0HG2NHDJH",
+      "verdict": "Curved budget",
+      "verdictLevel": "good",
+      "note": "1ms, FreeSync. Amazon price refreshed every morning."
+    },
+    {
+      "name": "LG UltraGear 32GS60QC 32-inch 1440p 180Hz",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0DCCCR2NG",
+      "verdict": "Best 1440p value",
+      "verdictLevel": "great",
+      "note": "Curved VA. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Odyssey G55H 32-inch 1440p 180Hz",
       "retailer": "Amazon",
       "price": 209.99,
-      "url": "https://www.amazon.co.uk/s?k=Samsung+Odyssey+G5+32+inch",
-      "verdict": "Good price",
+      "url": "https://www.amazon.co.uk/dp/B0HG2R7DX3",
+      "verdict": "Samsung 1440p",
       "verdictLevel": "good",
-      "note": "£209.99 at Amazon on 6 December. It was £159 on Black Friday, so this is not a bargain, but a 32-inch curved 1440p 165Hz screen is still the one we'd buy for most mid-range PCs."
+      "note": "Curved, 1ms. Amazon price refreshed every morning."
     },
     {
-      "name": "Philips Evnia 34M2C5691QA (34-inch ultrawide, 3440x1440, 200Hz, curved)",
+      "name": "MSI MPG 346CQRF X24 34-inch ultrawide 240Hz",
       "retailer": "Amazon",
-      "price": 286.95,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Evnia+34M2C5691QA",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£286.95 at Amazon on 6 December (it was £219.99 on Black Friday). A 34-inch ultrawide for racing and flight sims, and for two windows side by side when you work."
-    },
-    {
-      "name": "MSI MPG 346CQRF X24 (34-inch ultrawide VA, 3440x1440, 240Hz)",
-      "retailer": "Amazon",
-      "price": 348.97,
-      "url": "https://www.amazon.co.uk/s?k=MSI+MPG+346CQRF+X24",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£348.97 at Amazon on 6 December. The faster ultrawide: 240Hz instead of 200Hz. It was £248.98 on Black Friday, so only buy now if it's for Christmas."
-    },
-    {
-      "name": "AOC Agon Pro AG276QZD2AM (27-inch OLED, 1440p, 280Hz)",
-      "retailer": "Amazon",
-      "price": 399.99,
-      "url": "https://www.amazon.co.uk/s?k=AOC+AG276QZD2AM",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£399.99 at Amazon on 6 December, back up from £289.99 on Black Friday. Still our pick for the best picture: OLED's perfect blacks and near-instant response are the biggest upgrade you can buy for gaming."
-    },
-    {
-      "name": "LG UltraGear OLED 45GX900A (45-inch curved OLED, 240Hz)",
-      "retailer": "Amazon",
-      "price": 944.1,
-      "url": "https://www.amazon.co.uk/s?k=LG+UltraGear+45GX900A",
-      "verdict": "Cheaper now",
+      "price": 288.95,
+      "url": "https://www.amazon.co.uk/dp/B096Z8B117",
+      "verdict": "Best ultrawide",
       "verdictLevel": "great",
-      "note": "£944.10 at Amazon on 6 December, down from £1,049 last week and cheaper than its £979 Black Friday price. A huge 45-inch curved OLED at 240Hz for the gamer who has everything.",
-      "was": 1049
+      "note": "3440x1440, 1500R. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Evnia 34M2C5691QA 34-inch ultrawide",
+      "retailer": "Amazon",
+      "price": 289.41,
+      "url": "https://www.amazon.co.uk/dp/B0GYZLYK3R",
+      "verdict": "Ultrawide alternative",
+      "verdictLevel": "good",
+      "note": "200Hz, curved VA. Amazon price refreshed every morning."
+    },
+    {
+      "name": "LG UltraGear OLED 45GX900A 45-inch",
+      "retailer": "Amazon",
+      "price": 1049,
+      "url": "https://www.amazon.co.uk/dp/B0FJNGZ1JG",
+      "verdict": "Best splurge",
+      "verdictLevel": "good",
+      "note": "Curved OLED ultrawide. Amazon price refreshed every morning."
     }
-  ],
-  "body": "## How to choose a gaming monitor\n\nFour things matter more than the brand name. Get these right for the machine you play on and you'll be happy with almost any of the screens above.\n\n- **Resolution:** 1080p is fine on a 24-inch screen and easy for budget PCs to run fast. **1440p is the sweet spot** for 27 to 32 inches and most mid-range graphics cards. 4K looks sharpest, but you need a powerful PC (or a console) to drive it, and most PCs won't hit high frame rates at 4K.\n- **Refresh rate:** 144Hz is the minimum we'd call a gaming monitor. 240Hz and above helps in fast shooters if your PC can produce that many frames per second. If it can't, you're paying for speed you never see.\n- **Panel type:** IPS gives good colours and viewing angles. VA has deeper blacks but can smear slightly in dark, fast scenes. **OLED** has perfect blacks and near-instant response; it costs more, and you should let it run its built-in care routines to avoid screen burn.\n- **Connections:** for a PS5 or Xbox Series X, look for **HDMI 2.1** so you can play at 120Hz. PCs should use DisplayPort where they can.\n\n## Which screen suits which player\n\n**First gaming PC or a teenager's bedroom:** the Dell SE2726HG at £89.46. Its 240Hz helps most if the PC is fast enough; otherwise it's still a sharp, smooth 27-inch screen. If you're also buying the computer, see our [laptop deals guide](/guides/laptop-deals-uk/).\n\n**Mid-range PC:** the Samsung Odyssey G5 32-inch at £209.99. 1440p at 165Hz on a big curved screen is a noticeable upgrade from a 24-inch 1080p monitor.\n\n**Console players:** look for HDMI 2.1 so a PS5 or Xbox Series X can run at 120Hz; check the spec before you buy. Our [PS5 Christmas deals guide](/guides/ps5-black-friday-deals-2026/) has controller and headset deals to go with it.\n\n**Sim racing, flight sims and multitasking:** an ultrawide. The Philips Evnia 34-inch at £286.95 is the value pick; the MSI MPG 346CQRF X24 at £348.97 adds 240Hz.\n\n**The best picture:** OLED. The AOC Agon Pro 27-inch at £399.99 is our overall pick; it was £289.99 on Black Friday, so it may dip again in the January sales. The LG UltraGear 45-inch at £944.10 is a showpiece and cheaper today than on Black Friday.\n\n## Good prices to look for\n\nFrom Black Friday and this week's prices: a 27-inch 240Hz for under £100, a 32-inch 1440p for under £170, a 34-inch ultrawide for under £250 and a 27-inch 1440p OLED for under £300 are excellent prices. Today only the Dell hits its target. Monitor prices often dip again in the January sales and on Boxing Day, so if it isn't a Christmas present, waiting can pay.\n\nPrime members get free fast delivery on most Amazon monitors, which matters in the run-up to Christmas. If you're not a member, a [Prime free trial](https://www.amazon.co.uk/amazonprime) covers it and you can cancel before it ends.\n\nBuying for someone? Our [gifts for gamers guide](/guides/gifts-for-gamers-uk/) has ideas under £20, £50 and £100, and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/) lists the best deals across every category today.\n\n## FAQs\n\n### Is 1080p or 1440p better for gaming?\n\nFor screens of 27 inches or more, 1440p. Text and games look noticeably sharper, and most mid-range PCs can still run it at well over 100 frames per second. 1080p is fine on a 24-inch screen or with a budget PC.\n\n### Do I need a 240Hz monitor?\n\nOnly if your PC regularly goes above about 144 frames per second, which is common in esports games like Valorant, Counter-Strike 2 and Fortnite on lower settings. For slower single-player games, 144Hz to 165Hz is plenty.\n\n### Is an OLED gaming monitor worth it?\n\nIf you can stretch to around £300, yes for most gamers. Blacks are perfect and motion is extremely clear. The trade-offs are lower full-screen brightness than some LCDs and a small risk of burn-in if a static image stays on screen for very long periods.\n\n### Which gaming monitor is best for PS5?\n\nLook for HDMI 2.1, which lets the PS5 run at 120Hz. Many 1440p and 4K gaming monitors have it now, but check the spec sheet. A 4K screen makes the most of the PS5's 4K output; a 1440p one lets it run faster.\n\n### Should I buy a gaming monitor now or wait for Boxing Day?\n\nBlack Friday to Cyber Monday is usually the cheapest time of year, with Boxing Day, the January sales and Prime Day in the summer close behind. If you need it for Christmas and it's near the prices above, buy now; otherwise Boxing Day is worth waiting for."
+  ]
 }

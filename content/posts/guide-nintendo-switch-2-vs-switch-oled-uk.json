@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "slug": "nintendo-switch-2-vs-switch-oled-uk",
+  "tags": [
+    "tech",
+    "gaming"
+  ],
+  "title": "Nintendo Switch 2 vs Switch OLED: which to buy? (UK 2026)",
+  "seoTitle": "Switch 2 vs Switch OLED UK: {{p:B0HPFMF49X}} vs {{p:B098TNW7NM}} — Is the Upgrade Worth It? (Checked {{checked}})",
+  "description": "Nintendo Switch 2 vs Switch OLED compared: screen, power, games, backwards compatibility and today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): the Switch 2 is {{p:B0HPFMF49X}} and the Switch OLED {{p:B098TNW7NM}}. Buy the Switch 2: it plays almost every Switch game plus the new ones (Mario Kart World, Donkey Kong Bananza). The OLED only makes sense for a young child on a tight budget.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Newest:** Nintendo Switch 2 console ({{p:B0HPFMF49X}}).\n- **Cheaper:** Nintendo Switch OLED (Neon) ({{p:B098TNW7NM}}).\n- **The must-have game:** Mario Kart World (Switch 2, download) ({{p:B0F9C71XMY}}).\n- **Storage:** SanDisk microSD Express 256GB ({{p:B0DFQGVLYF}}).\n- **Controller:** Nintendo Switch 2 Pro Controller ({{p:B0F3JR79YY}}).\n\n### Does the Switch 2 play Switch 1 games?\n\nYes, almost all of them, physical and digital; some run better on Switch 2.\n\n### Is the Switch OLED screen better than the Switch 2?\n\nThe OLED has deeper blacks; the Switch 2's LCD is bigger (7.9-inch), sharper (1080p) and supports HDR and 120Hz.\n\n### Do Switch 2 games work on the OLED?\n\nNo: Switch 2 exclusives like Mario Kart World need a Switch 2.\n\nSee also: [Nintendo Switch 2 accessories](/guides/nintendo-switch-2-accessories-uk/), [Switch 2 games deals](/guides/nintendo-switch-2-games-deals-uk/), [PS5 vs Switch 2](/guides/ps5-vs-nintendo-switch-2/).",
+  "deals": [
+    {
+      "name": "Nintendo Switch 2 console",
+      "retailer": "Amazon",
+      "price": 389.99,
+      "url": "https://www.amazon.co.uk/dp/B0HPFMF49X",
+      "verdict": "Newest",
+      "verdictLevel": "great",
+      "note": "Bigger 1080p screen, 4K docked. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nintendo Switch OLED (Neon)",
+      "retailer": "Amazon",
+      "price": 219.99,
+      "url": "https://www.amazon.co.uk/dp/B098TNW7NM",
+      "verdict": "Cheaper",
+      "verdictLevel": "good",
+      "note": "7-inch OLED, huge game library. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Mario Kart World (Switch 2, download)",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0F9C71XMY",
+      "verdict": "The must-have game",
+      "verdictLevel": "great",
+      "note": "Switch 2 only. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SanDisk microSD Express 256GB",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0DFQGVLYF",
+      "verdict": "Storage",
+      "verdictLevel": "good",
+      "note": "Switch 2 needs microSD Express. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nintendo Switch 2 Pro Controller",
+      "retailer": "Amazon",
+      "price": 63,
+      "url": "https://www.amazon.co.uk/dp/B0F3JR79YY",
+      "verdict": "Controller",
+      "verdictLevel": "good",
+      "note": "Best for long sessions. Amazon price refreshed every morning."
+    }
+  ]
+}

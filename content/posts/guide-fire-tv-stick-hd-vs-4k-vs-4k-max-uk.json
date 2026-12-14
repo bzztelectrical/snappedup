@@ -19,7 +19,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DJGCX6Q2",
       "verdict": "HD TV / cheapest",
       "verdictLevel": "good",
-      "note": "1080p, fine for older TVs. ('tech',)"
+      "note": "1080p, fine for older TVs. Amazon price refreshed every morning."
     },
     {
       "name": "Fire TV Stick 4K Plus",
@@ -28,7 +28,7 @@
       "url": "https://www.amazon.co.uk/dp/B0F7ZFCZNL",
       "verdict": "Most people",
       "verdictLevel": "great",
-      "note": "4K, Wi-Fi 6, Dolby Vision. ('tech',)"
+      "note": "4K, Wi-Fi 6, Dolby Vision. Amazon price refreshed every morning."
     },
     {
       "name": "Fire TV Stick 4K Max (newest gen)",
@@ -37,7 +37,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CW4BT33G",
       "verdict": "Best",
       "verdictLevel": "good",
-      "note": "Faster, Wi-Fi 6E, Ambient mode. ('tech',)"
+      "note": "Faster, Wi-Fi 6E, Ambient mode. Amazon price refreshed every morning."
     }
   ]
 }
