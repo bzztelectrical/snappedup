@@ -109,9 +109,11 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [ ] Digital gifts you can still send on Christmas Day page set for 22–25 Dec (game/Audible/Kindle Unlimited gift codes) (12 Dec evening).
 - [ ] Listing-quality guard in check.mjs: warn when a card's API title says Renewed/"(Re"/EU or names a different model (12 Dec evening).
 - [ ] Auto X-vs-Y pages for same-brand, same-type pairs in the brand hubs within 40% on price (12 Dec evening).
-- [ ] Accessory pages for every top ChatGPT lander ("<product> accessories UK": iPad, AirPods, Kindle, Apple Watch straps, Steam Deck, Quest 3S) — accessories are cheap, impulse, high clicks/visit, and ChatGPT already trusts the parent page (13 Dec evening).
+- [~] (Quest 3S + Apple Watch shipped 14 Dec) Accessory pages for every top ChatGPT lander ("<product> accessories UK": iPad, AirPods, Kindle, Apple Watch straps, Steam Deck, Quest 3S) — accessories are cheap, impulse, high clicks/visit, and ChatGPT already trusts the parent page (13 Dec evening).
 - [ ] Stale-card sweep in check.mjs: warn when a guide card still uses an /s?k= search URL or a price older than 3 days (tonight's laptop page showed a £719.97 "MacBook Pro M6") (13 Dec evening).
 - [ ] "Is <product> cheaper than last week?" one-line answer under every card on X-vs-Y pages, pulled from h[] (ChatGPT quotes direct comparisons) (13 Dec evening).
+- [ ] Evergreen-only from 17 Dec: ChatGPT took ~7 days to send visits to 7 Dec pages, so Christmas-only pages after ~17 Dec mostly miss (14 Dec).
+- [ ] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec).
 - [ ] 18:00 GitHub Action that prices a queue file (data/new_queries.json) via /api/amz, so browserless evening runs still get same-day prices (9 Dec evening).
 
 ## THE ONE METRIC ON THE PAGE (owner 6 Dec 09:37)
