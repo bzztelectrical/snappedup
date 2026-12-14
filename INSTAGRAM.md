@@ -73,3 +73,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 | 11 Dec 2026 19:05 | Reel | 11-fri-1930-secretsanta10 (under £10 checked 10 Dec: Lindor 337g £8, whisky stones £6.79, THERMOcafè £7.49) | shared ✓ |
 | 12 Dec 2026 19:05 | Reel | 12-sat-1930-kids20 (under £20 checked 12 Dec: DUPLO Number Train £12.99, Hedbanz Junior PAW Patrol £19.24, Speed Champions DeLorean £14.98) | shared ✓ |
 | 13 Dec 2026 19:05 | Reel | 13-sun-1930-delivery (no prices) | shared ✓ |
+| 14 Dec 2026 19:05 | Reel | 14-mon-1930-her (no prices) | shared ✓ |
