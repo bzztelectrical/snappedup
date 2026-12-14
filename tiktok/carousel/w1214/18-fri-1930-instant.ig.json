@@ -1,0 +1,44 @@
+{
+ "kicker": "TOO LATE TO POST?",
+ "hook": "3 Christmas gifts that arrive instantly",
+ "sub": "For when delivery runs out",
+ "countup": true,
+ "picks": [
+  {
+   "label": "BY EMAIL",
+   "shop": "Amazon",
+   "big": "E-GIFT",
+   "name": "Amazon e-gift card",
+   "line": "Arrives by email in minutes. They pick what they want."
+  },
+  {
+   "label": "FOR READERS",
+   "shop": "Amazon",
+   "big": "BOOK",
+   "name": "A Kindle book as a gift",
+   "line": "Send any Kindle book straight to their email."
+  },
+  {
+   "label": "FOR LISTENERS",
+   "shop": "Audible",
+   "big": "LISTEN",
+   "name": "An Audible membership gift",
+   "line": "Months of audiobooks, sent by email."
+  }
+ ],
+ "tip": {
+  "label": "GOOD TO KNOW",
+  "title": "Make it feel like a gift",
+  "rows": [
+   "Schedule it to arrive on Christmas morning",
+   "Print the email and put it in a card",
+   "Add a small stocking filler"
+  ]
+ },
+ "endq": "Gift card: thoughtful or lazy?",
+ "endsub": "Instant gifts that still feel special",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

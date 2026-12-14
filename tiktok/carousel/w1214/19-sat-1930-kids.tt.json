@@ -1,0 +1,44 @@
+{
+ "kicker": "LAST-MINUTE KIDS' GIFTS",
+ "hook": "3 kids' gifts that still arrive before Christmas",
+ "sub": "Prime one-day delivery picks",
+ "countup": true,
+ "picks": [
+  {
+   "label": "AGE 3–8",
+   "shop": "Amazon",
+   "big": "TILES",
+   "name": "Magnetic building tiles",
+   "line": "The toy that still gets played with in February."
+  },
+  {
+   "label": "ANY AGE",
+   "shop": "Amazon",
+   "big": "SQUISH",
+   "name": "Squishmallows plush",
+   "line": "The soft toy every kid already knows the name of."
+  },
+  {
+   "label": "AGE 7+",
+   "shop": "Amazon",
+   "big": "BLOCKS",
+   "name": "LEGO Minecraft set",
+   "line": "A small build for the Minecraft fan."
+  }
+ ],
+ "tip": {
+  "label": "LAST-MINUTE RULES",
+  "title": "Make sure it arrives",
+  "rows": [
+   "Check the delivery date before you pay",
+   "Follow the age on the box",
+   "Buy the batteries now"
+  ]
+ },
+ "endq": "What's top of your kids' list this year?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

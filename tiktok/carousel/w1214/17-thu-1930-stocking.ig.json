@@ -1,0 +1,44 @@
+{
+ "kicker": "STOCKING FILLERS",
+ "hook": "3 stocking fillers that aren't rubbish",
+ "sub": "Small, useful, actually wanted",
+ "countup": true,
+ "picks": [
+  {
+   "label": "CLASSIC",
+   "shop": "Amazon",
+   "big": "ORANGE",
+   "name": "Terry's Chocolate Orange",
+   "line": "Christmas isn't Christmas without one."
+  },
+  {
+   "label": "BRAIN TEASER",
+   "shop": "Amazon",
+   "big": "3×3",
+   "name": "Rubik's Cube, the original",
+   "line": "Keeps them busy until the turkey's ready."
+  },
+  {
+   "label": "BATH NIGHT",
+   "shop": "Amazon",
+   "big": "FIZZ",
+   "name": "Bath bombs gift set",
+   "line": "Twelve fizzers that make bath time an event."
+  }
+ ],
+ "tip": {
+  "label": "STOCKING RULES",
+  "title": "Fill it, don't stuff it",
+  "rows": [
+   "One edible, one useful, one fun",
+   "Batteries for the big present",
+   "Socks are allowed"
+  ]
+ },
+ "endq": "Best thing you ever found in your stocking?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

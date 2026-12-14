@@ -1,0 +1,44 @@
+{
+ "kicker": "LAST-MINUTE GIFTS FOR HER",
+ "hook": "3 last-minute gifts she'll actually love",
+ "sub": "Prime one-day delivery picks",
+ "countup": true,
+ "picks": [
+  {
+   "label": "COSY",
+   "shop": "Amazon",
+   "big": "SNUG",
+   "name": "Teddy fleece dressing gown",
+   "line": "The thing she'll wear every evening until March."
+  },
+  {
+   "label": "PAMPER",
+   "shop": "Amazon",
+   "big": "SPA",
+   "name": "Sanctuary Spa gift set",
+   "line": "Bath and body treats in a box that's already gift-ready."
+  },
+  {
+   "label": "TREAT",
+   "shop": "Amazon",
+   "big": "CHOC",
+   "name": "Hotel Chocolat Selectors",
+   "line": "Posh chocolates that look like you planned ahead."
+  }
+ ],
+ "tip": {
+  "label": "LAST-MINUTE RULES",
+  "title": "Make sure it arrives",
+  "rows": [
+   "Check the delivery date before you pay",
+   "Prime items usually arrive next day",
+   "Out of time? An Amazon e-gift card arrives instantly"
+  ]
+ },
+ "endq": "What's the best last-minute gift you've ever given?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

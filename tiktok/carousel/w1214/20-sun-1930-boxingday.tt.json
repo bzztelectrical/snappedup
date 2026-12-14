@@ -1,0 +1,44 @@
+{
+ "kicker": "BOXING DAY SALES",
+ "hook": "Boxing Day: what to buy and what to skip",
+ "sub": "Plan it now, save on the 26th",
+ "countup": true,
+ "picks": [
+  {
+   "label": "WAIT FOR IT",
+   "shop": "Amazon",
+   "big": "TV",
+   "name": "TVs and soundbars",
+   "line": "Some of the year's best prices come back on Boxing Day."
+  },
+  {
+   "label": "WAIT FOR IT",
+   "shop": "Amazon",
+   "big": "TECH",
+   "name": "Headphones, tablets and smartwatches",
+   "line": "Black Friday prices often return in the January sales."
+  },
+  {
+   "label": "BUY NOW",
+   "shop": "Amazon",
+   "big": "GIFTS",
+   "name": "Anything for Christmas Day",
+   "line": "Don't gamble on a sale that starts after the 25th."
+  }
+ ],
+ "tip": {
+  "label": "BOXING DAY RULES",
+  "title": "Don't get caught out",
+  "rows": [
+   "Make a list before the 26th",
+   "Check the price history, not the 'was' price",
+   "Returns windows still apply"
+  ]
+ },
+ "endq": "Are you a Boxing Day shopper?",
+ "endsub": "We track the prices every day",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}
