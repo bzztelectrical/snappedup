@@ -1,17 +1,27 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "slug": "black-friday-2026-live-deals-uk",
   "title": "Christmas Deals 2026 UK: Best Live Deals (Updated Today)",
   "seoTitle": "Christmas Deals 2026 UK: Best Live Deals Today",
-  "description": "The best UK Christmas deals still live, checked three times a day: Fire TV Stick 4K Select {{d:0}}, Ring Battery Doorbell {{d:1}}, Braun Series 7 {{d:2}}.",
+  "description": "The best UK Christmas deals still live, checked three times a day: Kindle Paperwhite Signature {{d:0}}, Fire TV Stick 4K Select {{d:1}}, Ring Doorbell {{d:2}}.",
   "tags": [
     "black-friday",
     "christmas"
   ],
-  "intro": "**Last checked: Sunday 13 December, 1pm.** The three standouts right now: **Amazon's Fire TV Stick 4K Select at {{d:0}}** (it was £64.99 until Thursday), the **Ring Battery Video Doorbell 2K at {{d:1}}**, half price, and **Braun's Series 7 shaver at {{d:2}}**, down from £204.99 earlier in the week. All at Amazon.\n\n**Next Christmas cut-off: Friday 18 December**, Royal Mail's last recommended 2nd Class posting date (and Evri's last courier collection); 1st Class is Monday 21 December. Amazon, Argos, Currys and John Lewis still hadn't published 2026 last order dates when we checked today, so go by the delivery date on each product page; our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) has every carrier.\n\nBlack Friday prices have ended, but Amazon's devices sale is still running: Fire TV Sticks, Ring doorbells and cameras and Blink cameras are around half price. Still at (or below) their Black Friday level: the Ninja Slushi ({{d:15}}), Nespresso Vertuo Pop ({{d:24}}) and Dyson Supersonic ({{d:19}}). New today: the Braun Series 7, a Ring doorbell and indoor camera bundle at {{d:5}}, the Ring Floodlight Cam at {{d:8}} and a Cadbury Heroes tub at {{d:22}}. Off the list because the price went back up: the Apple Watch Series 11 and Lindt's 600g Lindor box. Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
+  "intro": "**Last checked: Monday 14 December, 1pm.** The three standouts right now: **Amazon's Kindle Paperwhite Signature Edition at {{d:0}}** (it was £229.99 all last week, cut this morning), the **Fire TV Stick 4K Select at {{d:1}}** and the **Ring Battery Video Doorbell 2K at {{d:2}}**, half price. All at Amazon.\n\n**Next Christmas cut-off: Friday 18 December**, Royal Mail's last recommended 2nd Class posting date (and Evri's last courier collection); 1st Class is Monday 21 December. Amazon, Argos, Currys and John Lewis still hadn't published 2026 last order dates when we checked today, so go by the delivery date on each product page; our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/) has every carrier.\n\nBlack Friday prices have ended, but Amazon's devices sale is still running: Fire TV Sticks, Ring doorbells and cameras and Blink cameras are around half price, and now a Kindle too. Still at their Black Friday level: the Nespresso Vertuo Pop ({{d:24}}) and Dyson Supersonic ({{d:19}}). New today: the Kindle Paperwhite Signature, a Blink Mini 2K+ camera at {{d:4}}, Tower's 4.2L air fryer at {{d:9}}, Marc Jacobs Daisy at {{d:18}} and Magna-Tiles at {{d:21}}. Off the list because the price went back up: AirPods Pro 3 (now £189), the Galaxy Watch Ultra (£248), Ninja Slushi (£199.99), De'Longhi Magnifica Evo Next (£379) and Airwrap i.d. (£479). Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
   "deals": [
+    {
+      "name": "Amazon Kindle Paperwhite Signature Edition (2024 model, 32GB)",
+      "retailer": "Amazon",
+      "price": 139.99,
+      "was": 229.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£139.99 at Amazon on 14 December, down from £229.99 all last week: the first Kindle cut of the devices sale. Wireless charging, auto-adjusting light and 32GB. Pair it with an [Audible membership](/guides/audible-free-trial-deals-uk/) (£0.99 a month until 17 December); more in our [Kindle deals](/guides/kindle-black-friday-deals-2026/)."
+    },
     {
       "name": "Amazon Fire TV Stick 4K Select",
       "retailer": "Amazon",
@@ -19,7 +29,7 @@
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Select",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£21.99 at Amazon on 12 December, down from £64.99 until Thursday. 4K, HDR10+ and the Alexa Voice Remote: the easiest under-£25 present of the year. The 4K Plus is £39.99 and the 4K Max £59.99; compare them in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
+      "note": "£21.99 at Amazon on 13 December, down from £64.99 until Thursday. 4K, HDR10+ and the Alexa Voice Remote: the easiest under-£25 present of the year. The 4K Plus is £39.99 and the 4K Max £59.99; compare them in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
     },
     {
       "name": "Ring Battery Video Doorbell 2K (newest gen)",
@@ -28,7 +38,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FHJ91JY5",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£39.99 at Amazon on 12 December, half the £79.99 it cost until Thursday. No wiring needed; our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/) page has the cameras and bundles that dropped too."
+      "note": "£39.99 at Amazon on 13 December, half the £79.99 it cost until Thursday. No wiring needed; our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/) page has the cameras and bundles that dropped too."
     },
     {
       "name": "Braun Series 7 Electric Shaver (72-N1200SI)",
@@ -37,26 +47,16 @@
       "url": "https://www.amazon.co.uk/s?k=Braun+Series+7",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£99.99 at Amazon on 12 December, down from £204.99 earlier in the week. Wet and dry, 60 minutes a charge: a proper Christmas present for Dad at half the price of the Series 9. More in our [gifts for Dad](/guides/christmas-gifts-for-dad-2026/)."
+      "note": "£99.99 at Amazon on 13 December, down from £204.99 earlier in the week. Wet and dry, 60 minutes a charge: a proper Christmas present for Dad at half the price of the Series 9. More in our [gifts for Dad](/guides/christmas-gifts-for-dad-2026/)."
     },
     {
-      "name": "Apple AirPods Pro 3",
+      "name": "Blink Mini 2K+ (newest gen) plug-in camera",
       "retailer": "Amazon",
-      "price": 175,
-      "was": 219,
-      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3BQK4R4",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £175 at Amazon on 12 December, £44 under Apple's own price and the lowest since the £155.98 Black Friday deal sold out. More in our [AirPods deals guide](/guides/airpods-black-friday-deals-2026/)."
-    },
-    {
-      "name": "Samsung Galaxy Watch Ultra (LTE, 47mm)",
-      "retailer": "Amazon",
-      "price": 199.99,
-      "url": "https://www.amazon.co.uk/dp/B0DTKSKDH9",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "Still £199.99 at Amazon on 12 December, down from £348.99 earlier in the week. Titanium case, 4G built in and a battery that lasts days; the newer 2025 model costs £150 more. More in our [smartwatch deals](/guides/smartwatch-deals-uk/)."
+      "note": "£29.99 at Amazon on 13 December, down from £69.99 until Thursday. A 2K indoor camera for pets, parcels or a nursery; see our [smart home gifts](/guides/smart-home-gifts-uk/)."
     },
     {
       "name": "Ring Battery Video Doorbell 2K + Indoor Camera Plus bundle",
@@ -65,7 +65,7 @@
       "url": "https://www.amazon.co.uk/dp/B0GTZJCSK5",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£44.99 at Amazon on 12 December (it was £119.99 until Thursday), only £5 more than the doorbell on its own, so the indoor camera is close to free. See our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/)."
+      "note": "£44.99 at Amazon on 13 December (it was £119.99 until Thursday), only £5 more than the doorbell on its own, so the indoor camera is close to free. See our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/)."
     },
     {
       "name": "Philips Air Purifier 600 Series (HEPA, app control)",
@@ -74,7 +74,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CCF2KFHR",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£69.99 at Amazon on 12 December, down from £149.99 at the start of the week. HEPA filter for rooms up to 44m², handy with pets, dust and drying washing indoors."
+      "note": "£69.99 at Amazon on 13 December, down from £149.99 at the start of the week. HEPA filter for rooms up to 44m², handy with pets, dust and drying washing indoors."
     },
     {
       "name": "Ninja Foodi StaySharp 6-Piece Knife Block (K32006UK)",
@@ -83,7 +83,7 @@
       "url": "https://www.amazon.co.uk/dp/B09WYZ4CNS",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£109.99 at Amazon on 12 December, down from £199.99 on Thursday. The block sharpens the knives every time you put them back; see [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/)."
+      "note": "£109.99 at Amazon on 13 December, down from £199.99 on Thursday. The block sharpens the knives every time you put them back; see [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/)."
     },
     {
       "name": "Ring Floodlight Cam Wired Plus",
@@ -92,7 +92,16 @@
       "url": "https://www.amazon.co.uk/dp/B08F6M24HK",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£69.99 at Amazon on 12 December, from £159.99 earlier in the week. Bright LED floodlights, 1080p video and a siren; needs a wired outdoor light fitting. More in our [smart home gifts](/guides/smart-home-gifts-uk/)."
+      "note": "£69.99 at Amazon on 13 December, from £159.99 earlier in the week. Bright LED floodlights, 1080p video and a siren; needs a wired outdoor light fitting. More in our [smart home gifts](/guides/smart-home-gifts-uk/)."
+    },
+    {
+      "name": "Tower Vortx 4.2L Digital Air Fryer",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0CTS3W442",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£39.99 at Amazon on 13 December, down from £69.99 last week. A 4.2-litre basket with eight presets: right for one to three people, and a cheap first air fryer."
     },
     {
       "name": "Dyson Airstrait Wet to Dry Straightener",
@@ -101,7 +110,7 @@
       "url": "https://www.amazon.co.uk/s?k=Dyson+Airstrait",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£238.49 at Amazon on 12 December, down from £349.99 earlier in the week and £32 less than on Wednesday. Dries and straightens at once, with no hot plates; see our [hair straightener deals](/guides/hair-straightener-deals-uk/)."
+      "note": "£238.49 at Amazon on 13 December, down from £349.99 earlier in the week and £32 less than on Wednesday. Dries and straightens at once, with no hot plates; see our [hair straightener deals](/guides/hair-straightener-deals-uk/)."
     },
     {
       "name": "Henry Pet PET160 Bagged Cylinder Vacuum",
@@ -110,7 +119,7 @@
       "url": "https://www.amazon.co.uk/dp/B07CF8C3FK",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£139 at Amazon on 12 December, down from £217 earlier in the week. The tough, simple vacuum that lasts years; a cheaper alternative to the cordless sticks in our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
+      "note": "£139 at Amazon on 13 December, down from £217 earlier in the week. The tough, simple vacuum that lasts years; a cheaper alternative to the cordless sticks in our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
     },
     {
       "name": "Dyson V8 Origin Cordless Vacuum",
@@ -119,7 +128,7 @@
       "url": "https://www.amazon.co.uk/dp/B0C144B7XQ",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £209.99 at Amazon on 12 December, down from £299 on Monday. Up to 40 minutes' runtime and converts to a handheld; more in our [Dyson deals guide](/guides/dyson-black-friday-deals-2026/)."
+      "note": "Still £209.99 at Amazon on 13 December, down from £299 on Monday. Up to 40 minutes' runtime and converts to a handheld; more in our [Dyson deals guide](/guides/dyson-black-friday-deals-2026/)."
     },
     {
       "name": "Apple Watch Ultra 3 (GPS + Cellular, 49mm, Black Titanium)",
@@ -128,17 +137,17 @@
       "url": "https://www.amazon.co.uk/dp/B0FTXSJW18",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£432.39 at Amazon on 12 December, still about £185 under the £619 it cost last Wednesday. Cellular, so it works without your phone. Compare models in our [Apple Watch deals](/guides/apple-watch-deals-uk/)."
+      "note": "£432.39 at Amazon on 13 December, still about £185 under the £619 it cost last Wednesday. Cellular, so it works without your phone. Compare models in our [Apple Watch deals](/guides/apple-watch-deals-uk/)."
     },
     {
       "name": "Shark Stratos Cordless Stick Vacuum Pet Pro",
       "retailer": "Amazon",
-      "price": 269.99,
+      "price": 269,
       "was": 399.99,
       "url": "https://www.amazon.co.uk/s?k=Shark+Stratos",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £269.99 at Amazon on 12 December, £130 under its price a week ago. Pet tool and anti-hair-wrap brushroll; see our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
+      "note": "£269 at Amazon on 13 December, £131 under its price a week ago and a pound less than yesterday. Pet tool and anti-hair-wrap brushroll; see our [Shark deals guide](/guides/shark-black-friday-deals-2026/)."
     },
     {
       "name": "Braun Series 9 PRO+ Electric Shaver (9615s)",
@@ -147,17 +156,7 @@
       "url": "https://www.amazon.co.uk/dp/B08F7QSD3L",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £179.99 at Amazon on 12 December, down from £239.99 at the start of the week. Braun's top foil shaver, wet or dry; more in our [Christmas gifts for Dad](/guides/christmas-gifts-for-dad-2026/)."
-    },
-    {
-      "name": "Ninja Slushi Frozen Drink Maker",
-      "retailer": "Amazon",
-      "price": 170.98,
-      "was": 309.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Slushi",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "Still £170.98 at Amazon on 12 December, the lowest we've tracked. The gadget of the year for families; see [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/)."
+      "note": "Still £179.99 at Amazon on 13 December, down from £239.99 at the start of the week. Braun's top foil shaver, wet or dry; more in our [Christmas gifts for Dad](/guides/christmas-gifts-for-dad-2026/)."
     },
     {
       "name": "BaByliss Smooth Style 1000 Rotating Hot Air Styler",
@@ -166,7 +165,7 @@
       "url": "https://www.amazon.co.uk/dp/B0HGGFD9HG",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£39.99 at Amazon on 12 December, half its £79.99 price a week ago. A rotating brush for big, smooth blow-dries; a cheap alternative to an Airwrap. More in our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/)."
+      "note": "£39.99 at Amazon on 13 December, half its £79.99 price a week ago. A rotating brush for big, smooth blow-dries; a cheap alternative to an Airwrap. More in our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/)."
     },
     {
       "name": "Carolina Herrera Good Girl Eau de Parfum 30ml",
@@ -175,17 +174,16 @@
       "url": "https://www.amazon.co.uk/dp/B09SLS5FKS",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£55 at Amazon on 12 December, down from £76.50 on Wednesday. The stiletto bottle makes it a ready-made present; more in our [perfume deals](/guides/perfume-deals-uk/)."
+      "note": "£55 at Amazon on 13 December, down from £76.50 on Wednesday. The stiletto bottle makes it a ready-made present; more in our [perfume deals](/guides/perfume-deals-uk/)."
     },
     {
-      "name": "De'Longhi Magnifica Evo Next bean-to-cup",
+      "name": "Marc Jacobs Daisy Eau de Toilette 50ml",
       "retailer": "Amazon",
-      "price": 359,
-      "was": 599,
-      "url": "https://www.amazon.co.uk/s?k=De'Longhi+Magnifica+Evo+Next",
+      "price": 38.49,
+      "url": "https://www.amazon.co.uk/dp/B00VIPMM4I",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£359 at Amazon on 12 December, £20 less than earlier in the week. Bean-to-cup with an automatic milk system; more in our [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
+      "note": "£38.49 at Amazon on 13 December, down from £56.70 at the end of last week. A safe fresh-floral pick for Mum, a sister or Secret Santa; more in our [perfume deals](/guides/perfume-deals-uk/)."
     },
     {
       "name": "Dyson Supersonic Hair Dryer (Prussian Blue/Rich Copper)",
@@ -195,16 +193,7 @@
       "url": "https://www.amazon.co.uk/s?k=Dyson+Supersonic+hair+dryer",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £199 at Amazon on 12 December, £100 under its usual price. More in our [Dyson deals guide](/guides/dyson-black-friday-deals-2026/)."
-    },
-    {
-      "name": "Dyson Airwrap i.d. Straight/Wavy (Plum Copper)",
-      "retailer": "Amazon",
-      "price": 349,
-      "url": "https://www.amazon.co.uk/s?k=Dyson+Airwrap",
-      "verdict": "Good price",
-      "verdictLevel": "great",
-      "note": "Still £349 at Amazon on 12 December, £130 under the £479 it cost on Wednesday. Our [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/) has the cheaper Origin too."
+      "note": "Still £199 at Amazon on 14 December, £100 under its usual price. More in our [Dyson deals guide](/guides/dyson-black-friday-deals-2026/)."
     },
     {
       "name": "Exploding Kittens Original Edition card game",
@@ -213,7 +202,16 @@
       "url": "https://www.amazon.co.uk/dp/B010TQY7A8",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£9.99 at Amazon on 11 December, down from £16.99 last week. A Secret Santa and stocking-filler favourite for ages 7+; more ideas in our [family board games](/guides/board-games-for-families-uk/)."
+      "note": "£9.99 at Amazon on 13 December, down from £16.99 last week. A Secret Santa and stocking-filler favourite for ages 7+; more ideas in our [family board games](/guides/board-games-for-families-uk/)."
+    },
+    {
+      "name": "MAGNA-TILES Classic 32-Piece Magnetic Construction Set",
+      "retailer": "Amazon",
+      "price": 35,
+      "url": "https://www.amazon.co.uk/dp/B000CBSNKQ",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£35 at Amazon on 13 December. The original magnetic tiles, good from age 3 and still played with years later; more ideas in [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/) and [STEM gifts](/guides/stem-gifts-for-kids/)."
     },
     {
       "name": "Cadbury Heroes Chocolate Tub 600g",
@@ -222,7 +220,7 @@
       "url": "https://www.amazon.co.uk/dp/B07TY8W4F4",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£9.99 at Amazon on 12 December. The Christmas tub for under a tenner; add it to a bigger order to make up free delivery. Lindt's 600g Lindor box went back up to £19.10, so it's off the list."
+      "note": "£9.99 at Amazon on 13 December. The Christmas tub for under a tenner; add it to a bigger order to make up free delivery. Lindt's 600g Lindor box went back up to £19.10, so it's off the list."
     },
     {
       "name": "Sennheiser Momentum 4 Wireless",
@@ -232,7 +230,7 @@
       "url": "https://www.amazon.co.uk/s?k=Sennheiser+Momentum+4+Wireless",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £179 at Amazon on 12 December. Class-leading 60-hour battery and strong noise cancelling; compare in our [noise-cancelling headphones guide](/guides/noise-cancelling-headphones-deals-uk/)."
+      "note": "Still £179 at Amazon on 13 December. Class-leading 60-hour battery and strong noise cancelling; compare in our [noise-cancelling headphones guide](/guides/noise-cancelling-headphones-deals-uk/)."
     },
     {
       "name": "Nespresso Vertuo Pop",
@@ -242,8 +240,8 @@
       "url": "https://www.amazon.co.uk/s?k=Nespresso+Vertuo+Pop",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Still £47 at Amazon on 12 December, its Black Friday price. An easy Secret Santa upgrade for coffee drinkers."
+      "note": "Still £47 at Amazon on 13 December, its Black Friday price. An easy Secret Santa upgrade for coffee drinkers."
     }
   ],
-  "body": "## Tech\n\nAmazon's devices sale is still on. The **Fire TV Stick 4K Select** is {{d:0}} (from £64.99), the 4K Plus £39.99 and the HD stick £19.99. The **Ring Battery Video Doorbell 2K** is {{d:1}}, or {{d:5}} with an Indoor Camera Plus thrown in, and the **Ring Floodlight Cam Wired Plus** is {{d:8}}: see our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/).\n\nWatches: Samsung's **Galaxy Watch Ultra** (LTE, 47mm) is still {{d:4}} and the **Apple Watch Ultra 3** (Cellular) {{d:12}}. The Apple Watch Series 11 went back up, so it's off the list. The **AirPods Pro 3** are holding at {{d:3}} and the **Sennheiser Momentum 4** headphones are {{d:23}}. For shavers, the **Braun Series 7** has halved to {{d:2}}, and the flagship **Series 9 PRO+** is {{d:14}}.\n\nMore: [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [Kindle deals](/guides/kindle-black-friday-deals-2026/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\n**Philips' Air Purifier 600** is {{d:6}} (from £149.99), **Ninja's StaySharp knife block** {{d:7}} (from £199.99) and the **Henry Pet** vacuum {{d:10}}. The **Dyson V8 Origin** is still {{d:11}} and the **Shark Stratos Pet Pro** {{d:13}}. The **Ninja Slushi** is {{d:15}}. For coffee, the **De'Longhi Magnifica Evo Next** is {{d:18}} and the **Nespresso Vertuo Pop** {{d:24}}.\n\nMore: [Dyson deals](/guides/dyson-black-friday-deals-2026/), [Shark deals](/guides/shark-black-friday-deals-2026/), [robot vacuums](/guides/robot-vacuum-deals-uk/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/) and [heated throws](/guides/heated-throw-deals-uk/).\n\n## Beauty\n\nDyson hair tools are still cheap: the **Airstrait** is {{d:9}}, the **Airwrap i.d.** {{d:20}} and the **Supersonic** {{d:19}}. On a smaller budget, the **BaByliss Smooth Style 1000** hot-air brush is {{d:16}}, half price, and **Carolina Herrera Good Girl** (30ml) is {{d:17}}. The ghd Helios dryer hasn't moved, so we've made room for new drops.\n\nMore: [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [hair straighteners](/guides/hair-straightener-deals-uk/), [perfume deals](/guides/perfume-deals-uk/), [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd deals](/guides/ghd-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nTwo cheap wins: **Exploding Kittens** is {{d:21}} (from £16.99), a perfect Secret Santa, and a 600g **Cadbury Heroes** tub is {{d:22}}. Lindt's Lindor box went back up to £19.10. A {{d:0}} Fire TV Stick makes an easy stocking filler too. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [family board games](/guides/board-games-for-families-uk/), [Lindt Lindor deals](/guides/lindt-lindor-deals-uk/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday; Amazon prices on this page come from Amazon's own price feed, checked on 12 December (each card says which). We compare each one with what it sold for earlier in the week and leave out deals where the 'was' price is inflated or the price has gone back up. When Amazon matches the cheapest shop, we link Amazon. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended. Many prices went back up, but Amazon's own devices (Fire TV, Ring, Blink) have been cut again since 11 December, and the ones above are at, or below, their Black Friday price today or are new drops this week.\n\n### Will prices drop again before Christmas?\n\nSome will: Amazon prices move daily, as the Fire TV Sticks and Apple Watch Series 11 showed this week. The next big sale is Boxing Day. If something here is at its low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRoyal Mail recommends posting by Friday 18 December for 2nd Class and Monday 21 December for 1st Class. Amazon, Argos, Currys and John Lewis hadn't published their 2026 cut-offs when we checked on 13 December, so go by the delivery date shown on each product page. Our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget.\n"
+  "body": "## Tech\n\nAmazon's devices sale is still on, and since this morning it includes a Kindle: the **Kindle Paperwhite Signature Edition** (2024, 32GB) is {{d:0}}, down from £229.99. The **Fire TV Stick 4K Select** is {{d:1}} (from £64.99), the 4K Plus £39.99 and the 4K Max £59.99. The **Ring Battery Video Doorbell 2K** is {{d:2}}, or {{d:5}} with an Indoor Camera Plus thrown in, the **Ring Floodlight Cam Wired Plus** is {{d:8}} and the **Blink Mini 2K+** indoor camera {{d:4}}: see our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/).\n\nWatches: the **Apple Watch Ultra 3** (Cellular) is {{d:13}}; Samsung's Galaxy Watch Ultra went back up to £248 today, so it's off the list. The **AirPods Pro 3** are back to £189 (from £175), so they're off too; the **Sennheiser Momentum 4** headphones are still {{d:23}}. For shavers, the **Braun Series 7** has halved to {{d:3}}, and the flagship **Series 9 PRO+** is {{d:15}}.\n\nMore: [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [Kindle deals](/guides/kindle-black-friday-deals-2026/), [PS5](/guides/ps5-black-friday-deals-2026/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\n**Philips' Air Purifier 600** is {{d:6}} (from £149.99), **Ninja's StaySharp knife block** {{d:7}} (from £199.99) and **Tower's Vortx 4.2L air fryer** {{d:9}} (from £69.99). For floors, the **Henry Pet** is {{d:11}}, the **Dyson V8 Origin** still {{d:12}} and the **Shark Stratos Pet Pro** {{d:14}}. For coffee, the **Nespresso Vertuo Pop** is {{d:24}}. The Ninja Slushi (£199.99) and De'Longhi Magnifica Evo Next (£379) both went back up today.\n\nMore: [Dyson deals](/guides/dyson-black-friday-deals-2026/), [Shark deals](/guides/shark-black-friday-deals-2026/), [robot vacuums](/guides/robot-vacuum-deals-uk/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/) and [heated throws](/guides/heated-throw-deals-uk/).\n\n## Beauty\n\nThe **Dyson Airstrait** is {{d:10}} and the **Supersonic** {{d:19}}; the Airwrap i.d. jumped back to £479 today, so check our [Airwrap price guide](/guides/dyson-airwrap-deals-uk/) for the cheaper Origin. On a smaller budget, the **BaByliss Smooth Style 1000** hot-air brush is {{d:16}}, half price. For perfume, **Carolina Herrera Good Girl** (30ml) is {{d:17}} and **Marc Jacobs Daisy** (50ml) {{d:18}}.\n\nMore: [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [hair straighteners](/guides/hair-straightener-deals-uk/), [perfume deals](/guides/perfume-deals-uk/), [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd deals](/guides/ghd-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nTwo cheap wins: **Exploding Kittens** is {{d:20}} (from £16.99), a perfect Secret Santa, and a 600g **Cadbury Heroes** tub is {{d:22}}. For younger children, the **Magna-Tiles 32-piece set** is {{d:21}}. A {{d:1}} Fire TV Stick makes an easy stocking filler too. For readers, an [Audible membership](/guides/audible-free-trial-deals-uk/) is £0.99 a month for three months until 17 December and can be given as a gift. For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [family board games](/guides/board-games-for-families-uk/), [Lindt Lindor deals](/guides/lindt-lindor-deals-uk/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nEvery price comes from the retailer or a trusted deals source dated today or yesterday; Amazon prices on this page come from Amazon's own price feed, checked on 13 and 14 December (each card says which). We compare each one with what it sold for earlier in the week and leave out deals where the 'was' price is inflated or the price has gone back up. When Amazon matches the cheapest shop, we link Amazon. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended. Many prices went back up, but Amazon's own devices (Fire TV, Ring, Blink and now the Kindle Paperwhite Signature) have been cut again since 11 December, and the ones above are at, or below, their Black Friday price today or are new drops this week.\n\n### Will prices drop again before Christmas?\n\nSome will: Amazon prices move daily, as the Fire TV Sticks, Kindle and AirPods showed this week. The next big sale is Boxing Day. If something here is at its low and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nRoyal Mail recommends posting by Friday 18 December for 2nd Class and Monday 21 December for 1st Class. Amazon, Argos, Currys and John Lewis hadn't published their 2026 cut-offs when we checked on 14 December, so go by the delivery date shown on each product page. Our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nThree times a day (morning, lunchtime and early evening) until Christmas Eve. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget.\n"
 }

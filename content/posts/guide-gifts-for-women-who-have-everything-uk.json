@@ -1,120 +1,128 @@
 {
   "type": "guide",
   "date": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-14",
   "slug": "gifts-for-women-who-have-everything-uk",
-  "title": "Gifts for women who have everything UK: 11 treats at sale prices",
-  "seoTitle": "Gifts for Women Who Have Everything UK: 11 Treat Ideas",
-  "description": "Gifts for women who have everything, with prices checked daily: Dyson Airwrap i.d £379, Oura Ring 5 {{d:0}}, ghd Duet Style and fragrance sets from £28.",
+  "title": "Gifts for women who have everything UK: 12 Christmas 2026 ideas",
+  "seoTitle": "Gifts for Women Who Have Everything UK: Christmas 2026",
+  "description": "Gifts for women who have everything, Amazon prices checked {{checked}}: Kindle Paperwhite Signature {{d:0}}, Dyson Supersonic {{d:2}}, perfume from {{d:11}}.",
   "tags": [
     "gifts",
+    "christmas",
     "black-friday"
   ],
-  "intro": "**Our best overall gift for a woman who has everything is the Oura Ring 5 at {{d:0}} on Amazon (£100 off): a stylish sleep and wellbeing tracker most people never buy for themselves. Best cheap gift: the Marc Jacobs Daisy fragrance discovery set at £33.75. Best splurge: the Dyson Airwrap i.d at £379, £100 off.**\n\nEvery price below was published on 19 or 20 November 2026, during the Black Friday sales. Amazon cards are re-checked every morning and show today's price if it has changed. For more ideas, see all our [Christmas gift guides](/christmas-gifts/).",
+  "intro": "**Our best gift for a woman who has everything this Christmas is the Kindle Paperwhite Signature Edition at {{d:0}} on Amazon, cut from £229.99 on 14 December. Best splurge: the Dyson Supersonic at {{d:2}}, £100 off. Best under £20: Sol de Janeiro's Cheirosa 62 mist at {{d:11}}.**\n\nEvery card below is an Amazon price checked on 13 or 14 December 2026, and the cards refresh every morning. For Christmas delivery, Royal Mail's last 2nd Class posting date is Friday 18 December; Amazon shows the delivery date on each product page. More ideas in all our [Christmas gift guides](/christmas-gifts/).",
   "deals": [
     {
-      "name": "Oura Ring 5 (black or silver)",
+      "name": "Amazon Kindle Paperwhite Signature Edition (2024, 32GB)",
       "retailer": "Amazon",
-      "price": 399.0,
-      "url": "https://www.amazon.co.uk/s?k=Oura+Ring+5",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £399.00, up from £299.00 when we last checked, so wait for a drop unless you need it for Christmas. Tracks sleep, stress and cycles from a ring that looks like jewellery, not a gadget. £100 off. You'll need her ring size, and the app needs a monthly membership after the trial."
-    },
-    {
-      "name": "Dyson Airwrap i.d Straight+Wavy multi-styler (ceramic pink)",
-      "retailer": "John Lewis",
-      "price": 379,
-      "was": 479,
-      "url": "https://www.johnlewis.com/search?search-term=Dyson+Airwrap+i.d+straight+wavy",
+      "price": 139.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Dries, curls and smooths with air rather than extreme heat. £100 off at John Lewis; Dyson's own site has the standard Airwrap at £379.99. A classic \"wouldn't buy it for myself\" gift."
+      "note": "£139.99 at Amazon on 14 December, down from £229.99 last week and back at its record low. Wireless charging and an auto-adjusting warm light: the upgrade a reader never buys herself.",
+      "was": 229.99
     },
     {
-      "name": "ghd Duet Style hot air styler",
-      "retailer": "ghd",
-      "price": 259,
-      "url": "https://www.ghdhair.com/en-gb/search?q=duet+style",
+      "name": "Oura Ring 4 (Silver)",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0D9WVSZ56",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£199 at Amazon on 13 December. A sleep and wellbeing tracker that looks like jewellery; it needs an Oura membership after the trial, and you'll need her ring size (order the sizing kit first)."
+    },
+    {
+      "name": "Dyson Supersonic Hair Dryer (Prussian Blue/Rich Copper)",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0FK5BWGGK",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Dries and straightens wet hair in one go. £120 off. A good alternative to the Airwrap for straighter styles."
+      "note": "£199 at Amazon on 14 December, £100 under its usual price. Fast, quiet and kind to hair: the Dyson most people would love but never buy.",
+      "was": 299
     },
     {
-      "name": "Shark CryoGlow under-eye cooling and LED mask",
-      "retailer": "Boots",
-      "price": 229,
-      "url": "https://www.boots.com/search?q=shark+cryoglow",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "An LED face mask with cooling under-eye pads, for the skincare fan who has every serum. 23% off at Boots; Sephora has the Rose Glow version at £239.99."
-    },
-    {
-      "name": "Apple Watch Series 11 (42mm, GPS)",
+      "name": "Dyson Airstrait Wet to Dry Straightener",
       "retailer": "Amazon",
-      "price": 319.0,
-      "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Series+11+42mm+GPS",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £319.00, up from £269.00 when we last checked, so wait for a drop unless you need it for Christmas. The best smartwatch for iPhone users, £50 off. The 46mm size is £299 if she prefers a bigger screen. Only works with an iPhone."
-    },
-    {
-      "name": "Kindle Paperwhite Signature Edition",
-      "retailer": "Amazon",
-      "price": 229.99,
-      "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+Signature+Edition",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £229.99, up from £139.99 when we last checked, so wait for a drop unless you need it for Christmas. Waterproof, auto-adjusting light and wireless charging, at a record-low price. Perfect for reading in the bath or in bed."
-    },
-    {
-      "name": "YSL Libre Vanille Couture eau de parfum (50ml)",
-      "retailer": "Lookfantastic",
-      "price": 96.8,
-      "was": 121,
-      "url": "https://www.lookfantastic.com/search?q=libre+vanille+couture",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "A warmer, vanilla twist on YSL's best-selling Libre. 20% off, which is about as low as new designer fragrance goes before Christmas."
-    },
-    {
-      "name": "Lancôme La Vie Est Belle eau de parfum gift set",
-      "retailer": "The Perfume Shop",
-      "price": 56.24,
-      "url": "https://www.theperfumeshop.com/search?text=la+vie+est+belle+set",
+      "price": 238.49,
+      "url": "https://www.amazon.co.uk/s?k=Dyson+Airstrait",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "A best-selling perfume, boxed as a gift set and £44.76 off. If she already wears it, a gift set is never wasted."
+      "note": "£238.49 at Amazon on 13 December, down from £349.99. Dries and straightens at once with no hot plates; best for straight or wavy hair."
     },
     {
-      "name": "Marc Jacobs Daisy fragrance gift set (4 × 4ml)",
-      "retailer": "Boots",
-      "price": 33.75,
-      "was": 45,
-      "url": "https://www.boots.com/search?q=marc+jacobs+daisy+gift+set",
+      "name": "Charlotte Tilbury Iconic Hollywood Beauty Secrets Gift Set",
+      "retailer": "Amazon",
+      "price": 49.9,
+      "url": "https://www.amazon.co.uk/dp/B0H4RZMWLD",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Four mini bottles from the Daisy range, so she can try each scent without committing to a full bottle. Handbag-sized, and 25% off."
+      "note": "£49.90 at Amazon on 13 December, £2 less than last week. A boxed set of Charlotte Tilbury bestsellers: easy to wrap and hard to get wrong."
     },
     {
-      "name": "Philips Hue Festavia string lights (20m)",
+      "name": "Carolina Herrera Good Girl Eau de Parfum 30ml",
       "retailer": "Amazon",
-      "price": 154.36,
+      "price": 55,
+      "url": "https://www.amazon.co.uk/dp/B09SLS5FKS",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£55 at Amazon on 13 December, down from £76.50 last week. The stiletto bottle does the gift-wrapping for you."
+    },
+    {
+      "name": "Marc Jacobs Daisy Eau de Toilette 50ml",
+      "retailer": "Amazon",
+      "price": 38.49,
+      "url": "https://www.amazon.co.uk/dp/B00VIPMM4I",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£38.49 at Amazon on 13 December, down from £56.70 at the end of last week. Fresh and floral; a safe choice if you don't know her signature scent."
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Eau de Parfum 30ml gift set",
+      "retailer": "Amazon",
+      "price": 48.3,
+      "url": "https://www.amazon.co.uk/dp/B0DYR76626",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£48.30 at Amazon on 13 December, steady all week. A classic sweet scent in a festive box."
+    },
+    {
+      "name": "ELEMIS Midnight Glow Gift Set",
+      "retailer": "Amazon",
+      "price": 44,
+      "url": "https://www.amazon.co.uk/dp/B0DYPLGSZQ",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£44 at Amazon on 13 December. An evening skincare set from a brand she may already love; good for a sister, friend or mother-in-law."
+    },
+    {
+      "name": "Philips Hue Festavia String Lights (20m)",
+      "retailer": "Amazon",
+      "price": 153.38,
       "url": "https://www.amazon.co.uk/s?k=Philips+Hue+Festavia+20m",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £154.36, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. App-controlled tree lights with colour effects she can change from her phone. 30% off, plus an extra voucher on the listing on 19 November."
+      "verdict": "Cheaper now",
+      "verdictLevel": "good",
+      "note": "£153.38 at Amazon on 13 December, down from £169.96 last week. App-controlled lights with gradients and effects, for the tree or the garden; needs a Hue Bridge or Bluetooth."
     },
     {
-      "name": "Lego Festive Gingerbread House",
+      "name": "Lumie Sunrise Alarm",
       "retailer": "Amazon",
-      "price": 24.98,
-      "was": 34.99,
-      "url": "https://www.amazon.co.uk/s?k=Lego+Festive+Gingerbread+House",
-      "verdict": "Cheaper now",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/s?k=Lumie+Sunrise+Alarm",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£29.99 at Amazon on 14 December. Wakes her with a gradual sunrise instead of a beep: a thoughtful winter present under £30."
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 62 Hair & Body Mist 90ml",
+      "retailer": "Amazon",
+      "price": 15,
+      "url": "https://www.amazon.co.uk/dp/B09W18N3GT",
+      "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £24.98, down from £28.00 when we last checked. A cosy evening build that becomes a Christmas decoration every year after. A lovely small extra for a Lego fan."
+      "note": "£15 at Amazon on 13 December, down from £28.80 last week. The cult pistachio-and-caramel scent; a stocking filler that feels like a treat."
     }
   ],
-  "body": "## How to buy for a woman who has everything\n\nWhen someone already owns the basics, the best gifts are things she'd love but would never buy for herself: a beauty tool that feels indulgent, a fragrance she's admired but not splashed out on, or a gadget that makes downtime nicer. Practical upgrades she's already chosen, like her phone or kettle, rarely land.\n\nThree quick checks help:\n\n- **Hair type matters.** The Dyson Airwrap suits curls, waves and volume; the ghd Duet Style is better for straight, sleek styles. If you're unsure, ask a friend or check what she uses now.\n- **Fragrance is personal.** A discovery set like the Marc Jacobs Daisy minis is safer than a full bottle of a new scent. If she has a signature perfume, a gift set of that one is a sure thing.\n- **Know the ongoing costs.** The Oura Ring needs a monthly membership after its trial, and the Apple Watch only works with an iPhone.\n\n## Best overall, best cheap, best splurge\n\n- **Best overall: Oura Ring 5, £299.** It looks like jewellery, does something useful every night, and £100 off is the best price we've seen.\n- **Best cheap: Marc Jacobs Daisy gift set, £33.75.** A pretty box that lets her try four scents.\n- **Best splurge: Dyson Airwrap i.d, £379.** The beauty gift most people secretly want, at £100 off.\n\nIf she's a reader, pair the Kindle with a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) for thousands of free books, or an [Audible free trial](https://www.amazon.co.uk/hz/audible/mlp) for audiobooks on the commute. Both are free to cancel. Our [Kindle Black Friday deals](/guides/kindle-black-friday-deals-2026/) guide compares every model.\n\n## Good prices to look for\n\n- **Dyson Airwrap:** around £380 is a genuine Black Friday price; full price is about £480.\n- **ghd Duet Style:** under £260 is the best it has been.\n- **Oura Ring 5:** £299 in the standard finishes.\n- **Kindle Paperwhite Signature Edition:** under £140 is the lowest price yet.\n- **Designer fragrance:** 20–25% off is normal for new scents; bigger discounts tend to be on older gift sets.\n\nFor more hair tool deals, see our [Dyson Airwrap deals](/guides/dyson-airwrap-deals-uk/) guide, and for fragrance, our [perfume gift set deals](/guides/perfume-gift-sets-black-friday-2026/). Buying for your mum? Try our [Christmas gifts for Mum](/guides/christmas-gifts-for-mum-2026/) guide.\n\n## Prime and delivery\n\nSome Amazon prices are for Prime members, and Prime's faster delivery helps with gifts. If you don't have it, the [Prime 30-day free trial](https://www.amazon.co.uk/amazonprime) covers the whole Black Friday Week and is free to cancel.\n\n## Buy now or wait?\n\nAmazon's Black Friday Week runs to 30 November, and most beauty retailers run their main sales from 27 November to Cyber Monday. Prices on Dyson, ghd and fragrance usually creep back up in December, so if you've found the right gift, buy it this week.\n\n## FAQs\n\n### What do you buy a woman who says she wants nothing?\n\nA treat she wouldn't buy herself: a Dyson Airwrap, an LED face mask, a luxury perfume gift set or an Oura Ring. Small, beautiful extras like a fragrance discovery set or a festive Lego build also work well.\n\n### Dyson Airwrap or ghd Duet Style?\n\nThe Airwrap for curls, waves and volume; the ghd Duet Style for straight, smooth hair. At today's prices the ghd is £120 cheaper.\n\n### Is the Oura Ring a good gift for her?\n\nYes, if you know her ring size and she's interested in sleep or wellbeing data. It needs an Oura membership after the free trial, so mention that in the card.\n\n### What's a good gift for a woman who has everything under £50?\n\nThe Marc Jacobs Daisy gift set (£33.75), the Lego Festive Gingerbread House (£28), or a Kindle Unlimited or Audible free trial added to a small present.\n\n### Will these prices go lower before Christmas?\n\nUnlikely. Black Friday to Cyber Monday is usually the cheapest point before Christmas, and most prices rise again in December."
+  "body": "## How to buy for a woman who has everything\n\nWhen someone already owns the basics, the best gifts are things she'd love but would never buy for herself: a beauty tool that feels indulgent, a fragrance she's admired, or a gadget that makes downtime nicer. Practical upgrades to things she's already chosen, like her phone or kettle, rarely land.\n\nThree quick checks help:\n\n- **Hair type matters.** The Dyson Supersonic suits everyone; the Airstrait is for straight or wavy hair she already straightens. If she has curls, look at the Airwrap in our [Dyson Airwrap price guide](/guides/dyson-airwrap-deals-uk/).\n- **Fragrance is personal.** A 30ml or 50ml bottle of a classic (Good Girl, Daisy, La Vie Est Belle) is safer than a big bottle of something new. If she has a signature scent, buy that.\n- **Know the ongoing costs.** The Oura Ring needs a monthly membership after its trial, and Philips Hue lights work best with a Hue Bridge.\n\n## Best overall, best splurge, best cheap\n\n- **Best overall: Kindle Paperwhite Signature Edition, {{d:0}}.** The best e-reader Amazon makes, at the lowest price it has been. Add an [Audible membership](/guides/audible-free-trial-deals-uk/) (£0.99 a month for three months until 17 December) or a [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) and she has months of books.\n- **Best splurge: Dyson Supersonic, {{d:2}}.** £100 off the dryer most people secretly want.\n- **Best for wellbeing: Oura Ring 4, {{d:1}}.** Sleep and recovery tracking in a ring she'll actually wear. The newer Oura Ring 5 is about £389.\n- **Best cheap: Sol de Janeiro Cheirosa 62 mist, {{d:11}}, or a Lumie Sunrise Alarm, {{d:10}}.**\n\n## Good prices to look for\n\n- **Kindle Paperwhite Signature Edition (2024):** under £140 is the lowest it goes.\n- **Dyson Supersonic:** around £199 is a genuine deal; full price is about £299.\n- **Designer perfume:** 20–30% off is normal in December; be wary of big \"was\" prices on grey-market listings, and buy from Amazon itself where you can.\n\nCompare more in our [Kindle deals](/guides/kindle-black-friday-deals-2026/), [perfume deals](/guides/perfume-deals-uk/) and [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/) guides. Buying for your mum? Try [Christmas gifts for Mum](/guides/christmas-gifts-for-mum-2026/), or [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) for smaller budgets.\n\n## Buy now or wait?\n\nBlack Friday has ended, but several of these are as cheap now as they were then: the Kindle Paperwhite Signature is back at its record low, and the Supersonic is still £100 off. Amazon prices move daily and the next big sale is Boxing Day, so if it's a Christmas present, buy it in time for delivery. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you fast free delivery in the last week.\n\n## FAQs\n\n### What do you buy a woman who says she wants nothing?\n\nA treat she wouldn't buy herself: a Dyson hair tool, a premium Kindle, a good perfume or an Oura Ring. Small, beautiful extras like a body mist, a sunrise alarm or a skincare gift set also work well.\n\n### What's a good gift for a woman who has everything under £50?\n\nThe Charlotte Tilbury gift set ({{d:4}}), Marc Jacobs Daisy 50ml ({{d:6}}), the ELEMIS Midnight Glow set ({{d:8}}) or the Lumie Sunrise Alarm ({{d:10}}).\n\n### Is the Oura Ring a good gift for her?\n\nYes, if you know her ring size and she's interested in sleep or wellbeing data. It needs an Oura membership after the free trial, so mention that in the card.\n\n### Is the Kindle Paperwhite Signature Edition worth it over the normal Paperwhite?\n\nAt today's prices, yes: it's {{d:0}}, cheaper than the standard Paperwhite (£199.99 on 13 December), with twice the storage, wireless charging and an auto-adjusting light.\n\n### Will these prices go lower before Christmas?\n\nSome might, but most of these are already at or near their lowest this month. Boxing Day is the next big sale, which is too late for presents.\n"
 }
