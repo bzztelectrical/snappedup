@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "slug": "dyson-v15-vs-v12-vs-v8-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Dyson V15 vs V12 vs V8: which Dyson cordless to buy (UK 2026)",
+  "seoTitle": "Dyson V15 vs V12 vs V8 UK 2026: Which Cordless Is Worth It? ({{p:B0CJRWZPP5}} vs {{p:B0C144B7XQ}}, Checked {{checked}})",
+  "description": "Dyson V15 Detect vs V12 Detect Slim vs V8 compared: suction, laser, bin size, battery and today's Amazon UK prices, plus the Shark alternative.",
+  "intro": "**Short answer (checked {{checked}}): today the Dyson V15 Detect Absolute is {{p:B0CJRWZPP5}}, the V12 Detect Slim {{p:B0B1PCD8SN}} and the V8 Origin {{p:B0C144B7XQ}}. Buy the V15 for a family home with carpets and pets; the V8 for a flat or as a second vacuum; the V12 only if weight matters most (today it isn't cheaper than the V15). Shark's PowerDetect ({{p:B0GNSQTYHY}}) is the best non-Dyson alternative.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best Dyson for most homes:** Dyson V15 Detect Absolute ({{p:B0CJRWZPP5}}).\n- **Lightest Detect:** Dyson V12 Detect Slim Absolute ({{p:B0B1PCD8SN}}).\n- **Mid-price Dyson:** Dyson V10 Konical ({{p:B0GR6CYS31}}).\n- **Cheapest Dyson:** Dyson V8 Origin ({{p:B0C144B7XQ}}).\n- **Non-Dyson alternative:** Shark PowerDetect Pet Pro (auto-empty) ({{p:B0GNSQTYHY}}).\n\n### What's the difference between the Dyson V15 and V12?\n\nBoth have the green laser and dust sensor. The V15 is more powerful with a bigger bin and a longer run time; the V12 is lighter and smaller, better for flats and stairs.\n\n### Is the Dyson V8 still worth buying?\n\nYes as a budget Dyson: strong suction and up to 40 minutes, but no laser, no screen and a small bin.\n\n### Dyson V15 vs Shark PowerDetect: which is better?\n\nThe Dyson has the better suction and dust sensing; the Shark is cheaper, has an auto-empty dock and handles pet hair well.\n\n### When are Dyson vacuums cheapest?\n\nBlack Friday and Boxing Day. Our price pages track each model daily, so check the lowest-seen price before you buy.\n\nSee also: [Dyson V15 deals](/guides/dyson-v15-deals-uk/), [Shark vs Dyson cordless](/guides/shark-vs-dyson-cordless/), [Dyson deals](/guides/dyson-black-friday-deals-2026/).",
+  "deals": [
+    {
+      "name": "Dyson V15 Detect Absolute",
+      "retailer": "Amazon",
+      "price": 599.99,
+      "url": "https://www.amazon.co.uk/dp/B0CJRWZPP5",
+      "verdict": "Best Dyson for most homes",
+      "verdictLevel": "great",
+      "note": "Laser dust detection, particle counter, 60 min. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V12 Detect Slim Absolute",
+      "retailer": "Amazon",
+      "price": 659,
+      "url": "https://www.amazon.co.uk/dp/B0B1PCD8SN",
+      "verdict": "Lightest Detect",
+      "verdictLevel": "good",
+      "note": "Laser, lighter; smaller bin. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V10 Konical",
+      "retailer": "Amazon",
+      "price": 264.98,
+      "url": "https://www.amazon.co.uk/dp/B0GR6CYS31",
+      "verdict": "Mid-price Dyson",
+      "verdictLevel": "good",
+      "note": "Anti-tangle cone head. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V8 Origin",
+      "retailer": "Amazon",
+      "price": 209.99,
+      "url": "https://www.amazon.co.uk/dp/B0C144B7XQ",
+      "verdict": "Cheapest Dyson",
+      "verdictLevel": "great",
+      "note": "Up to 40 min, no laser. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark PowerDetect Pet Pro (auto-empty)",
+      "retailer": "Amazon",
+      "price": 270.27,
+      "url": "https://www.amazon.co.uk/dp/B0GNSQTYHY",
+      "verdict": "Non-Dyson alternative",
+      "verdictLevel": "great",
+      "note": "Auto-empty base, anti-hair-wrap. Amazon price refreshed every morning."
+    }
+  ]
+}
