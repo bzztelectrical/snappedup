@@ -1,62 +1,62 @@
 {
   "type": "guide",
   "date": "2026-12-07",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "slug": "echo-show-deals-uk",
   "tags": [
     "tech",
     "christmas"
   ],
   "title": "Echo Show deals UK: Echo Show 5, 8, 11 and 15 (Christmas 2026)",
-  "seoTitle": "Echo Show Deals UK Today: Echo Show 5 {{d:0}}, Echo Spot {{d:1}} (Christmas 2026)",
-  "description": "Amazon Echo Show prices on Amazon UK, checked {{checked}}: Echo Spot {{d:1}}, Echo Show 5 {{d:0}}, Echo Hub {{d:4}}, Echo Show 11 {{d:2}}, Echo Show 8 {{d:3}}, Echo Show 15 {{d:5}}.",
-  "intro": "**Short answer (checked {{checked}}): the cheapest Echo with a screen is the Echo Spot alarm clock at {{d:1}}; the Echo Show 5 is {{d:0}}, and the Echo Show 11 ({{d:2}}) is cheaper today than the Show 8 ({{d:3}}).**\n\nAmazon prices on each card refresh every morning.",
-  "body": "## Which to buy\n\n- **Bedside:** Echo Spot, £44.99, or Echo Show 5, £64.99.\n- **Kitchen:** Echo Show 11, £174.99. Bigger screen and cheaper than the Show 8 today.\n- **Smart home control panel:** Echo Hub, £74.99.\n- **Family wall calendar and photos:** Echo Show 15, £239.99.\n\n### Which Echo Show should I buy?\n\nShow 5 for a bedside clock, Show 11 for the kitchen (recipes, video calls), Show 15 for a family hub on the wall.\n\n### Can you watch Netflix on an Echo Show?\n\nYes on the Show 8, 11 and 15, plus Prime Video. The Show 5 screen is small for it.\n\n### Will it be cheaper in the Boxing Day sale?\n\nPossibly by 10–20%, but stock and delivery get tight. If it's a Christmas present, today's price is the one that arrives in time.\n\nSee also: [Echo Dot deals](/guides/echo-dot-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/), [which Echo Show to buy](/guides/which-echo-show-to-buy-uk/).\n\nMore: [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/).",
+  "seoTitle": "Echo Show Deals UK Today: Echo Show 8 {{p:B0DTQFN969}}",
+  "description": "Amazon Echo Show prices on Amazon UK: Echo Spot, Echo Show 5, 8, 11 and 15 and Echo Hub, checked every morning, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): the best Echo Show deal is the Echo Show 8 at {{p:B0DTQFN969}}. It was £199.99 until 13 December. The Echo Show 5 is {{p:B09B2R18PG}}, the Echo Show 11 is {{p:B0DTQM7MHB}} and the Echo Spot alarm clock is {{p:B0C2GGRBZR}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best deal:** Amazon Echo Show 8 (newest gen) ({{p:B0DTQFN969}}).\n- **Cheapest screen:** Amazon Echo Spot ({{p:B0C2GGRBZR}}).\n- **Bedside:** Amazon Echo Show 5 (newest gen) ({{p:B09B2R18PG}}).\n- **Bigger kitchen screen:** Amazon Echo Show 11 (newest gen) ({{p:B0DTQM7MHB}}).\n- **Smart home panel:** Amazon Echo Hub ({{p:B0BCR3Y2C9}}).\n- **Family hub:** Amazon Echo Show 15 (newest gen) ({{p:B0C7XNR559}}).\n\n## Screen sizes compared\n\n- **Echo Spot:** a small screen for the time, weather and song titles. No video calls.\n- **Echo Show 5:** bedside clock, video calls and camera feeds\n- **Echo Show 8:** 8.7 inches, good for recipes and calls\n- **Echo Show 11:** Full HD for a larger kitchen\n- **Echo Show 15:** 15.6 inches, with Fire TV built in\n- **Echo Hub:** controls lights, plugs and cameras. Don't buy it for watching TV.\n\n## Privacy\n\nThe Show models have a camera. Each has a physical cover or switch to block it and a button to turn off the microphone.\n\n### Which Echo Show should I buy?\n\nThe Show 8 for most kitchens while it's on offer. Choose the Show 5 for a bedside table and the Show 15 for a shared family calendar on the wall.\n\n### Is the Echo Show 11 worth it over the Show 8?\n\nOnly if you want the bigger, sharper screen for recipes and video calls. The Show 8 does the same jobs for much less at its sale price.\n\n### Can you watch Netflix on an Echo Show?\n\nYes on the Show 8, 11 and 15, plus Prime Video. The Show 5 is too small to enjoy it.\n\n### Will it be cheaper in the Boxing Day sale?\n\nThe lowest we've tracked on the Show 8 is £114.99, from 14 December. If it's still around that price, buy now.\n\nSee also: [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/), [which Echo Show to buy](/guides/which-echo-show-to-buy-uk/), [Echo Dot vs Echo Dot Max](/guides/echo-dot-vs-echo-dot-max-uk/), [Echo Dot deals](/guides/echo-dot-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/).",
   "deals": [
     {
-      "name": "Amazon Echo Show 5 (newest gen), Charcoal",
+      "name": "Amazon Echo Show 8 (newest gen)",
       "retailer": "Amazon",
-      "price": 64.99,
-      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
-      "verdict": "Bedside",
-      "verdictLevel": "good",
-      "note": "Smart display and alarm clock. Amazon price checked 7 Dec 2026."
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
+      "verdict": "Best deal",
+      "verdictLevel": "great",
+      "note": "8.7-inch HD screen with spatial audio. Amazon price refreshed every morning."
     },
     {
       "name": "Amazon Echo Spot",
       "retailer": "Amazon",
       "price": 44.99,
       "url": "https://www.amazon.co.uk/dp/B0C2GGRBZR",
-      "verdict": "Cheapest",
+      "verdict": "Cheapest screen",
       "verdictLevel": "great",
-      "note": "Smart alarm clock with a small screen. Amazon price checked 7 Dec 2026."
+      "note": "Smart alarm clock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 5 (newest gen)",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Bedside",
+      "verdictLevel": "good",
+      "note": "Small screen with a camera. Amazon price refreshed every morning."
     },
     {
       "name": "Amazon Echo Show 11 (newest gen)",
       "retailer": "Amazon",
       "price": 174.99,
       "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
-      "verdict": "Best for the kitchen",
+      "verdict": "Bigger kitchen screen",
       "verdictLevel": "good",
-      "note": "Full HD 11-inch screen. Amazon price checked 7 Dec 2026."
+      "note": "Full HD 11-inch display. Amazon price refreshed every morning."
     },
     {
-      "name": "Amazon Echo Show 8 (newest gen)",
-      "retailer": "Amazon",
-      "price": 199.99,
-      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
-      "verdict": "Pricier than the 11 today",
-      "verdictLevel": "wait",
-      "note": "Same features as the Show 11 on a smaller screen. Amazon price checked 7 Dec 2026."
-    },
-    {
-      "name": "Amazon Echo Hub 8-inch smart home panel",
+      "name": "Amazon Echo Hub",
       "retailer": "Amazon",
       "price": 74.99,
       "url": "https://www.amazon.co.uk/dp/B0BCR3Y2C9",
-      "verdict": "Smart home",
+      "verdict": "Smart home panel",
       "verdictLevel": "good",
-      "note": "Wall-mountable control for lights, cameras and plugs. Amazon price checked 7 Dec 2026."
+      "note": "8-inch wall-mountable control screen. Amazon price refreshed every morning."
     },
     {
       "name": "Amazon Echo Show 15 (newest gen)",
@@ -65,7 +65,7 @@
       "url": "https://www.amazon.co.uk/dp/B0C7XNR559",
       "verdict": "Family hub",
       "verdictLevel": "good",
-      "note": "15.6-inch screen with Fire TV built in. Amazon price checked 7 Dec 2026."
+      "note": "15.6-inch screen with Fire TV. Amazon price refreshed every morning."
     }
   ]
 }

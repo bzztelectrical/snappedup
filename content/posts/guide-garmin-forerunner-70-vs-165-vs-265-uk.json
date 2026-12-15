@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "slug": "garmin-forerunner-70-vs-165-vs-265-uk",
+  "tags": [
+    "fitness",
+    "tech"
+  ],
+  "title": "Garmin Forerunner 70 vs 165 vs 265: which to buy? (UK 2026)",
+  "seoTitle": "Garmin Forerunner 70 vs 165 vs 265 UK: From {{p:B0CT3SGHXL}}",
+  "description": "Garmin Forerunner 70 vs 165 vs 265 compared: battery, GPS, payments, music and today's Amazon UK prices. Which running watch suits a beginner?",
+  "intro": "**Short answer (checked {{checked}}): the Forerunner 165 is {{p:B0CT3SGHXL}}, the newer Forerunner 70 is {{p:B0H1FBRQD9}} and the Forerunner 265 is {{p:B0BS1T9J4Y}}. While the 165 is the cheapest of the three, it's the one to buy: it has contactless payments, which the 70 doesn't. Choose the 265 for marathon or triathlon training.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value:** Garmin Forerunner 165, 43mm ({{p:B0CT3SGHXL}}).\n- **Newest:** Garmin Forerunner 70, 43mm ({{p:B0H1FBRQD9}}).\n- **Serious training:** Garmin Forerunner 265, 46mm ({{p:B0BS1T9J4Y}}).\n- **Top of the range:** Garmin Forerunner 970 ({{p:B0F8QWPVNK}}).\n- **Add-on:** Garmin HRM-200 chest strap ({{p:B0DQ9KDKT2}}).\n\n## The differences that matter\n\n- **Battery in watch mode:** 13 days on the 70, 11 on the 165, 13 on the 265\n- **Screen:** AMOLED touchscreen on all three\n- **Payments:** Garmin Pay on the 165 and 265, not on the 70\n- **Music storage:** on the 265 and the separate 165 Music model, not on the 70\n- **GPS:** standard on the 70 and 165, dual-band on the 265\n- **Maps:** breadcrumb trail only on all three. For full maps you need the 970.\n\n### Which Garmin is best for a beginner runner?\n\nThe Forerunner 165 if it's cheaper, otherwise the Forerunner 70. Both have a bright screen, GPS and training plans that adapt to you.\n\n### Does the Forerunner 70 have music or Garmin Pay?\n\nNo. It controls music on your phone but doesn't store it, and it has no contactless payments.\n\n### Is the Forerunner 265 worth it over the 165?\n\nIf you race, yes: dual-band GPS is more accurate near tall buildings and trees, and training readiness helps you plan hard days. For parkrun and 10Ks, no.\n\n### Will Garmin watches be cheaper in January?\n\nSometimes, as New Year fitness is a busy sale period. The lowest we've tracked on the Forerunner 165 is £137.99, on 9 December.\n\nSee also: [Garmin deals](/guides/garmin-deals-uk/), [Garmin vs Apple Watch](/guides/garmin-vs-apple-watch-uk/), [gifts for runners](/guides/gifts-for-runners-uk/), [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/).",
+  "deals": [
+    {
+      "name": "Garmin Forerunner 165, 43mm",
+      "retailer": "Amazon",
+      "price": 148.97,
+      "url": "https://www.amazon.co.uk/dp/B0CT3SGHXL",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "AMOLED, GPS, Garmin Pay. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin Forerunner 70, 43mm",
+      "retailer": "Amazon",
+      "price": 180,
+      "url": "https://www.amazon.co.uk/dp/B0H1FBRQD9",
+      "verdict": "Newest",
+      "verdictLevel": "good",
+      "note": "Up to 13 days of battery, coached plans. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin Forerunner 265, 46mm",
+      "retailer": "Amazon",
+      "price": 268.2,
+      "url": "https://www.amazon.co.uk/dp/B0BS1T9J4Y",
+      "verdict": "Serious training",
+      "verdictLevel": "good",
+      "note": "Dual-band GPS, music storage, triathlon mode. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin Forerunner 970",
+      "retailer": "Amazon",
+      "price": 592.58,
+      "url": "https://www.amazon.co.uk/dp/B0F8QWPVNK",
+      "verdict": "Top of the range",
+      "verdictLevel": "good",
+      "note": "Maps and triathlon features. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin HRM-200 chest strap",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0DQ9KDKT2",
+      "verdict": "Add-on",
+      "verdictLevel": "good",
+      "note": "More accurate heart rate for intervals. Amazon price refreshed every morning."
+    }
+  ]
+}

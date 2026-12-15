@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "slug": "echo-dot-vs-echo-dot-max-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Echo Dot vs Echo Dot Max: which to buy? (UK 2026)",
+  "seoTitle": "Echo Dot vs Echo Dot Max UK: {{p:B0GMKJ3T9X}} vs {{p:B0DKLH4NPS}}",
+  "description": "Echo Dot vs Echo Dot Max compared: sound, smart home hub, size and today's Amazon UK prices, plus the Echo Spot and Echo Show 5.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Dot is {{p:B0GMKJ3T9X}} and the Echo Dot Max {{p:B0DKLH4NPS}}. While the gap is this small, buy the Max: it has a separate woofer and tweeter and a built-in smart home hub. If the Max goes back to its usual £119.99, buy the plain Dot.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best sound, with hub:** Amazon Echo Dot Max (newest gen) ({{p:B0DKLH4NPS}}).\n- **Simple and small:** Amazon Echo Dot (newest gen) ({{p:B0GMKJ3T9X}}).\n- **Bedside clock:** Amazon Echo Spot ({{p:B0C2GGRBZR}}).\n- **Small screen:** Amazon Echo Show 5 ({{p:B09B2R18PG}}).\n\n## What's different\n\n- **Speaker:** the Dot has one driver. The Dot Max has a 2.5-inch woofer and a 0.8-inch tweeter, and Amazon claims about three times the bass.\n- **Smart home:** the Dot Max works as a Zigbee, Thread and Matter hub.\n- **Wi-Fi:** Wi-Fi 6E on the Max, dual-band on the Dot.\n- **Size:** the Max is slightly bigger but over 65% heavier.\n- **Price history:** we tracked the Dot Max at £119.99 until 13 December and at half that from 14 December. The Dot has stayed at £49.99.\n\n### Is the Echo Dot Max worth it?\n\nAt half price, yes. Reviewers agree the sound is fuller than the Dot's, but several said it was overpriced at full price.\n\n### Does the Echo Dot Max have an aux port?\n\nNo. The only socket is for power, so you connect other devices by Bluetooth.\n\n### Do I need a smart home hub?\n\nOnly if you own, or plan to buy, Zigbee or Thread devices such as some bulbs and sensors. Wi-Fi plugs and bulbs work with either speaker.\n\n### Can I pair two for stereo?\n\nYes, two matching Echo speakers can be set up as a stereo pair in the Alexa app.\n\nSee also: [Echo Dot deals](/guides/echo-dot-deals-uk/), [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/), [Echo Show deals](/guides/echo-show-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Echo Dot Max (newest gen)",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKLH4NPS",
+      "verdict": "Best sound, with hub",
+      "verdictLevel": "great",
+      "note": "Two-way speaker; Zigbee, Thread and Matter. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot (newest gen)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
+      "verdict": "Simple and small",
+      "verdictLevel": "good",
+      "note": "Alarms, radio, timers, smart plugs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Spot",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0C2GGRBZR",
+      "verdict": "Bedside clock",
+      "verdictLevel": "great",
+      "note": "Shows the time and the weather. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 5",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Small screen",
+      "verdictLevel": "good",
+      "note": "Adds video calls and camera feeds. Amazon price refreshed every morning."
+    }
+  ]
+}

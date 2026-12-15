@@ -1,0 +1,88 @@
+{
+  "type": "guide",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "slug": "power-bank-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best power banks UK 2026: Anker and INIU for phones, iPads and laptops",
+  "seoTitle": "Best Power Banks UK 2026: From {{p:B0D4MDHB21}} (Anker, INIU)",
+  "description": "The best power banks on Amazon UK: Anker and INIU 10,000mAh and 20,000mAh, magnetic Qi2 and laptop models, with today's prices and flight rules.",
+  "intro": "**Short answer (checked {{checked}}): for most phones, buy the INIU 10,000mAh 45W at {{p:B0DFLNL3XM}}. The cheapest Anker is {{p:B0D4MDHB21}}, a 20,000mAh Anker Zolo is {{p:B0CZ9LH53B}}, and to charge a laptop the Anker 737 is {{p:B09VPHVT2Z}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** INIU 10,000mAh 45W ({{p:B0DFLNL3XM}}).\n- **Cheapest Anker:** Anker 10,000mAh ({{p:B0D4MDHB21}}).\n- **No cable to forget:** Anker Zolo 20,000mAh 30W, built-in cable ({{p:B0CZ9LH53B}}).\n- **Big and fast:** INIU 20,000mAh 45W ({{p:B0DCZ82MGG}}).\n- **Slim for iPhone:** Anker Nano magnetic Qi2 slim ({{p:B0F29J6H1V}}).\n- **Bigger magnetic:** Anker MagGo 10,000mAh Qi2 ({{p:B0D7DKJ75M}}).\n- **For laptops:** Anker 737, 24,000mAh 140W ({{p:B09VPHVT2Z}}).\n- **Fastest:** Anker Prime 20,100mAh 220W ({{p:B0F66NH2ZX}}).\n\n## How many charges will you get?\n\nA power bank loses roughly a third of its capacity as heat and in voltage conversion. As a guide:\n\n- **5,000mAh:** just under one phone charge\n- **10,000mAh:** about one and a half to two\n- **20,000mAh:** about three to four\n- **24,000mAh:** one full charge of a small laptop\n\n## What the watts mean\n\n- **20W to 30W:** fast charging for most iPhones\n- **45W:** Samsung's fastest phones, tablets and small laptops\n- **100W and above:** larger laptops\n\n### What size power bank do I need?\n\n10,000mAh gives most phones about two charges and fits in a pocket. Get 20,000mAh for weekends away or an iPad.\n\n### Can I take a power bank on a plane?\n\nYes, in hand luggage only. Airlines usually allow up to 100Wh without asking, and every power bank here is under that. Some airlines don't let you use one during the flight, so check before you travel.\n\n### Will a power bank charge a laptop?\n\nOnly if it has enough output: 45W for a small laptop, 65W or more for most others.\n\n### Have any of these power banks been recalled?\n\nAnker and INIU have both recalled some older batches because of overheating. If you're buying second-hand or already own one, check the model and serial number on the maker's recall page.\n\n### Is a magnetic power bank worth it?\n\nIt's handy with an iPhone 12 or later, as there's no cable. Wireless charging is slower and wastes some power, so a wired one gives more charges for the money.\n\nSee also: [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [iPhone 17 accessories](/guides/iphone-17-accessories-uk/), [Switch 2 accessories](/guides/nintendo-switch-2-accessories-uk/).",
+  "deals": [
+    {
+      "name": "INIU 10,000mAh 45W",
+      "retailer": "Amazon",
+      "price": 20.86,
+      "url": "https://www.amazon.co.uk/dp/B0DFLNL3XM",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Fast charging in a small size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker 10,000mAh",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B0D4MDHB21",
+      "verdict": "Cheapest Anker",
+      "verdictLevel": "great",
+      "note": "Slower charging, but reliable. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker Zolo 20,000mAh 30W, built-in cable",
+      "retailer": "Amazon",
+      "price": 26.99,
+      "url": "https://www.amazon.co.uk/dp/B0CZ9LH53B",
+      "verdict": "No cable to forget",
+      "verdictLevel": "great",
+      "note": "Several phone charges. Amazon price refreshed every morning."
+    },
+    {
+      "name": "INIU 20,000mAh 45W",
+      "retailer": "Amazon",
+      "price": 27.51,
+      "url": "https://www.amazon.co.uk/dp/B0DCZ82MGG",
+      "verdict": "Big and fast",
+      "verdictLevel": "good",
+      "note": "Also charges a tablet or Switch. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker Nano magnetic Qi2 slim",
+      "retailer": "Amazon",
+      "price": 39.97,
+      "url": "https://www.amazon.co.uk/dp/B0F29J6H1V",
+      "verdict": "Slim for iPhone",
+      "verdictLevel": "good",
+      "note": "5,000mAh, sticks to the back. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker MagGo 10,000mAh Qi2",
+      "retailer": "Amazon",
+      "price": 49.98,
+      "url": "https://www.amazon.co.uk/dp/B0D7DKJ75M",
+      "verdict": "Bigger magnetic",
+      "verdictLevel": "good",
+      "note": "15W wireless. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker 737, 24,000mAh 140W",
+      "retailer": "Amazon",
+      "price": 89.99,
+      "url": "https://www.amazon.co.uk/dp/B09VPHVT2Z",
+      "verdict": "For laptops",
+      "verdictLevel": "good",
+      "note": "Charges a MacBook over USB-C. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker Prime 20,100mAh 220W",
+      "retailer": "Amazon",
+      "price": 95.99,
+      "url": "https://www.amazon.co.uk/dp/B0F66NH2ZX",
+      "verdict": "Fastest",
+      "verdictLevel": "good",
+      "note": "Three ports for a laptop and phone together. Amazon price refreshed every morning."
+    }
+  ]
+}

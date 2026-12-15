@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-15",
+  "updated": "2026-12-15",
+  "slug": "oura-ring-vs-whoop-uk",
+  "tags": [
+    "fitness",
+    "tech"
+  ],
+  "title": "Oura Ring vs WHOOP vs Fitbit Air: which to buy? (UK 2026)",
+  "seoTitle": "Oura Ring 4 vs WHOOP vs Fitbit Air UK: From {{p:B0GHSNQKXX}}",
+  "description": "Oura Ring vs WHOOP vs Fitbit Air compared on cost, subscription, battery and sleep tracking, with today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): the Oura Ring 4 is {{p:B0D9WVSZ56}}, a 12-month WHOOP Life membership with the MG band is {{p:B0DY2PB7RB}} and the screenless Fitbit Air is {{p:B0GHSNQKXX}}. Oura is best for sleep, WHOOP for hard training, and the Fitbit Air for anyone who doesn't want to pay a subscription.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **No subscription needed:** Fitbit Air screenless tracker ({{p:B0GHSNQKXX}}).\n- **Best for sleep:** Oura Ring 4, Silver, size 8 ({{p:B0D9WVSZ56}}).\n- **Best for training:** WHOOP Life, 12 months, MG device ({{p:B0DY2PB7RB}}).\n- **If you want a screen:** Fitbit Charge 6 ({{p:B0CHN2F11G}}).\n\n## What each one costs\n\n- **Oura Ring 4:** the ring, then £69.99 a year for membership.\n- **WHOOP Life:** no separate hardware price. You pay the membership again each year.\n- **Fitbit Air:** one payment. The paid health coach plan is optional.\n\nOver two years the Fitbit Air is the cheapest by a long way, and WHOOP Life costs the most.\n\n## Battery life\n\n- **Oura Ring 4:** 5 to 8 days\n- **WHOOP MG:** about 14 days claimed; one Wareable reviewer got 5 or 6\n- **Fitbit Air:** about a week\n\n### Do you have to pay monthly for Oura?\n\nTo get most of it, yes: £5.99 a month or £69.99 a year. Without it the app shows only basic scores.\n\n### What happens if I stop paying for WHOOP?\n\nThe band stops being useful, because the membership is the product. Budget for it every year.\n\n### Is the Oura Ring 5 worth the extra?\n\nIt's slimmer and lighter and starts at £399. TechRadar found the sensors and app features essentially the same, so a discounted Ring 4 is the better buy for most people.\n\n### Is the Fitbit Air as good as WHOOP?\n\nFor steps, sleep and heart rate it covers most people. WHOOP has deeper strain and recovery scores, and the MG band adds an ECG.\n\n### Can these diagnose a health problem?\n\nNo. They show trends. If a reading worries you, speak to your GP or call 111.\n\nSee also: [fitness tracker deals](/guides/fitness-tracker-deals-uk/), [Fitbit deals](/guides/fitbit-deals-uk/), [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/), [smartwatch deals](/guides/smartwatch-deals-uk/).",
+  "deals": [
+    {
+      "name": "Fitbit Air screenless tracker",
+      "retailer": "Amazon",
+      "price": 84.99,
+      "url": "https://www.amazon.co.uk/dp/B0GHSNQKXX",
+      "verdict": "No subscription needed",
+      "verdictLevel": "great",
+      "note": "Band with no screen; about a week of battery. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Oura Ring 4, Silver, size 8",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0D9WVSZ56",
+      "verdict": "Best for sleep",
+      "verdictLevel": "great",
+      "note": "This price is for size 8: use a sizing kit first. Amazon price refreshed every morning."
+    },
+    {
+      "name": "WHOOP Life, 12 months, MG device",
+      "retailer": "Amazon",
+      "price": 349,
+      "url": "https://www.amazon.co.uk/dp/B0DY2PB7RB",
+      "verdict": "Best for training",
+      "verdictLevel": "good",
+      "note": "Band included with the membership. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fitbit Charge 6",
+      "retailer": "Amazon",
+      "price": 74,
+      "url": "https://www.amazon.co.uk/dp/B0CHN2F11G",
+      "verdict": "If you want a screen",
+      "verdictLevel": "good",
+      "note": "Built-in GPS and a small display. Amazon price refreshed every morning."
+    }
+  ]
+}
