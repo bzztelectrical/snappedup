@@ -668,6 +668,19 @@ function relatedFor(p) {
     .slice(0, 4).map((x) => x.q);
 }
 
+// 15 Dec: "Compare" box under the short answer on product pages: links its X-vs-Y and accessories pages
+// (ChatGPT visitors land on the product page; the comparison keeps them on site and clicking through to Amazon).
+const VS_GUIDES = posts.filter((q) => q.type === "guide" && (/-vs-/.test(q.slug) || /-accessories-/.test(q.slug) || /-alternatives-/.test(q.slug)));
+const shortLabel = (q) => esc(String(q.title).split(/[:(?]/)[0].replace(/\s+(UK|2026)\b.*$/i, "").trim());
+function compareBox(p) {
+  if (p.type !== "guide" || /-vs-/.test(p.slug)) return "";
+  const base = p.slug.replace(/-(black-friday-deals|deals|uk|2026|christmas)(-.*)?$/, "");
+  if (!base || base.length < 3) return "";
+  const hits = VS_GUIDES.filter((q) => q !== p && (q.slug.startsWith(base + "-") || q.slug.includes("-" + base + "-"))).slice(0, 5);
+  if (!hits.length) return "";
+  return `<p class="compare-box"><strong>Comparing?</strong> ${hits.map((q) => `<a href="/guides/${q.slug}/">${shortLabel(q)}</a>`).join(" · ")}</p>`;
+}
+
 // Posts
 for (const p of posts) {
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/${SECTION[p.type] || "deals"}/">${p.type === "guide" ? "Buying guides" : p.type === "spotlight" ? "Spotlights" : "Daily deals"}</a></nav>
@@ -678,6 +691,7 @@ for (const p of posts) {
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
+  ${compareBox(p)}
   ${(p.__ads = bountyAds(p)).top}
   ${deals(p.deals, p)}
   ${p.type === "guide" ? amazonMore(p) : ""}

@@ -114,7 +114,9 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [ ] Stale-card sweep in check.mjs: warn when a guide card still uses an /s?k= search URL or a price older than 3 days (tonight's laptop page showed a £719.97 "MacBook Pro M6") (13 Dec evening).
 - [ ] "Is <product> cheaper than last week?" one-line answer under every card on X-vs-Y pages, pulled from h[] (ChatGPT quotes direct comparisons) (13 Dec evening).
 - [ ] Evergreen-only from 17 Dec: ChatGPT took ~7 days to send visits to 7 Dec pages, so Christmas-only pages after ~17 Dec mostly miss (14 Dec).
-- [ ] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec).
+- [x] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec; SHIPPED 15 Dec on 27 pages).
+- [ ] Console prices by ASIN (/api/amz?asin=) for PS5 Pro, PS5 Slim, Xbox Series X so 'PS5 Pro vs PS5' (top autocomplete) can ship (15 Dec).
+- [ ] 'For students' angle on Apple pages + Prime Student bounty before January term (15 Dec).
 - [ ] Running-cost lines on coffee/toothbrush/air-fryer pages ("Vertuo pods cost ~Xp each", "iO heads £X each") computed from tracked refill-pack prices: a quotable answer ChatGPT gives for "is X expensive to run" (14 Dec evening).
 - [ ] "January price-drop watch" auto page from 27 Dec: tracked products now below their Christmas-week price, ranked by % drop (evergreen January traffic, refreshes itself) (14 Dec evening).
 - [ ] Trend feed for browserless runs: a GitHub Action at 18:00 writes Google UK autocomplete for our seed list to data/trends.json (6 of the last 7 evening runs had no browser, so trend hunting fell back to web search) (14 Dec evening).
