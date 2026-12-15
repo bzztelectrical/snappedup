@@ -1,61 +1,84 @@
 {
   "type": "guide",
   "date": "2026-10-19",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "slug": "kindle-black-friday-deals-2026",
-  "title": "Kindle deals for Christmas 2026 UK: today's prices after Black Friday",
-  "description": "Kindle prices on Amazon UK, checked {{checked}}: Paperwhite Signature cut to {{d:0}}, Kindle {{d:1}}, Paperwhite {{d:2}}, Colorsoft {{d:4}}.",
-  "intro": "**Short answer (checked {{checked}}): the Kindle deal to buy for Christmas is the Paperwhite Signature Edition (2024, 32GB) at {{d:0}} on Amazon, down from £229.99 last week and back at its record low.** It's only a few pounds more than the basic Kindle ({{d:1}}) and cheaper than the standard Paperwhite ({{d:2}}), which hasn't been cut.\n\nAmazon prices on each card refresh every morning. Pair a Kindle with an [Audible membership](/guides/audible-free-trial-deals-uk/) (£0.99 a month for three months until 17 December) or a [Kindle Unlimited trial](/guides/kindle-unlimited-free-trial-uk/).",
+  "title": "Kindle deals for Christmas 2026 UK: Paperwhite {{d:0}}, Signature {{d:1}}, Colorsoft {{d:2}}",
+  "description": "Amazon's Kindle sale, checked {{checked}}: Paperwhite {{d:0}}, Signature Edition {{d:1}}, Colorsoft {{d:2}}, Kindle Kids {{d:3}}. Which to buy for Christmas.",
+  "intro": "**Short answer (checked {{checked}}): buy the Kindle Paperwhite (2024) at {{d:0}} on Amazon, down from £199.99 last week, or pay £5 more for the Signature Edition at {{d:1}} (from £229.99).** Don't buy the basic Kindle today: at {{d:5}} it hasn't been cut, so it costs the same as the far better Paperwhite. The colour Kindle Colorsoft is {{d:2}}, down from £259.99.\n\nAmazon cut most of its Kindles on 14 December and hasn't said when the sale ends. Prices on each card refresh every morning. Pair a Kindle with an [Audible membership](/guides/audible-free-trial-deals-uk/) (£0.99 a month for three months for eligible members, until 17 December) or a [Kindle Unlimited trial](/guides/kindle-unlimited-free-trial-uk/).",
   "deals": [
+    {
+      "name": "Amazon Kindle Paperwhite (2024, 16GB)",
+      "retailer": "Amazon",
+      "price": 134.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "£134.99 at Amazon on 15 December, down from £199.99 until 13 December and level with its Black Friday 2025 price. 7-inch screen, warm light, waterproof."
+    },
     {
       "name": "Amazon Kindle Paperwhite Signature Edition (2024, 32GB)",
       "retailer": "Amazon",
       "price": 139.99,
       "was": 229.99,
       "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
-      "verdict": "Lowest price",
+      "verdict": "Best value",
       "verdictLevel": "great",
-      "note": "£139.99 at Amazon on 14 December, down from £229.99 all last week and matching its 17 November record low. Paperwhite screen plus 32GB, wireless charging and auto-adjusting light: the best-value Kindle right now."
+      "note": "£139.99 at Amazon on 15 December, down from £229.99 until 13 December and matching its 17 November record low. Double the storage, wireless charging and an auto-adjusting light for £5 more than the Paperwhite."
+    },
+    {
+      "name": "Amazon Kindle Colorsoft (2024, 16GB)",
+      "retailer": "Amazon",
+      "price": 144.99,
+      "was": 259.99,
+      "url": "https://www.amazon.co.uk/dp/B0CX8MQF7R",
+      "verdict": "Best for colour",
+      "verdictLevel": "great",
+      "note": "£144.99 at Amazon on 15 December, down from £259.99 until 13 December and back to its October sale price. Worth it for comics, cookbooks and magazines."
+    },
+    {
+      "name": "Amazon Kindle Kids (newest gen, 16GB)",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "was": 159.99,
+      "url": "https://www.amazon.co.uk/dp/B0GP6R4X8R",
+      "verdict": "Best for children",
+      "verdictLevel": "great",
+      "note": "£119.99 at Amazon on 15 December, down from £159.99 until 13 December. The cheapest new Kindle we found today, and the latest model."
+    },
+    {
+      "name": "Amazon Kindle Paperwhite Kids (2024)",
+      "retailer": "Amazon",
+      "price": 124.99,
+      "was": 209.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPL588V",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£124.99 at Amazon on 15 December, down from £209.99 until 13 December. The larger, waterproof Paperwhite in a kids' bundle, for £5 more than the Kindle Kids."
     },
     {
       "name": "Amazon Kindle (2024, 16GB)",
       "retailer": "Amazon",
       "price": 134.99,
       "url": "https://www.amazon.co.uk/dp/B0CP31T5M6",
-      "verdict": "Cheapest Kindle",
-      "verdictLevel": "good",
-      "note": "£134.99 at Amazon on 13 December. Light, sharp 6-inch screen and weeks of battery: the simplest Christmas Kindle, but for £5 more the Paperwhite Signature above is far better."
-    },
-    {
-      "name": "Amazon Kindle Paperwhite (2024)",
-      "retailer": "Amazon",
-      "price": 199.99,
-      "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
-      "verdict": "Signature is cheaper",
+      "verdict": "Skip it today",
       "verdictLevel": "wait",
-      "note": "£199.99 at Amazon on 13 December, its full price. The Signature Edition above is £60 cheaper today with twice the storage, so buy that instead unless it sells out."
+      "note": "£134.99 at Amazon on 15 December: not in the sale, and the same price as the Paperwhite above. It was £84.99 in October, so wait if you want the basic one."
     },
     {
-      "name": "Amazon Kindle Paperwhite Kids (2024)",
+      "name": "Amazon Kindle Scribe (newest gen, 64GB)",
       "retailer": "Amazon",
-      "price": 209.99,
-      "url": "https://www.amazon.co.uk/dp/B0CFPL588V",
-      "verdict": "For children",
+      "price": 349,
+      "was": 499.99,
+      "url": "https://www.amazon.co.uk/dp/B0FC254WQH",
+      "verdict": "Big drop",
       "verdictLevel": "good",
-      "note": "£209.99 at Amazon on 13 December. Paperwhite with a kids' cover, 2-year worry-free guarantee and a year of Amazon Kids+."
-    },
-    {
-      "name": "Amazon Kindle Colorsoft (16GB)",
-      "retailer": "Amazon",
-      "price": 259.99,
-      "url": "https://www.amazon.co.uk/dp/B0CX8MQF7R",
-      "verdict": "Colour screen",
-      "verdictLevel": "wait",
-      "note": "£259.99 at Amazon on 13 December, against £144.99 on Black Friday. Only buy now if it must be under the tree."
+      "note": "£349 at Amazon on 15 December, down from £499.99 until 13 December, though it was £314.99 at Black Friday. For writing notes and marking up PDFs. See our [Kindle Scribe deals](/guides/kindle-scribe-deals-uk/)."
     }
   ],
-  "body": "## Kindle prices to aim for\n\nThese are the lowest UK prices we've seen recently. If a Kindle hits these figures, it's a genuinely good deal.\n\n- **Kindle (2024, 16GB, with ads):** £69.99 at Black Friday 2025; £84.99 during Amazon's October 2026 Prime Big Deal Days\n- **Kindle Paperwhite (2024, 16GB, with ads):** £134.99 at Black Friday 2025; £160 in October 2026\n- **Kindle Colorsoft (2024, 16GB):** £144.99 in October 2026\n- **Kindle Paperwhite Signature Edition (2024, 32GB):** £139.99 at Amazon on 17 November 2026, a record low (usually £229.99; £190 in October)\n\n## Which Kindle should you buy?\n\n**Kindle (basic):** small, light and cheap. Ideal if you mainly read novels and want the lowest price.\n\n**Kindle Paperwhite:** the one most people should buy. A bigger, sharper screen, waterproofing and warm lighting for reading at night.\n\n**Kindle Colorsoft:** a colour screen, which only really matters for comics, graphic novels, cookbooks and magazines. For plain novels, a Paperwhite is better value.\n\n**Kindle Scribe:** a large screen you can write on with the included pen. Worth it for students and anyone who marks up PDFs. Overkill for just reading.\n\n**\"With ads\" or without?** The ads only appear on the lock screen and the home screen, never inside books. Paying extra to remove them is optional.\n\n## The 2026 Kindle range and UK prices\n\nAmazon announced these on 1 October 2026. These are launch prices, not deals:\n\n- **Kindle (16GB):** £134.99, on sale now\n- **Kindle (aluminium, 32GB):** £169.99, on sale now\n- **Kindle Paperwhite (16GB):** £184.99, from 11 November\n- **Kindle Paperwhite Signature Edition:** £229.99\n- **Kindle Colorsoft (16GB):** £259.99\n- **Kindle Colorsoft Signature Edition (32GB):** £289.99, from 11 November\n- **Kindle Kids:** from £159.99\n\n## Should you buy the 2026 models?\n\nThe new Paperwhite and Colorsoft went on sale on 11 November, and new models rarely get big discounts in their first weeks. This Christmas the better bargains are the 2024 Paperwhite and Colorsoft, which are at or near their lowest prices.\n\n### Are there Kindle deals before Christmas?\n\nOne so far. Black Friday prices ended on 30 November, but on 14 December Amazon cut the Kindle Paperwhite Signature Edition (2024, 32GB) to £139.99, its record low, as part of its December devices sale. The basic Kindle, standard Paperwhite and Colorsoft are still at full price. After that, the Boxing Day and January sales are the next chance of a discount.\n\n### Is the 2024 Paperwhite still worth buying?\n\nYes, at the right price. Aim for under £140, and note that on 14 December the 2024 Signature Edition (same screen, more storage, wireless charging) is £139.99, cheaper than the plain Paperwhite. It's still an excellent e-reader, and the new model's improvements are small for most readers.\n\n### Is the Kindle Scribe on sale?\n\nNot at the moment. The Kindle Scribe 64GB was £314.99 and the Scribe Colorsoft £399.99 at Black Friday; on 13 December they were £499.99 and £629.99 at Amazon.\n\n### What is the cheapest Kindle for Christmas?\n\nThe 2024 Kindle (16GB) at £134.99 at Amazon on 13 December. For £5 more, the Paperwhite Signature Edition at £139.99 (14 December) is much better value.\n\n### Where is cheapest for Kindles?\n\nAmazon nearly always has the lowest price on its own devices. Argos, Currys and John Lewis sometimes match it.\n\n### How do I know if a Kindle deal is real?\n\nAmazon's \"was\" prices for Kindles are its normal prices, so the discounts are usually genuine. The question is whether the price is the lowest it gets. Compare against the target prices above: anything at or below them is as good as it has been in the past year.\n\n### Do Kindles come with a charger?\n\nThey come with a USB-C cable but no plug, so you'll need a phone charger or an Amazon power adapter. Amazon also sells bundles with a cover and charger, which are worth a look if you need both.\n\nSee also our [Christmas gift guides](/christmas-gifts/), [Kindle Unlimited free trial guide](/guides/kindle-unlimited-free-trial-uk/), [LEGO deals for Christmas](/guides/lego-black-friday-deals-2026/) and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).\n\nNew: [Kindle Scribe deals](/guides/kindle-scribe-deals-uk/) · [Kindle vs Kobo](/guides/kindle-vs-kobo-uk/).",
-  "seoTitle": "Kindle Deals UK: Paperwhite Signature {{d:0}} (Christmas)",
+  "body": "## Kindle prices to aim for\n\nThese are the lowest UK prices we've seen recently. If a Kindle hits these figures, it's a genuinely good deal.\n\n- **Kindle (2024, 16GB, with ads):** £69.99 at Black Friday 2025; £84.99 during Amazon's October 2026 Prime Big Deal Days\n- **Kindle Paperwhite (2024, 16GB, with ads):** £134.99 at Black Friday 2025; £160 in October 2026\n- **Kindle Colorsoft (2024, 16GB):** £144.99 in October 2026\n- **Kindle Paperwhite Signature Edition (2024, 32GB):** £139.99 at Amazon on 17 November 2026, a record low (usually £229.99; £190 in October)\n\n## Which Kindle should you buy?\n\n**Kindle (basic):** small, light and cheap. Ideal if you mainly read novels and want the lowest price.\n\n**Kindle Paperwhite:** the one most people should buy. A bigger, sharper screen, waterproofing and warm lighting for reading at night.\n\n**Kindle Colorsoft:** a colour screen, which only really matters for comics, graphic novels, cookbooks and magazines. For plain novels, a Paperwhite is better value.\n\n**Kindle Scribe:** a large screen you can write on with the included pen. Worth it for students and anyone who marks up PDFs. Overkill for just reading.\n\n**\"With ads\" or without?** The ads only appear on the lock screen and the home screen, never inside books. Paying extra to remove them is optional.\n\n## The 2026 Kindle range and UK prices\n\nAmazon announced these on 1 October 2026. These are launch prices, not deals:\n\n- **Kindle (16GB):** £134.99, on sale now\n- **Kindle (aluminium, 32GB):** £169.99, on sale now\n- **Kindle Paperwhite (16GB):** £184.99, from 11 November\n- **Kindle Paperwhite Signature Edition:** £229.99\n- **Kindle Colorsoft (16GB):** £259.99\n- **Kindle Colorsoft Signature Edition (32GB):** £289.99, from 11 November\n- **Kindle Kids:** from £159.99\n\n## Should you buy the 2026 models?\n\nFor Christmas, mostly not. The big cuts are on the 2024 Paperwhite, Signature Edition and Colorsoft, while the newest Colorsoft is still £259.99 at Amazon on 15 December. The exceptions are the new Kindle Kids (£119.99) and the 32GB aluminium Kindle, which is £139.99, down from £169.99.\n\n### Are there Kindle deals before Christmas?\n\nYes. On 14 December Amazon cut the 2024 Paperwhite to £134.99, the Signature Edition to £139.99, the Colorsoft to £144.99, the Paperwhite Kids to £124.99 and the new Kindle Kids to £119.99. The basic 2024 Kindle is still £134.99. Amazon hasn't given an end date.\n\n### Is the 2024 Paperwhite still worth buying?\n\nYes, especially at £134.99. It's still an excellent e-reader, and the new model's improvements are small for most readers. If you can stretch by £5, the Signature Edition adds storage, wireless charging and an auto-adjusting light.\n\n### Is the Kindle Scribe on sale?\n\nYes. On 15 December the Kindle Scribe 64GB is £349 (from £499.99) and the Scribe Colorsoft £439.99 (from £629.99) at Amazon. Both were a little cheaper at Black Friday: £314.99 and £399.99.\n\n### What is the cheapest Kindle for Christmas?\n\nThe Kindle Kids (newest gen) at £119.99 at Amazon on 15 December. For an adult, the Paperwhite at £134.99 is the one to buy: the basic Kindle costs exactly the same today.\n\n### Where is cheapest for Kindles?\n\nAmazon nearly always has the lowest price on its own devices. Argos, Currys and John Lewis sometimes match it.\n\n### How do I know if a Kindle deal is real?\n\nAmazon's \"was\" prices for Kindles are its normal prices, so the discounts are usually genuine. The question is whether the price is the lowest it gets. Compare against the target prices above: anything at or below them is as good as it has been in the past year.\n\n### Do Kindles come with a charger?\n\nThey come with a USB-C cable but no plug, so you'll need a phone charger or an Amazon power adapter. Amazon also sells bundles with a cover and charger, which are worth a look if you need both.\n\nSee also our [Christmas gift guides](/christmas-gifts/), [Kindle Unlimited free trial guide](/guides/kindle-unlimited-free-trial-uk/), [LEGO deals for Christmas](/guides/lego-black-friday-deals-2026/) and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).\n\nNew: [Kindle Scribe deals](/guides/kindle-scribe-deals-uk/) · [Kindle vs Kobo](/guides/kindle-vs-kobo-uk/).",
+  "seoTitle": "Kindle Deals UK: Paperwhite {{d:0}} for Christmas 2026",
   "tags": [
     "christmas",
     "gifts"

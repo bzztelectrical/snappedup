@@ -1,64 +1,104 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "slug": "echo-dot-deals-uk",
-  "title": "Echo deals for Christmas 2026 UK: Echo Pop {{d:0}}, Echo Show 8 {{d:1}}",
-  "seoTitle": "Echo Dot Deals UK Today: Echo Pop {{d:0}}, Echo Show 8 {{d:1}} (Christmas 2026)",
-  "description": "Amazon Echo deals checked {{checked}}: Echo Pop {{d:0}}, Echo Show 8 (3rd gen) {{d:1}}, Echo Show 5 {{d:2}}, Echo Dot {{d:3}}.",
+  "title": "Echo Dot deals for Christmas 2026 UK: Echo Dot {{d:0}}, Dot Max {{d:1}}",
+  "seoTitle": "Echo Dot Deals UK Today: Dot {{d:0}}, Max {{d:1}} (Christmas)",
+  "description": "Amazon Echo deals for Christmas 2026, checked {{checked}}: Echo Dot {{d:0}}, Echo Dot Max {{d:1}}, Echo Show 8 {{d:2}}, Echo Show 5 {{d:3}}.",
   "tags": [
     "amazon-devices",
     "smart-home",
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer (checked {{checked}}): the Black Friday Echo Dot price ({{d:3}}) has ended, so the best Echo to buy now is the Echo Pop at {{d:0}}, or the Echo Show 8 (3rd gen) at {{d:1}} if you want a screen.** The Echo Dot is back to £94.99.\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Dot is {{d:0}} on Amazon, its Black Friday price, and the bigger-sounding Echo Dot Max is {{d:1}}, down from £119.99 last week.** For £10 more, the Dot Max is the one to buy for music. If you want a screen, the newest Echo Show 8 is {{d:2}}, down from £199.99.\n\nAmazon added Echo speakers to its December devices sale on 14 December. It hasn't said when the sale ends. Amazon prices on each card refresh every morning.",
   "deals": [
     {
-      "name": "Amazon Echo Pop",
+      "name": "Amazon Echo Dot (newest gen)",
       "retailer": "Amazon",
-      "price": 59.55,
-      "url": "https://www.amazon.co.uk/dp/B0FC2YTQ96",
-      "verdict": "Cheapest Echo",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
+      "verdict": "Black Friday price",
       "verdictLevel": "great",
-      "note": "Small Alexa speaker for a bedroom or kitchen. The cheapest way into Alexa this Christmas. Amazon price checked 6 Dec 2026."
+      "note": "£49.99 at Amazon on 15 December, the same as Black Friday. The right Echo for most bedrooms and kitchens."
     },
     {
-      "name": "Amazon Echo Show 8 (3rd gen, 2023)",
+      "name": "Amazon Echo Dot Max (newest gen)",
       "retailer": "Amazon",
-      "price": 110.87,
-      "url": "https://www.amazon.co.uk/dp/B0BLS36M5R",
+      "price": 59.99,
+      "was": 119.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKLH4NPS",
+      "verdict": "Half price",
+      "verdictLevel": "great",
+      "note": "£59.99 at Amazon on 15 December, down from £119.99 until 13 December. Fuller, room-filling sound: our pick if you'll play music on it."
+    },
+    {
+      "name": "Amazon Echo Show 8 (newest gen)",
+      "retailer": "Amazon",
+      "price": 114.99,
+      "was": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
       "verdict": "Best screen deal",
       "verdictLevel": "great",
-      "note": "An 8-inch Alexa screen for video calls, recipes and doorbell views, for less than the newer model's £199.99. Amazon price checked 6 Dec 2026."
+      "note": "£114.99 at Amazon on 15 December, down from £199.99 until 13 December. An 8.7-inch screen for recipes, video calls and doorbell views. Cheaper today than the older 3rd-gen Show 8 (£121.43), so skip that one."
     },
     {
       "name": "Amazon Echo Show 5 (newest gen)",
       "retailer": "Amazon",
-      "price": 99.99,
+      "price": 64.99,
       "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
       "verdict": "Bedside screen",
       "verdictLevel": "good",
-      "note": "Alarm clock with a screen. Down from £139.98 last week. Amazon price checked 6 Dec 2026."
+      "note": "£64.99 at Amazon on 15 December, the same all week. An alarm clock with a small screen."
     },
     {
-      "name": "Amazon Echo Dot (newest gen)",
+      "name": "Amazon Echo Spot",
       "retailer": "Amazon",
-      "price": 94.99,
-      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
-      "verdict": "Better sound",
-      "verdictLevel": "wait",
-      "note": "Was £49.99 on Black Friday. Fine if you need it for Christmas, otherwise the Echo Pop is £35 cheaper. Amazon price checked 6 Dec 2026."
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0C2GGRBZR",
+      "verdict": "Alarm clock",
+      "verdictLevel": "good",
+      "note": "£44.99 at Amazon on 15 December, the same all week. A smart alarm clock with a small display: the cheapest Echo that shows the time."
     },
     {
-      "name": "Echo Show 5 Kids",
+      "name": "Echo Dot Kids (2022 model)",
       "retailer": "Amazon",
-      "price": 109.99,
+      "price": 29.99,
+      "was": 89.99,
+      "url": "https://www.amazon.co.uk/dp/B09B97BPSW",
+      "verdict": "Cheapest Echo",
+      "verdictLevel": "great",
+      "note": "£29.99 at Amazon on 15 December, down from £89.99 until 13 December. An older model, but the cheapest new Echo today, with child-friendly Alexa and parental controls."
+    },
+    {
+      "name": "Echo Show 5 Kids (newest gen)",
+      "retailer": "Amazon",
+      "price": 69.99,
+      "was": 109.99,
       "url": "https://www.amazon.co.uk/dp/B09KJ4ZDD3",
       "verdict": "For children",
+      "verdictLevel": "great",
+      "note": "£69.99 at Amazon on 15 December, down from £109.99 until 13 December. Includes a year of Amazon Kids+; check the renewal price before it runs out."
+    },
+    {
+      "name": "Amazon Echo Show 11 (newest gen)",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
+      "verdict": "Bigger kitchen screen",
       "verdictLevel": "good",
-      "note": "Kid-friendly Alexa with parental controls and a year of Amazon Kids+. Amazon price checked 6 Dec 2026."
+      "note": "£174.99 at Amazon on 15 December, the same all week. A Full HD 11-inch screen, but at £60 more than the Show 8 it's only worth it if you'll watch on it."
+    },
+    {
+      "name": "Amazon Echo Pop",
+      "retailer": "Amazon",
+      "price": 72.9,
+      "url": "https://www.amazon.co.uk/dp/B0FC2YTQ96",
+      "verdict": "Skip it today",
+      "verdictLevel": "wait",
+      "note": "£72.90 at Amazon on 15 December. It's normally the budget Echo, but today it costs £23 more than the better-sounding Echo Dot."
     }
   ],
-  "body": "## Which Echo should I buy?\n\n- **Cheapest Alexa:** Echo Pop, £59.55.\n- **Best value screen:** Echo Show 8 (3rd gen), £110.87.\n- **Bedside:** Echo Show 5, £99.99.\n- **Best sound in a small speaker:** Echo Dot, £94.99 (but it was half that on Black Friday).\n\n### Will the Echo Dot be cheaper again?\n\nVery likely. Echo devices are cut in almost every big Amazon sale. If it isn't a Christmas present, wait.\n\n### Echo Pop or Echo Dot?\n\nThe Pop is smaller and sounds fine for speech and radio. The Dot has fuller sound for music. At today's prices the Pop is the better buy.\n\nSee also: [smart home gifts](/guides/smart-home-gifts-uk/), [Kindle deals](/guides/kindle-black-friday-deals-2026/) and [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/).\n\nNew: [Echo Show deals](/guides/echo-show-deals-uk/).\n\nMore: [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/)."
+  "body": "## Which Echo should I buy?\n\n- **Most people:** Echo Dot, {{d:0}}. Good for radio, timers, alarms and smart-home control.\n- **For music:** Echo Dot Max, {{d:1}}. Bigger sound for £10 more.\n- **Kitchen screen:** Echo Show 8 (newest gen), {{d:2}}.\n- **Bedside:** Echo Spot, {{d:4}}, or the Echo Show 5, {{d:3}}, if you want to see your doorbell camera.\n- **Children:** Echo Dot Kids (2022), {{d:5}}, or the Echo Show 5 Kids, {{d:6}}.\n- **Skip today:** the Echo Pop at {{d:8}}, which costs more than an Echo Dot.\n\n## Is this a good time to buy an Echo?\n\nYes. The Echo Dot is back at its Black Friday price, and the Dot Max, Show 8, Dot Kids and Show 5 Kids were all cut on 14 December. Amazon's next big sale is likely to be Boxing Day, but that's too late for a present.\n\nSetting one up as a gift? It needs Wi-Fi, a plug socket and an Amazon account. Alexa itself is free. For full song choice you'll need a music service: there's usually a free trial of [Amazon Music Unlimited](https://www.amazon.co.uk/music/unlimited) for new members, which renews at the monthly price unless you cancel.\n\n### Will the Echo Dot be cheaper again?\n\nPossibly, but £49.99 is what it cost on Black Friday, so there's little reason to wait if it's a Christmas present. Echo devices are cut in almost every big Amazon sale.\n\n### Echo Dot or Echo Dot Max?\n\nThe Dot is fine for speech, radio and a small room. The Dot Max has noticeably more power for music. At today's prices the gap is only £10, so we'd get the Max.\n\n### Echo Pop or Echo Dot?\n\nThe Echo Dot. It sounds better, and on 15 December it's £23 cheaper than the Pop.\n\n### Do you need Prime to use an Echo?\n\nNo. Alexa works with a free Amazon account. Prime adds extras such as included music and faster delivery.\n\nSee also: [Echo Show deals](/guides/echo-show-deals-uk/), [Echo Dot vs Echo Show](/guides/echo-dot-vs-echo-show-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [Kindle deals](/guides/kindle-black-friday-deals-2026/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), today's [Christmas live deals](/guides/black-friday-2026-live-deals-uk/) and all our [Christmas gift guides](/christmas-gifts/)."
 }
