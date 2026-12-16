@@ -116,7 +116,7 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [ ] "Is <product> cheaper than last week?" one-line answer under every card on X-vs-Y pages, pulled from h[] (ChatGPT quotes direct comparisons) (13 Dec evening).
 - [ ] Evergreen-only from 17 Dec: ChatGPT took ~7 days to send visits to 7 Dec pages, so Christmas-only pages after ~17 Dec mostly miss (14 Dec).
 - [x] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec; SHIPPED 15 Dec on 27 pages).
-- [ ] 'Best pick today' Amazon button at the top of every -vs- page: clicks/visit stuck at 0.39-0.40 for 3 days (16 Dec, 3-day rule).
+- [ ] Clicks/visit stuck at 0.39-0.40 for 3 days (16 Dec, 3-day rule). Every guide incl. -vs- pages already has the 'Our top picks' box, so the fix is not another button: put the winning pick's price and a 'See on Amazon' link inside the Short answer sentence itself (first thing ChatGPT visitors read), starting with the top 10 landers.
 - [ ] Prime Student UK explainer page (GSC query 'amazon student prime deals', 16 Dec).
 - [ ] Console prices by ASIN (/api/amz?asin=) for PS5 Pro, PS5 Slim, Xbox Series X so 'PS5 Pro vs PS5' (top autocomplete) can ship (15 Dec).
 - [ ] 'For students' angle on Apple pages + Prime Student bounty before January term (15 Dec).
