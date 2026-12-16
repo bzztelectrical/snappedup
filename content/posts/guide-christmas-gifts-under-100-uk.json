@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "slug": "christmas-gifts-under-100-uk",
   "title": "Christmas gifts under £100 UK 2026: 12 ideas at their best prices",
   "seoTitle": "Christmas Gifts Under £100 UK 2026: 12 Best Ideas",
@@ -10,7 +10,7 @@
     "gifts",
     "christmas"
   ],
-  "intro": "**The best Christmas gift under £100 right now is the Bose QuietComfort Earbuds at £99 on Amazon, down from £179.95. Best cheap pick: the LEGO Classic Large Creative Brick Box at {{d:10}}. Best for the kitchen: the Nespresso Vertuo Pop at half price, £49.**\n\nEvery price below was listed in TechRadar's round-up of Amazon UK deals published on 1 December 2026, the day after Cyber Monday. Amazon cards are re-checked every morning and show today's price if it has changed. TechRadar says many of these offers were scheduled to end at midnight, so check the price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, £99\n- **Best cheap:** LEGO Classic Large Creative Brick Box, {{d:10}}\n- **Best for a coffee drinker:** Nespresso Vertuo Pop, {{d:5}}\n- **Best for fitness:** Fitbit Charge 6, {{d:2}}",
+  "intro": "**The best Christmas gift under £100 right now is the Bose QuietComfort Earbuds at £99 on Amazon, down from £179.95. Best cheap pick: the LEGO Classic Large Creative Brick Box at {{d:10}}. Best for the kitchen: the Nespresso Vertuo Pop at half price, £49.**\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card. TechRadar says many of these offers were scheduled to end at midnight, so check the price on Amazon before you buy. We update this page when prices change.\n\n- **Best overall:** Bose QuietComfort Earbuds, £99\n- **Best cheap:** LEGO Classic Large Creative Brick Box, {{d:10}}\n- **Best for a coffee drinker:** Nespresso Vertuo Pop, {{d:5}}\n- **Best for fitness:** Fitbit Charge 6, {{d:2}}",
   "deals": [
     {
       "name": "Bose QuietComfort Earbuds",
@@ -20,7 +20,8 @@
       "url": "https://www.amazon.co.uk/s?k=Bose+QuietComfort+Earbuds",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£99 at Amazon (TechRadar's Amazon UK round-up, 1 December). Proper noise cancelling from Bose for under £100: the best all-round gift on this page for anyone who commutes."
+      "note": "£99 at Amazon (TechRadar's Amazon UK round-up, 1 December). Proper noise cancelling from Bose for under £100: the best all-round gift on this page for anyone who commutes.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Ninja Crispi Portable Glass Air Fryer",
@@ -30,7 +31,8 @@
       "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A glass air fryer whose bowl doubles as a storage dish. Ideal for a student or a small kitchen."
+      "note": "£99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A glass air fryer whose bowl doubles as a storage dish. Ideal for a student or a small kitchen.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Fitbit Charge 6",
@@ -39,7 +41,8 @@
       "url": "https://www.amazon.co.uk/s?k=Fitbit+Charge+6",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£74.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A slim fitness band with built-in GPS and Google Maps and Wallet. A good New Year gift for someone getting fit."
+      "note": "£74.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A slim fitness band with built-in GPS and Google Maps and Wallet. A good New Year gift for someone getting fit.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Ninja Blast Max Portable Blender",
@@ -49,7 +52,8 @@
       "url": "https://www.amazon.co.uk/s?k=Ninja+Blast+Max",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £77.55, up from £56.00 when we last checked, so wait for a drop unless you need it for Christmas. £56 at Amazon (TechRadar's Amazon UK round-up, 1 December). A cordless blender you drink from: smoothies at the gym or desk. Recharges by USB."
+      "note": "Amazon price on 4 Dec: £77.55, up from £56.00 when we last checked, so wait for a drop unless you need it for Christmas. £56 at Amazon (TechRadar's Amazon UK round-up, 1 December). A cordless blender you drink from: smoothies at the gym or desk. Recharges by USB.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Oral-B iO Series 2 Electric Toothbrush",
@@ -58,7 +62,8 @@
       "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+2",
       "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £49.99, down from £54.99 when we last checked. £54.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). The cheapest way into Oral-B's iO range with its quieter magnetic drive. A practical gift people do use."
+      "note": "Amazon price on 4 Dec: £49.99, down from £54.99 when we last checked. £54.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). The cheapest way into Oral-B's iO range with its quieter magnetic drive. A practical gift people do use.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Nespresso Vertuo Pop",
@@ -68,7 +73,8 @@
       "url": "https://www.amazon.co.uk/s?k=Nespresso+Vertuo+Pop",
       "verdict": "Cheaper now",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £47.00, down from £49.00 when we last checked. £49 at Amazon (TechRadar's Amazon UK round-up, 1 December). Half price. A compact pod machine for long coffees and espresso. The Barista bundle with a milk frother is £89."
+      "note": "Amazon price on 4 Dec: £47.00, down from £49.00 when we last checked. £49 at Amazon (TechRadar's Amazon UK round-up, 1 December). Half price. A compact pod machine for long coffees and espresso. The Barista bundle with a milk frother is £89.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Amazon Echo Spot (2024)",
@@ -77,7 +83,8 @@
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Spot",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £109.99, up from £44.99 when we last checked, so wait for a drop unless you need it for Christmas. £44.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A bedside Alexa alarm clock with a small screen that shows the time, weather and what is playing."
+      "note": "Amazon price on 4 Dec: £109.99, up from £44.99 when we last checked, so wait for a drop unless you need it for Christmas. £44.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A bedside Alexa alarm clock with a small screen that shows the time, weather and what is playing.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "PlayStation 5 DualSense Wireless Controller",
@@ -86,7 +93,8 @@
       "url": "https://www.amazon.co.uk/s?k=PS5+DualSense+controller",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £69.95, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. £42.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A second controller is a safe gift for any PS5 owner. See our [gifts for gamers](/guides/gifts-for-gamers-uk/) for more."
+      "note": "Amazon price on 4 Dec: £69.95, up from £42.99 when we last checked, so wait for a drop unless you need it for Christmas. £42.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A second controller is a safe gift for any PS5 owner. See our [gifts for gamers](/guides/gifts-for-gamers-uk/) for more.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Amazon Fire TV Stick 4K",
@@ -95,7 +103,8 @@
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. £31.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). Makes an older TV smart, with Dolby Vision and Wi-Fi 6. An easy present for a grandparent or a spare-room TV."
+      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. £31.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). Makes an older TV smart, with Dolby Vision and Wi-Fi 6. An easy present for a grandparent or a spare-room TV.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Sony WF-C510 Wireless Earbuds",
@@ -105,7 +114,8 @@
       "url": "https://www.amazon.co.uk/s?k=Sony+WF-C510",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£30 at Amazon (TechRadar's Amazon UK round-up, 1 December). Small, comfortable earbuds with 11 hours of battery. The best cheap earbuds gift for a teenager."
+      "note": "£30 at Amazon (TechRadar's Amazon UK round-up, 1 December). Small, comfortable earbuds with 11 hours of battery. The best cheap earbuds gift for a teenager.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "LEGO Classic Large Creative Brick Box (10698)",
@@ -115,7 +125,8 @@
       "url": "https://www.amazon.co.uk/s?k=LEGO+Classic+Large+Creative+Brick+Box+10698",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £32.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. £29.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). 790 bricks with no instructions to follow. Works for ages 4 to 10 and with every other LEGO set they own."
+      "note": "Amazon price on 4 Dec: £32.99, up from £29.99 when we last checked, so wait for a drop unless you need it for Christmas. £29.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). 790 bricks with no instructions to follow. Works for ages 4 to 10 and with every other LEGO set they own.",
+      "pricedOn": "2026-12-01"
     },
     {
       "name": "Amazon Fire TV Soundbar",
@@ -124,8 +135,9 @@
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Soundbar",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £119.99, up from £64.99 when we last checked, so wait for a drop unless you need it for Christmas. £64.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A compact soundbar that makes TV speech much clearer. For more, see our [soundbar deals](/guides/soundbar-deals-uk/)."
+      "note": "Amazon price on 4 Dec: £119.99, up from £64.99 when we last checked, so wait for a drop unless you need it for Christmas. £64.99 at Amazon (TechRadar's Amazon UK round-up, 1 December). A compact soundbar that makes TV speech much clearer. For more, see our [soundbar deals](/guides/soundbar-deals-uk/).",
+      "pricedOn": "2026-12-01"
     }
   ],
-  "body": "## How to choose a gift under £100\n\n£100 is enough to buy something people use every day instead of something that ends up in a drawer. The best gifts at this price fix a small, daily annoyance: a noisy commute, slow coffee, an old TV that isn't smart, a manual toothbrush. Start with how the person spends their day, then pick from the matching section below.\n\nTwo quick checks save most returns. First, **phone and platform**: earbuds and smart gadgets work with iPhone and Android, but a PS5 controller only suits a PS5 owner. Second, **what they already have**: a second Echo or Fire TV Stick is useful, but a second air fryer usually isn't.\n\n## The best gifts under £100 by type\n\n**For commuters and music lovers.** The **Bose QuietComfort Earbuds** (£99) are the standout. Proper Bose noise cancelling has rarely been under £100. If you want to spend less, the **Sony WF-C510** (£30) are comfortable and reliable, but they don't block noise. For more choice, see our [wireless earbuds deals](/guides/wireless-earbuds-deals-uk/).\n\n**For the kitchen.** The **Nespresso Vertuo Pop** (£49) is half price and makes good coffee with one button. The Barista bundle with a milk frother is £89 if they like lattes. The **Ninja Crispi** (£99) suits someone with a small kitchen who wants an air fryer that doesn't take up the worktop. The **Ninja Blast Max** (£56) is a portable blender for smoothies on the go.\n\n**For health and fitness.** The **Fitbit Charge 6** (£74.99) tracks steps, sleep and heart rate and has GPS. It makes a good gift for someone planning to get fit in the new year. The **Oral-B iO Series 2** (£54.99) is a sensible upgrade from a basic electric toothbrush.\n\n**For the home and TV.** The **Fire TV Stick 4K** (£31.99) turns any TV with an HDMI port into a smart TV. The **Fire TV Soundbar** (£64.99) fixes muffled TV speech. The **Echo Spot** (£44.99) replaces a bedside alarm clock and plays radio and music.\n\n**For kids and gamers.** The **LEGO Classic Large Creative Brick Box** (£29.99) is the safest LEGO buy if you don't know what they already own. A **DualSense controller** (£42.99) is always useful in a PS5 household.\n\n## Make the gift go further\n\nSeveral of these gifts work better with a subscription. A Fire TV Stick or soundbar is more useful with Prime Video. New members get a [30-day free Prime trial](https://www.amazon.co.uk/amazonprime), and the trial includes free one-day delivery on many gifts. For anyone who gets new earbuds, Audible is £0.99 a month for 3 months until 17 December. Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) explains how it works. Amazon Music Unlimited is 3 months free for new subscribers until 11 January 2027. See our [Music Unlimited guide](/guides/amazon-music-unlimited-free-trial-uk/).\n\n## Is now a good time to buy?\n\nFor most of these, yes. These are the Black Friday prices that were still running on 1 December, and few of them will be beaten before Christmas. The Bose earbuds, Vertuo Pop and Fire TV Stick are at or near the lowest prices we've seen. Some offers end soon after Cyber Monday, so if a price has gone back up, the Boxing Day sales (see our [Boxing Day sales guide](/guides/boxing-day-sales-2026-uk/)) are the next big chance. For a Christmas present, waiting until then isn't really an option.\n\nBuying early also means you avoid the delivery rush in the last week before Christmas.\n\nWant to spend less? See our [Christmas gifts under £30](/guides/christmas-gifts-under-30-uk/) and [tech gifts under £50](/guides/tech-gifts-under-50-uk/). For everyone else on your list, browse all our [Christmas gift guides](/christmas-gifts/).\n\n### What is a good Christmas present for under £100?\n\nGood wireless earbuds are the safest choice. The Bose QuietComfort Earbuds at £99 suit almost anyone. For a coffee drinker, the Nespresso Vertuo Pop at £49 is half price.\n\n### What tech gifts can I get for under £100?\n\nThe Bose QuietComfort Earbuds (£99), Fitbit Charge 6 (£74.99), Echo Spot (£44.99) and Fire TV Stick 4K (£31.99) were all well under their usual prices on 1 December.\n\n### What is a good gift for a man under £100?\n\nThe Bose earbuds or the Fitbit Charge 6 are both practical choices. Our [gifts for him under £50](/guides/christmas-gifts-for-him-under-50/) has cheaper ideas.\n\n### What is a good gift for a woman under £100?\n\nThe Nespresso Vertuo Pop, Oral-B iO Series 2 or Bose earbuds are good everyday picks. See our [gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) too.\n\n### Will these prices last until Christmas?\n\nNot all of them. These are 1 December prices, and many offers were due to end that night. We check them regularly and update this page when they change.\n"
+  "body": "## How to choose a gift under £100\n\n£100 is enough to buy something people use every day instead of something that ends up in a drawer. The best gifts at this price fix a small, daily annoyance: a noisy commute, slow coffee, an old TV that isn't smart, a manual toothbrush. Start with how the person spends their day, then pick from the matching section below.\n\nTwo quick checks save most returns. First, **phone and platform**: earbuds and smart gadgets work with iPhone and Android, but a PS5 controller only suits a PS5 owner. Second, **what they already have**: a second Echo or Fire TV Stick is useful, but a second air fryer usually isn't.\n\n## The best gifts under £100 by type\n\n**For commuters and music lovers.** The **Bose QuietComfort Earbuds** are the standout. Proper Bose noise cancelling has rarely been under £100. If you want to spend less, the **Sony WF-C510** are comfortable and reliable, but they don't block noise. For more choice, see our [wireless earbuds deals](/guides/wireless-earbuds-deals-uk/).\n\n**For the kitchen.** The **Nespresso Vertuo Pop** is half price and makes good coffee with one button. The Barista bundle with a milk frother is £89 if they like lattes. The **Ninja Crispi** suits someone with a small kitchen who wants an air fryer that doesn't take up the worktop. The **Ninja Blast Max** is a portable blender for smoothies on the go.\n\n**For health and fitness.** The **Fitbit Charge 6** tracks steps, sleep and heart rate and has GPS. It makes a good gift for someone planning to get fit in the new year. The **Oral-B iO Series 2** is a sensible upgrade from a basic electric toothbrush.\n\n**For the home and TV.** The **Fire TV Stick 4K** turns any TV with an HDMI port into a smart TV. The **Fire TV Soundbar** fixes muffled TV speech. The **Echo Spot** replaces a bedside alarm clock and plays radio and music.\n\n**For kids and gamers.** The **LEGO Classic Large Creative Brick Box** is the safest LEGO buy if you don't know what they already own. A **DualSense controller** is always useful in a PS5 household.\n\n## Make the gift go further\n\nSeveral of these gifts work better with a subscription. A Fire TV Stick or soundbar is more useful with Prime Video. New members get a [30-day free Prime trial](https://www.amazon.co.uk/amazonprime), and the trial includes free one-day delivery on many gifts. {{until:2026-12-17|For anyone who gets new earbuds, Audible is £0.99 a month for 3 months until 17 December.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) explains how it works. Amazon Music Unlimited is 3 months free for new subscribers until 11 January 2027. See our [Music Unlimited guide](/guides/amazon-music-unlimited-free-trial-uk/).\n\n## Is now a good time to buy?\n\nFor most of these, yes. The Bose earbuds, Vertuo Pop and Fire TV Stick are at or near the lowest prices we've seen. For a Christmas present, waiting until then isn't really an option.\n\nBuying early also means you avoid the delivery rush in the last week before Christmas.\n\nWant to spend less? See our [Christmas gifts under £30](/guides/christmas-gifts-under-30-uk/) and [tech gifts under £50](/guides/tech-gifts-under-50-uk/). For everyone else on your list, browse all our [Christmas gift guides](/christmas-gifts/).\n\n### What is a good Christmas present for under £100?\n\nGood wireless earbuds are the safest choice. The Bose QuietComfort Earbuds at £99 suit almost anyone. For a coffee drinker, the Nespresso Vertuo Pop is half price.\n\n### What tech gifts can I get for under £100?\n\nThe Bose QuietComfort Earbuds, Fitbit Charge 6, Echo Spot and Fire TV Stick 4K were all well under their usual prices on 1 December.\n\n### What is a good gift for a man under £100?\n\nThe Bose earbuds or the Fitbit Charge 6 are both practical choices. Our [gifts for him under £50](/guides/christmas-gifts-for-him-under-50/) has cheaper ideas.\n\n### What is a good gift for a woman under £100?\n\nThe Nespresso Vertuo Pop, Oral-B iO Series 2 or Bose earbuds are good everyday picks. See our [gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) too.\n\n### Will these prices last until Christmas?\n\nNot all of them. These are 1 December prices, and many offers were due to end that night. We check them regularly and update this page when they change."
 }

@@ -206,7 +206,7 @@ nav a { white-space: nowrap; }
 .ba-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .45s ease; }
 .ba-slide.is-on { opacity: 1; visibility: visible; }
 .ba-brand { margin: 0 0 2px; font-weight: 800; font-size: 1.05rem; letter-spacing: -0.01em; text-transform: lowercase; }
-.ba-audible { color: #f8991c; } .ba-prime, .ba-student { color: #00a8e1; } .ba-music { color: #8d5dff; } .ba-baby { color: #e0577a; }
+.ba-audible { color: #f8991c; } .ba-prime-sale, .ba-prime, .ba-student { color: #00a8e1; } .ba-music { color: #8d5dff; } .ba-baby { color: #e0577a; }
 .ba-head { margin: 0 0 4px; font-size: 1.15rem; font-weight: 700; line-height: 1.3; color: #0f1111; }
 .ba-text { margin: 0 0 10px; font-size: 0.9rem; line-height: 1.45; color: #333; }
 .ba-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0; }

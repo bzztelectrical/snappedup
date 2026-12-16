@@ -430,3 +430,43 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Shipped:** 5 evergreen pages (tools/new_pages_1216.py): best-pokemon-packs-to-buy-uk, pokemon-etb-vs-booster-bundle-uk, fire-tv-stick-vs-google-tv-streamer-uk, airpods-4-vs-airpods-5-uk, best-ipad-for-students-uk; 14 links; Compare box now also lists best- pages and aliases Pokémon/AirPods Pro landers (32 pages); +56 tracked (2,089); Bing 29; Google indexing ×10; pin: best Pokémon packs.
 - **Rejected:** Apple TV 4K (only a remote priced); iPad mini A17 Pro listing (Renewed); Pokémon Center ETB at £130.99 (reseller price).
 - **3 new ideas:** (1) linked Amazon pick inside the Short answer on the top 10 landers (lever: clicks/visit, stuck 3 days); (2) Fire TV Stick vs Apple TV page once an Apple TV 4K price appears; (3) 'amazon student prime deals' is a live GSC query: add a Prime Student section to the student pages and a dedicated 'Prime Student UK' explainer.
+
+## 16 Dec 2026: WEEKLY GROWTH RUN (Wednesday)
+
+### What's not working (critical review)
+- **Off track, though the trend is finally real.** 9-15 Dec: £189.45, 916 Amazon clicks, 191 ordered (2-8 Dec: about £92 and 430 clicks). That's **19% of £1,000/week**, up from about 9%. Real visits 201 → 502 a day. It's Christmas demand through one source (ChatGPT, ~90%), so it proves the pages get cited, not that January holds.
+- **Against the targets:** 29 Nov/4 Dec targets of 300 visits by 6 Dec and 100 clicks/day were hit late (11 Dec and 9 Dec). 500 ChatGPT visits/day by 12 Dec: missed, about reached on 16 Dec. 24 Dec milestone (600 visits, 0.55 clicks/visit, £0.30/click = £99/day): visits at 84%, clicks/visit at 71%, £/click at about 70%. So today is about £44/day, 44% of that milestone.
+- **The old plan's maths was flattering.** 1,200 visits/day only makes £1,000/week if clicks/visit goes from 0.39 to 0.60. At today's rates it takes ~1,770.
+- **Google is still nothing:** 4 clicks, 100 impressions, position 59 in 7 days. Near-page-1 work has no fresh query list (no Search Console access in this run), so pages were picked from the 1-14 Dec notes.
+- **Bounties: £7.50 in 30 days** while Audible pays £20 a sign-up. Found a likely cause (leak 1).
+- **I corrected two things our own log got wrong:** the 16 Dec mirror said every guide already had a top-picks box (39 didn't, including a top-5 lander), and the 9 Dec fix left "lowest we've tracked" false on hundreds of price pages.
+- **Last week's experiments:** live prices in text: clicks/visit 0.39 vs the 0.35 bar, so it passes, but several changes landed together and it can't be credited alone. Homepage lowest-price strip: clicks/day passed 75 (197), but nothing shows the strip did it. **Can't be measured; stop counting it as a win.** Last-minute gifts page: not seen among the landing pages noted by 16 Dec; final check 18 Dec.
+- **Kill list:** 0-impressions-after-21-days still can't be applied without Search Console in this run. Applied it to what we can judge: 11 expired pages with no earning link archived.
+
+### Leaks fixed this run
+1. **Sign-up buttons could be swapped for random products.** The live-price script searched Amazon for the *name* of every Amazon card, including Audible, Prime and Kindle Unlimited sign-ups. "Audible Standard" matched a carbon monoxide detector and the script then replaced the button's link. Those cards are now left alone, in the page script and in the price bot. The Audible offer ends tomorrow, so most of its value is gone; Prime and KU benefit from here on.
+2. **431 search-link cards now open the product page,** where the listing clearly matches the card. Before, "See deal", the top-picks box and the sticky bar dropped people on an Amazon results page.
+3. **37 guides got a top-picks box** (it needed 4+ products; now 2+): Fire TV HD vs 4K, AirTag, Apple Pencil, Quest 3S, Ninja Creami and Slushi…
+4. **Wrong product, wrong price:** 34 cards were tracking a different item (Pixel Watch 5 → a £15 case, Kindle Scribe → Scribe Colorsoft, Sonos Ace → Ace Ultra). They keep their own link and a dated price. The 0.4x guard also hid real cuts: Fire TV Stick HD showed £59.99 with a "checked" tick while Amazon was £19.99.
+5. **#1 page (iPad, 81 visits/day) said £399 "checked" while Amazon was £409.97,** and sent iPad mini buyers to a Renewed listing without saying so. Cards now show the exact price; Renewed listings say Renewed and rank last.
+6. **False "lowest we've tracked":** search keys change product over time, so price history mixed items. History rows now carry the product ID (20,080 rows backfilled from git). 384 products' lowest and 346 products' highest were wrong.
+7. **November copy on 54 guides** ("runs until 30 November", "this weekend", "£247 at Amazon" under a £268 card) removed or rewritten; prices we couldn't re-check are dated on the card.
+8. **Winter pages led with shops that pay us nothing** (Argos, Dunelm, Very): heaters, heated airers, dehumidifiers, electric blankets, hampers, Shark vs Dyson now lead with Amazon at today's prices. The Pokémon ETB page had no products at all, though Pokémon is our #2 landing topic: 5 added.
+9. **186 browser titles over 70 characters** cut to 65 or fewer at a natural break.
+10. **Offers that expire now take themselves down:** Audible pages switch to the free trial on 18 Dec.
+
+### Search work
+- **Rebuilt for exact searches:** ipad-deals-uk, airpods-pro-deals-uk, pokemon-elite-trainer-box-deals-uk, shark-vs-dyson-cordless, cheapest-heater-to-run-uk, heated-clothes-airer-deals-uk, dehumidifier-deals-uk, electric-blanket-deals-uk, christmas-hampers-2026 (our best Google page in November, now with last order dates and a make-your-own section), when-is-black-friday / when-is-cyber-monday (now answer with the 2027 dates), audible-free-trial-deals-uk.
+- **7 new pages:** cheapest-way-to-keep-warm-uk (Ofgem cap +26% on 1 January), what-to-buy-with-amazon-gift-card-uk, new-kindle-what-to-do-first-uk, boxing-day-tv-deals-uk, boxing-day-apple-deals-uk, boxing-day-vacuum-deals-uk, boxing-day-lego-deals-uk. The Boxing Day pages list each product's real price range since 7 December, which no other site can copy. 41 links from related guides; +45 tracked products.
+- **For the next browser run, Bing and GSC first:** the 7 new slugs, then ipad-deals-uk, pokemon-elite-trainer-box-deals-uk, airpods-pro-deals-uk, cheapest-heater-to-run-uk, heated-clothes-airer-deals-uk, dehumidifier-deals-uk, electric-blanket-deals-uk, shark-vs-dyson-cordless, christmas-hampers-2026, audible-free-trial-deals-uk.
+- **Not done:** Search Console, Bing and Cloudflare reads; indexing requests; PS5 stock refresh (TechRadar's tracker had nothing newer than our 15 Dec list).
+
+### Experiments shipped
+1. **Every step ends on the product (clicks/visit, stuck at 0.39).** In every guide's short answer, the price itself is now the Amazon link, on top of fixes 2 and 3. Why: ChatGPT visitors read the first paragraph. Judge: clicks/visit on 19-22 Dec against 0.39-0.40 on 14-16 Dec. **0.47+ = keep; under 0.42 = it didn't work**, and the next test is the top of the phone screen (300px of bars before the headline).
+2. **Automatic 25 December switch.** Homepage, footer, Prime ad and gift pages change to Boxing Day, January sales, gift cards and keeping warm by date, with no run needed. Judge: visits on 27-31 Dec against 20-24 Dec. **A drop under 40% = it worked;** and at least 2 of the 7 new pages among the top 20 landing paths by 30 Dec.
+
+### Ideas for next week
+1. **One running-cost page a day from 27 Dec** (air fryer vs oven, tumble dryer vs heated airer, electric shower, slow cooker), all at the January rate, all linking to the keep-warm page.
+2. **"Boxing Day price check" auto page on 26 Dec:** today's price vs each product's December range, sorted by real saving. It's also the data study for journalists in OUTREACH.md.
+3. **Shrink the phone header** (ticker, search and Prime strip take the first 300px) if experiment 1 misses its bar.
+

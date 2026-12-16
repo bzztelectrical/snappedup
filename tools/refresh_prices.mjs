@@ -14,6 +14,7 @@ for (const f of fs.readdirSync(dir)) {
     const m = u.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
     if (m) { keys.add("asin=" + m[1].toUpperCase()); continue; }
     let q = ""; try { q = new URL(u).searchParams.get("k") || ""; } catch {}
+    if (!q && /amazon\.co\.uk/.test(u)) continue; // sign-up/landing page, not a product
     if (!q) q = String(d.name || "").replace(/\([^)]*\)/g, " ");
     q = q.replace(/[+]/g, " ").replace(/\s+/g, " ").trim();
     if (q) keys.add("q=" + q);
@@ -42,7 +43,8 @@ for (const k of order) {
       // 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
       const day = new Date().toISOString().slice(0, 10);
       const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
-      h.push([day, j.price]);
+      // 16 Dec: each day's price carries its product ID, so a search key whose top result changes never mixes two products.
+      h.push([day, j.price, j.asin || (t === "asin" ? v : "")]);
       out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || (out[k] && out[k].asin) || undefined, h: h.slice(-30) };
       ok++;
     }

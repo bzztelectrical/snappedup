@@ -55,6 +55,12 @@ Owner: "we need to align with what's being searched on Google to increase the tr
 Refresh existing pages to match the exact wording too: gifts-for-teenage-boys-2026 / girls ("gifts for teenage boys uk", "for christmas"), christmas-gifts-for-dad-2026 ("what to get dad for christmas"), christmas-gifts-for-mum-2026 ("christmas presents for mum").
 Re-run autocomplete weekly for new seeds: https://suggestqueries.google.com/complete/search?client=firefox&hl=en-GB&gl=uk&q=<seed>+ (open in Chrome; returns JSON).
 
+## BOXING DAY / JANUARY SET (16 Dec weekly run)
+- [x] boxing-day-tv-deals-uk, boxing-day-apple-deals-uk, boxing-day-vacuum-deals-uk, boxing-day-lego-deals-uk, what-to-buy-with-amazon-gift-card-uk, new-kindle-what-to-do-first-uk, cheapest-way-to-keep-warm-uk
+- [ ] boxing-day-air-fryer-deals-uk, boxing-day-coffee-machine-deals-uk, boxing-day-headphones-deals-uk (copy boxing() in tools/growth_1216.py; by 20 Dec)
+- [ ] Running-cost pages at 32.69p/kWh: air fryer vs oven, tumble dryer vs heated airer, slow cooker, electric shower (from 27 Dec)
+- [ ] Valentine's gifts for him / her 2027 (tracking added 16 Dec; by 10 Jan)
+
 ## TRENDING TODAY (read this first; written each morning from Google Trends Shopping UK + Amazon Movers & Shakers)
 How to use: guide runs (afternoon, evening, BF live) do these BEFORE anything else. For each trend: if we already have a matching page, refresh it today (prices dated today/yesterday, seoTitle leading with the trending search, updated: today); if not, write a new guide targeting the exact search. Shopping trends only (no news/sport). Remove items older than 3 days.
 - NOTE 15 Dec 12:53 (Christmas live run; no 09:53 run commit today; no TRENDING TODAY entry for 15 Dec from the morning run): AMAZON DEVICES SALE WIDENED 14 Dec to KINDLE + ECHO + EMBER TVs. Live page 25 cards (25 Amazon), prices from the feed, 15 Dec ~03:00 (Supersonic 14 Dec 09:01). Standouts: Kindle Paperwhite 2024 £134.99 (from £199.99), Echo Dot Max £59.99 (from £119.99), Fire TV Stick 4K Select £21.99. Next cut-offs: Currys standard small items Wed 16 Dec 9pm, JL large items Thu 17 Dec 2pm, Royal Mail 2nd Class Fri 18 Dec, JL standard Sun 20 Dec 10pm (currys.co.uk + johnlewis.com pages; other shops via Independent 7 Dec / Hello! 15 Dec; no official Amazon/Argos date). Dropped (price up): Airstrait (£349.99), Marc Jacobs Daisy (£40.99). Dropped (feed price only from 13 Dec, too old to quote): Shark Stratos, Ninja StaySharp, Momentum 4 (asin B0CQ56P6W5 £180.47). Dropped for room: Ring Floodlight, Ring bundle (in doorbell note), Braun S9, V8 Origin, Heroes. Unused leads: Dyson Ball Animal Origin £189 (B0HDSQYQCL, from £269.99), De'Longhi Magnifica Duo £499.99 (B0H2ND8B13, from £699.99), Fire TV Soundbar £64.99, LEGO Wildflower Bouquet £37.99, JBL Flip Essential 3 £69, Nest Cam Indoor £69.99, Ninja Luxe Cafe Pro £477.61 (one reading). BEWARE: Pixel Watch 4 45mm flips £189.34/£321.14 for the same ASIN (B0FJFW5WZV); 'Google Pixel Watch 5 41mm' key returns a Spigen case; 'Xbox Series X 1TB' returns a renewed One S; 'Hypnos mattress topper' returns Silentnight. Refreshed: christmas-last-posting-dates-2026-uk (shop last order dates added), kindle-black-friday-deals-2026 (Paperwhite lead, 7 cards, 'not cut' copy fixed), echo-dot-deals-uk (was 6 Dec saying the Dot was £94.99: rebuilt, 9 cards, Dot £49.99 lead).
@@ -222,7 +228,7 @@ Why: Christmas gift searches peak from late November to about 20 December and ne
 - [ ] blue-monday-self-care-gifts: Self-care treats under £25 (by 5 Jan) — NOTE 29 Nov pm: not written yet; Black Friday prices end tomorrow, so write in late Dec/early Jan with January-sale prices (29 Nov leads, non-Amazon: Kevin Murphy Plumping Wash £24.23 Debenhams, Elemis Superfood Facial Wash £23.80 Sephora, Chanel Le Vernis £24 Sephora, Woman & Home 29 Nov)
 - [ ] valentines-gifts-for-him-2027: Valentine's gifts for him 2027 UK (by 15 Jan)
 - [ ] valentines-gifts-for-her-2027: Valentine's gifts for her 2027 UK (by 15 Jan)
-- [ ] mothers-day-gifts-2027-uk: Mother's Day gifts 2027 UK (UK Mother's Day is Sun 7 Mar 2027; by 5 Feb)
+- [ ] mothers-day-gifts-2027-uk: Mother's Day gifts 2027 UK (UK Mother's Day is Sun 7 Mar 2027; by 25 Jan)
 
 # Guides plan
 

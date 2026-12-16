@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-25",
-  "updated": "2026-11-25",
+  "updated": "2026-12-16",
   "slug": "prime-student-uk",
   "title": "Amazon Prime Student UK: 6 months free, then £4.49 a month (who qualifies)",
   "seoTitle": "Amazon Prime Student UK 2026: 6 Months Free, Who Qualifies",
@@ -9,7 +9,7 @@
   "tags": [
     "black-friday"
   ],
-  "intro": "**Short answer: Amazon Prime Student gives UK and Irish higher-education students of any age, and anyone in the UK aged 18 to 24 (student or not), a six-month free trial. After that it's £4.49 a month or £47.49 a year, half the normal Prime price, with the same Prime Video, free delivery and Amazon Music.**\n\nTerms are from Amazon's Prime Student page, updated 19 November 2026. Start it now and six free months take you through Christmas, the January sales and beyond. The deals below are Amazon UK Black Friday Week prices reported by TechRadar and T3 on 24 and 25 November 2026, picked for student budgets and small rooms.",
+  "intro": "**Short answer: Amazon Prime Student gives UK and Irish higher-education students of any age, and anyone in the UK aged 18 to 24 (student or not), a six-month free trial. After that it's £4.49 a month or £47.49 a year, half the normal Prime price, with the same Prime Video, free delivery and Amazon Music.**\n\nTerms are from Amazon's Prime Student page, updated 19 November 2026. Start it now and six free months take you through Christmas, the January sales and beyond. Amazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "Amazon Prime Student: 6-month free trial (then £4.49 a month)",
@@ -19,7 +19,8 @@
       "verdict": "6 months free",
       "verdictLevel": "great",
       "note": "Full Prime for six months, then half price: £4.49 a month or £47.49 a year. For higher-education students of any age and all UK 18–24s.",
-      "ticker": false
+      "ticker": false,
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Amazon Kindle (2026, 16GB)",
@@ -28,7 +29,8 @@
       "url": "https://www.amazon.co.uk/s?k=Amazon+Kindle+16GB+2026",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £156.97, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. A record low for the newest basic Kindle (TechRadar, 24 November). Prime Reading's free books come with Prime Student, so it pays back quickly for readers."
+      "note": "Amazon price on 4 Dec: £156.97, up from £119.99 when we last checked, so wait for a drop unless you need it for Christmas. A record low for the newest basic Kindle (TechRadar, 24 November). Prime Reading's free books come with Prime Student, so it pays back quickly for readers.",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Amazon Fire TV Stick 4K (2026)",
@@ -37,7 +39,8 @@
       "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K+2026",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. Turns a cheap monitor or halls TV into a Prime Video and iPlayer box. Its lowest price, £31.99 (TechRadar, 24 November)."
+      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. Turns a cheap monitor or halls TV into a Prime Video and iPlayer box. Its lowest price, £31.99 (TechRadar, 24 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Bose QuietComfort Earbuds",
@@ -47,7 +50,8 @@
       "url": "https://www.amazon.co.uk/s?k=Bose+QuietComfort+Earbuds",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Strong noise cancelling for libraries, buses and noisy flatmates, under £100 (TechRadar, 24 November; some colours at a record low)."
+      "note": "Strong noise cancelling for libraries, buses and noisy flatmates, under £100 (TechRadar, 24 November; some colours at a record low).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Apple AirPods Pro 3",
@@ -57,7 +61,8 @@
       "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £189.00, up from £165.00 when we last checked, so wait for a drop unless you need it for Christmas. If you have an iPhone, these are the ones to get. £165 is still their lowest ever (T3 and TechRadar, 25 November)."
+      "note": "Amazon price on 4 Dec: £189.00, up from £165.00 when we last checked, so wait for a drop unless you need it for Christmas. If you have an iPhone, these are the ones to get. £165 is still their lowest ever (T3 and TechRadar, 25 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Ninja Crispi Portable Glass Air Fryer (3.8L)",
@@ -67,7 +72,8 @@
       "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Sized for one or two, and the glass dishes double as storage boxes, so it suits a shared kitchen. £99, below last year's Black Friday price (TechRadar, 24 November)."
+      "note": "Sized for one or two, and the glass dishes double as storage boxes, so it suits a shared kitchen. £99, below last year's Black Friday price (TechRadar, 24 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Nutribullet Portable Blender",
@@ -77,7 +83,8 @@
       "url": "https://www.amazon.co.uk/s?k=Nutribullet+Portable+Blender",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £31.99, up from £29.00 when we last checked, so wait for a drop unless you need it for Christmas. USB-C charging blender for smoothies in your room or on the way to lectures. £29, the lowest T3 has seen (25 November)."
+      "note": "Amazon price on 4 Dec: £31.99, up from £29.00 when we last checked, so wait for a drop unless you need it for Christmas. USB-C charging blender for smoothies in your room or on the way to lectures. £29, the lowest T3 has seen (25 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Kärcher WV 2 Plus N Window Vac",
@@ -87,7 +94,8 @@
       "url": "https://www.amazon.co.uk/s?k=Karcher+WV2+Plus+N",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Student flats get a lot of condensation in winter. This clears windows and shower screens in seconds and helps keep mould down. Under £40 (TechRadar, 24 November)."
+      "note": "Student flats get a lot of condensation in winter. This clears windows and shower screens in seconds and helps keep mould down. Under £40 (TechRadar, 24 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Oral-B iO Series 3 Electric Toothbrush",
@@ -97,7 +105,8 @@
       "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+3",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "Ignore the £175 'was', which it rarely sells at. Under £50 is still a very good price for an iO brush (TechRadar, 24 November)."
+      "note": "Ignore the £175 'was', which it rarely sells at. Under £50 is still a very good price for an iO brush (TechRadar, 24 November).",
+      "pricedOn": "2026-11-25"
     },
     {
       "name": "Apple AirTag (2nd gen) 4-pack",
@@ -107,8 +116,9 @@
       "url": "https://www.amazon.co.uk/s?k=Apple+AirTag+4+pack+2nd+generation",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £74.00, up from £71.78 when we last checked, so wait for a drop unless you need it for Christmas. About £17.90 a tag for keys, a bike, a backpack and a suitcase home at Christmas. iPhone only. £71.78 on 25 November (TechRadar)."
+      "note": "Amazon price on 4 Dec: £74.00, up from £71.78 when we last checked, so wait for a drop unless you need it for Christmas. About £17.90 a tag for keys, a bike, a backpack and a suitcase home at Christmas. iPhone only. £71.78 on 25 November (TechRadar).",
+      "pricedOn": "2026-11-25"
     }
   ],
-  "body": "## Prime Student at a glance\n\n- **Free trial:** six months.\n- **After the trial:** £4.49 a month or £47.49 a year. Full Prime is £8.99 a month or £95 a year, so it's half price.\n- **Who qualifies:** students at a UK or Irish university or college of higher education, of any age, plus everyone in the UK aged 18 to 24, whether they study or not.\n- **What you get:** the same benefits as full Prime (fast free delivery, Prime Video, Amazon Music, Prime Reading), plus young-adult perks.\n\n## Who can get Prime Student?\n\nAmazon widened Prime Student so it isn't only for people with a university email. There are two routes:\n\n1. **Higher-education students**, enrolled at a university or college in the UK or Republic of Ireland. Age doesn't matter, so mature and postgraduate students qualify.\n2. **Anyone in the UK aged 18 to 24**, in education or not. Apprentices, people in work and gap-year students all count.\n\nSchool and sixth-form pupils who aren't in higher education have to wait until they turn 18. Amazon may ask you to confirm your student status or age when you sign up.\n\n## What's included\n\nYou get everything a full Prime member gets:\n\n- **Free fast delivery** on Prime items, which is the main saving if you order essentials to halls.\n- **Prime Video** with adverts (ad-free is £2.99 a month extra). See [what's on Prime Video in December](/guides/prime-video-free-trial-uk/).\n- **Amazon Music** (the Prime version) and **Prime Reading**.\n- **Student and young-adult extras.** Amazon currently lists a National Express travel discount, 10% off selected fashion brands, 10% off textbooks, and ODEON two-for-£10 cinema tickets. These change, so check the Prime Student page.\n\n## Is it worth it?\n\nFor most students, yes. The trial costs nothing for six months, and £4.49 a month afterwards is less than a single delivery charge on a few small orders. The free delivery alone covers it if you order more than once a month.\n\nTwo things to watch:\n\n- **It renews automatically.** At the end of six months you'll pay £4.49 a month unless you cancel. Put a reminder in your phone for a few days before.\n- **It ends when you stop qualifying.** When you leave higher education and are over 24, the discount stops and you'd move to full Prime unless you cancel.\n\n## Start it now for Black Friday\n\nAmazon's Black Friday Week runs until Monday 30 November. Prime isn't needed for most of the deals, but free fast delivery on small orders and member-only offers are. A trial started today runs until late May 2027, covering Black Friday, Christmas, the January sales and the summer term.\n\nSee our [Black Friday 2026 live deals page](/guides/black-friday-2026-live-deals-uk/) for the best deals, updated three times a day, or browse [every Black Friday 2026 guide](/black-friday/).\n\n## Two more Amazon trials worth knowing about\n\n- **Audible:** Audible's Black Friday offer is £0.99 a month for three months for eligible members, until 17 December. It's good for long commutes and set texts. See our [Audible deal guide](/guides/audible-free-trial-deals-uk/).\n- **Kindle Unlimited:** a 30-day free trial for heavy readers. See [Kindle Unlimited free trial UK](/guides/kindle-unlimited-free-trial-uk/).\n\n## How to cancel Prime Student\n\nGo to **Your Account → Prime Membership → Manage → Update, cancel and more**, and end your membership. If you cancel during the free trial you won't be charged.\n\n## FAQs\n\n### How long is the Amazon Prime Student free trial?\n\nSix months. After that it costs £4.49 a month or £47.49 a year unless you cancel.\n\n### How much is Prime Student in the UK?\n\n£4.49 a month or £47.49 a year after the free trial, half the price of full Prime (£8.99 a month or £95 a year).\n\n### Can you get Prime Student without being a student?\n\nYes, if you live in the UK and are aged 18 to 24. Amazon's young-adult discount uses the same price and trial, whether you study or not.\n\n### Does Prime Student include Prime Video?\n\nYes. You get the same Prime Video as full Prime members, with adverts. Ad-free viewing costs £2.99 a month extra.\n\n### What happens to Prime Student when I graduate?\n\nIf you're still 24 or under, you keep qualifying through the young-adult route. Once you no longer qualify, the discount ends and full Prime is £8.99 a month, so check your membership page and cancel if you don't want it.\n"
+  "body": "## Who can get Prime Student?\n\nAmazon widened Prime Student so it isn't only for people with a university email. There are two routes:\n\n1. **Higher-education students**, enrolled at a university or college in the UK or Republic of Ireland. Age doesn't matter, so mature and postgraduate students qualify.\n2. **Anyone in the UK aged 18 to 24**, in education or not. Apprentices, people in work and gap-year students all count.\n\nSchool and sixth-form pupils who aren't in higher education have to wait until they turn 18. Amazon may ask you to confirm your student status or age when you sign up.\n\n## What's included\n\nYou get everything a full Prime member gets:\n\n- **Free fast delivery** on Prime items, which is the main saving if you order essentials to halls.\n- **Prime Video** with adverts (ad-free is £2.99 a month extra). See [what's on Prime Video in December](/guides/prime-video-free-trial-uk/).\n- **Amazon Music** (the Prime version) and **Prime Reading**.\n- **Student and young-adult extras.** Amazon currently lists a National Express travel discount, 10% off selected fashion brands, 10% off textbooks, and ODEON two-for-£10 cinema tickets. These change, so check the Prime Student page.\n\n## Is it worth it?\n\nFor most students, yes. The trial costs nothing for six months, and £4.49 a month afterwards is less than a single delivery charge on a few small orders. The free delivery alone covers it if you order more than once a month.\n\nTwo things to watch:\n\n- **It renews automatically.** At the end of six months you'll pay £4.49 a month unless you cancel. Put a reminder in your phone for a few days before.\n- **It ends when you stop qualifying.** When you leave higher education and are over 24, the discount stops and you'd move to full Prime unless you cancel.\n\n## Start it before the Boxing Day sales\n\nPrime isn't needed for most of the deals, but free fast delivery on small orders and member-only offers are. A trial started now runs until June 2027, covering Christmas, the January sales and the summer term.\n\nSee our [Black Friday 2026 live deals page](/guides/black-friday-2026-live-deals-uk/) for the best deals, updated three times a day, or browse our [Boxing Day sales guide](/guides/boxing-day-sales-2026-uk/).\n\n## Two more Amazon trials worth knowing about\n\n- {{until:2026-12-17|**Audible:** Audible's offer is £0.99 a month for three months for eligible members, until 17 December.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} It's good for long commutes and set texts. See our [Audible deal guide](/guides/audible-free-trial-deals-uk/).\n- **Kindle Unlimited:** a 30-day free trial for heavy readers. See [Kindle Unlimited free trial UK](/guides/kindle-unlimited-free-trial-uk/).\n\n## How to cancel Prime Student\n\nGo to **Your Account → Prime Membership → Manage → Update, cancel and more**, and end your membership. If you cancel during the free trial you won't be charged.\n\n## FAQs\n\n### How long is the Amazon Prime Student free trial?\n\nSix months. After that it costs £4.49 a month or £47.49 a year unless you cancel.\n\n### How much is Prime Student in the UK?\n\n£4.49 a month or £47.49 a year after the free trial, half the price of full Prime (£8.99 a month or £95 a year).\n\n### Can you get Prime Student without being a student?\n\nYes, if you live in the UK and are aged 18 to 24. Amazon's young-adult discount uses the same price and trial, whether you study or not.\n\n### Does Prime Student include Prime Video?\n\nYes. You get the same Prime Video as full Prime members, with adverts. Ad-free viewing costs £2.99 a month extra.\n\n### What happens to Prime Student when I graduate?\n\nIf you're still 24 or under, you keep qualifying through the young-adult route. Once you no longer qualify, the discount ends and full Prime is £8.99 a month, so check your membership page and cancel if you don't want it."
 }

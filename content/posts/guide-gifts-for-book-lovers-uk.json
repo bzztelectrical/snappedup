@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-12-16",
   "slug": "gifts-for-book-lovers-uk",
   "title": "Gifts for book lovers UK 2026: Kindles, lights and more from £7.99",
   "seoTitle": "Gifts for Book Lovers UK 2026: Ideas from £7.99",
@@ -10,7 +10,7 @@
     "gifts",
     "christmas"
   ],
-  "intro": "**The best gift for a book lover this Christmas is the new Kindle 32GB (no ads) at {{d:5}} on Amazon, its lowest price in three months. Best cheap pick: a Glocusent clip-on book light at {{d:0}}. Best splurge: the Kindle Scribe Colorsoft at {{d:10}}, £190 off.**\n\nEvery price below was checked on 22 or 23 November 2026, during Black Friday Week, from PriceSpy's live retailer listings or TechRadar's dated deal coverage. Amazon cards are re-checked every morning and show today's price if it has changed. Prices move daily this week, so confirm on the product page before you buy.",
+  "intro": "**The best gift for a book lover this Christmas is the new Kindle 32GB (no ads) at {{d:5}} on Amazon, its lowest price in three months. Best cheap pick: a Glocusent clip-on book light at {{d:0}}. Best splurge: the Kindle Scribe Colorsoft at {{d:10}}, £190 off.**\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card. Prices move daily this week, so confirm on the product page before you buy.",
   "deals": [
     {
       "name": "Glocusent clip-on book light (3 colours, 5 brightness levels)",
@@ -19,7 +19,8 @@
       "url": "https://www.amazon.co.uk/dp/B09ZPDMMRW",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £9.99, up from £7.99 when we last checked, so wait for a drop unless you need it for Christmas. Best cheap gift: a rechargeable neck-free clip light with a warm setting for reading in bed without waking anyone. Amazon's price on PriceSpy, 23 Nov."
+      "note": "Amazon price on 4 Dec: £9.99, up from £7.99 when we last checked, so wait for a drop unless you need it for Christmas. Best cheap gift: a rechargeable neck-free clip light with a warm setting for reading in bed without waking anyone. Amazon's price on PriceSpy, 23 Nov.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Paperwhite / Colorsoft Folio Case",
@@ -28,7 +29,8 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Paperwhite+Colorsoft+Folio+Case",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "A neat add-on if they already own a recent Paperwhite or Colorsoft. Fair rather than low: it has dipped to £24.99 in the last three months."
+      "note": "A neat add-on if they already own a recent Paperwhite or Colorsoft. Fair rather than low: it has dipped to £24.99 in the last three months.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle 16GB (2024 model, with ads)",
@@ -37,7 +39,8 @@
       "url": "https://www.amazon.co.uk/dp/B0CP31T5M6",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "The cheapest way into Kindle: 6-inch 300ppi screen, USB-C and weeks of battery. Same price at Argos and Currys; it has been £79.99 before, so good, not a record."
+      "note": "The cheapest way into Kindle: 6-inch 300ppi screen, USB-C and weeks of battery. Same price at Argos and Currys; it has been £79.99 before, so good, not a record.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Kids (2024), 16GB, Ocean Explorer cover",
@@ -47,7 +50,8 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Kids+2024+Ocean+Explorer",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "For a young bookworm: comes with a kid-proof cover, a two-year worry-free guarantee and a year of Amazon Kids+ books. Offer listed until 1 December; Argos matches it."
+      "note": "For a young bookworm: comes with a kid-proof cover, a two-year worry-free guarantee and a year of Amazon Kids+ books. Offer listed until 1 December; Argos matches it.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Kobo Clara BW 16GB",
@@ -56,7 +60,8 @@
       "url": "https://www.currys.co.uk/search?q=kobo%20clara%20bw",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "The pick for someone who borrows library ebooks: Kobo has OverDrive/Libby built in. £109 at Currys is its lowest recorded price; Amazon only lists it via Marketplace sellers at around £149."
+      "note": "The pick for someone who borrows library ebooks: Kobo has OverDrive/Libby built in. £109 at Currys is its lowest recorded price; Amazon only lists it via Marketplace sellers at around £149.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle 32GB (newest generation), Alpine Sky Aluminium, no ads",
@@ -65,7 +70,8 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+32GB+Alpine+Sky+Aluminium",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £169.99, up from £139.99 when we last checked, so wait for a drop unless you need it for Christmas. Best overall: the new aluminium Kindle with double the storage and no lock-screen ads. At its three-month low (Very is £1 cheaper at £139); offer listed until 1 December."
+      "note": "Amazon price on 4 Dec: £169.99, up from £139.99 when we last checked, so wait for a drop unless you need it for Christmas. Best overall: the new aluminium Kindle with double the storage and no lock-screen ads. At its three-month low (Very is £1 cheaper at £139); offer listed until 1 December.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Colorsoft (2025), 16GB, Black",
@@ -74,7 +80,8 @@
       "url": "https://www.very.co.uk/search/kindle%20colorsoft",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "Colour E Ink for comics, cookbooks and book covers. £144 at Very is the lowest price PriceSpy has recorded; check Amazon's price with the link below."
+      "note": "Colour E Ink for comics, cookbooks and book covers. £144 at Very is the lowest price PriceSpy has recorded; check Amazon's price with the link below.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Kobo Clara Colour 16GB (White)",
@@ -83,7 +90,8 @@
       "url": "https://www.amazon.co.uk/s?k=Kobo+Clara+Colour",
       "verdict": "Good price",
       "verdictLevel": "wait",
-      "note": "A colour Kobo for library borrowers. Full price, the same at Argos and Currys, so only buy now if you need it for Christmas; the Clara BW above is £60 less."
+      "note": "A colour Kobo for library borrowers. Full price, the same at Argos and Currys, so only buy now if you need it for Christmas; the Clara BW above is £60 less.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Paperwhite Signature Edition (2024), 32GB",
@@ -92,7 +100,8 @@
       "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
       "verdict": "Wait for BF",
       "verdictLevel": "wait",
-      "note": "Wireless charging and an auto-adjusting light, but back at full price after its £139.99 deal earlier this month ended. Don't pay this unless the deal returns by Cyber Monday."
+      "note": "Wireless charging and an auto-adjusting light, but back at full price after its £139.99 deal earlier this month ended. Don't pay this unless the deal returns by Cyber Monday.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Scribe (2026), 11-inch, 32GB, Premium Pen, Graphite",
@@ -102,7 +111,8 @@
       "url": "https://www.argos.co.uk/search/kindle-scribe/",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "For a reader who also annotates, journals or writes. £314.99 at Argos (Currys £314) is the lowest price recorded; Amazon currently lists a different 16GB version at £389.99."
+      "note": "For a reader who also annotates, journals or writes. £314.99 at Argos (Currys £314) is the lowest price recorded; Amazon currently lists a different 16GB version at £389.99.",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Amazon Kindle Scribe Colorsoft",
@@ -111,7 +121,8 @@
       "url": "https://www.amazon.co.uk/s?k=Kindle+Scribe+Colorsoft",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £629.99, up from £439.00 when we last checked, so wait for a drop unless you need it for Christmas. Best splurge: the large colour Kindle you can write and highlight on with a pen. £190 off in Amazon's Black Friday Week sale (TechRadar, 22 Nov)."
+      "note": "Amazon price on 4 Dec: £629.99, up from £439.00 when we last checked, so wait for a drop unless you need it for Christmas. Best splurge: the large colour Kindle you can write and highlight on with a pen. £190 off in Amazon's Black Friday Week sale (TechRadar, 22 Nov).",
+      "pricedOn": "2026-11-23"
     },
     {
       "name": "Audible: £0.99 a month for 3 months + £10 bonus (eligible members)",
@@ -121,8 +132,10 @@
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
       "note": "For the reader who has no time to read: three months of audiobooks for under £3. It renews at £5.99 a month unless cancelled; see our [Audible guide](/guides/audible-free-trial-deals-uk/).",
-      "amazonCompare": false
+      "amazonCompare": false,
+      "pricedOn": "2026-11-23",
+      "until": "2026-12-17"
     }
   ],
-  "body": "## Best gifts for book lovers at a glance\n\n- **Best overall:** Kindle 32GB (newest generation, no ads), £139.99 at Amazon\n- **Best cheap:** Glocusent clip-on book light, £7.99 at Amazon\n- **Best budget e-reader:** Kindle 16GB (2024), £84.99 at Amazon\n- **Best for kids:** Kindle Kids (2024), £89.99 at Amazon, down from £159.99\n- **Best for library borrowers:** Kobo Clara BW, £109 at Currys\n- **Best splurge:** Kindle Scribe Colorsoft, £439 at Amazon\n\n## How to choose a gift for someone who loves books\n\n**Do they already have an e-reader?** If they read on a Kindle that's a few years old, an upgrade to the new aluminium Kindle or a Colorsoft is a real step up: faster page turns, a sharper and brighter screen, and USB-C charging. If they've just bought one, don't buy another. A case, a book light or an Audible membership is the better gift.\n\n**Paper or screen?** Some readers will never switch from paper, and that's fine. For them, a clip-on book light is the most useful thing under £10 you can buy, especially for someone who reads in bed next to a partner. A National Book Tokens gift card lets them choose their own books at almost any UK bookshop.\n\n**Kindle or Kobo?** A Kindle is the easy choice for most people: Amazon's store is the biggest, Kindle Unlimited works only on Kindle, and the hardware is excellent. A Kobo makes more sense for someone who borrows ebooks from the library, because Kobo has OverDrive built in, or who buys ebooks from shops other than Amazon. Kindles can now borrow library books in the US but not in the UK.\n\n**Colour or black and white?** Colour E Ink (Kindle Colorsoft, Kobo Clara Colour) is lovely for comics, graphic novels, cookbooks and magazines. For novels, black and white looks slightly sharper and costs less. If they mainly read fiction, save the money.\n\n**Do they write as well as read?** The Kindle Scribe range adds a pen for notes, journalling and marking up documents. It's a big screen and a big price, so it suits students, writers and people who read work PDFs rather than someone who reads a novel on the bus.\n\n## Good prices to aim for\n\nThese are the prices we'd be happy paying, based on PriceSpy's price history and this month's deals:\n\n- **Kindle 16GB (2024):** under £85 is fair; £79.99 is the lowest it has been.\n- **Kindle 32GB (newest):** £139–£140 is its three-month low.\n- **Kindle Kids (2024):** under £90 is a strong price; it has touched £84.\n- **Kindle Paperwhite Signature Edition:** it was £139.99 earlier in November. At £229.99, wait.\n- **Kindle Scribe Colorsoft:** £439 is £190 under its full price.\n\nAmazon's Black Friday Week runs until Cyber Monday, 30 November. Kindle offers on Amazon usually end on or just after Cyber Monday, and several of the prices above are listed as running until 1 December. After that they tend to go back up until the next Prime event. If a Kindle is on your list, buy it this week.\n\nFree Prime delivery helps if you're buying close to Christmas, and some Amazon deals are for Prime members only. A [Prime free trial](/guides/amazon-prime-free-trial-black-friday-2026/) covers you through December.\n\n## Gifts that cost almost nothing\n\n**Audible.** If the person you're buying for says they never have time to read, audiobooks are the answer. Audible's current offer is £0.99 a month for three months for eligible members, plus a £10 bonus. You can also send an Audible membership as a gift from Amazon. Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) explains what you get and how to cancel.\n\n**Kindle Unlimited.** For a fast reader who gets through several books a month, Kindle Unlimited gives access to a big library of ebooks and some audiobooks for a monthly fee, and new members usually get a free trial. It's worth it for genre fiction fans (thrillers, romance, fantasy); less so for someone who wants this year's prize winners. See our [Kindle Unlimited guide](/guides/kindle-unlimited-free-trial-uk/).\n\nStill deciding between models? Our [Kindle vs Kindle Paperwhite comparison](/guides/kindle-vs-kindle-paperwhite/) goes into the differences, and there are more ideas in our [Christmas gift guides](/christmas-gifts/).\n\n## FAQs\n\n### What is the best Kindle to buy as a gift?\n\nFor most readers, the new Kindle 32GB without ads at £139.99. It's light, has a sharp 300ppi screen and is at its three-month low. On a tighter budget, the 2024 Kindle at £84.99 is still a very good e-reader.\n\n### Can you gift a Kindle book or Audible membership?\n\nYes. Amazon lets you send a Kindle ebook to someone's email address, and Audible memberships can be bought as gifts on Amazon. Both are useful last-minute presents because nothing needs posting.\n\n### Is a Kobo better than a Kindle?\n\nNot better, just different. Kobo suits people who borrow library ebooks or buy from several stores. Kindle suits people who already use Amazon's store or want Kindle Unlimited.\n\n### When will Kindle prices drop again?\n\nAmazon's Kindle deals usually end around Cyber Monday (30 November) and come back at the next big sale, often a spring sale or Prime Day in the summer. If you want one for Christmas, this week is the time to buy.\n\nSee also: [Kindle accessories](/guides/kindle-accessories-uk/)."
+  "body": "## How to choose a gift for someone who loves books\n\n**Do they already have an e-reader?** If they read on a Kindle that's a few years old, an upgrade to the new aluminium Kindle or a Colorsoft is a real step up: faster page turns, a sharper and brighter screen, and USB-C charging. If they've just bought one, don't buy another. A case, a book light or an Audible membership is the better gift.\n\n**Paper or screen?** Some readers will never switch from paper, and that's fine. For them, a clip-on book light is the most useful thing under £10 you can buy, especially for someone who reads in bed next to a partner. A National Book Tokens gift card lets them choose their own books at almost any UK bookshop.\n\n**Kindle or Kobo?** A Kindle is the easy choice for most people: Amazon's store is the biggest, Kindle Unlimited works only on Kindle, and the hardware is excellent. A Kobo makes more sense for someone who borrows ebooks from the library, because Kobo has OverDrive built in, or who buys ebooks from shops other than Amazon. Kindles can now borrow library books in the US but not in the UK.\n\n**Colour or black and white?** Colour E Ink (Kindle Colorsoft, Kobo Clara Colour) is lovely for comics, graphic novels, cookbooks and magazines. For novels, black and white looks slightly sharper and costs less. If they mainly read fiction, save the money.\n\n**Do they write as well as read?** The Kindle Scribe range adds a pen for notes, journalling and marking up documents. It's a big screen and a big price, so it suits students, writers and people who read work PDFs rather than someone who reads a novel on the bus.\n\n## Good prices to aim for\n\nThese are the prices we'd be happy paying, based on PriceSpy's price history and this month's deals:\n\n- **Kindle 16GB (2024):** under £85 is fair; £79.99 is the lowest it has been.\n- **Kindle 32GB (newest):** £139–£140 is its three-month low.\n- **Kindle Kids (2024):** under £90 is a strong price; it has touched £84.\n- **Kindle Paperwhite Signature Edition:** it was £139.99 earlier in November. At £229.99, wait.\n- **Kindle Scribe Colorsoft:** £439 is £190 under its full price.\n\nAfter that they tend to go back up until the next Prime event. If a Kindle is on your list, buy it this week.\n\nFree Prime delivery helps if you're buying close to Christmas, and some Amazon deals are for Prime members only. A [Prime free trial](/guides/amazon-prime-free-trial-black-friday-2026/) covers you through December.\n\n## Gifts that cost almost nothing\n\n**Audible.** If the person you're buying for says they never have time to read, audiobooks are the answer. {{until:2026-12-17|Audible's current offer is £0.99 a month for three months for eligible members, plus a £10 bonus.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} You can also send an Audible membership as a gift from Amazon. Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) explains what you get and how to cancel.\n\n**Kindle Unlimited.** For a fast reader who gets through several books a month, Kindle Unlimited gives access to a big library of ebooks and some audiobooks for a monthly fee, and new members usually get a free trial. It's worth it for genre fiction fans (thrillers, romance, fantasy); less so for someone who wants this year's prize winners. See our [Kindle Unlimited guide](/guides/kindle-unlimited-free-trial-uk/).\n\nStill deciding between models? Our [Kindle vs Kindle Paperwhite comparison](/guides/kindle-vs-kindle-paperwhite/) goes into the differences, and there are more ideas in our [Christmas gift guides](/christmas-gifts/).\n\n## FAQs\n\n### What is the best Kindle to buy as a gift?\n\nFor most readers, the new Kindle 32GB without ads. It's light, has a sharp 300ppi screen and is at its three-month low. On a tighter budget, the 2024 Kindle at £84.99 is still a very good e-reader.\n\n### Can you gift a Kindle book or Audible membership?\n\nYes. Amazon lets you send a Kindle ebook to someone's email address, and Audible memberships can be bought as gifts on Amazon. Both are useful last-minute presents because nothing needs posting.\n\n### Is a Kobo better than a Kindle?\n\nNot better, just different. Kobo suits people who borrow library ebooks or buy from several stores. Kindle suits people who already use Amazon's store or want Kindle Unlimited.\n\n### When will Kindle prices drop again?\n\nIf you want one for Christmas, this week is the time to buy.\n\nSee also: [Kindle accessories](/guides/kindle-accessories-uk/).\n\nNew: [new Kindle: what to do first](/guides/new-kindle-what-to-do-first-uk/)."
 }

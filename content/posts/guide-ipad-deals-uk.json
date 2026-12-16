@@ -1,26 +1,53 @@
 {
   "type": "guide",
   "date": "2026-11-18",
-  "updated": "2026-12-05",
+  "updated": "2026-12-16",
   "slug": "ipad-deals-uk",
   "title": "iPad deals UK: cheapest prices today and which iPad to buy",
-  "seoTitle": "iPad Deals UK Today: iPad 11-inch {{d:0}} on Amazon (Christmas 2026)",
-  "description": "Best iPad deals on Amazon UK, checked {{checked}}: iPad 11-inch (A16, 128GB) {{d:0}}, Apple Pencil USB-C {{d:1}}, plus iPad Air and mini prices.",
+  "seoTitle": "iPad Deals UK Today: Cheapest iPad Prices & Which to Buy",
+  "description": "Best iPad deals on Amazon UK today: iPad 11-inch (A16), iPad Air M4 and iPad Pro prices checked every morning, with the lowest we've recorded.",
   "tags": [
     "apple",
     "tablets",
     "black-friday"
   ],
-  "intro": "**Short answer (checked {{checked}}): the best iPad deal on Amazon is the 11-inch iPad (A16, 128GB) at {{d:0}}.** It's the right iPad for most people. Add the USB-C Apple Pencil for {{d:1}} if they draw or take notes.\n\nGet the iPad Air if you want a faster chip and Apple Pencil Pro support. The daily price bot refreshes the Air, mini and Pro prices on each card every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest new iPad on Amazon is the 11-inch iPad (A16, 128GB) at {{p:B0DZ77X9FQ}}, against £429 from Apple. The biggest saving is on the iPad Air 11-inch (M4, 128GB) at {{p:B0GQVR53CK}}, against £749.**\n\nFor streaming, homework and browsing, buy the iPad. Buy the Air if you'll draw with the Apple Pencil Pro, type on it all day or want it to stay fast for longer.",
   "deals": [
     {
       "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
       "retailer": "Amazon",
-      "price": 399,
+      "price": 409.97,
       "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
-      "verdict": "Best iPad to buy",
+      "verdict": "Best for most people",
       "verdictLevel": "great",
-      "note": "The standard iPad at £399, down from £425.88 last week. Enough for streaming, homework and drawing. Amazon price checked 5 Dec 2026."
+      "note": "Enough for streaming, homework, video calls and drawing with the USB-C Pencil. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPad Air 11-inch (M4, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 669,
+      "url": "https://www.amazon.co.uk/dp/B0GQVR53CK",
+      "verdict": "Biggest saving",
+      "verdictLevel": "great",
+      "note": "Much faster chip, better screen and Apple Pencil Pro support. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPad Air 11-inch (M4, 256GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 769,
+      "url": "https://www.amazon.co.uk/dp/B0GQVJMTYD",
+      "verdict": "More storage",
+      "verdictLevel": "good",
+      "note": "Worth it if you keep films, games or large photo libraries on it. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPad Air 13-inch (M4, 128GB, Wi-Fi)",
+      "retailer": "Amazon",
+      "price": 859,
+      "url": "https://www.amazon.co.uk/dp/B0GQVH75X6",
+      "verdict": "Big screen",
+      "verdictLevel": "good",
+      "note": "The cheaper way to get a 13-inch iPad. Amazon price refreshed every morning."
     },
     {
       "name": "Apple Pencil (USB-C)",
@@ -29,46 +56,26 @@
       "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
       "verdict": "Add-on",
       "verdictLevel": "good",
-      "note": "Works with the A16 iPad. The cheapest Apple Pencil. Amazon price checked 5 Dec 2026."
-    },
-    {
-      "name": "Apple iPad Air 11-inch (M4, 256GB, Wi-Fi)",
-      "retailer": "Amazon",
-      "price": 769.0,
-      "was": 849,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+Air+11-inch+M4+256GB",
-      "verdict": "Cheaper now",
-      "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £769.00, down from £804.97 when we last checked. About £44 off. The Air is the one to choose for drawing, note-taking with the Apple Pencil Pro, or using it with a keyboard as a laptop stand-in."
-    },
-    {
-      "name": "Apple iPad Air 13-inch (M4, 128GB, Wi-Fi)",
-      "retailer": "Amazon",
-      "price": 859.0,
-      "was": 949,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+Air+13-inch+M4+128GB",
-      "verdict": "Cheaper now",
-      "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £859.00, down from £900.00 when we last checked. £49 off the big-screen Air. A cheaper way to get a 13-inch iPad than the Pro, but 128GB fills up quickly if you edit photos or video."
-    },
-    {
-      "name": "Apple iPad mini (A17 Pro, 128GB, Wi-Fi)",
-      "retailer": "Amazon",
-      "price": 599,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+mini+A17+Pro+128GB",
-      "verdict": "Wait for BF",
-      "verdictLevel": "wait",
-      "note": "The previous iPad mini, now £100 less than the new A20 Pro model (£699). It has sold for £399 before, so as stock clears it could get much cheaper. Wait if you can."
+      "note": "The cheapest Apple Pencil, and it works with the A16 iPad. Amazon price refreshed every morning."
     },
     {
       "name": "Apple iPad Pro 11-inch (M5, 1TB, Wi-Fi)",
       "retailer": "Amazon",
-      "price": 1799.0,
-      "url": "https://www.amazon.co.uk/s?k=Apple+iPad+Pro+11-inch+M5+1TB",
-      "verdict": "Price went up",
+      "price": 1799,
+      "url": "https://www.amazon.co.uk/dp/B0FWD7HHW5",
+      "verdict": "For creative work",
+      "verdictLevel": "good",
+      "note": "OLED screen and the fastest chip. Overkill for most people. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPad mini (A17 Pro, 128GB) (Renewed)",
+      "retailer": "Amazon",
+      "price": 419,
+      "url": "https://www.amazon.co.uk/dp/B0FH2X4BHH",
+      "verdict": "Renewed only",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £1799.00, up from £1649.00 when we last checked, so wait for a drop unless you need it for Christmas. The biggest iPad saving we found, at £150 off. Only worth it if you need a lot of storage and the OLED screen for creative work; the smaller Pro models are only £12 to £36 off."
+      "note": "Amazon's listing for this older mini is refurbished, not new. Fine if you're happy with that; check the seller and the guarantee. Amazon price refreshed every morning."
     }
   ],
-  "body": "## Which iPad should you buy?\n\nApple sells four iPads. In order of price:\n\n- **iPad (A16), from £429:** the default choice. An 11-inch screen, a chip that copes easily with streaming, video calls, schoolwork and most games, and support for the USB-C Apple Pencil. It doesn't run Apple Intelligence, which matters less than the marketing suggests.\n- **iPad mini, from £699 (new A20 Pro model):** the 8.3-inch iPad. Great for reading, travel and one-handed use. The previous A17 Pro mini is still on sale for £100 less.\n- **iPad Air (M4), from £749 (11-inch) or £949 (13-inch):** a much faster chip, Apple Pencil Pro and Magic Keyboard support, and a 13-inch option. Choose this if you'll draw, take handwritten notes or use it like a laptop.\n- **iPad Pro (M5), from £1,199:** OLED screen, the fastest chip and the thinnest design. Brilliant, but overkill unless you edit video or create art professionally.\n\nIf you're buying for a child, a grandparent or the sofa, get the basic iPad. Spend the difference on a case and, if needed, more storage.\n\n## What's a good price?\n\nApple raised UK iPad prices on 25 June 2026: the basic iPad went from £329 to £429, the iPad Air 11-inch from £599 to £749 and the iPad Pro 11-inch from £999 to £1,199. So older 'lowest ever' prices, like the basic iPad's £299, came before the rise and probably won't return.\n\nTarget prices for Black Friday:\n\n- **iPad (A16) 128GB:** £399 is fair; **under £379 is good.**\n- **iPad Air 11-inch (M4) 128GB:** anything **under £700** would be a strong deal.\n- **iPad mini (A17 Pro):** the outgoing model is the one most likely to get a big cut as stock clears. **Under £499** is good.\n- **iPad Pro (M5):** discounts of £100 or more are rare. Take £150 off if you were buying anyway.\n\nBe careful with old models. One retailer was selling the 2021 iPad (10.2-inch) for £389 this week. That's almost the same money as the current A16 iPad, which has a newer chip, a bigger screen and USB-C. Skip it.\n\n## When do iPad prices drop?\n\nThe big three dates are Amazon's Prime Day in July, Amazon's Prime Big Deal Days in October and Black Friday. Amazon's Black Friday Week runs from 19 to 30 November 2026, and Amazon usually leads on iPad prices, with John Lewis, Currys and Argos often matching. Apple's own store rarely discounts, although its Black Friday event usually offers a gift card with purchases.\n\nSee our [Amazon Black Friday 2026 guide](/guides/amazon-black-friday-2026-uk/) for dates and Prime tips, and [every Black Friday 2026 guide](/black-friday/) for other brands. Buying for an Apple fan? Our [AirPods Pro deals guide](/guides/airpods-pro-deals-uk/) and [Apple Watch deals guide](/guides/apple-watch-deals-uk/) have today's prices.\n\n## iPad FAQs\n\n### Is the basic iPad good enough?\n\nFor most people, yes. It handles streaming, browsing, email, video calls, homework and most games without trouble. You only need the Air or Pro for drawing with the Pencil Pro, heavy multitasking or video editing.\n\n### Should I buy the Wi-Fi or cellular iPad?\n\nWi-Fi for almost everyone. You can share your phone's connection when you're out. Cellular models cost extra and need their own data plan.\n\n### How much storage do I need?\n\n128GB is enough if you mostly stream. Go for 256GB if you download a lot of films for trips, keep a big photo library on the iPad or play large games.\n\n### Will iPads be cheaper on Black Friday?\n\nProbably a little. Discounts so far are £30 to £50 on most models, and last year's bigger cuts came before Apple's June price rise. The outgoing iPad mini is the model most likely to see a large drop.\n\n### Do I need Prime for Amazon's iPad deals?\n\nNot usually, as iPad deals at Amazon are normally open to everyone. Prime still gets you free next-day delivery; our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) explains how to time the trial.\n\nMore: [iPad vs iPad mini](/guides/ipad-vs-ipad-mini-uk/), [Apple Pencil deals](/guides/apple-pencil-deals-uk/), [Apple deals today](/guides/apple-deals-uk/).\n\nEvery Apple product we track, with today's price: [Apple deals today](/brand/apple/).\n\nMore: [iPad vs iPad Air](/guides/ipad-vs-ipad-air-uk/), [iPad vs Samsung Galaxy Tab](/guides/ipad-vs-samsung-galaxy-tab-uk/).\n\nSee also: [iPad accessories](/guides/ipad-accessories-uk/), [iPad vs MacBook Air](/guides/ipad-vs-macbook-air-uk/), [Apple Pencil vs Logitech Crayon](/guides/apple-pencil-vs-logitech-crayon-uk/), [best iPad for students](/guides/best-ipad-for-students-uk/)."
+  "body": "## Which iPad should you buy?\n\n- **iPad (A16):** the one to get for a child, a grandparent or the sofa. Spend the difference on a case.\n- **iPad Air (M4):** for drawing, handwritten notes, or using it with a keyboard like a laptop.\n- **iPad mini:** for reading and travel. The current model is the A20 Pro version, from £699 at Apple. The older A17 Pro mini is mostly refurbished now.\n- **iPad Pro (M5):** for people who edit video or draw for a living.\n\n## What's a good iPad price right now?\n\nApple raised UK iPad prices on 25 June 2026: the basic iPad went from £329 to £429, the 11-inch Air from £599 to £749 and the 11-inch Pro from £999 to £1,199. Lowest-ever prices from before then, such as £299 for the basic iPad, are unlikely to return.\n\nWhat each has cost on Amazon at our daily checks:\n\n- **iPad (A16, 128GB):** {{range:B0DZ77X9FQ}}. Under £400 is a good price.\n- **iPad Air 11-inch (M4, 256GB):** {{range:B0GQVJMTYD}}.\n- **iPad Air 13-inch (M4, 128GB):** {{range:B0GQVH75X6}}.\n- **iPad Pro 11-inch (M5, 1TB):** {{range:B0FWD7HHW5}}.\n\nWatch out for the 2021 iPad (10.2-inch) at close to £400. The A16 iPad has a newer chip, a bigger screen and USB-C for about the same money.\n\n## Buy now or wait for Boxing Day?\n\nIf it's a present, buy now and check the delivery date before you pay. If it's for you, it's fine to wait until 26 December, but expect around £30 off at most on the basic iPad. Our [Boxing Day Apple prices](/guides/boxing-day-apple-deals-uk/) page has the figures to beat.\n\n## iPad FAQs\n\n### What is the cheapest iPad in the UK today?\n\nThe iPad 11-inch (A16, 128GB) at {{p:B0DZ77X9FQ}} on Amazon is the cheapest new iPad we track. Refurbished models cost less but come with a shorter guarantee.\n\n### Is the basic iPad good enough?\n\nFor most people, yes. It handles streaming, email, video calls, homework and most games. You only need the Air or Pro for the Apple Pencil Pro, heavy multitasking or video editing.\n\n### How much storage do I need on an iPad?\n\n128GB is enough if you mostly stream. Go for 256GB if you download films for trips or play large games.\n\n### Will iPads be cheaper on Boxing Day?\n\nA little, perhaps. Amazon's price for the basic iPad has been {{range:B0DZ77X9FQ}}. A bigger cut is unlikely since Apple's price rise in June.\n\n### Do students get money off an iPad?\n\nApple has education prices for students and teachers all year, so compare them with Amazon's price. [Prime Student](/guides/prime-student-uk/) gives six months of free delivery.\n\nMore: [iPad vs iPad mini](/guides/ipad-vs-ipad-mini-uk/), [iPad vs iPad Air](/guides/ipad-vs-ipad-air-uk/), [iPad vs Samsung Galaxy Tab](/guides/ipad-vs-samsung-galaxy-tab-uk/), [iPad vs MacBook Air](/guides/ipad-vs-macbook-air-uk/), [best iPad for students](/guides/best-ipad-for-students-uk/), [iPad accessories](/guides/ipad-accessories-uk/), [Apple Pencil deals](/guides/apple-pencil-deals-uk/), [Apple Pencil vs Logitech Crayon](/guides/apple-pencil-vs-logitech-crayon-uk/), [Apple deals today](/guides/apple-deals-uk/), [every Apple price we track](/brand/apple/)."
 }

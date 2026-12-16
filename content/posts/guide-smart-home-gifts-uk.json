@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-30",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "slug": "smart-home-gifts-uk",
   "title": "Smart home gifts UK 2026: the best doorbells, cameras and gadgets",
   "seoTitle": "Smart Home Gifts for Christmas 2026 UK: Best Buys",
@@ -12,7 +12,7 @@
     "amazon-devices",
     "christmas"
   ],
-  "intro": "**Short answer (checked {{checked}}): the best smart home gift this Christmas is the Ring Battery Video Doorbell 2K with an Indoor Camera Plus at {{d:0}} on Amazon. The cheapest good gift is the Blink Outdoor 4 and Wired Doorbell bundle at {{d:1}}.** Amazon cut its own devices again on 11 December, so Ring, Blink and Fire TV are close to their Black Friday prices; Echo speakers are not in the sale.\n\n- **Best overall:** Ring Battery Video Doorbell 2K + Indoor Camera Plus, {{d:0}}\n- **Best cheap:** Blink Outdoor 4 + Wired Doorbell, {{d:1}}\n- **Stocking filler:** Fire TV Stick 4K Select, {{d:2}}\n- **No subscription:** Aqara G5 Pro, {{d:7}}\n\nAmazon cards are re-checked every morning and show today's price if it has changed.",
+  "intro": "**Short answer (checked {{checked}}): the best smart home gift this Christmas is the Ring Battery Video Doorbell 2K with an Indoor Camera Plus at {{d:0}} on Amazon. The cheapest good gift is the Blink Outdoor 4 and Wired Doorbell bundle at {{d:1}}.** Amazon cut its own devices again on 11 December, so Ring, Blink and Fire TV are close to their Black Friday prices; Echo speakers are not in the sale.\n\n- **Best overall:** Ring Battery Video Doorbell 2K + Indoor Camera Plus, {{d:0}}\n- **Best cheap:** Blink Outdoor 4 + Wired Doorbell, {{d:1}}\n- **Stocking filler:** Fire TV Stick 4K Select, {{d:2}}\n- **No subscription:** Aqara G5 Pro, {{d:7}}\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "Ring Battery Video Doorbell 2K + Indoor Camera Plus",
@@ -21,7 +21,8 @@
       "url": "https://www.amazon.co.uk/dp/B0GTZJCSK5",
       "verdict": "Best overall",
       "verdictLevel": "great",
-      "note": "£44.99 at Amazon on 12 December, down from £119.99 earlier in the week. A no-wiring video doorbell with an indoor camera thrown in; see our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/)."
+      "note": "£44.99 at Amazon on 12 December, down from £119.99 earlier in the week. A no-wiring video doorbell with an indoor camera thrown in; see our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/).",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Blink Outdoor 4 camera + Blink Wired Doorbell 2K+",
@@ -30,7 +31,8 @@
       "url": "https://www.amazon.co.uk/dp/B0H8D2BZFN",
       "verdict": "Cheapest kit",
       "verdictLevel": "great",
-      "note": "£24.99 at Amazon on 12 December. A video doorbell and an outdoor camera for the price of a takeaway; recordings need a Blink plan or a Sync Module."
+      "note": "£24.99 at Amazon on 12 December. A video doorbell and an outdoor camera for the price of a takeaway; recordings need a Blink plan or a Sync Module.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Amazon Fire TV Stick 4K Select",
@@ -39,7 +41,8 @@
       "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Select",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£21.99 at Amazon on 12 December, down from £64.99 until Thursday. Makes an older TV smart, with Alexa on the remote; more in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
+      "note": "£21.99 at Amazon on 12 December, down from £64.99 until Thursday. Makes an older TV smart, with Alexa on the remote; more in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/).",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Ring Indoor Camera (2nd gen), 2-pack",
@@ -48,7 +51,8 @@
       "url": "https://www.amazon.co.uk/dp/B0C22B3M2J",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£34.99 at Amazon on 12 December, down from £69.99. Two plug-in cameras for keeping an eye on pets or a hallway, with a privacy cover."
+      "note": "£34.99 at Amazon on 12 December, down from £69.99. Two plug-in cameras for keeping an eye on pets or a hallway, with a privacy cover.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Ring Floodlight Cam Wired Plus",
@@ -57,7 +61,8 @@
       "url": "https://www.amazon.co.uk/dp/B08F6M24HK",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£69.99 at Amazon on 12 December, down from £159.99 earlier in the week. Bright floodlights and a camera for a drive or garden; needs wiring to an outdoor light point."
+      "note": "£69.99 at Amazon on 12 December, down from £159.99 earlier in the week. Bright floodlights and a camera for a drive or garden; needs wiring to an outdoor light point.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Ring Indoor Cam Pan-Tilt 2K",
@@ -66,7 +71,8 @@
       "url": "https://www.amazon.co.uk/s?k=Ring+Pan-Tilt+Indoor+Cam+2K",
       "verdict": "Pet camera",
       "verdictLevel": "good",
-      "note": "£59.99 at Amazon on 12 December (not in the sale). Turns to follow movement around a room; the Indoor Camera 2-pack below is cheaper if you don't need it to pan."
+      "note": "£59.99 at Amazon on 12 December (not in the sale). Turns to follow movement around a room; the Indoor Camera 2-pack below is cheaper if you don't need it to pan.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Apple AirTag 4-pack",
@@ -75,7 +81,8 @@
       "url": "https://www.amazon.co.uk/s?k=Apple+AirTag+4+pack",
       "verdict": "iPhone users",
       "verdictLevel": "good",
-      "note": "£77 at Amazon on 12 December, about £19 a tag. For keys, bags and suitcases; works only with an iPhone."
+      "note": "£77 at Amazon on 12 December, about £19 a tag. For keys, bags and suitcases; works only with an iPhone.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Aqara G5 Pro Wi-Fi outdoor camera",
@@ -84,7 +91,8 @@
       "url": "https://www.amazon.co.uk/s?k=Aqara+G5+Pro+outdoor+camera+wifi",
       "verdict": "No subscription",
       "verdictLevel": "good",
-      "note": "£139.99 at Amazon on 12 December. Records to a memory card as well as the cloud, so there's no monthly fee, and works with Alexa, Google and Apple Home."
+      "note": "£139.99 at Amazon on 12 December. Records to a memory card as well as the cloud, so there's no monthly fee, and works with Alexa, Google and Apple Home.",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Roborock Qrevo S Pro robot vacuum and mop",
@@ -93,7 +101,8 @@
       "url": "https://www.amazon.co.uk/s?k=Roborock+Qrevo+S+Pro",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£319.99 at Amazon on 12 December. Vacuums and mops, then empties and washes itself in the dock; more in our [robot vacuum deals](/guides/robot-vacuum-deals-uk/)."
+      "note": "£319.99 at Amazon on 12 December. Vacuums and mops, then empties and washes itself in the dock; more in our [robot vacuum deals](/guides/robot-vacuum-deals-uk/).",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Segway Navimow i208 robot lawn mower",
@@ -102,7 +111,8 @@
       "url": "https://www.amazon.co.uk/s?k=Segway+Navimow+i208",
       "verdict": "Big present",
       "verdictLevel": "good",
-      "note": "£999 at Amazon on 12 December (it was £1,128 a week ago). Mows without a boundary wire, using GPS and a camera; for a lawn up to about 800m²."
+      "note": "£999 at Amazon on 12 December (it was £1,128 a week ago). Mows without a boundary wire, using GPS and a camera; for a lawn up to about 800m².",
+      "pricedOn": "2026-12-12"
     },
     {
       "name": "Amazon Echo Dot Max",
@@ -111,8 +121,9 @@
       "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Dot+Max",
       "verdict": "Full price",
       "verdictLevel": "wait",
-      "note": "£119.99 at Amazon on 12 December, back at full price (it was £49.99 on Cyber Monday). Get it only if it's the present; otherwise wait for Amazon's next sale."
+      "note": "£119.99 at Amazon on 12 December, back at full price (it was £49.99 on Cyber Monday). Get it only if it's the present; otherwise wait for Amazon's next sale.",
+      "pricedOn": "2026-12-12"
     }
   ],
-  "body": "## How to choose a smart home gift\n\n**Check which assistant they use.** Most homes have Alexa (Echo speakers), Google (Nest) or Apple (HomePod or an iPhone). Ring, Blink and Echo are Amazon brands and work best with Alexa. Aqara works with all three. AirTags only work with an iPhone.\n\n**Think about monthly fees.** Ring and Blink cameras work without a plan, but to keep and replay recordings you need Ring Home or a Blink subscription, usually a few pounds a month. The Aqara G5 Pro can record to a memory card, so it doesn't need one. Mention it in the card so the gift doesn't come with a surprise bill.\n\n**Renting or owning?** Battery doorbells (Ring Battery 2K) and plug-in cameras need no drilling into wiring, so they suit renters and students. Wired doorbells need an existing doorbell transformer.\n\n## The best smart home gifts by budget\n\n**Under £50.** The **Blink Outdoor 4 + Wired Doorbell** (£24.99) is a full starter kit. The **Fire TV Stick 4K Select** (£21.99) makes an older TV smart. The **Ring Indoor Camera 2-pack** (£34.99) watches pets or the hallway, and the **Ring Battery Doorbell 2K + Indoor Camera Plus** (£44.99) is our best overall. An Echo comes with free music too: Amazon Music Unlimited is 3 months free for new subscribers until 11 January 2027 (see our [Amazon Music Unlimited free trial guide](/guides/amazon-music-unlimited-free-trial-uk/)).\n\n**£50 to £150.** The **Ring Floodlight Cam Wired Plus** (£69.99) lights up a drive or garden. The **AirTag 4-pack** (£77) suits anyone who loses keys. The **Aqara G5 Pro** (£139.99) is the outdoor camera for someone who doesn't want another subscription. The **Echo Dot Max** is back to £119.99, so we'd wait for the next sale unless it's on their list.\n\n**£150 and up.** The **Roborock Qrevo S Pro** (£319.99) is a robot vacuum that mops and cleans itself. The **Segway Navimow i208** (£999) cuts the lawn by itself, with no wire to bury.\n\n## Is now a good time to buy?\n\nFor Ring, Blink and Fire TV, yes: Amazon cut them on 11 December to around their Black Friday prices. Echo speakers and the Ring Pan-Tilt camera are at full price. Check the delivery date on the product page, and see our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/).\n\nFor more cameras and doorbells, see our [home security deals](/guides/home-security-deals-uk/) and [Echo deals](/guides/echo-dot-deals-uk/). Our [Christmas gift guides](/christmas-gifts/) cover everyone else on your list.\n\n### What is a good smart home gift?\n\nA video doorbell is the most useful: the Ring Battery Video Doorbell 2K with an Indoor Camera Plus is £44.99 on Amazon (12 December). For under £30, the Blink Outdoor 4 and Wired Doorbell bundle is £24.99.\n\n### Do Ring and Blink cameras need a subscription?\n\nNo, they work without one and send live alerts. To save and replay recordings you need a Ring Home or Blink plan. The Aqara G5 Pro can record to a memory card instead.\n\n### Which smart home gift works with an iPhone?\n\nAirTags need an iPhone. The Aqara G5 Pro works with Apple Home. Ring, Blink and Echo devices work with an iPhone through their apps, but use Alexa rather than Siri.\n\n### Is a smart doorbell a good gift for a renter?\n\nYes, if it runs on a battery. The Ring Battery Video Doorbell 2K needs no wiring and can be taken to the next home. Check the tenancy agreement before drilling into the door frame.\n\n### Will these prices last until Christmas?\n\nNot necessarily. Amazon's device cuts often run for a week or two, and prices move daily. We re-check every card each morning; if it's a present, buying now is the safe choice.\n\nSee also: [Roborock vs Dreame](/guides/roborock-vs-dreame-uk/), [sunrise alarm clocks](/guides/sunrise-alarm-clock-deals-uk/)."
+  "body": "## How to choose a smart home gift\n\n**Check which assistant they use.** Most homes have Alexa (Echo speakers), Google (Nest) or Apple (HomePod or an iPhone). Ring, Blink and Echo are Amazon brands and work best with Alexa. Aqara works with all three. AirTags only work with an iPhone.\n\n**Think about monthly fees.** Ring and Blink cameras work without a plan, but to keep and replay recordings you need Ring Home or a Blink subscription, usually a few pounds a month. The Aqara G5 Pro can record to a memory card, so it doesn't need one. Mention it in the card so the gift doesn't come with a surprise bill.\n\n**Renting or owning?** Battery doorbells (Ring Battery 2K) and plug-in cameras need no drilling into wiring, so they suit renters and students. Wired doorbells need an existing doorbell transformer.\n\n## The best smart home gifts by budget\n\n**Under £50.** The **Blink Outdoor 4 + Wired Doorbell** is a full starter kit. The **Fire TV Stick 4K Select** makes an older TV smart. The **Ring Indoor Camera 2-pack** watches pets or the hallway, and the **Ring Battery Doorbell 2K + Indoor Camera Plus** is our best overall. An Echo comes with free music too: Amazon Music Unlimited is 3 months free for new subscribers until 11 January 2027 (see our [Amazon Music Unlimited free trial guide](/guides/amazon-music-unlimited-free-trial-uk/)).\n\n**£50 to £150.** The **Ring Floodlight Cam Wired Plus** lights up a drive or garden. The **AirTag 4-pack** suits anyone who loses keys. The **Aqara G5 Pro** is the outdoor camera for someone who doesn't want another subscription. The **Echo Dot Max** is back to £119.99, so we'd wait for the next sale unless it's on their list.\n\n**£150 and up.** The **Roborock Qrevo S Pro** is a robot vacuum that mops and cleans itself. The **Segway Navimow i208** cuts the lawn by itself, with no wire to bury.\n\n## Is now a good time to buy?\n\nFor Ring, Blink and Fire TV, yes: Amazon cut them on 11 December to around their Black Friday prices. Echo speakers and the Ring Pan-Tilt camera are at full price. Check the delivery date on the product page, and see our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/).\n\nFor more cameras and doorbells, see our [home security deals](/guides/home-security-deals-uk/) and [Echo deals](/guides/echo-dot-deals-uk/). Our [Christmas gift guides](/christmas-gifts/) cover everyone else on your list.\n\n### What is a good smart home gift?\n\nA video doorbell is the most useful: the Ring Battery Video Doorbell 2K with an Indoor Camera Plus is £44.99 on Amazon (12 December). For under £30, the Blink Outdoor 4 and Wired Doorbell bundle is £24.99.\n\n### Do Ring and Blink cameras need a subscription?\n\nNo, they work without one and send live alerts. To save and replay recordings you need a Ring Home or Blink plan. The Aqara G5 Pro can record to a memory card instead.\n\n### Which smart home gift works with an iPhone?\n\nAirTags need an iPhone. The Aqara G5 Pro works with Apple Home. Ring, Blink and Echo devices work with an iPhone through their apps, but use Alexa rather than Siri.\n\n### Is a smart doorbell a good gift for a renter?\n\nYes, if it runs on a battery. The Ring Battery Video Doorbell 2K needs no wiring and can be taken to the next home. Check the tenancy agreement before drilling into the door frame.\n\n### Will these prices last until Christmas?\n\nNot necessarily. Amazon's device cuts often run for a week or two, and prices move daily. We re-check every card each morning; if it's a present, buying now is the safe choice.\n\nSee also: [Roborock vs Dreame](/guides/roborock-vs-dreame-uk/), [sunrise alarm clocks](/guides/sunrise-alarm-clock-deals-uk/).\n\nNew: [cheapest way to keep warm in 2027](/guides/cheapest-way-to-keep-warm-uk/)."
 }

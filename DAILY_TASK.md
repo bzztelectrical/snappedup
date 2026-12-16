@@ -172,3 +172,12 @@ Finish with a 4-line summary: daily post title, guide written and guides refresh
 **PINTEREST: 1 PIN A DAY (owner 4 Dec).** One pin each morning for the day's biggest trend or newest guide (pinterest/pin.py, single-pin flow in PINTEREST.md). 30 days to 4 Dec: 55 impressions, 2 outbound clicks.
 
 **REQUEST INDEXING (29 Nov):** after any trending page is refreshed or published, open Google Search Console (search.google.com/u/1/search-console, property snappedupdeals.co.uk), paste the page URL into the top "Inspect any URL" box and click "Request indexing". Do the day's trend pages in one sitting. Read STRATEGY.md before every daily and weekly review.
+
+**LEAK AUDIT + NEW TOKENS (weekly run, 16 Dec).** After every build run `python3 tools/leak_audit.py` and fix what it lists for pages you touched.
+- `{{range:ASIN}}`: what this exact product has cost on our daily checks ("between £175 and £189 since 7 December"). Use on sale and product pages.
+- `{{until:YYYY-MM-DD|text up to that day|text after}}`: for anything with an end date. Cards take `"until"` / `"from"` dates.
+- Prices in a guide's intro written as {{p:ASIN}} or {{d:N}} are turned into Amazon links by the builder: always use tokens there, never typed prices.
+- Cards must use /dp/ASIN links. Cards on sign-up pages (Audible, Prime, KU) are left alone by the live-price script.
+- `"pricedOn": "YYYY-MM-DD"` on a card dates a price you didn't re-check when you bump `updated`. `"archived": "<date>"` noindexes an expired page.
+- seoTitle: 60 characters or fewer, search phrase first. The builder trims longer ones, but write them short.
+- 18 Dec: check the Audible pages switched to the free-trial wording. 25 Dec: check the homepage switched to the sales.

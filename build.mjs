@@ -152,8 +152,12 @@ function amzAttr(d) {
   if (!/amazon\.co\.uk/.test(u) && !/^amazon$/i.test(d.retailer || "")) return "";
   const m = u.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
   if (m) return ` data-asin="${esc(m[1].toUpperCase())}"`;
+  if (d.noLive) return ' data-amz="search"'; // the live match was a different product: keep our own link and price
   let q = "";
   try { q = new URL(u).searchParams.get("k") || ""; } catch {}
+  // 16 Dec leak: sign-up and landing pages (Audible, Prime, Kindle Unlimited, /deals) aren't products. Searching Amazon for the card's
+  // name made the page script swap the £20 Audible bounty button for a product link ("Audible Standard" matched a CO detector).
+  if (!q && /amazon\.co\.uk/.test(u)) return ' data-amz="page"';
   if (!q) q = String(d.name || "").replace(/\([^)]*\)/g, " ");
   q = q.replace(/[+]/g, " ").replace(/\s+/g, " ").trim();
   return q ? ` data-q="${esc(q)}"` : "";
@@ -202,14 +206,14 @@ function earns(raw) {
   return Object.entries(site.affiliate?.awinMerchants || {}).some(([d, id]) => id && h.endsWith(d));
 }
 function quickPicks(list = []) {
-  if (!list || list.length < 4) return "";
+  if (!list || list.length < 2) return ""; // 16 Dec: was 4, so 39 guides (incl. Fire TV, AirTag, Apple Pencil landers) had no Amazon button above the fold
   // Leak fix (growth 25 Nov): within a verdict level, picks that earn (Amazon, Awin partners) come before shops that don't,
   // and a non-earning pick gets an "or compare on Amazon" link so the three most-clicked buttons on a page can still pay.
   const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1);
   const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
   const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare on Amazon</a>` : ""; };
   const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
-  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above. <a href="#deals">See all ${list.length} picks ↓</a></p></aside>`;
+  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
 }
 
 // Bounty ads (owner 2 Dec: "show adverts … that link to the amazon bounties, so we can get revenue from that too").
@@ -220,7 +224,7 @@ function bountyFor(p, skipIds = []) {
   const hay = [p.slug, ...(p.tags || [])].join(" ");
   const raw = JSON.stringify(p.deals || []);
   for (const b of site.bountyAds || []) {
-    if (skipIds.includes(b.id) || !b.until || b.until < todayUK) continue;
+    if (skipIds.includes(b.id) || (b.from && b.from > todayUK) || !b.until || b.until < todayUK) continue;
     if ((b.exclude || []).some((x) => p.slug.includes(x))) continue;
     const any = (b.match || []).includes("*");
     if (!any && !(b.id === "audible" && p.type === "daily") && !(b.match || []).some((x) => hay.includes(x))) continue;
@@ -438,7 +442,7 @@ ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
   <div class="wrap">
     <p class="foot-brand">Snapped Up</p>
     <p>${esc(site.tagline)}</p>
-    <p class="foot-links foot-popular">Popular: <a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a> · <a href="/brands/">Deals by brand</a></p>
+    <p class="foot-links foot-popular">Popular: ${XMAS ? "" : `<a href="/guides/what-to-buy-with-amazon-gift-card-uk/">Spend an Amazon gift card</a> · <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales</a> · <a href="/guides/january-sales-2027-uk/">January sales</a> · <a href="/guides/cheapest-way-to-keep-warm-uk/">Keep warm for less</a> · `}<a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a> · <a href="/brands/">Deals by brand</a></p>
     <p class="foot-links"><a href="/disclosure/">Affiliate disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
     <p class="small">As an Amazon Associate, Snapped Up earns from qualifying purchases. Prices and availability change quickly, so always check the retailer's page before you buy.</p>
   </div>
@@ -488,6 +492,10 @@ ${body.includes('class="sticky-amz"') ? "" : stickyAmazon(null)}
 </html>`;
 }
 
+const todayUK = process.env.BUILD_DATE || new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" }); // BUILD_DATE=2026-12-26 previews a later day
+
+const XMAS = todayUK <= "2026-12-24";
+
 // ---------- load content ----------
 const readJsonDir = (dir) =>
   fs.existsSync(dir)
@@ -517,6 +525,15 @@ for (const p of posts) {
   let live = {};
   try { live = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
   const fresh = new Date(Date.now() - 2 * 864e5).toISOString();
+  // 16 Dec growth run. match(): share of the card name's own words found in the title of the Amazon listing we priced.
+  const toks = (t) => [...new Set(String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/\([^)]*\)/g, " ").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !/^(the|and|for|with|new|in|of|uk|amazon|apple|set|pack|inch|gen|generation|newest|latest|edition)$/.test(w)))];
+  const match = (name, title) => { const a = toks(name), t = " " + toks(title).join(" ") + " "; return a.length ? a.filter((w) => t.includes(w.length > 3 ? w : ` ${w} `)).length / a.length : 0; };
+  const PART = /\b(case|cover|strap|band|filter|charger|cable|protector|mount|stand|remote|blade|paddle)s?\b[^|]{0,40}\b(for|compatible)\b|\breplacement\b|\brefills?\b|compatible with/i;
+  // Same family, different product: the listing names a variant the card doesn't (Scribe → Scribe Colorsoft, Ally → Ally X, 50ml → 80ml).
+  const VAR = /\b(colorsoft|signature|max|pro|ultra|mini|xl|air|x|kids|scribe|paperwhite|se|cellular)\b(?!-)/g;
+  const ml = (t) => (String(t).match(/\b(\d+)\s?ml\b/i) || [])[1];
+  const variant = (name, title) => { const n = String(name).toLowerCase(), t = String(title).toLowerCase().split(/ with |,|\||:| – /)[0]; return [...t.matchAll(VAR)].some((x) => !new RegExp(`\\b${x[0]}\\b`).test(n)) || !!(ml(name) && ml(title) && ml(name) !== ml(title)); };
+  let toProduct = 0, frozen = 0, renewed = 0;
   const key = (d) => { const a = amzAttr(d).match(/data-(asin|q)="([^"]*)"/); return a ? `${a[1]}=${a[2].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")}` : null; };
   let n = 0;
   for (const p of posts) {
@@ -525,38 +542,85 @@ for (const p of posts) {
       if (d.soldOut || typeof d.price !== "number") continue;
       const k = key(d), L = k && live[k];
       if (!L || !(L.at > fresh) || !(L.p > 0)) continue;
-      const q = L.p / d.price;
+      const q = L.p / d.price, byId = k.startsWith("asin="), m = match(d.name, L.title || ""), part = PART.test(L.title || "") && !PART.test(d.name);
+      // Amazon's listing is second-hand but the card didn't say so (iPad mini on our #1 page): say it and rank it last.
+      if (/\brenewed\b|refurb|\(Re(n[a-z]*)?\)?$/i.test(L.title || "") && !/renewed|refurb/i.test(d.name) && (byId || m >= 0.6)) { d.name += " (Renewed)"; d.renewedCard = true; renewed++; }
+      // A search key whose top result isn't this product tells us nothing about this card: no new price, no "checked" tick.
+      if (!byId && (m < 0.5 || part || variant(d.name, L.title || ""))) { frozen++; d.noLive = true; if (process.env.DEBUG_MATCH) console.log("REJ", p.slug, "|", d.name, "|", d.price, "|", L.p, "|", L.title); continue; }
+      // Search-link card whose top result is clearly this product: send the buyer to the product page, not a results page.
+      if (!byId && L.asin && !d.renewedCard && ((m >= 0.8 && q > 0.4 && q < 2.5) || (m >= 0.95 && q > 0.15 && q < 6))) { d.url = `https://www.amazon.co.uk/dp/${L.asin}`; toProduct++; if (process.env.DEBUG_MATCH) console.log("ASIN", d.name, "|", d.price, "|", L.p, "|", L.title); }
       const day = new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" });
       d.checked = day;
       const iso = new Date(L.at).toISOString().slice(0, 10); if (!p.pricesChecked || iso > p.pricesChecked) p.pricesChecked = iso;
-      if (q <= 0.4 || q >= 4 || Math.abs(L.p - d.price) / d.price <= 0.03) continue;
+      if (d.renewedCard) { d.verdict = "Renewed only"; d.verdictLevel = "wait"; }
+      // Outside 0.4–4x we only believe the price when the product ID is exact (the old blanket guard hid real cuts: Fire TV Stick HD £59.99 → £19.99).
+      if ((q <= 0.4 || q >= 4) && !(m >= (byId ? 0.6 : 0.95) && q > 0.15 && q < 6)) { delete d.checked; d.noLive = true; frozen++; if (process.env.DEBUG_MATCH) console.log("FRZ", p.slug, "|", d.name, "|", d.price, "|", L.p, "|", L.title); continue; }
+      if (Math.abs(L.p - d.price) / d.price <= 0.03) { d.price = L.p; if (d.was && d.was <= L.p) delete d.was; continue; } // 16 Dec: show Amazon's exact price (the #1 page said £399 with a 'checked' tick while Amazon was £409.97)
       const old = d.price, up = L.p > old;
       d.price = L.p;
       if (d.was && L.p >= d.was * 0.97) delete d.was;
       d.verdict = up ? "Price went up" : "Cheaper now";
       d.verdictLevel = up ? "wait" : "great";
+      if (d.renewedCard) { d.verdict = "Renewed only"; d.verdictLevel = "wait"; }
       d.liveNote = `Amazon price on ${day}: £${L.p.toFixed(2)}, ${up ? "up" : "down"} from £${old.toFixed(2)} when we wrote this.`;
       n++;
     }
   }
-  if (n) console.log(`daily prices: ${n} cards updated`);
+  // Leak fix 16 Dec: a price we could not re-check is dated on the card, not left looking current (older than 5 days).
+  const old5 = new Date(Date.now() - 5 * 864e5).toISOString().slice(0, 10);
+  for (const p of posts) if (p.type === "guide") for (const d of p.deals || []) {
+    const w = d.pricedOn || p.updated || p.date;
+    if (/\bBF\b|Black Friday|Cyber/i.test(d.verdict || "")) d.verdict = d.verdictLevel === "wait" ? "Wait if you can" : "Good price";
+    if (d.checked && d.note) d.note = d.note.replace(/^Amazon price on \d+ \w+: £[\d.,]+, (up|down) from £[\d.,]+ when we last checked(, so wait for a drop unless you need it for Christmas)?\.\s*/, "").replace(/\s*Amazon price checked \d+ \w+( 2026)?\.$/, "");
+    if (!d.checked && !d.liveNote && !d.until && !d.noDate && !d.soldOut && typeof d.price === "number" && w < old5) d.liveNote = `Price from ${new Date(w + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: check today's price before you buy.`;
+  }
+  if (n) console.log(`daily prices: ${n} cards updated; ${toProduct} search cards now go to the product page; ${renewed} marked Renewed; ${frozen} live matches rejected`);
+  const qHist = new Map(); for (const [k, v] of Object.entries(live)) if (k.startsWith("q=")) for (const x of v.h || []) if (x[2]) { if (!qHist.has(x[2])) qHist.set(x[2], []); qHist.get(x[2]).push(x); }
   // 8 Dec: live price tokens in page text. {{p:ASIN}} → today's Amazon price for that product (else the card's price);
   // {{checked}} → the weekday + date prices were last checked. Lets intros/titles stay in step with the cards.
   for (const p of posts) {
     const cardPrice = (a) => { const d = (p.deals || []).find((x) => String(x.url || "").includes(`/dp/${a}`)); return d && typeof d.price === "number" ? d.price : null; };
     const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}`; };
+    // 16 Dec: {{range:ASIN}} → what this exact product has cost on our daily checks ("£189–£229 since 7 December").
+    const rng = (a) => { const m = new Map(); for (const k of [`asin=${a}`]) for (const x of live[k]?.h || []) m.set(x[0], x[1]); for (const x of qHist.get(a) || []) if (!m.has(x[0])) m.set(x[0], x[1]);
+      if (m.size < 3) return "new to our tracker"; const v = [...m.values()], lo = Math.min(...v), hi = Math.max(...v), f = (n) => "£" + n.toFixed(2).replace(/\.00$/, ""), since = new Date([...m.keys()].sort()[0] + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+      return hi - lo < 0.01 ? `${f(lo)} at every check since ${since}` : `between ${f(lo)} and ${f(hi)} since ${since}`; };
     const chk = p.pricesChecked || p.updated || p.date;
     const day = new Date(chk + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
     // 9 Dec: {{d:N}} → deal N's price after today's live update (works for search-link cards too; tools/retrofit_tokens.py).
-    const dp = (i) => { const d = (p.deals || [])[+i]; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
-    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = p[f].replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => pr(a)).replace(/\{\{d:(\d+)\}\}/g, (_, i) => dp(i)).replace(/\{\{checked\}\}/g, day);
+    const dp = (i) => { const d = (p.deals0 || p.deals || [])[+i]; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
+    // 16 Dec: {{until:YYYY-MM-DD|text before and on that day|text after}} so offers with an end date take themselves down.
+    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string") p[f] = p[f].replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
+    for (const d of p.deals || []) if (typeof d.note === "string" && d.note.includes("{{until")) d.note = d.note.replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
+    p.deals0 = p.deals || [];
+    p.deals = p.deals0.filter((d) => !(d.until && d.until < todayUK) && !(d.from && d.from > todayUK));
+    // Google shows ~60 characters: short date in the browser title, and drop the "(Checked …)" tail when it's still too long.
+    if (typeof p.seoTitle === "string") {
+      p.seoTitle = p.seoTitle.replace(/\{\{checked\}\}/g, new Date(chk + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" }));
+      const len = (t) => t.replace(/\{\{[^}]+\}\}/g, "£99.99").length;
+      if (len(p.seoTitle) > 65) p.seoTitle = p.seoTitle.replace(/,? ?\(?(Prices )?[Cc]hecked [^)]*\)?$/, (m) => (m.trim().startsWith("(") ? "" : /\([^)]*$/.test(p.seoTitle.slice(0, -m.length)) ? ")" : ""));
+      if (len(p.seoTitle) > 65) p.seoTitle = p.seoTitle.replace(/ \([^()]*\{\{[^()]*\)$/, "");
+    }
+    // 16 Dec experiment (clicks/visit stuck at 0.39): in the short answer, the first mention of each Amazon price is the link to buy it.
+    if (p.type === "guide" && typeof p.intro === "string") {
+      const done = new Set();
+      const buy = (url, text) => { if (!text || !/amazon\.co\.uk/.test(url || "") || done.has(url)) return text; done.add(url); return `[${text}](${url})`; };
+      p.intro = p.intro.split(/(\[[^\]]*\]\([^)]*\))/).map((seg, i) => (i % 2 ? seg : seg.replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => buy(`https://www.amazon.co.uk/dp/${a}`, pr(a))).replace(/\{\{d:(\d+)\}\}/g, (_, i2) => buy((p.deals0 || p.deals)[+i2]?.url, dp(i2))))).join("");
+    }
+    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = p[f].replace(/\{\{p:([A-Z0-9]{10})\}\}/g, (_, a) => pr(a)).replace(/\{\{d:(\d+)\}\}/g, (_, i) => dp(i)).replace(/\{\{range:([A-Z0-9]{10})\}\}/g, (_, a) => rng(a)).replace(/\{\{checked\}\}/g, day);
+    // 16 Dec: 186 browser titles ran past 70 characters (Google cuts at ~60). Trim the tail at a natural break, never the search phrase.
+    if (p.type === "guide" && typeof p.seoTitle === "string" && p.seoTitle.length > 65) {
+      let t = p.seoTitle.replace(/ \((Christmas 2026|Jumper Day 10 Dec|Prices Today|Amazon|Amazon Prices( Today)?|Amazon, Dec 2026)\)$/, "").replace(/ — .*$/, "");
+      while (t.length > 65) { const i = Math.max(t.lastIndexOf(", "), t.lastIndexOf(" & "), t.lastIndexOf(" + "), t.lastIndexOf(" ("), t.lastIndexOf(" vs "), t.lastIndexOf(" From £"), t.lastIndexOf("? ") + 1); if (i < 30) break; t = t.slice(0, i); }
+      if ((t.match(/\(/g) || []).length > (t.match(/\)/g) || []).length) t = t.slice(0, t.lastIndexOf(" ("));
+      p.seoTitle = t.trim();
+    }
   }
 }
 
 // ---------- sitewide Amazon ticker ----------
 // Banner text/link: first topBanners entry whose "until" (UK date) hasn't passed.
 // Ticker items: Amazon picks from posts updated today or yesterday only (never stale prices).
-const todayUK = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" });
 const yesterdayUK = new Date(Date.now() - 864e5).toLocaleDateString("en-CA", { timeZone: "Europe/London" });
 browseBar = (() => {
   const b = (site.topBanners || []).find((x) => x.until >= todayUK);
@@ -584,7 +648,7 @@ topBanner = (() => {
     for (const d of p.deals || []) {
       if (fromThis >= 3) break; // variety: max 3 ticker items per page
       const pinned = !!(p.tickerUntil && p.tickerUntil >= todayUK); // partner promo we promised to feature
-      if (d.ticker === false || d.soldOut) continue;
+      if (d.ticker === false || d.soldOut || /^Price from/.test(d.liveNote || "")) continue;
       if (d.retailer !== "Amazon" || !(/amazon\.co\.uk/.test(d.url) || (pinned && /pboost\.me/.test(d.url)))) continue;
       const key = d.name.toLowerCase().replace(/^(amazon|apple)\s+/, "").replace(/[^a-z0-9]+/g, " ").trim().split(" ").slice(0, 4).join(" "); // one per product family
       const key2 = key.split(" ").slice(0, 2).join(" ") + "@" + d.price; // same brand, same price = same product
@@ -662,7 +726,7 @@ const STOP = new Set("the and for with what deals deal best black friday 2026 uk
 const words = (s) => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
 function relatedFor(p) {
   const w = words(p.title + " " + (p.description || ""));
-  return posts.filter((q) => q !== p && q.type === "guide")
+  return posts.filter((q) => q !== p && q.type === "guide" && !q.archived)
     .map((q) => ({ q, s: [...words(q.title + " " + q.description)].filter((x) => w.has(x)).length }))
     .sort((a, b) => b.s - a.s || (b.q.updated || b.q.date).localeCompare(a.q.updated || a.q.date))
     .slice(0, 4).map((x) => x.q);
@@ -715,7 +779,7 @@ for (const p of posts) {
   const img = fs.existsSync(path.join(ROOT, "static", "og", `${p.slug}.png`)) ? `${site.url}/og/${p.slug}.png` : undefined;
   // 4 Dec: Google left 62 pages "discovered/crawled – not indexed", incl. most gift guides. Old daily posts are
   // stale, near-identical lists, so they're noindex after 7 days and out of the sitemap to focus crawling on guides.
-  const staleDaily = p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const staleDaily = p.archived || p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const html = layout({
     image: img, seoTitle: p.seoTitle || (p.type === "daily" ? `UK deals today, ${fmtDate(p.date)} | ${site.name}` : undefined),
     title: p.title, description: p.description, pathname: postUrl(p), body, type: "article",
@@ -732,23 +796,27 @@ for (const p of posts) {
   write(path.join(postUrl(p), "index.html"), staleDaily ? html.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">') : html);
 }
 
-// Home
+// Home. 16 Dec: from Christmas Day the homepage, footer and gift pages switch to the sales by themselves (the 25 Dec traffic cliff).
 const latestDaily = posts.find((p) => p.type === "daily");
 const latestSpot = posts.find((p) => p.type === "spotlight");
 write("index.html", layout({
   pathname: "/",
-  seoTitle: site.homeTitle,
+  seoTitle: XMAS ? site.homeTitle : "UK Deals Today: Boxing Day & January Sales | Snapped Up",
   jsonld: { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
-  body: `<section class="hero xmas">
-  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">Christmas is coming</span><span class="chip">Last 2nd class post: Fri 18 Dec</span></p>
+  body: `${XMAS ? `<section class="hero xmas">
+  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">Christmas is coming</span><span class="chip">${todayUK <= "2026-12-18" ? "Last 2nd class post: Fri 18 Dec" : todayUK <= "2026-12-21" ? "Last 1st class post: Mon 21 Dec" : "Too late to post? Gifts by email"}</span></p>
   <h1>Christmas deals, <span class="hl">actually checked.</span></h1>
   <p>Gift ideas for everyone on your list, with real prices we check every day. No fake "was" prices, no filler.</p>
   <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent=d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
-</section>
+</section>` : `<section class="hero xmas">
+  <p class="hero-chips"><span class="chip chip-red">Boxing Day &amp; January sales</span><span class="chip">Prices checked every morning</span></p>
+  <h1>Sale prices, <span class="hl">actually checked.</span></h1>
+  <p>We've tracked Amazon UK prices since early December, so we can tell you which sale prices are real.</p>
+</section>`}
 <section class="cats" aria-label="Shop by person or budget">
-${[
+${(XMAS ? [
   ["🎁", "For her", "/guides/christmas-gifts-for-her-under-50/", "c1"],
   ["🎁", "For him", "/guides/christmas-gifts-for-him-under-50/", "c2"],
   ["🧸", "For kids", "/guides/christmas-gifts-for-kids-under-20/", "c3"],
@@ -761,7 +829,20 @@ ${[
   ["💐", "Mum", "/guides/christmas-gifts-for-mum-2026/", "c10"],
   ["🍺", "Dad", "/guides/christmas-gifts-for-dad-2026/", "c11"],
   ["🧺", "Hampers", "/guides/christmas-hampers-2026/", "c12"],
-].filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
+] : [
+  ["💳", "Spend a gift card", "/guides/what-to-buy-with-amazon-gift-card-uk/", "c1"],
+  ["🏷️", "Boxing Day", "/guides/boxing-day-sales-2026-uk/", "c2"],
+  ["🗓️", "January sales", "/guides/january-sales-2027-uk/", "c3"],
+  ["📺", "TVs", "/guides/boxing-day-tv-deals-uk/", "c4"],
+  ["📱", "Apple", "/guides/boxing-day-apple-deals-uk/", "c5"],
+  ["🧹", "Vacuums", "/guides/boxing-day-vacuum-deals-uk/", "c6"],
+  ["🧱", "LEGO", "/guides/boxing-day-lego-deals-uk/", "c7"],
+  ["🔥", "Keep warm", "/guides/cheapest-way-to-keep-warm-uk/", "c8"],
+  ["📖", "New Kindle?", "/guides/new-kindle-what-to-do-first-uk/", "c9"],
+  ["🏋️", "Home gym", "/guides/home-gym-equipment-deals-uk/", "c10"],
+  ["⌚", "Fitness trackers", "/guides/fitness-tracker-deals-uk/", "c11"],
+  ["🍳", "Air fryers", "/guides/air-fryer-deals-uk/", "c12"],
+]).filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
 </section>
 ${(() => {
   const seen = new Set(), hot = [];
@@ -798,7 +879,7 @@ const archive = (title, intro, list, pathname) =>
   write(path.join(pathname, "index.html"), layout({ title, description: intro, pathname,
     body: `<section class="page-head"><h1>${esc(title)}</h1><p>${esc(intro)}</p></section><div class="teasers">${list.map(postTeaser).join("") || "<p>Nothing here yet.</p>"}</div>` }));
 archive("Daily deals", "Every day's hand-picked UK deals, newest first.", posts.filter((p) => p.type === "daily"), "/deals/");
-archive("Buying guides", "Kept-up-to-date guides to the best prices on the things people actually shop for.", [...posts.filter((p) => p.type === "guide")].sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)), "/guides/");
+archive("Buying guides", "Kept-up-to-date guides to the best prices on the things people actually shop for.", [...posts.filter((p) => p.type === "guide" && !p.archived)].sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)), "/guides/");
 archive("Spotlights", "Our weekly deep-dives on the category most worth shopping right now.", posts.filter((p) => p.type === "spotlight"), "/spotlight/");
 
 // Topic hubs (configured in site.json "hubs"): list every post whose slug or tags match
@@ -880,7 +961,7 @@ let dropsLive = false;
   const since = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
   const drops = [];
   for (const [k, v] of Object.entries(pr)) {
-    const h = v.h || []; if (h.length < 2) continue;
+    const same = (k.match(/^asin=([A-Z0-9]{10})$/) || [])[1] || v.asin, h = (v.h || []).filter((x) => x[2] === same); if (h.length < 2) continue;
     const last = h[h.length - 1]; if (last[0] < new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10)) continue;
     const prev = h.slice(0, -1).filter((x) => x[0] >= since).map((x) => x[1]); if (!prev.length) continue;
     const hi = Math.max(...prev), now = last[1], r = now / hi;
@@ -921,7 +1002,9 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
       if (toks.length && toks.filter((w) => tl.includes(w)).length / toks.length < 0.6) continue;
     }
     const prev = byAsin.get(asin);
-    if (!prev || (v.at || "") > (prev.at || "")) byAsin.set(asin, { ...v, asin, h: [...((prev && prev.h) || []), ...(v.h || [])] });
+    if (!prev || (v.at || "") > (prev.at || "")) byAsin.set(asin, { ...v, asin, h: (prev && prev.h) || [] });
+    // 16 Dec: only days when this exact product was the one priced (rows are [day, price, asin]). Merging search-key history had put another product's price in "lowest we've tracked" on 384 of ~2,300 pages.
+    byAsin.get(asin).h = [...byAsin.get(asin).h, ...(v.h || []).filter((x) => x[2] === asin)];
   }
   const inGuides = new Map();
   for (const p of posts) for (const d of p.deals || []) { const m = String(d.url || "").match(/\/dp\/([A-Z0-9]{10})/); if (m && p.type === "guide") { if (!inGuides.has(m[1])) inGuides.set(m[1], []); inGuides.get(m[1]).push(p); } }
@@ -1050,7 +1133,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
 }
 
 // Sitemap, robots, RSS
-const urls = ["/", ...(dropsLive ? [DROPS_PATH] : []), ...(PRICE_PAGES.length ? ["/prices/", ...PRICE_PAGES.map((pp) => `/price/${pp.slug}/`)] : []), ...(globalThis.BRAND_URLS || []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
+const urls = ["/", ...(dropsLive ? [DROPS_PATH] : []), ...(PRICE_PAGES.length ? ["/prices/", ...PRICE_PAGES.map((pp) => `/price/${pp.slug}/`)] : []), ...(globalThis.BRAND_URLS || []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !p.archived && !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
 // 12 Dec: split sitemaps so Search Console shows index rates per page type (Google had only read the 5 Dec sitemap: 151 URLs).
 {
@@ -1061,7 +1144,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
-write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
+write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !p.archived && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from

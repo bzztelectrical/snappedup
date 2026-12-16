@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-16",
+  "updated": "2026-12-16",
+  "slug": "new-kindle-what-to-do-first-uk",
+  "tags": [
+    "kindle",
+    "tech"
+  ],
+  "title": "Got a new Kindle? What to do first, and the free trials worth having (UK)",
+  "seoTitle": "New Kindle for Christmas? What to Do First (UK Setup Guide)",
+  "description": "How to set up a new Kindle in the UK: library books, the free Kindle Unlimited trial, cases that fit and how to cancel, with prices checked daily.",
+  "intro": "**Short answer (checked {{checked}}): charge it, connect it to wi-fi and sign in with your Amazon account. Then start the [Kindle Unlimited free trial](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) if you want lots to read straight away, and buy a case before it goes in a bag: a 6-inch Kindle case is {{p:B0CPXQ7YZN}} and a Paperwhite case {{p:B0DKSHBGJG}}.**\n\nKindle Unlimited renews at £9.49 a month after the trial unless you cancel, so set a reminder on day one.",
+  "deals": [
+    {
+      "name": "MoKo case for 6-inch Kindle (2022 and 2024)",
+      "retailer": "Amazon",
+      "price": 16.99,
+      "url": "https://www.amazon.co.uk/dp/B0CPXQ7YZN",
+      "verdict": "Fits the basic 2024 Kindle",
+      "verdictLevel": "great",
+      "note": "Slim cover that wakes the Kindle when you open it. Check your model before you order: it's under Settings, then Device Info. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fintie case for Kindle Paperwhite (2024) and Colorsoft, 7-inch",
+      "retailer": "Amazon",
+      "price": 13.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKSHBGJG",
+      "verdict": "Fits the 2024 Paperwhite",
+      "verdictLevel": "great",
+      "note": "Light folding cover for the 7-inch 2024 models. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TNP stand case with strap for Kindle Paperwhite 2024",
+      "retailer": "Amazon",
+      "price": 31.99,
+      "url": "https://www.amazon.co.uk/dp/B0F2STYNRS",
+      "verdict": "With a stand",
+      "verdictLevel": "good",
+      "note": "Stands up on a table and has a hand strap. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle 16GB, newest generation",
+      "retailer": "Amazon",
+      "price": 104.99,
+      "url": "https://www.amazon.co.uk/dp/B0G4SM81G1",
+      "verdict": "Still need a Kindle?",
+      "verdictLevel": "great",
+      "note": "The cheapest new Kindle. Adverts on the lock screen only. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Paperwhite Signature Edition (2024 model)",
+      "retailer": "Amazon",
+      "price": 139.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
+      "verdict": "Best screen for the money",
+      "verdictLevel": "great",
+      "note": "7-inch screen, auto-adjusting light, wireless charging and no adverts. Amazon price refreshed every morning."
+    }
+  ],
+  "body": "## Five things to do in the first ten minutes\n\n1. **Sign in to the right account.** If it was a present, it may be linked to the person who bought it. Go to Settings, then Your Account, to change it.\n2. **Let it update.** A new Kindle often downloads an update first. Leave it plugged in.\n3. **Set the text size and warmth.** Open any book, tap the top of the screen, then Aa.\n4. **Put a PIN on it.** Anyone holding an unlocked Kindle can buy books with your account.\n5. **Check the model** under Settings, then Device Info, before you buy a case. The 6-inch, 7-inch and Scribe cases aren't interchangeable.\n\n## How to get books without paying full price\n\n- **Kindle Unlimited:** [30 days free for new members](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku), then £9.49 a month. You borrow books rather than keep them. Most big new bestsellers aren't included. Our [Kindle Unlimited guide](/guides/kindle-unlimited-free-trial-uk/) covers cancelling.\n- **Prime Reading:** a smaller set of books included if you already pay for Prime.\n- **Classics:** out-of-copyright books such as Dickens and Austen are often free in the Kindle Store.\n- **Library books:** most UK libraries lend ebooks through the Libby or BorrowBox apps on a phone or tablet. They can't usually be sent to a Kindle in the UK, which surprises a lot of people.\n\n## If you'd rather listen\n\nNewer Kindles play Audible audiobooks through Bluetooth headphones. {{until:2026-12-17|Audible is £0.99 a month for three months for eligible members until 17 December.|New Audible members can usually get a 30-day free trial.}} See [Audible vs Kindle Unlimited](/guides/audible-vs-kindle-unlimited-uk/) for which suits you.\n\n## FAQs\n\n### Is Kindle Unlimited free with a new Kindle?\n\nNot automatically. New members can usually start a 30-day free trial, and some Kindle listings on Amazon include a longer one, so check your order. After that it's £9.49 a month until you cancel.\n\n### Can I borrow library books on a Kindle in the UK?\n\nNot usually. UK libraries use Libby and BorrowBox, which work on phones, tablets and some other e-readers such as Kobo. Kindle lending through Libby is a US feature.\n\n### How do I remove the adverts from a Kindle?\n\nSign in on Amazon's website, open Content & Devices, choose your Kindle and look for the special offers setting. Amazon charges a one-off fee to remove them.\n\n### Do I need Amazon Prime to use a Kindle?\n\nNo. You only need a free Amazon account. Prime adds Prime Reading and faster delivery.\n\nSee also: [Kindle accessories](/guides/kindle-accessories-uk/), [Kindle vs Paperwhite](/guides/kindle-vs-kindle-paperwhite/), [Kindle deals today](/guides/kindle-black-friday-deals-2026/), [gifts for book lovers](/guides/gifts-for-book-lovers-uk/)."
+}

@@ -1,15 +1,61 @@
 {
   "type": "guide",
   "date": "2026-10-19",
-  "updated": "2026-10-27",
+  "updated": "2026-12-16",
   "slug": "pokemon-elite-trainer-box-deals-uk",
-  "title": "Pokémon Elite Trainer Box deals UK: how to get ETBs at RRP",
-  "description": "What a fair price is for a Pokémon Elite Trainer Box in the UK, upcoming ETB releases like Delta Reign, and how to avoid paying scalper prices.",
-  "intro": "**Short answer: a standard Pokémon Elite Trainer Box should cost £40–£55 in the UK. Anything far above that is a reseller price.** The latest main set, **Mega Evolution: Delta Reign, came out on 6 November 2026 with an ETB RRP of £49.99**, and the next is Flowing Fists on 5 February 2027. Pre-ordering from a UK shop at RRP is the most reliable way to get one without paying over the odds, and you can [check Amazon's current Elite Trainer Box listings](https://www.amazon.co.uk/s?k=pokemon+elite+trainer+box) (only buy where it says sold by Amazon).\n\nBefore release, on 27 October, Smyths and Chaos Cards both listed the Delta Reign ETB at the £49.99 RRP, with a limit of one per customer. Some other shops were taking pre-orders at £54.99 to £69.95, which is above RRP. We update this page when ETBs come back in stock at or near RRP.",
-  "deals": [],
-  "body": "## What's a fair price for an Elite Trainer Box?\n\nStandard ETBs typically retail at **£40–£55** in the UK. Premium and special editions are usually **£60–£80**. On resale sites, popular sets go for far more: older or sought-after ETBs regularly list at **£120 to £250+** on marketplaces, and anniversary sets go even higher.\n\nIf you're opening packs for fun, don't pay resale prices for a sealed box. You'll almost always get more cards for your money by buying newer sets at RRP.\n\n## Recent and upcoming ETB releases (UK)\n\n- **Mega Evolution: Delta Reign:** released 6 November 2026. ETB RRP £49.99.\n- **30th Celebration:** launched 16 September 2026 and is rolling out in waves through November. The ETB RRP is £49.99. There's no standard booster box for this set. Battle Decks arrived on 30 October and the Ditto Premium Collection and Mew and Mewtwo figure collections on 6 November. The Ultra-Premium Collections have been pushed back to a date still to be confirmed.\n- **Mega Forces Tin:** 13 November 2026 (four packs and a foil promo).\n- **Flowing Fists:** the first set of 2027, due on 5 February 2027. Its ETB price hasn't been announced. Delta Reign was the last main set of 2026.\n\n## What's inside a standard ETB?\n\nMost current ETBs include 9 booster packs, 65 card sleeves, 45 Energy cards, damage-counter dice, condition markers, a coin-flip die, a player's guide and a storage box with dividers. Pokémon Center editions add extra items, such as a promo card and more packs.\n\n## How to get ETBs at RRP\n\n1. **Pre-order from UK game shops** as soon as a set is announced. Independent shops usually honour RRP and limit quantities per customer.\n2. **Watch the big retailers on release day.** Smyths, Argos, Game and Amazon (sold by Amazon itself, not a marketplace seller) sell at RRP when they have stock.\n3. **Ignore \"Invite only\" listings on Amazon.** These are register-interest only, so you can't just buy them.\n4. **Sign up for drop invites.** Some UK shops sell new sets through timed 'drops' or invite-only queues. Magic Madhouse, for example, is sending Delta Reign invites before release.\n5. **Check who the seller is.** Marketplace sellers on Amazon, eBay and OnBuy are usually resellers charging well above RRP.\n\n### Is £50 a good price for an Elite Trainer Box?\n\nFor a new standard set, £50 is RRP, so yes, that's a fair price. For an older or sold-out set, you'll rarely find one that cheap from a genuine seller.\n\n### Are Pokémon Center ETBs worth it?\n\nThey include extra packs and a promo, so they can be worth the extra if you can buy one at its official price. Avoid paying resale prices for them.\n\n### Will there be Pokémon ETB deals on Black Friday?\n\nSometimes, on older or less popular sets, but rarely on new, in-demand releases. We'll list any genuine ones here.\n\nLooking for Christmas presents? See our [Black Friday 2026 guides](/black-friday/), including [Lego Black Friday deals](/guides/lego-black-friday-deals-2026/).\n\n**More guides:** [Pokémon gifts UK 2026](/guides/pokemon-gifts-uk/).\n\nSee also: [best Pokémon packs to buy right now](/guides/best-pokemon-packs-to-buy-uk/), [Pokémon ETB vs booster bundle](/guides/pokemon-etb-vs-booster-bundle-uk/).",
+  "title": "Pokémon Elite Trainer Box deals UK: ETBs at or below RRP today",
+  "description": "Pokémon Elite Trainer Boxes at or under RRP on Amazon UK: Prismatic Evolutions, 30th Celebration and Ascended Heroes, with prices checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): three Elite Trainer Boxes are listed on Amazon at or below the £49.99 RRP: Prismatic Evolutions at {{p:B0DLPL7LC5}}, the 30th Celebration box at {{p:B0H8SV3WJ8}} and Ascended Heroes at {{p:B0G3CY83L5}}.** Buy only if the page says dispatched from and sold by Amazon, because marketplace sellers often charge two or three times as much.\n\nA standard box should cost £40 to £55 in the UK. Delta Reign, the newest main set, came out on 6 November 2026 with an RRP of £49.99. Stock changes by the hour before Christmas, so check the delivery date too.",
+  "deals": [
+    {
+      "name": "Pokémon TCG 30th Celebration Elite Trainer Box",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0H8SV3WJ8",
+      "verdict": "Best present",
+      "verdictLevel": "great",
+      "note": "9 packs, a full-art promo card, sleeves and dice from the anniversary set. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pokémon TCG Prismatic Evolutions Elite Trainer Box",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0DLPL7LC5",
+      "verdict": "Most wanted",
+      "verdictLevel": "great",
+      "note": "The Eevee set everyone chases. Often sold well above RRP elsewhere. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pokémon TCG Ascended Heroes Elite Trainer Box",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0G3CY83L5",
+      "verdict": "Newer set",
+      "verdictLevel": "great",
+      "note": "9 packs and a full-art promo from the Mega Evolution series. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pokémon TCG Delta Reign Booster Bundle (6 packs)",
+      "retailer": "Amazon",
+      "price": 23.94,
+      "url": "https://www.amazon.co.uk/dp/B0HG3RVZLW",
+      "verdict": "Cheaper per pack",
+      "verdictLevel": "good",
+      "note": "Just the packs, from the newest main set. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pokémon TCG Mega Moonlit Tin, Mega Gengar ex",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B0GWK631XY",
+      "verdict": "Under £25",
+      "verdictLevel": "good",
+      "note": "Four packs and a foil promo in a tin. Amazon price refreshed every morning."
+    }
+  ],
+  "body": "## What's a fair price for an Elite Trainer Box?\n\nStandard ETBs typically retail at **£40–£55** in the UK. Premium and special editions are usually **£60–£80**. On resale sites, popular sets go for far more: older or sought-after ETBs regularly list at **£120 to £250+** on marketplaces, and anniversary sets go even higher.\n\nFor comparison, Amazon's prices at our daily checks: 30th Celebration has been {{range:B0H8SV3WJ8}}.\n\nIf you're opening packs for fun, don't pay resale prices for a sealed box. You'll almost always get more cards for your money by buying newer sets at RRP.\n\n## Recent and upcoming ETB releases (UK)\n\n- **Mega Evolution: Delta Reign:** released 6 November 2026. ETB RRP £49.99.\n- **30th Celebration:** launched 16 September 2026 and rolled out in waves through November. The ETB RRP is £49.99. There's no standard booster box for this set. Battle Decks arrived on 30 October and the Ditto Premium Collection and Mew and Mewtwo figure collections on 6 November. The Ultra-Premium Collections have been pushed back to a date still to be confirmed.\n- **Mega Forces Tin:** 13 November 2026 (four packs and a foil promo).\n- **Flowing Fists:** the first set of 2027, due on 5 February 2027. Its ETB price hasn't been announced. Delta Reign was the last main set of 2026.\n\n## What's inside a standard ETB?\n\nMost current ETBs include 9 booster packs, 65 card sleeves, 45 Energy cards, damage-counter dice, condition markers, a coin-flip die, a player's guide and a storage box with dividers. Pokémon Center editions add extra items, such as a promo card and more packs.\n\n## How to get ETBs at RRP\n\n1. **Pre-order from UK game shops** as soon as a set is announced. Independent shops usually honour RRP and limit quantities per customer.\n2. **Watch the big retailers on release day.** Smyths, Argos, Game and Amazon (sold by Amazon itself, not a marketplace seller) sell at RRP when they have stock.\n3. **Ignore \"Invite only\" listings on Amazon.** These are register-interest only, so you can't just buy them.\n4. **Sign up for drop invites.** Some UK shops sell new sets through timed 'drops' or invite-only queues. Magic Madhouse, for example, sent Delta Reign invites before release.\n5. **Check who the seller is.** Marketplace sellers on Amazon, eBay and OnBuy are usually resellers charging well above RRP.\n\n### Is £50 a good price for an Elite Trainer Box?\n\nFor a new standard set, £50 is RRP, so yes, that's a fair price. For an older or sold-out set, you'll rarely find one that cheap from a genuine seller.\n\n### Are Pokémon Center ETBs worth it?\n\nThey include extra packs and a promo, so they can be worth the extra if you can buy one at its official price. Avoid paying resale prices for them.\n\n### Will Pokémon ETBs be cheaper after Christmas?\n\nSets people still want rarely drop, and they can sell out. Newer main sets sometimes dip a few pounds in January. If a box is at or below £49.99 from Amazon itself, that's already a fair price.\n\n### Which Elite Trainer Box is the best present?\n\nThe 30th Celebration box for a fan of any age, or Prismatic Evolutions for someone who loves Eevee and its evolutions. If they just want packs to open, a [booster bundle](/guides/pokemon-etb-vs-booster-bundle-uk/) costs less.\n\n**More guides:** [Pokémon gifts UK 2026](/guides/pokemon-gifts-uk/).\n\nSee also: [best Pokémon packs to buy right now](/guides/best-pokemon-packs-to-buy-uk/), [Pokémon ETB vs booster bundle](/guides/pokemon-etb-vs-booster-bundle-uk/).",
   "tags": [
     "gifts"
   ],
-  "seoTitle": "Pokémon Elite Trainer Box Deals UK: Get ETBs at RRP"
+  "seoTitle": "Pokémon Elite Trainer Box UK: ETBs in Stock at RRP Today"
 }

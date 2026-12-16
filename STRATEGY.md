@@ -14,11 +14,19 @@
 | £ per click | £0.25 | £0.30 | £0.22 (Jan dip) | £0.25 | higher-ticket tech/Apple pages, January sales |
 | **£/day** | **~£38** | **~£99** | **~£109** | **~£180** | 1,200 × 0.60 × £0.25 = £180/day = **£1,260/week** |
 **Critical risks (be honest about these every day):**
-1. **Seasonal cliff on 25 Dec.** ~70% of our pages are Christmas gift lists that die after Christmas. If we don't build evergreen traffic now, January starts from near zero. → From 14 Dec every day ships at least 2 evergreen pages (product/brand deals, X vs Y, "best X 2027", price pages) for every Christmas page. Boxing Day/January sales pages live by 20 Dec; Valentine's by 10 Jan; Mother's Day (14 Mar 2027) by 1 Feb.
+1. **Seasonal cliff on 25 Dec.** ~70% of our pages are Christmas gift lists that die after Christmas. If we don't build evergreen traffic now, January starts from near zero. → From 14 Dec every day ships at least 2 evergreen pages (product/brand deals, X vs Y, "best X 2027", price pages) for every Christmas page. Boxing Day/January sales pages live by 20 Dec; Valentine's by 10 Jan; Mother's Day (Sunday 7 Mar 2027, checked 16 Dec) by 25 Jan.
 2. **Google is ~zero and getting worse** (28 days to 1 Dec: 12 clicks, 2,070 impressions, pos 39.9 → 7 days to 10 Dec: 2 clicks, 180 impressions, pos 62.5). See GOOGLE PLAN v2. Google can't carry Christmas; it has to carry February.
 3. **One source**: ~90% of visits come via ChatGPT (fed by Bing). One change at OpenAI or Bing and we lose it. Google + returning visitors are the hedge.
 4. **Volume vs quality**: thousands of similar generated pages help Bing/ChatGPT but can make Google judge the whole site low quality (115 pages "crawled, not indexed"). Every page must carry something unique (live price, our price history, a verdict, a clear answer).
 **Every daily review must show (owner 12 Dec):** a PATH TO £1,000 table row — today's visits, clicks/visit, £/click, £/day, vs the next milestone, the gap in each lever, and which lever today's work moves and by how much it should move it. If a lever has not moved in 3 days, the review must change the approach, not repeat it.
+
+## WEEKLY REVIEW 16 DEC: what the evidence changed
+1. **Fix the click before buying more traffic.** The audit found the last step broken in ways no new page would fix: 431 search-link cards sent people to a results page, 39 guides (incl. Fire TV, AirTag and Apple Pencil landers) had no Amazon button above the fold, and the script on the page could swap sign-up buttons (Audible £20, Prime, KU) for unrelated products. Run `python3 tools/leak_audit.py` after every build; new leaks go to zero before new pages ship.
+2. **Realistic maths.** Last 7 days (9-15 Dec): £189, 916 clicks, £0.21 a click. At today's 0.39 clicks/visit, £1,000/week needs ~1,770 visits/day, not 1,200. 1,200 only works if clicks/visit reaches 0.60 and £/click £0.25.
+3. **New evergreen cluster: energy.** Ofgem's cap goes up 26% on 1 Jan (electricity 26.32p → 32.69p). "Cost to run X" pages are exact, quotable, high-commission home products and nobody needs a gift reason to buy. Hub: cheapest-way-to-keep-warm-uk. Extend with one running-cost page a day in January (air fryer vs oven, tumble dryer vs heated airer, slow cooker, electric shower, dehumidifier 20L).
+4. **25 Dec switch is automatic** (XMAS flag in build.mjs): homepage, footer, Prime ad and an "over" notice on gift pages change by date. Preview any day with `BUILD_DATE=2026-12-27 node build.mjs`.
+5. **Unique data is the moat.** {{range:ASIN}} prints what this exact product has cost on our daily checks. Use it on every new product or sale page: no other site has it, and it's what Google's "crawled, not indexed" pages lacked.
+6. **Cut:** 11 expired pages that earn nothing are archived (noindex, out of sitemap and llms.txt): Argos, Boots, Currys, Very, Hamleys, Edifier, SIM-only, mattress and SMEG Black Friday, two beauty advent pages. Set `"archived": "<date>"` on a post to do the same.
 
 ## GOOGLE PLAN v2 (12 Dec)
 **Diagnosis (GSC 12 Dec):** 51 pages indexed; 115 "crawled – currently not indexed" (Google read them and chose not to index them: quality/duplication/authority signal), 7 discovered not indexed, 29 redirects. Google last read our sitemap on 5 Dec (151 URLs); we now have ~1,900. The index report itself lags (data to ~29 Nov). Impressions have fallen ~65% since November because the Black Friday/hamper queries we ranked for have expired.
@@ -109,22 +117,22 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [ ] Character toy hubs generated from data/amz-prices.json titles (Bluey, Peppa, Gabby, Paw Patrol, Stitch, Spider-Man, Mario, Pokémon, Barbie): one template, 20+ self-refreshing "<character> toys UK" pages (11 Dec evening).
 - [ ] Teacher-adjacent gift cluster for 14–18 Dec (teaching assistant, nursery staff, childminder, bus driver) from the teacher-gift cards (11 Dec evening).
 - [ ] Digital gifts you can still send on Christmas Day page set for 22–25 Dec (game/Audible/Kindle Unlimited gift codes) (12 Dec evening).
-- [ ] Listing-quality guard in check.mjs: warn when a card's API title says Renewed/"(Re"/EU or names a different model (12 Dec evening).
+- [x] (SHIPPED 16 Dec in build.mjs: Renewed label, variant and mismatch guard) Listing-quality guard in check.mjs: warn when a card's API title says Renewed/"(Re"/EU or names a different model (12 Dec evening).
 - [ ] Auto X-vs-Y pages for same-brand, same-type pairs in the brand hubs within 40% on price (12 Dec evening).
 - [~] (Quest 3S + Apple Watch shipped 14 Dec) Accessory pages for every top ChatGPT lander ("<product> accessories UK": iPad, AirPods, Kindle, Apple Watch straps, Steam Deck, Quest 3S) — accessories are cheap, impulse, high clicks/visit, and ChatGPT already trusts the parent page (13 Dec evening).
-- [ ] Stale-card sweep in check.mjs: warn when a guide card still uses an /s?k= search URL or a price older than 3 days (tonight's laptop page showed a £719.97 "MacBook Pro M6") (13 Dec evening).
+- [x] (SHIPPED 16 Dec as tools/leak_audit.py) Stale-card sweep in check.mjs: warn when a guide card still uses an /s?k= search URL or a price older than 3 days (tonight's laptop page showed a £719.97 "MacBook Pro M6") (13 Dec evening).
 - [ ] "Is <product> cheaper than last week?" one-line answer under every card on X-vs-Y pages, pulled from h[] (ChatGPT quotes direct comparisons) (13 Dec evening).
 - [ ] Evergreen-only from 17 Dec: ChatGPT took ~7 days to send visits to 7 Dec pages, so Christmas-only pages after ~17 Dec mostly miss (14 Dec).
 - [x] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec; SHIPPED 15 Dec on 27 pages).
-- [ ] Clicks/visit stuck at 0.39-0.40 for 3 days (16 Dec, 3-day rule). Every guide incl. -vs- pages already has the 'Our top picks' box, so the fix is not another button: put the winning pick's price and a 'See on Amazon' link inside the Short answer sentence itself (first thing ChatGPT visitors read), starting with the top 10 landers.
-- [ ] Prime Student UK explainer page (GSC query 'amazon student prime deals', 16 Dec).
+- [x] (SHIPPED 16 Dec weekly run, all guides, build.mjs) Clicks/visit stuck at 0.39-0.40 for 3 days (16 Dec, 3-day rule). Every guide incl. -vs- pages already has the 'Our top picks' box, so the fix is not another button: put the winning pick's price and a 'See on Amazon' link inside the Short answer sentence itself (first thing ChatGPT visitors read), starting with the top 10 landers.
+- [x] (exists: prime-student-uk, refreshed 16 Dec) Prime Student UK explainer page (GSC query 'amazon student prime deals', 16 Dec).
 - [ ] Console prices by ASIN (/api/amz?asin=) for PS5 Pro, PS5 Slim, Xbox Series X so 'PS5 Pro vs PS5' (top autocomplete) can ship (15 Dec).
 - [ ] 'For students' angle on Apple pages + Prime Student bounty before January term (15 Dec).
 - [ ] Running-cost lines on coffee/toothbrush/air-fryer pages ("Vertuo pods cost ~Xp each", "iO heads £X each") computed from tracked refill-pack prices: a quotable answer ChatGPT gives for "is X expensive to run" (14 Dec evening).
 - [ ] "January price-drop watch" auto page from 27 Dec: tracked products now below their Christmas-week price, ranked by % drop (evergreen January traffic, refreshes itself) (14 Dec evening).
 - [ ] Trend feed for browserless runs: a GitHub Action at 18:00 writes Google UK autocomplete for our seed list to data/trends.json (6 of the last 7 evening runs had no browser, so trend hunting fell back to web search) (14 Dec evening).
 - [ ] TV size pages for 43, 50, 75 inch once the API prices 4+ sets in each size (43/50/75-inch queries tracked from 15 Dec): "<size> inch tv deals uk" is an exact, repeatable question (15 Dec evening).
-- [ ] Store the ASIN with each day's price in h[] (refresh_prices.mjs), so "was" claims and "lowest tracked" never mix two products under one search key. Found 15 Dec: 'Braun Series 7' £49.99/£204.99 and 'Dyson Clean Wash Hygiene' £259 history came from other listings (15 Dec evening).
+- [x] (SHIPPED 16 Dec, history backfilled from git) Store the ASIN with each day's price in h[] (refresh_prices.mjs), so "was" claims and "lowest tracked" never mix two products under one search key. Found 15 Dec: 'Braun Series 7' £49.99/£204.99 and 'Dyson Clean Wash Hygiene' £259 history came from other listings (15 Dec evening).
 - [ ] LED face mask page (Shark CryoGlow vs Philips ReAura vs CurrentBody): UK searches 21x since 2019 and about half of demand falls in Q4 (Blue Array, Oct 2026). Held back only because the prices were from 13 Dec; queries tracked (15 Dec evening).
 - [ ] 18:00 GitHub Action that prices a queue file (data/new_queries.json) via /api/amz, so browserless evening runs still get same-day prices (9 Dec evening).
 
@@ -196,7 +204,7 @@ Every morning: what went backwards, why (evidence), what we ship today to fix it
 ## Seasonal calendar (write pages 2–4 weeks before the peak)
 - Dec: Christmas gifts by person/budget, last order dates, stocking fillers, Boxing Day (pages ready by 15 Dec).
 - Jan: January sales, Blue Monday, fitness/new year kit, Valentine's (by 20 Jan).
-- Feb: Valentine's, Pancake Day, half-term, Mother's Day 15 Mar 2027 (by 20 Feb), Easter.
+- Feb: Valentine's, Pancake Day, half-term, Mother's Day Sunday 7 Mar 2027 (by 25 Jan), Easter 28 Mar.
 
 ## Kill / fix list (review weekly)
 - 9 Dec weekly: never hard-code a price or a date in title/description/intro again — use {{p:ASIN}}, {{d:N}}, {{checked}}. Never leave event copy ("Black Friday prices") past the event: run tools/fix_bf_copy_1209.py pattern for the next event (Christmas → Boxing Day, 27 Dec).

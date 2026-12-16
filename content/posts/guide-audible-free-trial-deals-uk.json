@@ -1,16 +1,16 @@
 {
   "type": "guide",
   "date": "2026-10-24",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "slug": "audible-free-trial-deals-uk",
-  "title": "Audible deal UK: £0.99 a month for 3 months, plus how to cancel",
-  "seoTitle": "Audible Deal UK: 99p a Month for 3 Months + £10 Bonus (Ends 17 Dec)",
-  "description": "Audible's Black Friday 2026 offer: £0.99 a month for 3 months plus a £10 Audible bonus for eligible members, ending 17 December. What you get, the price after, and how to cancel.",
+  "title": "{{until:2026-12-17|Audible deal UK: £0.99 a month for 3 months, ends 17 December|Audible free trial UK: how it works, the price after and how to cancel}}",
+  "seoTitle": "{{until:2026-12-17|Audible Deal UK: 99p a Month for 3 Months (Ends 17 Dec)|Audible Free Trial UK 2027: 30 Days Free, Price & How to Cancel}}",
+  "description": "{{until:2026-12-17|Audible UK offer: £0.99 a month for 3 months plus a £10 bonus for eligible members, ending 17 December. The price after, and how to cancel.|Audible free trial UK: 30 days and one audiobook to keep, two for Prime members. Who can get it, what it costs after and how to cancel.}}",
   "tags": [
     "black-friday",
     "gifts"
   ],
-  "intro": "**Short answer: Audible's Black Friday offer is £0.99 a month for your first three months, plus a £10 Audible bonus, for eligible members. Amazon says it ends on 17 December 2026.** After the three months it renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.\n\nAudible decides who's eligible (usually people who haven't had a membership or trial recently), and the exact terms show when you sign in. If you've had a trial in the last year you may see a different offer. Offer checked on Audible and Amazon on 22 November 2026.",
+  "intro": "{{until:2026-12-17|**Short answer: Audible is £0.99 a month for your first three months, plus a £10 Audible bonus, for eligible members. The offer ends at 11:59pm on Thursday 17 December 2026.** After three months it renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.|**Short answer: new Audible members in the UK can get a 30-day free trial with one audiobook to keep, or two if you're a Prime member.** After that it renews at £5.99 a month (Standard) or £8.99 a month (Premium) unless you cancel. The 99p-a-month Christmas offer ended on 17 December 2026.}}\n\nAudible decides who's eligible, usually people who haven't had a membership or trial in the last 12 months. The exact offer shows when you sign in.",
   "deals": [
     {
       "name": "Audible: £0.99 a month for 3 months + £10 bonus",
@@ -19,7 +19,21 @@
       "url": "https://www.amazon.co.uk/hz/audible/mlp",
       "verdict": "Ends 17 Dec",
       "verdictLevel": "great",
-      "note": "Three months of Audible for £2.97 in total, plus a £10 Audible bonus for eligible members. Renews at the normal monthly price after three months unless you cancel, so set a reminder."
+      "note": "Three months of Audible for £2.97 in total, plus a £10 Audible bonus for eligible members. Renews at the normal monthly price after three months unless you cancel, so set a reminder.",
+      "noDate": true,
+      "until": "2026-12-17"
+    },
+    {
+      "name": "Audible 30-day free trial",
+      "retailer": "Amazon",
+      "price": 0,
+      "url": "https://www.amazon.co.uk/hz/audible/mlp",
+      "verdict": "Free trial",
+      "verdictLevel": "great",
+      "note": "One audiobook to keep, or two for Prime members. Renews monthly unless you cancel.",
+      "from": "2026-12-18",
+      "noDate": true,
+      "ticker": false
     },
     {
       "name": "Audible Standard (normal price)",
@@ -29,7 +43,8 @@
       "verdict": "Good price",
       "verdictLevel": "good",
       "note": "One audiobook a month to keep, without the Plus Catalogue. What the offer above renews to on Standard.",
-      "ticker": false
+      "ticker": false,
+      "noDate": true
     },
     {
       "name": "Audible Premium (normal price)",
@@ -39,9 +54,10 @@
       "verdict": "Good price",
       "verdictLevel": "good",
       "note": "One credit a month for almost any audiobook, plus unlimited listening to the Plus Catalogue. Credits roll over, up to six. Prime members often get a better Premium trial.",
-      "ticker": false
+      "ticker": false,
+      "noDate": true
     }
   ],
-  "body": "## Audible Standard or Premium: which should you choose?\n\nAudible renamed Premium Plus to **Premium** in 2026. The benefits are the same. There are now two monthly plans:\n\n- **Standard, £5.99 a month.** One audiobook a month to keep. Unused selections don't roll over, and you don't get the Plus Catalogue.\n- **Premium, £8.99 a month.** One credit a month to spend on almost any audiobook, plus unlimited listening to the Plus Catalogue (thousands of audiobooks, podcasts and originals). Credits roll over, up to six.\n\nIf you listen to one book a month and don't care about the extra catalogue, Standard is the better deal, especially at £0.99 a month for the first three months. If you listen to more than one book a month, or want to try lots of titles, Premium is better value.\n\nPrices in the Audible app on iPhone or Android can be higher than on the web, so sign up in a web browser. Our links go to Audible's sign-up page on Amazon.\n\n## How the Audible free trial works\n\n- It lasts **30 days**, and you need a payment card on file.\n- You get one credit to spend on any audiobook. **Prime members get two.**\n- It renews automatically at the full price unless you cancel.\n- For the Standard trial, you mustn't have been an Audible member or had a free trial in the last 12 months. Prime members who have already had the two-credit trial can only get the Standard trial.\n\nSpend your credit before you cancel. Unused credits are lost when your membership ends.\n\n## How to cancel Audible\n\n1. Sign in at audible.co.uk on a web browser.\n2. Go to your name, then **View membership details**.\n3. Choose **Cancel membership** and confirm.\n\nDeleting the app doesn't cancel. If you joined through the Apple App Store or Google Play, cancel through that store's subscriptions instead.\n\nYour benefits carry on until the end of the period you've paid for. Audiobooks you bought with credits or cash stay in your library for good. Plus Catalogue titles disappear from your library once you cancel.\n\n## Audible's Black Friday deal 2026\n\nAudible's offer this season is **£0.99 a month for three months plus a £10 Audible bonus**, for eligible members. Amazon's affiliate information says it ends on **17 December 2026** at 11:59pm. It's the same shape as last year's Black Friday offer, which ran until 1 December 2025, so this year's lasts longer.\n\nIt also makes a cheap present: sign up yourself for three months of audiobooks over Christmas for under £3, or see our [Kindle vs Paperwhite guide](/guides/kindle-vs-kindle-paperwhite/) if you'd rather read.\n\n### Do I keep my Audible books if I cancel?\n\nYes. Anything you bought with a credit or cash is yours to keep. You lose access to the Plus Catalogue and any unused credits.\n\n### Is Audible included in Amazon Prime?\n\nNo, it's a separate subscription. But Prime members get two free audiobooks on the Premium trial instead of one. See our [Amazon Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) for what Prime does include.\n\n### Do Audible credits expire?\n\nNot while you're a member, though they stop building up once you hit the rollover limit (six credits on a monthly plan). Credits from a gift membership expire after six months. They're lost if you cancel, so use them first.\n\n### Can I get the Audible free trial again?\n\nOnly if you haven't been a member or had a trial in the last 12 months. Returning listeners sometimes get special offers instead, like last year's Black Friday deal.\n\n## Listening on a Kindle\n\nNewer Kindles with Bluetooth can play Audible audiobooks through headphones. If you're buying one this season, our [Kindle Black Friday guide](/guides/kindle-black-friday-deals-2026/) has the target prices, and our [AirPods Black Friday guide](/guides/airpods-black-friday-deals-2026/) covers headphones. For everything else, see [every Black Friday 2026 guide](/black-friday/).",
+  "body": "## Audible Standard or Premium: which should you choose?\n\nAudible renamed Premium Plus to **Premium** in 2026. The benefits are the same. There are now two monthly plans:\n\n- **Standard, £5.99 a month.** One audiobook a month to keep. Unused selections don't roll over, and you don't get the Plus Catalogue.\n- **Premium, £8.99 a month.** One credit a month to spend on almost any audiobook, plus unlimited listening to the Plus Catalogue (thousands of audiobooks, podcasts and originals). Credits roll over, up to six.\n\nIf you listen to one book a month and don't care about the extra catalogue, Standard is the better deal. If you listen to more than one book a month, or want to try lots of titles, Premium is better value.\n\nPrices in the Audible app on iPhone or Android can be higher than on the web, so sign up in a web browser. Our links go to Audible's sign-up page on Amazon.\n\n## How the Audible free trial works\n\n- It lasts **30 days**, and you need a payment card on file.\n- You get one credit to spend on any audiobook. **Prime members get two.**\n- It renews automatically at the full price unless you cancel.\n- For the Standard trial, you mustn't have been an Audible member or had a free trial in the last 12 months. Prime members who have already had the two-credit trial can only get the Standard trial.\n\nSpend your credit before you cancel. Unused credits are lost when your membership ends.\n\n## How to cancel Audible\n\n1. Sign in at audible.co.uk on a web browser.\n2. Go to your name, then **View membership details**.\n3. Choose **Cancel membership** and confirm.\n\nDeleting the app doesn't cancel. If you joined through the Apple App Store or Google Play, cancel through that store's subscriptions instead.\n\nYour benefits carry on until the end of the period you've paid for. Audiobooks you bought with credits or cash stay in your library for good. Plus Catalogue titles disappear from your library once you cancel.\n\n{{until:2026-12-17|## Audible's 99p offer, ending 17 December|## When Audible runs cheaper offers}}\n\n{{until:2026-12-17|Eligible members pay **£0.99 a month for three months** and get a £10 Audible bonus. Last day: **Thursday 17 December 2026**. That's £2.97 in total if you cancel before it renews.|In late 2026 eligible members could join for 99p a month for three months, and there was a similar offer the year before. Both came around Black Friday. There's no such offer now, so the free trial is the best way in.}}\n\n### Do I keep my Audible books if I cancel?\n\nYes. Anything you bought with a credit or cash is yours to keep. You lose access to the Plus Catalogue and any unused credits.\n\n### Is Audible included in Amazon Prime?\n\nNo, it's a separate subscription. But Prime members get two free audiobooks on the Premium trial instead of one. See our [Amazon Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) for what Prime does include.\n\n### Do Audible credits expire?\n\nNot while you're a member, though they stop building up once you hit the rollover limit (six credits on a monthly plan). Credits from a gift membership expire after six months. They're lost if you cancel, so use them first.\n\n### Can I get the Audible free trial again?\n\nOnly if you haven't been a member or had a trial in the last 12 months. Returning listeners sometimes get special offers instead.\n\n## Listening on a Kindle\n\nNewer Kindles with Bluetooth can play Audible audiobooks through headphones. Our [Kindle deals guide](/guides/kindle-black-friday-deals-2026/) has today's prices, and [new Kindle: what to do first](/guides/new-kindle-what-to-do-first-uk/) covers setting one up.",
   "tickerUntil": "2026-12-17"
 }

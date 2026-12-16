@@ -119,8 +119,8 @@
   },
   "bountyBox": {
     "until": "2026-12-17",
-    "headline": "Audible: £0.99 a month for 3 months, plus a £10 bonus.",
-    "text": "Audible's Black Friday offer for eligible members ends on 17 December 2026. It renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.",
+    "headline": "Ends Thursday: Audible for 99p a month for 3 months, plus a £10 bonus.",
+    "text": "For eligible members, until 11:59pm on 17 December 2026. It renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.",
     "cta": "Check your Audible offer on Amazon",
     "url": "https://www.amazon.co.uk/hz/audible/mlp",
     "guide": "/guides/audible-free-trial-deals-uk/",
@@ -193,6 +193,66 @@
       "exclude": [
         "black-friday-2026-live-deals-uk"
       ]
+    },
+    {
+      "endedAfter": "2026-12-25",
+      "until": "2027-10-31",
+      "match": [
+        "christmas",
+        "stocking-fillers",
+        "secret-santa",
+        "advent",
+        "hamper",
+        "last-minute",
+        "chocolate-tubs"
+      ],
+      "headline": "Christmas 2026 has been and gone.",
+      "text": "This page was last updated on {date}. Amazon prices on the cards are still re-checked every morning. For what's worth buying now:",
+      "links": [
+        [
+          "What to buy with an Amazon gift card",
+          "/guides/what-to-buy-with-amazon-gift-card-uk/"
+        ],
+        [
+          "Boxing Day sales",
+          "/guides/boxing-day-sales-2026-uk/"
+        ],
+        [
+          "January sales",
+          "/guides/january-sales-2027-uk/"
+        ],
+        [
+          "Amazon's deals today",
+          "https://www.amazon.co.uk/deals"
+        ]
+      ],
+      "exclude": [
+        "black-friday-2026-live-deals-uk"
+      ]
+    },
+    {
+      "endedAfter": "2027-01-03",
+      "until": "2027-10-31",
+      "match": [
+        "boxing-day"
+      ],
+      "headline": "The 2026 Boxing Day sales have ended.",
+      "text": "This page was last updated on {date}. Amazon prices on the cards are still re-checked every morning. For what's on now:",
+      "links": [
+        [
+          "January sales 2027",
+          "/guides/january-sales-2027-uk/"
+        ],
+        [
+          "Amazon price drops today",
+          "/amazon-price-drops-today/"
+        ],
+        [
+          "Amazon's deals today",
+          "https://www.amazon.co.uk/deals"
+        ]
+      ],
+      "exclude": []
     }
   ],
   "email": {
@@ -202,8 +262,8 @@
   "bountyAds": [
     {
       "until": "2026-12-17",
-      "headline": "Audible: £0.99 a month for 3 months, plus a £10 bonus.",
-      "text": "Audible's Black Friday offer for eligible members ends on 17 December 2026. It renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.",
+      "headline": "Ends Thursday: Audible for 99p a month for 3 months, plus a £10 bonus.",
+      "text": "For eligible members, until 11:59pm on 17 December 2026. It renews at the normal monthly price unless you cancel, so set a reminder if you only want the offer.",
       "cta": "Check your Audible offer on Amazon",
       "url": "https://www.amazon.co.uk/hz/audible/mlp",
       "guide": "/guides/audible-free-trial-deals-uk/",
@@ -229,7 +289,8 @@
         "echo",
         "fire-tv",
         "teenage",
-        "prime"
+        "prime",
+        "*"
       ],
       "exclude": [
         "edifier",
@@ -327,7 +388,7 @@
     {
       "id": "prime",
       "label": "Amazon Prime offer (ad)",
-      "until": "2027-12-31",
+      "until": "2026-12-24",
       "headline": "Ordering for Christmas? Try Amazon Prime free for 30 days.",
       "text": "Free one-day delivery on millions of Prime items, plus Prime Video. Free for 30 days for eligible new members, then £8.99 a month unless you cancel.",
       "cta": "Start your Prime free trial",
@@ -342,6 +403,26 @@
         "prime-video"
       ],
       "brand": "amazon prime"
+    },
+    {
+      "id": "prime-sale",
+      "label": "Amazon Prime offer (ad)",
+      "until": "2027-12-31",
+      "headline": "Shopping the sales? Try Amazon Prime free for 30 days.",
+      "text": "Free one-day delivery on millions of Prime items, plus Prime Video. Free for 30 days for eligible new members, then £8.99 a month unless you cancel.",
+      "cta": "Start your Prime free trial",
+      "url": "https://www.amazon.co.uk/amazonprime",
+      "guide": "/guides/amazon-prime-free-trial-black-friday-2026/",
+      "match": [
+        "*"
+      ],
+      "exclude": [
+        "amazon-prime-free-trial",
+        "prime-student",
+        "prime-video"
+      ],
+      "brand": "amazon prime",
+      "from": "2026-12-25"
     }
   ]
 }
