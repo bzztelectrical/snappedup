@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-16",
+  "updated": "2026-12-16",
+  "slug": "airpods-4-vs-airpods-5-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "AirPods 4 vs AirPods 5 vs AirPods 4 ANC (UK)",
+  "seoTitle": "AirPods 4 vs AirPods 5 UK: Differences & Which to Buy ({{p:B0DGHWD7CT}} vs {{p:B0HJB781TY}}, Checked {{checked}})",
+  "description": "AirPods 4 vs AirPods 4 with ANC vs AirPods 5 vs AirPods Pro 3: noise cancelling, fit, case and today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): today AirPods 5 are {{p:B0HJB781TY}}, AirPods 4 {{p:B0DGHWD7CT}} and AirPods 4 with ANC {{p:B0DGHYDYJL}}. When the AirPods 5 cost about the same as AirPods 4, buy the AirPods 5. If you want the best noise cancelling and a secure in-ear fit, AirPods Pro 3 are {{p:B0FQF32239}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest AirPods:** Apple AirPods 4 ({{p:B0DGHWD7CT}}).\n- **AirPods 4 with ANC:** Apple AirPods 4 with Active Noise Cancellation ({{p:B0DGHYDYJL}}).\n- **Best open-fit AirPods:** Apple AirPods 5 ({{p:B0HJB781TY}}).\n- **Best noise cancelling:** Apple AirPods Pro 3 ({{p:B0FQF32239}}).\n\n### What's the difference between AirPods 4 and AirPods 4 with ANC?\n\nThe ANC model adds active noise cancellation, transparency mode, a wireless-charging case with a speaker for Find My. Same open-fit design.\n\n### AirPods 5 vs AirPods Pro 3?\n\nAirPods 5 keep the open fit (no silicone tips); AirPods Pro 3 seal in the ear for much stronger noise cancelling and stay in better for running.\n\n### Do AirPods 4 cases fit AirPods 5?\n\nCheck the listing: many cases are sold for both, but the case shapes can differ slightly.\n\nSee also: [AirPods deals](/guides/airpods-black-friday-deals-2026/), [AirPods 5 vs AirPods Pro 3](/guides/airpods-5-vs-airpods-pro-3/), [AirPods accessories](/guides/airpods-accessories-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirPods 4",
+      "retailer": "Amazon",
+      "price": 108.78,
+      "url": "https://www.amazon.co.uk/dp/B0DGHWD7CT",
+      "verdict": "Cheapest AirPods",
+      "verdictLevel": "good",
+      "note": "Open fit, no noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods 4 with Active Noise Cancellation",
+      "retailer": "Amazon",
+      "price": 129,
+      "url": "https://www.amazon.co.uk/dp/B0DGHYDYJL",
+      "verdict": "AirPods 4 with ANC",
+      "verdictLevel": "good",
+      "note": "ANC and wireless charging case. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods 5",
+      "retailer": "Amazon",
+      "price": 109,
+      "url": "https://www.amazon.co.uk/dp/B0HJB781TY",
+      "verdict": "Best open-fit AirPods",
+      "verdictLevel": "great",
+      "note": "Newest; ANC. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods Pro 3",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "verdict": "Best noise cancelling",
+      "verdictLevel": "great",
+      "note": "In-ear tips, heart-rate sensing. Amazon price refreshed every morning."
+    }
+  ]
+}

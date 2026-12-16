@@ -670,11 +670,14 @@ function relatedFor(p) {
 
 // 15 Dec: "Compare" box under the short answer on product pages: links its X-vs-Y and accessories pages
 // (ChatGPT visitors land on the product page; the comparison keeps them on site and clicking through to Amazon).
-const VS_GUIDES = posts.filter((q) => q.type === "guide" && (/-vs-/.test(q.slug) || /-accessories-/.test(q.slug) || /-alternatives-/.test(q.slug)));
+const VS_GUIDES = posts.filter((q) => q.type === "guide" && (/-vs-/.test(q.slug) || /-accessories-/.test(q.slug) || /-alternatives-/.test(q.slug) || /^best-/.test(q.slug)));
+// 16 Dec: landers whose slug base is narrower than their comparisons (pokemon-tcg → pokemon-etb-vs-…, best-pokemon-packs-…)
+const COMPARE_ALIAS = { "pokemon-tcg": "pokemon", "pokemon-elite-trainer-box": "pokemon", "airpods-pro": "airpods", "fire-tv-stick": "fire-tv-stick", "kindle-paperwhite": "kindle" };
 const shortLabel = (q) => esc(String(q.title).split(/[:(?]/)[0].replace(/\s+(UK|2026)\b.*$/i, "").trim());
 function compareBox(p) {
-  if (p.type !== "guide" || /-vs-/.test(p.slug)) return "";
-  const base = p.slug.replace(/-(black-friday-deals|deals|uk|2026|christmas)(-.*)?$/, "");
+  if (p.type !== "guide" || /-vs-/.test(p.slug) || /^best-/.test(p.slug)) return "";
+  let base = p.slug.replace(/-(black-friday-deals|deals|uk|2026|christmas)(-.*)?$/, "");
+  base = COMPARE_ALIAS[base] || base;
   if (!base || base.length < 3) return "";
   const hits = VS_GUIDES.filter((q) => q !== p && (q.slug.startsWith(base + "-") || q.slug.includes("-" + base + "-"))).slice(0, 5);
   if (!hits.length) return "";

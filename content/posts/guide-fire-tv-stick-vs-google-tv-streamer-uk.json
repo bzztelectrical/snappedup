@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-16",
+  "updated": "2026-12-16",
+  "slug": "fire-tv-stick-vs-google-tv-streamer-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Fire TV Stick vs Google TV Streamer vs Roku (UK)",
+  "seoTitle": "Fire TV Stick vs Google TV Streamer vs Roku UK 2026: Which to Buy? ({{p:B0F7ZFCZNL}} vs {{p:B0DBLWTQCT}}, Checked {{checked}})",
+  "description": "Amazon Fire TV Stick 4K vs Google TV Streamer vs Roku Streaming Stick 4K: apps, speed, menus and today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): for most UK homes the Fire TV Stick 4K Plus ({{p:B0F7ZFCZNL}}) is the best value; the Roku Streaming Stick 4K ({{p:B09HMN88PC}}) has the simplest menus; the Google TV Streamer ({{p:B0DBLWTQCT}}) is the pick if you use Google Home, a Pixel or YouTube most. All three have BBC iPlayer, ITVX, Channel 4, Netflix, Prime Video and Disney+.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value 4K:** Amazon Fire TV Stick 4K Plus ({{p:B0F7ZFCZNL}}).\n- **Fastest Fire Stick:** Amazon Fire TV Stick 4K Max ({{p:B0CW4BT33G}}).\n- **Simplest menus:** Roku Streaming Stick 4K ({{p:B09HMN88PC}}).\n- **Best for Google/Android homes:** Google TV Streamer (4K) ({{p:B0DBLWTQCT}}).\n- **Hands-free Alexa box:** Amazon Fire TV Cube ({{p:B09BZVGR73}}).\n\n### Is the Google TV Streamer better than a Fire TV Stick?\n\nIt's faster, has Ethernet and doubles as a smart-home hub, but costs several times more. For just watching TV, the Fire Stick does the same job.\n\n### Fire TV Stick or Roku?\n\nFire TV is better with Alexa and Prime Video; Roku's menu is plainer and less ad-heavy. Both get every UK catch-up app.\n\n### Does the Fire TV Stick work with Freeview Play apps?\n\nYes: iPlayer, ITVX, Channel 4, My5 and U are all available.\n\nSee also: [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [Fire TV Stick HD vs 4K vs 4K Max](/guides/fire-tv-stick-hd-vs-4k-vs-4k-max-uk/), [Fire TV Stick vs Roku](/guides/fire-tv-stick-vs-roku-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Fire TV Stick 4K Plus",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0F7ZFCZNL",
+      "verdict": "Best value 4K",
+      "verdictLevel": "great",
+      "note": "Wi-Fi 6, Dolby Vision/Atmos, Alexa remote. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Stick 4K Max",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0CW4BT33G",
+      "verdict": "Fastest Fire Stick",
+      "verdictLevel": "great",
+      "note": "Wi-Fi 6E, more storage. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Roku Streaming Stick 4K",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B09HMN88PC",
+      "verdict": "Simplest menus",
+      "verdictLevel": "good",
+      "note": "No ads on the home screen push. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Google TV Streamer (4K)",
+      "retailer": "Amazon",
+      "price": 149,
+      "url": "https://www.amazon.co.uk/dp/B0DBLWTQCT",
+      "verdict": "Best for Google/Android homes",
+      "verdictLevel": "good",
+      "note": "Box with Ethernet, Matter/Thread hub. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Cube",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "url": "https://www.amazon.co.uk/dp/B09BZVGR73",
+      "verdict": "Hands-free Alexa box",
+      "verdictLevel": "good",
+      "note": "Built-in speaker, Ethernet. Amazon price refreshed every morning."
+    }
+  ]
+}
