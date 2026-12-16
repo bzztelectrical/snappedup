@@ -149,3 +149,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 13 Dec 2026 19:10 | Video | 13-sun-1930-delivery, Your brand disclosure | posted |
 | 14 Dec 2026 19:10 | Video | 14-mon-1930-her, Your brand disclosure | posted (under review) |
 | 15 Dec 2026 19:10 | Video | 15-tue-1930-him, Your brand disclosure | posted (under review); 14 Dec her reel: 219 views |
+| 16 Dec 2026 19:10 | Video | 16-wed-1930-audible, Your brand disclosure | posted (under review); 15 Dec him reel: 223 views |
