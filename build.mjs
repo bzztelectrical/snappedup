@@ -384,6 +384,7 @@ function layout({ title, seoTitle, description, pathname, body, type = "website"
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="p:domain_verify" content="e9447839cf9fd48985bc95efdd06cf00"/>
 <meta name="partnerboostverifycode" content="32dc01246faccb7f5b3cad5016dd5033" />
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || site.description)}">
