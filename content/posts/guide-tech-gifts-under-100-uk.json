@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "tech-gifts-under-100-uk",
+  "tags": [
+    "gifts"
+  ],
+  "title": "Best tech gifts under £100 UK",
+  "seoTitle": "Best Tech Gifts Under £100 UK: Headphones, Instax, Smartwatches (Prices Checked {{checked}})",
+  "description": "Tech gifts under £100 on Amazon UK: Sony noise-cancelling headphones, instax mini 12, Philips Hue, Logitech MX Master 3S and Amazfit Bip 6, with today's prices.",
+  "intro": "**Short answer (checked {{checked}}): for under £100, Sony's WH-CH720N noise-cancelling headphones ({{p:B0BTDX26B2}}) are the safest bet. For teens the instax mini 12 ({{p:B0BV6JGPTG}}); for anyone at a desk the Logitech MX Master 3S ({{p:B0FHHV6YR5}}); for fitness the Amazfit Bip 6 ({{p:B0DYP9R6YT}}), which lasts two weeks per charge.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Music lovers:** Sony WH-CH720N noise-cancelling headphones ({{p:B0BTDX26B2}}).\n- **Teens and parties:** instax mini 12 instant camera ({{p:B0BV6JGPTG}}).\n- **Smart home:** Philips Hue White starter kit ({{p:B07SV87NPM}}).\n- **Desk workers:** Logitech MX Master 3S mouse ({{p:B0FHHV6YR5}}).\n- **Fitness:** Amazfit Bip 6 smartwatch ({{p:B0DYP9R6YT}}).\n- **Step counting:** Fitbit Inspire 3 ({{p:B0B6WRPS2L}}).\n\n### Are the Sony WH-CH720N good?\n\nThey're the best-value noise-cancelling headphones from a big brand: light, 35-hour battery, decent ANC.\n\n### Fitbit or Amazfit?\n\nFitbit's app is simpler; Amazfit has built-in GPS and a much longer battery for the money.\n\n### Does Philips Hue need the Bridge?\n\nThe starter kit includes it; it unlocks routines, away-from-home control and more bulbs.\n\nSee also: [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [tech gifts under £30](/guides/tech-gifts-under-30-uk/), [noise-cancelling headphones deals](/guides/noise-cancelling-headphones-deals-uk/).",
+  "deals": [
+    {
+      "name": "Sony WH-CH720N noise-cancelling headphones",
+      "retailer": "Amazon",
+      "price": 62.99,
+      "url": "https://www.amazon.co.uk/dp/B0BTDX26B2",
+      "verdict": "Music lovers",
+      "verdictLevel": "great",
+      "note": "ANC, 35 hours. Amazon price refreshed every morning."
+    },
+    {
+      "name": "instax mini 12 instant camera",
+      "retailer": "Amazon",
+      "price": 68.97,
+      "url": "https://www.amazon.co.uk/dp/B0BV6JGPTG",
+      "verdict": "Teens and parties",
+      "verdictLevel": "great",
+      "note": "Prints in seconds. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Hue White starter kit",
+      "retailer": "Amazon",
+      "price": 54.89,
+      "url": "https://www.amazon.co.uk/dp/B07SV87NPM",
+      "verdict": "Smart home",
+      "verdictLevel": "good",
+      "note": "Two bulbs and the Bridge. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Logitech MX Master 3S mouse",
+      "retailer": "Amazon",
+      "price": 72.85,
+      "url": "https://www.amazon.co.uk/dp/B0FHHV6YR5",
+      "verdict": "Desk workers",
+      "verdictLevel": "great",
+      "note": "Quiet clicks, fast scroll. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazfit Bip 6 smartwatch",
+      "retailer": "Amazon",
+      "price": 79.99,
+      "url": "https://www.amazon.co.uk/dp/B0DYP9R6YT",
+      "verdict": "Fitness",
+      "verdictLevel": "good",
+      "note": "14-day battery, GPS. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fitbit Inspire 3",
+      "retailer": "Amazon",
+      "price": 59.97,
+      "url": "https://www.amazon.co.uk/dp/B0B6WRPS2L",
+      "verdict": "Step counting",
+      "verdictLevel": "good",
+      "note": "Slim tracker with sleep tracking. Amazon price refreshed every morning."
+    }
+  ]
+}

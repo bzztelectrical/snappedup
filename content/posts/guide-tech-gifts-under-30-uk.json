@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "tech-gifts-under-30-uk",
+  "tags": [
+    "gifts"
+  ],
+  "title": "Best tech gifts under £30 UK",
+  "seoTitle": "Best Tech Gifts Under £30 UK: AirTag, JBL GO 4, Power Banks (Prices Checked {{checked}})",
+  "description": "Tech gifts under £30 on Amazon UK that people actually use: Apple AirTag, Anker power bank, Tapo smart plugs, Govee LED strip and the JBL GO 4, with today's prices.",
+  "intro": "**Short answer (checked {{checked}}): the best tech gift under £30 is the JBL GO 4 speaker ({{p:B0CX5BN16V}}); for an iPhone user, an AirTag ({{p:B0GJTCB2QM}}); and for anyone, an Anker power bank ({{p:B0CZ9M6X8Q}}). Smart plugs ({{p:B0875CTMGH}} for four) are the easiest first step into a smart home.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **iPhone users:** Apple AirTag (2nd gen) ({{p:B0GJTCB2QM}}).\n- **Everyone:** Anker 10,000mAh 30W power bank ({{p:B0CZ9M6X8Q}}).\n- **Smart home:** TP-Link Tapo smart plug (4 pack) ({{p:B0875CTMGH}}).\n- **Teens:** Govee RGBIC LED strip lights 5m ({{p:B09BW4VZBY}}).\n- **Music:** JBL GO 4 Bluetooth speaker ({{p:B0CX5BN16V}}).\n\n### What's a good tech gift for someone who has everything?\n\nA power bank or smart plugs: useful, inexpensive, and people rarely buy them for themselves.\n\n### Do Tapo smart plugs need a hub?\n\nNo: they connect to Wi-Fi and work with Alexa and Google Assistant.\n\n### Is the JBL GO 4 loud enough?\n\nFor a desk, bathroom or picnic, yes; for a party, look at the JBL Flip.\n\nSee also: [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [tech gifts under £100](/guides/tech-gifts-under-100-uk/), [smart home gifts](/guides/smart-home-gifts-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirTag (2nd gen)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "iPhone users",
+      "verdictLevel": "great",
+      "note": "Find keys and bags. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker 10,000mAh 30W power bank",
+      "retailer": "Amazon",
+      "price": 17.99,
+      "url": "https://www.amazon.co.uk/dp/B0CZ9M6X8Q",
+      "verdict": "Everyone",
+      "verdictLevel": "great",
+      "note": "Charges a phone about twice. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TP-Link Tapo smart plug (4 pack)",
+      "retailer": "Amazon",
+      "price": 25.64,
+      "url": "https://www.amazon.co.uk/dp/B0875CTMGH",
+      "verdict": "Smart home",
+      "verdictLevel": "good",
+      "note": "Works with Alexa and Google. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Govee RGBIC LED strip lights 5m",
+      "retailer": "Amazon",
+      "price": 26.99,
+      "url": "https://www.amazon.co.uk/dp/B09BW4VZBY",
+      "verdict": "Teens",
+      "verdictLevel": "good",
+      "note": "App and Alexa control. Amazon price refreshed every morning."
+    },
+    {
+      "name": "JBL GO 4 Bluetooth speaker",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B0CX5BN16V",
+      "verdict": "Music",
+      "verdictLevel": "great",
+      "note": "Waterproof, 7 hours. Amazon price refreshed every morning."
+    }
+  ]
+}
