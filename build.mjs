@@ -1140,6 +1140,20 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   const sm = (list) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.join("\n")}\n</urlset>\n`;
   const lm = (u) => { const p = posts.find((q) => postUrl(q) === u); return p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""; };
   const guideUrls = urls.filter((u) => !u.startsWith("/price/"));
+  // 17 Dec: Pinterest auto-publish RSS feed (owner approved connecting it). Newest guides with a pin image (static/pins) or
+  // OG image; skips slugs already scheduled through a bulk CSV so nothing is pinned twice. Pinterest reads it daily.
+  {
+    const bulk = new Set();
+    for (const f of fs.readdirSync(path.join(ROOT, "pinterest")).filter((f) => /^bulk-.*\.csv$/.test(f)))
+      for (const m of fs.readFileSync(path.join(ROOT, "pinterest", f), "utf8").matchAll(/\/guides\/([a-z0-9-]+)\//g)) bulk.add(m[1]);
+    const xmlEsc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const items = posts.filter((q) => q.type === "guide" && !bulk.has(q.slug))
+      .map((q) => ({ q, img: fs.existsSync(path.join(ROOT, "static", "pins", `${q.slug}.jpg`)) ? `pins/${q.slug}.jpg` : fs.existsSync(path.join(ROOT, "static", "og", `${q.slug}.png`)) ? `og/${q.slug}.png` : null }))
+      .filter((x) => x.img).sort((a, b) => String(b.q.updated || b.q.date).localeCompare(String(a.q.updated || a.q.date))).slice(0, 60);
+    const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Snapped Up: UK deals checked daily</title><link>${site.url}/</link><description>UK Amazon deals and buying guides with prices checked every morning.</description>\n` +
+      items.map(({ q, img }) => `<item><title>${xmlEsc(String(q.title).replace(/\{\{[^}]*\}\}/g, "").trim())}</title><link>${site.url}/guides/${q.slug}/</link><guid>${site.url}/guides/${q.slug}/</guid><pubDate>${new Date((q.updated || q.date) + "T08:00:00Z").toUTCString()}</pubDate><description>${xmlEsc(String(q.description || "") + " (Snapped Up uses affiliate links; we may earn commission.)")}</description><enclosure url="${site.url}/${img}" type="${img.endsWith(".png") ? "image/png" : "image/jpeg"}" length="0"/></item>`).join("\n") + "\n</channel></rss>\n";
+    write("pins.xml", rss);
+  }
   write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
