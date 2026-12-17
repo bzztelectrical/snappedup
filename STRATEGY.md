@@ -1,5 +1,13 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## THREE TRACKS (owner, 17 Dec 13:35 — every daily review answers all three)
+Owner: "dont slow down, we need to increase ChatGPT volume, not just accept it, what are we doing to increase google traffic etc… we need to be moving exponentially and coming up with new things… if we lose ChatGPT we lose everything, so increase that whilst working on other things simultaneously… this needs to be in the every day review: whats working, how do we make that better and what do we need to do everywhere else."
+Every daily review has three sections, each with a number that must move and today's action:
+1. **CHATGPT — grow + protect (≈90% of traffic).** Metric: /src/chatgpt/ page views/day (17 Dec: ~350, flat 3 days). What's working (Cloudflare 7d, 17 Dec): single-product "<product> deals UK" pages win — ipad-deals 208, apple-watch-deals 134, airpods 79, pokemon-tcg 75, christmas-gifts-for-her-under-50 68, ps5 56, oral-b 48, airtag 42, meta-quest-3s 41, fire-tv-stick 40. No -vs- page is in the top 15. Make it bigger: (a) SCALE THE FORMAT — 10+ model-level "<model> deals UK" pages a day (17 Dec: iPad Air/Pro, MacBook Air/Neo/Pro, Mac mini, AirPods 4/Max, Kindle Paperwhite, Apple Watch SE 3), then Samsung, Sony, Nintendo, Dyson, Ninja, LEGO sets, Pokémon sets; (b) PROTECT — the top 10 landers get fresh prices daily (automatic) and a weekly rebuild; never change their slugs; (c) track which new pages become landers within 7 days and clone the winners again.
+2. **GOOGLE + OTHER AI SEARCH — build.** Metrics: GSC clicks/7d (4), indexed pages (51+), Bing/Copilot citations (170 in Nov, 0 since 2 Dec). Honest cause: new domain, almost no backlinks; indexing requests alone won't fix it. Actions: digital PR for links (Boxing Day price study, needs owner yes per email batch), 10 GSC indexing requests + Bing 100/day on the best pages, find out why Copilot citations stopped, Pinterest daily (it's a search engine).
+3. **EVERYWHERE ELSE — de-risk.** Metrics: email subscribers, Pinterest outbound clicks, social visits. Actions: email sign-up on the top 10 landers, one pin a day, IG/TikTok weekly verdict (cut if under 10 visits/week).
+Daily report format: three lines (ChatGPT / Google+AI / Everywhere else) — number, what worked, what we're doing bigger.
+
 ## PATH TO £1,000/WEEK (owner 12 Dec: "I don't see the strategy to get to the £1000 target… it needs to be a critical analysis… every day needs to be massive improvements")
 **The maths (from our own numbers, 12 Dec):**
 - £1,000/week = **£143/day**.

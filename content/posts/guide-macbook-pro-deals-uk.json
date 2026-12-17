@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "macbook-pro-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "MacBook Pro deals UK: today's cheapest prices",
+  "seoTitle": "MacBook Pro Deals UK: Cheapest Price Today {{p:B0H3HGXFNM}} (Checked {{checked}})",
+  "description": "MacBook Pro deals in the UK: today's Amazon prices for every model, the lowest price we've tracked, and whether to buy now or wait. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest MacBook Pro on Amazon UK today is the 14-inch M5 at {{p:B0H3HGXFNM}}; the M6 1TB is {{p:B0HPGNWFFF}}. Most people don't need a Pro: the MacBook Air M4 is {{p:B0F5ZMPCV4}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest MacBook Pro:** MacBook Pro 14-inch (M5) 16GB / 512GB ({{p:B0H3HGXFNM}}).\n- **Newest chip:** MacBook Pro 14-inch (M6) 1TB ({{p:B0HPGNWFFF}}).\n- **Pro chip:** MacBook Pro 14-inch (M5 Pro) ({{p:B0GR1BSSVT}}).\n\n### What's the cheapest MacBook Pro in the UK?\n\nThe 14-inch M5; today's price is at the top of this page.\n\n### MacBook Pro or MacBook Air?\n\nThe Pro has a fan, a brighter screen and more ports, so it sustains heavy work like video export; the Air is silent and cheaper and enough for most people.\n\n### When is the MacBook Pro cheapest?\n\nIn the big Amazon sales; our price pages track each model daily.\n\nSee also: [MacBook Air deals](/guides/macbook-air-deals-uk/), [laptop deals](/guides/laptop-deals-uk/), [Mac mini deals](/guides/mac-mini-deals-uk/).",
+  "deals": [
+    {
+      "name": "MacBook Pro 14-inch (M5) 16GB / 512GB",
+      "retailer": "Amazon",
+      "price": 1469,
+      "url": "https://www.amazon.co.uk/dp/B0H3HGXFNM",
+      "verdict": "Cheapest MacBook Pro",
+      "verdictLevel": "good",
+      "note": "M5. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MacBook Pro 14-inch (M6) 1TB",
+      "retailer": "Amazon",
+      "price": 1823.97,
+      "url": "https://www.amazon.co.uk/dp/B0HPGNWFFF",
+      "verdict": "Newest chip",
+      "verdictLevel": "good",
+      "note": "M6, 1TB. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MacBook Pro 14-inch (M5 Pro)",
+      "retailer": "Amazon",
+      "price": 2289.97,
+      "url": "https://www.amazon.co.uk/dp/B0GR1BSSVT",
+      "verdict": "Pro chip",
+      "verdictLevel": "good",
+      "note": "For video and code. Amazon price refreshed every morning."
+    }
+  ]
+}

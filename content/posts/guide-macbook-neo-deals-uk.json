@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "macbook-neo-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "MacBook Neo deals UK: today's cheapest prices",
+  "seoTitle": "MacBook Neo Deals UK: Cheapest Price Today {{p:B0GR6DBM61}} (Checked {{checked}})",
+  "description": "MacBook Neo deals in the UK: today's Amazon prices for every model, the lowest price we've tracked, and whether to buy now or wait. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the MacBook Neo is {{p:B0GR6DBM61}} on Amazon UK today, the cheapest Mac laptop Apple makes; the higher spec is {{p:B0GR6C9BXY}}. If you can stretch, the MacBook Air M4 is {{p:B0F5ZMPCV4}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest Mac laptop:** MacBook Neo 13-inch (A18 Pro) ({{p:B0GR6DBM61}}).\n- **More storage:** MacBook Neo 13-inch (A18 Pro), higher spec ({{p:B0GR6C9BXY}}).\n- **Step up:** MacBook Air 13-inch (M4) ({{p:B0F5ZMPCV4}}).\n\n### What's the cheapest MacBook in the UK?\n\nThe MacBook Neo; today's price is at the top of this page.\n\n### Is the MacBook Neo good for students?\n\nFor notes, essays, browsing and streaming, yes. For video editing or heavy multitasking, the MacBook Air is the safer choice.\n\n### MacBook Neo or MacBook Air?\n\nSee our MacBook Neo vs MacBook Air comparison: the Air is faster with a better screen; the Neo saves money.\n\nSee also: [MacBook Neo vs MacBook Air](/guides/macbook-neo-vs-macbook-air-uk/), [MacBook Air deals](/guides/macbook-air-deals-uk/), [laptop deals](/guides/laptop-deals-uk/).",
+  "deals": [
+    {
+      "name": "MacBook Neo 13-inch (A18 Pro)",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0GR6DBM61",
+      "verdict": "Cheapest Mac laptop",
+      "verdictLevel": "great",
+      "note": "Entry model. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MacBook Neo 13-inch (A18 Pro), higher spec",
+      "retailer": "Amazon",
+      "price": 749,
+      "url": "https://www.amazon.co.uk/dp/B0GR6C9BXY",
+      "verdict": "More storage",
+      "verdictLevel": "good",
+      "note": "Step-up model. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MacBook Air 13-inch (M4)",
+      "retailer": "Amazon",
+      "price": 929.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5ZMPCV4",
+      "verdict": "Step up",
+      "verdictLevel": "good",
+      "note": "Faster, more memory. Amazon price refreshed every morning."
+    }
+  ]
+}
