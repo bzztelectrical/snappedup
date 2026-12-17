@@ -127,6 +127,9 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - [x] 'Compare' box near the top of each top-10 ChatGPT lander linking its X-vs-Y page (14 Dec; SHIPPED 15 Dec on 27 pages).
 - [x] (SHIPPED 16 Dec weekly run, all guides, build.mjs) Clicks/visit stuck at 0.39-0.40 for 3 days (16 Dec, 3-day rule). Every guide incl. -vs- pages already has the 'Our top picks' box, so the fix is not another button: put the winning pick's price and a 'See on Amazon' link inside the Short answer sentence itself (first thing ChatGPT visitors read), starting with the top 10 landers.
 - [x] (exists: prime-student-uk, refreshed 16 Dec) Prime Student UK explainer page (GSC query 'amazon student prime deals', 16 Dec).
+- [x] Stale-card sweep in check.mjs → data/stale-cards.json (17 Dec).
+- [ ] Lander upgrade pass: rebuild the top 10 ChatGPT landers weekly (comparison table, FAQs worded like ChatGPT prompts, fresh prices) — visits flat 3 days, new neighbour pages aren't moving ChatGPT volume (17 Dec).
+- [ ] Refresh/archive the 19 guides in data/stale-cards.json (treadmill, mattress first; advent calendars after 24 Dec) (17 Dec).
 - [ ] Console prices by ASIN (/api/amz?asin=) for PS5 Pro, PS5 Slim, Xbox Series X so 'PS5 Pro vs PS5' (top autocomplete) can ship (15 Dec).
 - [ ] 'For students' angle on Apple pages + Prime Student bounty before January term (15 Dec).
 - [ ] Running-cost lines on coffee/toothbrush/air-fryer pages ("Vertuo pods cost ~Xp each", "iO heads £X each") computed from tracked refill-pack prices: a quotable answer ChatGPT gives for "is X expensive to run" (14 Dec evening).
