@@ -63,3 +63,7 @@ Flow (owner 4 Dec: "can you not just send them"): research the batch → create 
 
 ## Inbound: Tinggly (via Leapsly agency), 14 Dec 2026
 - Viktorija Bielskaitė <viktorija@a.leapsly.com> asked (template + follow-up) for a free mention of Tinggly experience gifts. Owner said "yes send it" to the suggested reply. SENT 14 Dec 07:40 from hello@: we only feature brands via an affiliate programme or a labelled sponsored placement; asked for a UK affiliate programme (e.g. Awin) or a sponsored rate. No free mentions (non-Amazon clicks don't earn).
+
+## Qwoted (owner signed in 17 Dec; free plan, pitch credits)
+- 17 Dec 2026 16:40 — Tom's Guide (DA 89): "Seeking experts on using ChatGPT to save money on everyday purchases" — PITCHED (owner approved "send both"). Expert shown as "Kyle, Founder, Snapped Up" — owner: never use his surname in pitches.
+- 17 Dec 2026 — Reach PLC (DA 58): "How to return Christmas presents without a receipt" — approved; Pitch Now disabled (daily limit?) → retry 18 Dec 09:20 (scheduled).
