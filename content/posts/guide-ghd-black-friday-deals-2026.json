@@ -1,47 +1,83 @@
 {
   "type": "guide",
   "date": "2026-10-26",
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "slug": "ghd-black-friday-deals-2026",
-  "title": "ghd deals for Christmas 2026 UK: today's prices",
+  "title": "ghd deals for Christmas 2026 UK: Platinum+, Gold and Original prices today",
   "seoTitle": "ghd Deals for Christmas 2026 UK: Prices Today",
-  "description": "ghd deals for Christmas 2026: the ghd Original is still {{d:0}} and the Helios dryer {{d:1}} at Amazon today. Target prices for every ghd and which to buy.",
+  "description": "ghd deals for Christmas 2026 at Amazon: Platinum+ {{d:0}}, Gold {{d:1}}, Original {{d:2}}, Helios dryer {{d:3}}. Which ghd to buy and the prices to aim for.",
   "tags": [
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer: the best ghd deal for Christmas is still the ghd Original straightener at {{d:0}} at Amazon, its Cyber Monday price and below last year's best sale price of £103.99.** The ghd Helios hair dryer is {{d:1}}, £64 off and level with last year's sale low.\n\nThe ghd Chronos is {{d:2}} at Amazon, under its £299 RRP but not quite as low as last year's £199–£239 sale range, so it's a fair price rather than a steal. We couldn't confirm today's prices for the Platinum+, Gold or Duet Style, so we've left them off rather than show old figures; use the target prices below. Prices checked at Amazon on Friday 4 December 2026. Black Friday and Cyber Monday have ended, but these prices are still live.",
+  "intro": "**Short answer (checked 17 December 2026): the best ghd deal for Christmas is the Platinum+ straightener at {{d:0}} on Amazon, down from £249 on Tuesday and below the £199 it fell to in last year's sales.** The ghd Gold is {{d:1}} (from £199), and the Original is the cheapest way in at {{d:2}}.\n\nThe ghd Helios hair dryer is {{d:3}}, inside last year's £123.99–£139 sale range. The Original was £89.40 around Cyber Monday, so today's price is fair rather than a bargain. Amazon prices on these cards are rechecked every morning.",
   "deals": [
+    {
+      "name": "ghd Platinum+ Hair Straightener (Black)",
+      "retailer": "Amazon",
+      "price": 186.99,
+      "was": 249,
+      "url": "https://www.amazon.co.uk/dp/B0CFFXF7WB",
+      "verdict": "Below last year's low",
+      "verdictLevel": "great",
+      "note": "£186.99 at Amazon on 17 December, down from £249 on Tuesday and £12 under last year's sale price. It adjusts its heat as you style, so it's kinder to fine or coloured hair. Our pick of the range."
+    },
+    {
+      "name": "ghd Gold Hair Straightener (Black)",
+      "retailer": "Amazon",
+      "price": 159,
+      "was": 199,
+      "url": "https://www.amazon.co.uk/dp/B0CFFTMVJN",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£159 at Amazon on 17 December, £40 off. Lighter than the Platinum+ and good for curls and waves. It did reach £139 in last year's sales."
+    },
     {
       "name": "ghd Original Hair Straightener",
       "retailer": "Amazon",
-      "price": 89.4,
+      "price": 119,
       "was": 149,
-      "url": "https://www.amazon.co.uk/s?k=ghd+Original+hair+straightener",
-      "verdict": "Lowest price",
+      "url": "https://www.amazon.co.uk/dp/B0CCW5862B",
+      "verdict": "Cheapest ghd straightener",
+      "verdictLevel": "good",
+      "note": "£119 at Amazon on 17 December, down from £125 on Tuesday. The classic, and a safe present, but it was £89.40 around Cyber Monday, so wait for Boxing Day if it isn't a gift."
+    },
+    {
+      "name": "ghd Helios Hair Dryer (Plum)",
+      "retailer": "Amazon",
+      "price": 125.4,
+      "url": "https://www.amazon.co.uk/dp/B084GMQT1X",
+      "verdict": "Good price",
       "verdictLevel": "great",
-      "note": "Still £89.40 at Amazon on 4 December, the Cyber Monday price and lower than anything it sold for last year. A safe Christmas present."
+      "note": "£125.40 at Amazon on 17 December, where it has been since 9 December and close to last year's sale low. This is the plum colour; white is £149."
     },
     {
-      "name": "ghd Helios Hair Dryer (Black)",
+      "name": "ghd Air Hair Dryer",
       "retailer": "Amazon",
-      "price": 125,
-      "was": 189,
-      "url": "https://www.amazon.co.uk/s?k=ghd+Helios+hair+dryer",
-      "verdict": "Good price",
+      "price": 111,
+      "url": "https://www.amazon.co.uk/dp/B0CWH7H8GD",
+      "verdict": "Simple pick",
       "verdictLevel": "good",
-      "note": "£125 at Amazon on 4 December, within the £123.99–£139 range of last year's sales. A lighter, cheaper alternative to a Dyson."
+      "note": "£111 at Amazon on 17 December. A plain 2,100W salon dryer. For £14 more the Helios is lighter and leaves more shine."
     },
     {
-      "name": "ghd Chronos Hair Straightener (Black)",
+      "name": "ghd Chronos Max Festive Gift Set",
       "retailer": "Amazon",
-      "price": 208,
-      "was": 299,
-      "url": "https://www.amazon.co.uk/s?k=ghd+Chronos",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£208 at Amazon on 4 December. ghd's best straightener, £91 under RRP; last year's sale low was a little lower, so it's a fair price rather than a record."
+      "price": 214,
+      "url": "https://www.amazon.co.uk/dp/B0HFWTCWJD",
+      "verdict": "Best gift set",
+      "verdictLevel": "great",
+      "note": "£214 at Amazon on 17 December, the same as on 10 December. The wide-plate version of ghd's top straightener, boxed as a present: best for long or thick hair."
+    },
+    {
+      "name": "ghd Duet Style 2-in-1 Hot Air Styler",
+      "retailer": "Amazon",
+      "price": 269,
+      "url": "https://www.amazon.co.uk/dp/B0BRYP7SWH",
+      "verdict": "Wait if you can",
+      "verdictLevel": "wait",
+      "note": "£269 at Amazon on 17 December, £10 less than yesterday, but another version of it was £249 on Tuesday, so compare the colours. Dries and straightens in one go."
     }
   ],
-  "body": "## ghd prices to aim for this Christmas\n\nThese are the prices ghd stylers sold for in last year's sales (late November to December 2025), mostly on Amazon and at Boots. ghd's RRPs have gone up by £10 since then, so allow a little extra.\n\n- **ghd Platinum+:** £199 (RRP now £249)\n- **ghd Chronos:** £239 (RRP now £299)\n- **ghd Gold:** £139 (RRP now £199)\n- **ghd Original:** £103.99 (RRP now £149)\n- **ghd Max (wide plates):** £146\n- **ghd Helios dryer:** £123.99–£139 (RRP £179)\n- **ghd Duet Blowdry:** £278.99 (RRP £379)\n- **ghd Glide hot brush:** £118.99\n- **ghd Rise volumising brush:** £139\n- **ghd Chronos Curve wands and tongs:** £129.99–£148.99\n\nIf you see a ghd at or below these prices, it's a good deal. If the discount is less than 20%, it's probably worth waiting a few more days.\n\n## Which ghd should you buy?\n\n**ghd Platinum+** is the one most people should get. It adjusts its heat as it goes, which means less damage on fine or coloured hair, and it's usually the best value of ghd's premium stylers.\n\n**ghd Chronos** is ghd's top straightener. In side-by-side tests it's a little faster, glides more smoothly and leaves more shine, and it's better for curling. Worth it if you style every day; otherwise the Platinum+ is close enough for less money.\n\n**ghd Gold** is lighter and a good all-rounder, especially for curls and waves. **ghd Original** is the cheapest way into the brand. For long or thick hair, the wide-plate **Max** or **Chronos Max** gets through it faster.\n\nFor dryers, the **Helios** is the sensible buy. The **Duet Style** and **Duet Blowdry** dry and style in one, but they're expensive, so only buy one at a sale price.\n\n## When do ghd prices drop?\n\nBlack Friday 2026 (27 November) and Cyber Monday (30 November) have ended, but the ghd Original and Helios are still at their sale prices at Amazon. The next big chance is usually Boxing Day. In recent years ghd has run around 20–30% off on its own site, with Amazon, Boots, John Lewis, LookFantastic and Very following. Amazon often goes lowest on older models. ghd's Christmas gift sets come out in October, but they're rarely discounted much.\n\n### Is it worth buying ghd straighteners before Christmas?\n\nYes, if the price is at or under the targets above. The ghd Original at £89.40 is still below last year's sale price, and the Helios at £125 is at its usual sale low. If you're giving one as a present, buying now is safer than waiting for Boxing Day.\n\n### Where is cheapest for ghd for Christmas?\n\nAmazon is cheapest for the ghd Original today, and Amazon and Boots were cheapest for most ghd stylers last year, with ghd's own site and John Lewis close behind. Prices tend to be matched quickly.\n\n### How do I avoid fake ghd straighteners?\n\nBuy from ghd itself or a big approved stockist like Boots, John Lewis, Very or Amazon (sold by Amazon). ghd warns that fakes are sold on marketplaces, social media and copycat sites, sometimes through sponsored ads, and carry a risk of burns and electric shock. Its guarantee only covers genuine products.\n\n### Is the ghd gift set worth it?\n\nOnly if you're giving it as a present. The extras are nice, but you're paying more than for the styler alone, and the styler is the thing that gets discounted in the sales.\n\nSee also our [Dyson deals for Christmas](/guides/dyson-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/)."
+  "body": "## ghd prices to aim for this Christmas\n\nThese are the prices ghd stylers sold for in last year's sales (late November to December 2025), mostly on Amazon and at Boots. ghd's RRPs have gone up by £10 since then, so allow a little extra.\n\n- **ghd Platinum+:** £199 (RRP now £249)\n- **ghd Chronos:** £239 (RRP now £299)\n- **ghd Gold:** £139 (RRP now £199)\n- **ghd Original:** £103.99 (RRP now £149)\n- **ghd Max (wide plates):** £146\n- **ghd Helios dryer:** £123.99–£139 (RRP £179)\n- **ghd Duet Blowdry:** £278.99 (RRP £379)\n- **ghd Glide hot brush:** £118.99\n- **ghd Rise volumising brush:** £139\n- **ghd Chronos Curve wands and tongs:** £129.99–£148.99\n\nToday the **Platinum+** ({{p:B0CFFXF7WB}}) beats its target. The **Helios** ({{p:B084GMQT1X}}) is inside its range. The **Gold** ({{p:B0CFFTMVJN}}) and **Original** ({{p:B0CCW5862B}}) are well under RRP but above last year's lows.\n\n## Which ghd should you buy?\n\n**ghd Platinum+** is the one most people should get. It adjusts its heat as it goes, which means less damage on fine or coloured hair, and it's usually the best value of ghd's premium stylers.\n\n**ghd Chronos** is ghd's top straightener. In side-by-side tests it's a little faster, glides more smoothly and leaves more shine, and it's better for curling. Worth it if you style every day; otherwise the Platinum+ is close enough for less money.\n\n**ghd Gold** is lighter and a good all-rounder, especially for curls and waves. **ghd Original** is the cheapest way into the brand. For long or thick hair, the wide-plate **Max** or **Chronos Max** gets through it faster.\n\nFor dryers, the **Helios** is the sensible buy. The **Duet Style** and **Duet Blowdry** dry and style in one, but they're expensive, so only buy one at a sale price.\n\n## When do ghd prices drop?\n\nBlack Friday 2026 (27 November) and Cyber Monday (30 November) have ended, but Amazon cut the Platinum+ and Gold again on 16 December. The next big chance is usually Boxing Day. In recent years ghd has run around 20–30% off on its own site, with Amazon, Boots, John Lewis, LookFantastic and Very following. Amazon often goes lowest on older models. ghd's Christmas gift sets come out in October, but they're rarely discounted much.\n\n### Is it worth buying ghd straighteners before Christmas?\n\nYes for the Platinum+, which is below last year's sale price at {{p:B0CFFXF7WB}}. The Gold and Original have both been cheaper, so if one of those is for you rather than a present, Boxing Day may beat today's price.\n\n### Where is cheapest for ghd for Christmas?\n\nThe prices here are Amazon's. Last year Amazon and Boots were cheapest for most ghd stylers, with ghd's own site and John Lewis close behind, and they tend to match each other quickly, so compare before you buy.\n\n### How do I avoid fake ghd straighteners?\n\nBuy from ghd itself or a big approved stockist like Boots, John Lewis, Very or Amazon (sold by Amazon). ghd warns that fakes are sold on marketplaces, social media and copycat sites, sometimes through sponsored ads, and carry a risk of burns and electric shock. Its guarantee only covers genuine products.\n\n### Is the ghd gift set worth it?\n\nOnly if you're giving it as a present. The extras are nice, but you're paying more than for the styler alone, and the styler is the thing that gets discounted in the sales.\n\nSee also [hair straightener deals](/guides/hair-straightener-deals-uk/), our [Dyson deals for Christmas](/guides/dyson-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and the [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/)."
 }

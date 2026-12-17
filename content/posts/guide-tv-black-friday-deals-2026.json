@@ -1,42 +1,81 @@
 {
   "type": "guide",
   "date": "2026-10-23",
-  "updated": "2026-12-05",
+  "updated": "2026-12-17",
   "slug": "tv-black-friday-deals-2026",
   "title": "TV deals for Christmas 2026 UK: best 4K, QLED and OLED TVs today",
-  "seoTitle": "TV Deals UK Today: 55\" 4K {{d:0}}, 65\" {{d:1}}, OLED £1,099 (Christmas 2026)",
-  "description": "The best TV deals for Christmas 2026 on Amazon UK, checked 5 December: Hisense 55-inch 4K {{d:0}}, Samsung 65-inch {{d:1}}, Samsung S90F OLED £1,099, LG C6 OLED {{d:8}}.",
+  "seoTitle": "TV Deals for Christmas 2026 UK: Best 4K & OLED Today",
+  "description": "The best TV deals for Christmas 2026 on Amazon UK: Hisense 55-inch 4K {{d:0}}, Hisense 65-inch {{d:1}}, Samsung 55-inch OLED {{d:2}}, LG C6 OLED {{d:8}}.",
   "tags": [
-    "black-friday"
+    "black-friday",
+    "christmas"
   ],
-  "intro": "**Short answer (checked Saturday 5 December 2026): the best cheap TV deal on Amazon is the Hisense 55-inch 4K at {{d:0}}, the best big screen is Samsung's 65-inch 4K at {{d:1}}, and the cheapest good 55-inch OLED is the Samsung S90F at £1,099.** The LG C6 55-inch OLED is {{d:8}}.\n\nAmazon prices on each card refresh every morning, so what you see is today's price.",
+  "intro": "**Short answer (checked 17 December 2026): the best cheap TV deal on Amazon is the Hisense 55-inch 4K at {{d:0}}, the best big screen is the Hisense 65-inch 4K at {{d:1}}, and the cheapest 55-inch OLED we'd buy is Samsung's 2026 S83H at {{d:2}}.** The LG C6 55-inch OLED is {{d:8}}, £100 less than when we checked on 5 December.\n\nAmazon's own Ember TVs are in its devices sale too: the 50-inch is {{d:3}}, down from £499.99. Check the delivery date before you order, because big TVs can take longer than small parcels. Amazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Hisense 55E6 55-inch 4K TV (55E6STUK)",
       "retailer": "Amazon",
-      "price": 349,
+      "price": 309,
       "url": "https://www.amazon.co.uk/dp/B0GV57GHGL",
       "verdict": "Best cheap 55-inch",
       "verdictLevel": "great",
-      "note": "A 55-inch 4K smart TV for £349. Fine for everyday TV and streaming; buy an OLED if you watch a lot of films in the dark. Amazon price checked 5 Dec 2026."
+      "note": "£309 at Amazon on 17 December, down from £349 at the start of the month. Fine for everyday TV and streaming; buy an OLED if you watch a lot of films in the dark."
+    },
+    {
+      "name": "Hisense 65E6 65-inch 4K TV (65E6STUK)",
+      "retailer": "Amazon",
+      "price": 408,
+      "url": "https://www.amazon.co.uk/dp/B0GV4T4VYK",
+      "verdict": "Best cheap 65-inch",
+      "verdictLevel": "great",
+      "note": "£408 at Amazon on 17 December, £41 less than Samsung's cheapest 65-inch. The one to buy if size matters most."
+    },
+    {
+      "name": "Samsung S83H 55-inch OLED TV (2026)",
+      "retailer": "Amazon",
+      "price": 886.84,
+      "url": "https://www.amazon.co.uk/dp/B0GYZKRK7N",
+      "verdict": "Cheapest 55-inch OLED",
+      "verdictLevel": "great",
+      "note": "£886.84 at Amazon on 17 December, more than £200 under the LG C6. A 120Hz OLED, so films and games both look great in a dim room."
+    },
+    {
+      "name": "Amazon Ember 50-inch 4-Series 4K Fire TV (newest gen)",
+      "retailer": "Amazon",
+      "price": 289.99,
+      "was": 499.99,
+      "url": "https://www.amazon.co.uk/dp/B0DFNB2JCM",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£289.99 at Amazon on 17 December, down from £499.99 until Sunday. Fire TV and Alexa are built in, so there's no stick to buy."
+    },
+    {
+      "name": "Amazon Ember 55-inch Mini-LED Fire TV",
+      "retailer": "Amazon",
+      "price": 559.99,
+      "was": 849.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7SJFB2W",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£559.99 at Amazon on 17 December, down from £849.99 until Sunday. Mini-LED is brighter than a basic 4K set, with Dolby Vision. The 65-inch is £819.99."
     },
     {
       "name": "Samsung 65-inch U7020H Crystal UHD 4K TV",
       "retailer": "Amazon",
       "price": 449,
       "url": "https://www.amazon.co.uk/dp/B0GWJ51X7T",
-      "verdict": "Big screen, small price",
-      "verdictLevel": "great",
-      "note": "65 inches of 4K from Samsung for under £450. The one to buy if size matters most. Amazon price checked 5 Dec 2026."
+      "verdict": "Samsung on a budget",
+      "verdictLevel": "good",
+      "note": "Still £449 at Amazon on 17 December, the same as on 5 December. The 55-inch version is £319."
     },
     {
-      "name": "TCL 65T6C 65-inch QLED 4K TV (Fire TV built in)",
+      "name": "TCL 75T6C 75-inch QLED 4K TV (Fire TV built in)",
       "retailer": "Amazon",
-      "price": 499,
-      "url": "https://www.amazon.co.uk/dp/B0DW8PXV62",
-      "verdict": "Best value QLED",
+      "price": 599,
+      "url": "https://www.amazon.co.uk/dp/B0DW8RJSG6",
+      "verdict": "Biggest for the money",
       "verdictLevel": "good",
-      "note": "QLED colour, Dolby Vision and Atmos, with Fire TV and Alexa built in. Amazon price checked 5 Dec 2026."
+      "note": "£599 at Amazon on 17 December for 75 inches of QLED with Dolby Vision. Measure the wall first. The 65-inch is £499."
     },
     {
       "name": "Samsung 55-inch QN70H Neo QLED Mini LED TV (2026)",
@@ -45,63 +84,26 @@
       "url": "https://www.amazon.co.uk/dp/B0GYZV6H3Y",
       "verdict": "Bright-room pick",
       "verdictLevel": "good",
-      "note": "Mini LED, so it stays punchy in a sunny living room where OLEDs struggle. Amazon price checked 5 Dec 2026."
-    },
-    {
-      "name": "TCL 65P8L 65-inch QD-Mini LED TV with Onkyo sound",
-      "retailer": "Amazon",
-      "price": 699,
-      "url": "https://www.amazon.co.uk/dp/B0GY582KSN",
-      "verdict": "Most TV per pound",
-      "verdictLevel": "good",
-      "note": "A 65-inch Mini LED with a built-in Onkyo speaker for £699. Amazon price checked 5 Dec 2026."
-    },
-    {
-      "name": "LG B6 48-inch OLED TV (2026)",
-      "retailer": "Amazon",
-      "price": 696.6,
-      "was": 899,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED48B6",
-      "verdict": "Cheapest OLED",
-      "verdictLevel": "good",
-      "note": "£696.60 at Amazon with the on-page voucher (TechRadar UK, 1 December), about £200 off. A small OLED for a bedroom or gaming desk."
-    },
-    {
-      "name": "Sony BRAVIA 3 II 55-inch 4K TV (Google TV)",
-      "retailer": "Amazon",
-      "price": 799,
-      "url": "https://www.amazon.co.uk/dp/B0HMD56MPW",
-      "verdict": "Sony picture",
-      "verdictLevel": "good",
-      "note": "Sony's processing on a mid-range set, with Google TV. Amazon price checked 5 Dec 2026."
-    },
-    {
-      "name": "Samsung S90F 55-inch OLED TV",
-      "retailer": "Amazon",
-      "price": 1099,
-      "url": "https://www.amazon.co.uk/dp/B0F6VNBGQC",
-      "verdict": "Cheapest 55-inch OLED",
-      "verdictLevel": "great",
-      "note": "A 55-inch OLED for £1,099, about £100 less than the LG C6 or B6 on Amazon today. Amazon price checked 5 Dec 2026."
+      "note": "Still £598.70 at Amazon on 17 December. Mini LED stays punchy in a sunny living room, where OLEDs struggle."
     },
     {
       "name": "LG C6 55-inch OLED evo TV (OLED55C65LA)",
       "retailer": "Amazon",
-      "price": 1195,
+      "price": 1095,
       "url": "https://www.amazon.co.uk/dp/B0GT9VGFLR",
       "verdict": "Best OLED",
-      "verdictLevel": "good",
-      "note": "The OLED most reviewers recommend, at its Amazon price today. Amazon price checked 5 Dec 2026."
+      "verdictLevel": "great",
+      "note": "£1,095 at Amazon on 17 December, £100 less than on 5 December. Brighter than the cheaper OLEDs and a strong pick for gaming."
     },
     {
-      "name": "LG 43-inch LR6000 Full HD Smart TV",
+      "name": "Samsung 43-inch U7000H Crystal UHD 4K TV",
       "retailer": "Amazon",
-      "price": 219,
-      "url": "https://www.amazon.co.uk/dp/B0FR5HDG5Q",
+      "price": 229,
+      "url": "https://www.amazon.co.uk/dp/B0GYZC811C",
       "verdict": "Bedroom or kitchen",
       "verdictLevel": "good",
-      "note": "A small LG smart TV for £219. Note it's Full HD, not 4K, which is fine at 43 inches across a bedroom. Amazon price checked 5 Dec 2026."
+      "note": "£229 at Amazon on 17 December. A small 4K TV from a big brand. More sizes in our [43 and 50-inch TV deals](/guides/43-inch-tv-deals-uk/)."
     }
   ],
-  "body": "## Which TV to buy for Christmas\n\n- **Under £400:** Hisense 55E6, 55-inch 4K, £349.\n- **Biggest screen for the money:** Samsung 65-inch U7020H, £449, or the TCL 65-inch QLED with Fire TV, £499.\n- **Bright living room:** Samsung QN70H Neo QLED (£598.70) or TCL 65P8L Mini LED (£699). Mini LED gets brighter than OLED.\n- **Films and gaming in the dark:** an OLED. Samsung S90F 55-inch £1,099, LG C6 55-inch £1,195, or the 48-inch LG B6 if space is tight.\n- **Bedroom or kitchen:** LG 43-inch for £219 (Full HD).\n\n## Will TVs get cheaper after Christmas?\n\nSometimes, in the January sales, but the cheapest TVs here are at or near their Black Friday prices now. If you need it for Christmas Day, these are good prices to buy at.\n\n### What is the best TV deal in the UK right now?\n\nOn Amazon (5 December 2026): the Hisense 55-inch 4K at £349 for a budget TV, and the Samsung S90F 55-inch OLED at £1,099 for picture quality.\n\n### What size TV should I buy?\n\nMeasure the distance from sofa to screen. Around 2 metres suits 55 inches; 2.5 metres or more suits 65 inches.\n\n### OLED or QLED?\n\nOLED has perfect blacks and is best in a dim room. QLED and Mini LED are brighter, so they're better in a sunny room and cost less at big sizes.\n\nSee also: [OLED TV deals](/guides/oled-tv-deals-uk/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/) and [PS5 deals](/guides/ps5-black-friday-deals-2026/), [55-inch TV deals](/guides/55-inch-tv-deals-uk/), [65-inch TV deals](/guides/65-inch-tv-deals-uk/).\n\nNew: [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/), [mini projector deals](/guides/mini-projector-deals-uk/), [43 and 50-inch TV deals](/guides/43-inch-tv-deals-uk/)."
+  "body": "## Which TV to buy for Christmas\n\n- **Under £350:** Hisense 55E6, 55-inch 4K, {{d:0}}, or Amazon's 50-inch Ember, {{d:3}}.\n- **Biggest screen for the money:** Hisense 65-inch, {{d:1}}, or the TCL 75-inch QLED, {{d:6}}.\n- **Bright living room:** Amazon's Ember 55-inch Mini-LED ({{d:4}}) or Samsung's QN70H ({{d:7}}). Mini LED gets brighter than OLED.\n- **Films and gaming in the dark:** an OLED. Samsung S83H 55-inch, {{d:2}}, or the LG C6, {{d:8}}.\n- **Bedroom or kitchen:** Samsung 43-inch 4K, {{d:9}}.\n\n## Will a TV arrive before Christmas?\n\nIt depends on the set and your postcode, so go by the delivery date Amazon shows before you pay. Big TVs often come by a two-person or booked delivery. John Lewis's Christmas cut-off for large items is 2pm on 17 December, while Currys takes large-item orders until Tuesday 22 December at 7pm. Full list: [Christmas last order dates](/guides/christmas-last-posting-dates-2026-uk/).\n\n## Will TVs get cheaper after Christmas?\n\nSome will. Boxing Day and the January sales usually bring more TV cuts, mostly on larger and more expensive sets. The cheap Hisense and Ember TVs here are already well below what they cost earlier this month, so we wouldn't wait on those. Our [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/) lists what counts as a good price.\n\n### What is the best TV deal in the UK right now?\n\nOn Amazon (17 December 2026): the Hisense 55-inch 4K at {{d:0}} for a budget TV, and the Samsung S83H 55-inch OLED at {{d:2}} for picture quality.\n\n### What size TV should I buy?\n\nMeasure the distance from sofa to screen. Around 2 metres suits 55 inches; 2.5 metres or more suits 65 inches.\n\n### OLED or QLED?\n\nOLED has perfect blacks and is best in a dim room. QLED and Mini LED are brighter, so they're better in a sunny room and cost less at big sizes.\n\n### Is a 50-inch TV for under £300 any good?\n\nFor everyday TV, yes. You get a sharp 4K picture and the main streaming apps. What you give up is brightness and contrast, so HDR films won't look as rich as on a Mini LED or OLED set.\n\nSee also: [OLED TV deals](/guides/oled-tv-deals-uk/), [55-inch TV deals](/guides/55-inch-tv-deals-uk/), [65-inch TV deals](/guides/65-inch-tv-deals-uk/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [PS5 deals](/guides/ps5-black-friday-deals-2026/), [mini projector deals](/guides/mini-projector-deals-uk/) and [Christmas deals live today](/guides/black-friday-2026-live-deals-uk/)."
 }
