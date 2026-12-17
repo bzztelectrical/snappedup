@@ -8,9 +8,10 @@ TODAY = datetime.date.today().isoformat()
 YDAY = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
 d = json.load(open("data/amz-prices.json"))
 BY = {}
-for v in d.values():
+for k, v in d.items():
     a = v.get("asin")
-    if a and v.get("p") and v.get("at", "")[:10] >= YDAY and (a not in BY or BY[a]["at"] < v["at"]): BY[a] = v
+    if not (a and v.get("p") and v.get("at", "")[:10] >= YDAY): continue
+    if a not in BY or BY[a]["at"] < v["at"]: BY[a] = v  # newest reading wins, same as build.mjs
 BAD = re.compile(r"advent calendar 202[0-5]|renewed|refurb|\(Re\b|pre-owned|used -|import|compatible|replacement|\bfor (apple|dyson|samsung|ninja|shark|sony|ps5|xbox|nintendo|switch|kindle|garmin|iphone|ipad|airpods|lego)\b|case\b|cover\b|screen protector|strap|band\b|sticker|skin\b|holder|mount|stand\b|cable|adapter|filter|brush heads?|refill|spare", re.I)
 # (slug, display name, include regex, extra exclude regex or None, see-also guide slugs)
 F = [
@@ -77,16 +78,72 @@ F = [
  ("lego-duplo-deals-uk", "LEGO DUPLO", r"^lego duplo", None, ["lego-black-friday-deals-2026"]),
  ("cadbury-deals-uk", "Cadbury", r"^cadbury", None, ["christmas-chocolate-deals-uk"]),
  ("vtech-deals-uk", "VTech toys", r"^vtech", r"kidizoom", ["vtech-kidizoom-deals-uk"]),
- ("hasbro-games-deals-uk", "Hasbro games", r"^hasbro", None, ["board-games-deals-uk"]),
- ("disney-toys-deals-uk", "Disney toys and gifts", r"^disney", r"gift card", ["christmas-gifts-for-kids-uk"]),
+ ("hasbro-games-deals-uk", "Hasbro games", r"^hasbro", r"nerf", ["board-games-for-families-uk"]),
+ ("disney-toys-deals-uk", "Disney toys and gifts", r"^disney", r"gift card", ["trending-toys-christmas-2026-uk"]),
+ # 17 Dec evening run: families checked against the live product list (regexes exclude add-ons, sizing kits, refills, resellers)
+ ("jbl-headphones-deals-uk", "JBL headphones and earbuds", r"^jbl (tune|live|tour|soundgear|wave)", None, ["jbl-speaker-deals-uk", "noise-cancelling-headphones-deals-uk"]),
+ ("bose-headphones-deals-uk", "Bose headphones and earbuds", r"^bose .*(headphones|earbuds)", None, ["bose-deals-uk", "noise-cancelling-headphones-deals-uk"]),
+ ("ugreen-deals-uk", "UGREEN chargers and power banks", r"^ugreen", None, ["power-bank-deals-uk"]),
+ ("razer-deals-uk", "Razer gaming headsets, mice and keyboards", r"^razer", None, ["gaming-headset-deals-uk", "gifts-for-gamers-uk"]),
+ ("steelseries-deals-uk", "SteelSeries", r"^steelseries", None, ["gaming-headset-deals-uk", "gifts-for-gamers-uk"]),
+ ("dreame-deals-uk", "Dreame vacuums", r"^dreame ", None, ["robot-vacuum-deals-uk", "wet-dry-vacuum-deals-uk"]),
+ ("roborock-deals-uk", "Roborock", r"^roborock", None, ["robot-vacuum-deals-uk"]),
+ ("tineco-deals-uk", "Tineco floor cleaner", r"^tineco", r"solution", ["wet-dry-vacuum-deals-uk"]),
+ ("lenovo-laptop-deals-uk", "Lenovo laptop", r"^lenovo (ideapad|chromebook|yoga|thinkpad|loq)", None, ["laptop-deals-uk"]),
+ ("lenovo-tablet-deals-uk", "Lenovo Idea Tab", r"^lenovo (idea ?tab|tab) ", None, ["samsung-galaxy-tab-deals-uk", "best-tablet-for-kids-uk"]),
+ ("asus-laptop-deals-uk", "ASUS laptop", r"^asus .*laptop", r"monitor|ally", ["laptop-deals-uk"]),
+ ("acer-laptop-deals-uk", "Acer laptop", r"^acer .*laptop", r"a514-54", ["laptop-deals-uk"]),
+ ("chromebook-deals-uk", "Chromebook", r"chromebook", None, ["laptop-deals-uk"]),
+ ("microsoft-surface-deals-uk", "Microsoft Surface", r"^microsoft surface (pro|laptop|go)", None, ["laptop-deals-uk"]),
+ ("russell-hobbs-deals-uk", "Russell Hobbs", r"^russell hobbs", None, ["air-fryer-deals-uk"]),
+ ("tower-air-fryer-deals-uk", "Tower air fryer", r"^tower .*air fryer", None, ["air-fryer-deals-uk"]),
+ ("cosori-air-fryer-deals-uk", "COSORI air fryer", r"^cosori .*air fryer", None, ["air-fryer-deals-uk", "ninja-vs-cosori-air-fryer-uk"]),
+ ("instant-pot-deals-uk", "Instant Pot", r"^instant pot", None, ["air-fryer-deals-uk"]),
+ ("sage-coffee-machine-deals-uk", "Sage coffee machine", r"^sage (bambino|barista|oracle|dual boiler)", r"jug|grinder", ["bean-to-cup-coffee-machine-deals-uk", "sage-bambino-vs-delonghi-dedica-uk"]),
+ ("nutribullet-deals-uk", "nutribullet", r"^nutribullet", None, ["nutribullet-vs-ninja-blender-uk"]),
+ ("le-creuset-casserole-deals-uk", "Le Creuset casserole", r"^le creuset .*casserole", None, ["le-creuset-black-friday-deals-2026"]),
+ ("silentnight-heated-throw-and-blanket-deals-uk", "Silentnight heated throws and blankets", r"^silentnight .*(heated throw|electric blanket)", None, ["electric-blanket-deals-uk", "heated-throw-deals-uk"]),
+ ("yankee-candle-deals-uk", "Yankee Candle", r"^yankee candle", None, ["christmas-gifts-for-her-under-50"]),
+ ("molton-brown-deals-uk", "Molton Brown", r"^molton brown", None, ["perfume-deals-uk", "christmas-gifts-for-her-under-50"]),
+ ("barbie-deals-uk", "Barbie", r"^barbie", None, ["barbie-dreamhouse-deals-uk"]),
+ ("playmobil-deals-uk", "Playmobil", r"^playmobil", None, ["trending-toys-christmas-2026-uk", "product-deals-uk"]),
+ ("brio-deals-uk", "BRIO World train sets", r"^brio", None, ["wooden-toys-christmas-2026-uk"]),
+ ("fisher-price-deals-uk", "Fisher-Price toys", r"^fisher-price", None, ["vtech-deals-uk"]),
+ ("play-doh-deals-uk", "Play-Doh", r"^play-doh", None, ["trending-toys-christmas-2026-uk"]),
+ ("sylvanian-families-deals-uk", "Sylvanian Families", r"^sylvanian families", None, ["trending-toys-christmas-2026-uk"]),
+ ("melissa-and-doug-deals-uk", "Melissa & Doug wooden toys", r"^melissa & doug", None, ["wooden-toys-christmas-2026-uk"]),
+ ("super-mario-switch-games-deals-uk", "Super Mario games for Nintendo Switch", r"^(super mario|mario (kart|party|tennis))", r"hot wheels|lego", ["nintendo-switch-2-games-deals-uk"]),
+ ("yeti-deals-uk", "YETI Rambler", r"^yeti rambler", r"\blid\b", ["stanley-cup-deals-uk"]),
+ ("theragun-deals-uk", "Theragun", r"therabody theragun", r"attachment", ["massage-gun-deals-uk"]),
+ ("coros-deals-uk", "COROS watch", r"^coros (pace|apex|vertix|nomad)", None, ["coros-pace-3-vs-pace-4-uk", "garmin-deals-uk"]),
+ ("oura-ring-deals-uk", "Oura Ring", r"^oura (smart )?ring", r"sizing", ["fitness-tracker-deals-uk"]),
+ ("shokz-deals-uk", "SHOKZ open-ear headphones", r"^shokz", None, ["wireless-earbuds-deals-uk"]),
+ ("nothing-ear-and-headphone-deals-uk", "Nothing and CMF earbuds and headphones", r"^(nothing (ear|headphone)|cmf .*buds)", None, ["wireless-earbuds-deals-uk"]),
+ ("marshall-deals-uk", "Marshall speakers and headphones", r"^marshall", None, ["bluetooth-speaker-deals-uk"]),
+ ("kobo-deals-uk", "Kobo eReader", r"^kobo", None, ["kindle-vs-kobo-uk", "kindle-paperwhite-deals-uk"]),
+ ("tapo-deals-uk", "Tapo smart plugs, bulbs and cameras", r"^tapo", None, ["home-security-deals-uk", "smart-home-gifts-uk"]),
+ ("nextbase-dash-cam-deals-uk", "Nextbase dash cam", r"^nextbase", None, ["dash-cam-deals-uk"]),
+ ("instax-mini-camera-deals-uk", "Instax mini camera", r"instax mini (\d\d|evo|liplay)", r"film white", ["instant-camera-deals-uk"]),
+ ("polaroid-camera-deals-uk", "Polaroid camera", r"^polaroid .*(now|go gen|flip|camera)", r"film for", ["instant-camera-deals-uk"]),
+ ("whoop-deals-uk", "WHOOP", r"^whoop", None, ["fitness-tracker-deals-uk"]),
+ ("amazon-echo-deals-uk", "Amazon Echo", r"^(amazon )?echo (dot|spot|show|studio|pop)", r"echo pop|kids", ["echo-dot-deals-uk", "echo-show-deals-uk"]),
+ ("lg-ultragear-monitor-deals-uk", "LG UltraGear monitor", r"^lg .*ultragear", None, ["gaming-monitor-deals-uk"]),
+ ("samsung-ssd-deals-uk", "Samsung SSD", r"^samsung .*ssd", None, ["ps5-accessories-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
 P = lambda a: "{{p:" + a + "}}"
 def short_name(t):
-    t = re.split(r"\s[–|—-]\s|, |\| |: ", t)[0].strip()
-    t = re.sub(r"\s+", " ", t.replace("\u200b", ""))
-    return t[:72].rstrip(" ,-(")
+    # 17 Dec evening: never split inside brackets, and keep adding title parts while the name is still just a brand ("Barbie", "Polaroid").
+    t = re.sub(r"\s+", " ", t.replace("\u200b", "")).strip()
+    parts = re.split(r"\s[–|—-]\s|, (?![^()]*\))|,(?=[A-Za-z])(?![^()]*\))|\| |: ", t)
+    n = parts[0].strip()
+    for x in parts[1:]:
+        if len(n) >= 20: break
+        if x.strip(): n = f"{n} {x.strip()}"
+    if n.count("(") > n.count(")"): n = n[:n.rindex("(")]
+    n = n[:72].rstrip(" ,-(") if len(n) <= 72 else n[:72].rsplit(" ", 1)[0].rstrip(" ,-(")
+    return n + (" (download code)" if re.search(r"download cod", t, re.I) and "download" not in n.lower() else "")
 made, skipped = [], []
 for slug, name, inc, exc, see in F:
     owned = False
@@ -99,27 +156,28 @@ for slug, name, inc, exc, see in F:
         med = statistics.median(r["p"] for r in rows); rows = [r for r in rows if med * 0.2 <= r["p"] <= med * 5]
     seen, uniq = set(), []
     for r in sorted(rows, key=lambda r: r["p"]):
-        k = short_name(r["title"]).lower()
+        k = re.sub(r"^amazon ", "", short_name(r["title"]).lower())
         if k in seen: continue
         seen.add(k); uniq.append(r)
     if len(uniq) < 3: skipped.append((slug, f"{len(uniq)} products")); continue
-    picks = uniq[:10]
+    picks = uniq if len(uniq) <= 14 else uniq[:13] + uniq[-1:]
     lo, hi = picks[0], picks[-1]
     deals = [{"name": short_name(r["title"]), "retailer": "Amazon", "price": r["p"], "url": f"https://www.amazon.co.uk/dp/{r['asin']}",
               "verdict": ("Cheapest today" if i == 0 else "Top-priced pick" if i == len(picks) - 1 else "Also on Amazon"),
               "verdictLevel": "great" if i == 0 else "good", "note": "Amazon price refreshed every morning."} for i, r in enumerate(picks)]
     short = (f"the cheapest {name} product on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
              f"We compare {len(picks)} products below, from {P(lo['asin'])} to {P(hi['asin'])}, and re-check every price each morning.")
-    lines = "\n".join(f"- **{short_name(r['title'])}:** {P(r['asin'])} on Amazon." for r in picks)
+    lines = "\n".join(f"- **{short_name(r['title'])}:** {P(r['asin'])} on Amazon. Our daily checks: {{{{range:{r['asin']}}}}}." for r in picks)
     faqs = [(f"What's the cheapest {name} in the UK today?", f"On Amazon UK it's the {short_name(lo['title'])} at {P(lo['asin'])} (checked {{{{checked}}}}). Prices change daily; every card on this page refreshes each morning."),
             (f"When are {name} prices lowest?", f"Amazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal."),
             (f"Is it safe to buy {name} on Amazon?", "Buy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock."),
             ("How do you check these prices?", "We read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.")]
     body = f"## {name} prices on Amazon UK today\n\n{lines}\n\n" + "\n\n".join(f"### {q}\n\n{a}" for q, a in faqs) + \
            "\n\nSee also: " + ", ".join(f"[{s.replace('-uk','').replace('-',' ').replace(' 2026','')}](/guides/{s}/)" for s in see if s in existing) + ", [all product deals pages](/guides/product-deals-uk/)."
-    p = {"type": "guide", "generated": "model_pages", "date": TODAY, "updated": TODAY, "slug": slug, "tags": ["deals"],
+    first = json.load(open(f"content/posts/guide-{slug}.json")).get("date", TODAY) if owned else TODAY  # keep the original publish date
+    p = {"type": "guide", "generated": "model_pages", "date": first, "updated": TODAY, "slug": slug, "tags": ["deals"],
          "title": f"{name} deals UK: today's cheapest prices",
-         "seoTitle": f"{name} Deals UK: Cheapest Price Today {P(lo['asin'])}",
+         "seoTitle": f"{name} Deals UK: " + ("Cheapest Price Today " if len(name) <= 30 else "From ") + P(lo['asin']),
          "description": f"{name} deals in the UK: today's Amazon prices for {len(picks)} products, cheapest first, checked every morning.",
          "intro": f"**Short answer (checked {{{{checked}}}}): {short}**\n\nAmazon prices on each card refresh every morning.", "body": body, "deals": deals}
     json.dump(p, open(f"content/posts/guide-{slug}.json", "w"), indent=2, ensure_ascii=False); made.append((slug, len(picks), fmt(lo["p"])))

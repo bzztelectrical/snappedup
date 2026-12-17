@@ -22,6 +22,8 @@ for (const f of fs.readdirSync(dir)) {
 }
 // 7 Dec: plus the extra product list in data/track.json (feeds the /price/ pages).
 try { for (const q of JSON.parse(fs.readFileSync("data/track.json", "utf8")).queries || []) keys.add("q=" + q); } catch {}
+// 17 Dec: exact product IDs moved here by tools/prune_track.py when a search key only ever returned a product we already price by ID.
+try { for (const a of JSON.parse(fs.readFileSync("data/track.json", "utf8")).asins || []) keys.add("asin=" + a); } catch {}
 const out = fs.existsSync("data/amz-prices.json") ? JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")) : {};
 let ok = 0, fail = 0;
 // 13 Dec: 2,500+ keys at 1.2s each outgrew the workflow's 75-minute limit (12 and 13 Dec runs were cancelled and

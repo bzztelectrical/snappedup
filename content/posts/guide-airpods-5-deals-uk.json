@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "airpods-5-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "AirPods 5 deals UK: today's prices and which to buy",
+  "seoTitle": "AirPods 5 Deals UK: Cheapest Price Today {{p:B0HJB781TY}}",
+  "description": "AirPods 5 deals in the UK: today's Amazon prices, what each has cost on our daily checks, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): AirPods 5 are {{p:B0HJB781TY}} on Amazon UK. AirPods 4 are {{p:B0DGHWD7CT}}, so unless the gap is large, buy the newer pair, which adds noise cancelling. AirPods Pro 3 are {{p:B0FQF32239}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** Apple AirPods 5 ({{p:B0HJB781TY}}).\n- **Cheapest AirPods:** Apple AirPods 4 ({{p:B0DGHWD7CT}}).\n- **Best noise cancelling:** Apple AirPods Pro 3 ({{p:B0FQF32239}}).\n\n### What is the cheapest price for AirPods 5 in the UK?\n\n{{p:B0HJB781TY}} on Amazon today. Our daily checks have them {{range:B0HJB781TY}}.\n\n### AirPods 5 or AirPods 4?\n\nAirPods 5 when they're within about £20. The standard AirPods 4 have no noise cancelling.\n\n### AirPods 5 or AirPods Pro 3?\n\nChoose the Pro 3 for flights, commuting and running, because the tips seal in your ear. Choose the AirPods 5 if you dislike in-ear tips.\n\n### Which AirPods 5 box is this price for?\n\nThe standard charging case. There's a separate, dearer version with a wireless charging case, so check the title before you pay.\n\n## What each has cost on Amazon\n\nFrom our own daily checks:\n\n- **Apple AirPods 5:** {{range:B0HJB781TY}}.\n- **Apple AirPods 4:** {{range:B0DGHWD7CT}}.\n- **Apple AirPods Pro 3:** {{range:B0FQF32239}}.\n\nSee also: [AirPods deals](/guides/airpods-black-friday-deals-2026/), [AirPods 4 vs AirPods 5](/guides/airpods-4-vs-airpods-5-uk/), [AirPods 5 vs AirPods Pro 3](/guides/airpods-5-vs-airpods-pro-3/), [AirPods 4 deals](/guides/airpods-4-deals-uk/), [AirPods Pro deals](/guides/airpods-pro-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirPods 5",
+      "retailer": "Amazon",
+      "price": 109,
+      "url": "https://www.amazon.co.uk/dp/B0HJB781TY",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Open fit with noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods 4",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0DGHWD7CT",
+      "verdict": "Cheapest AirPods",
+      "verdictLevel": "good",
+      "note": "Last year's basic pair, no noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods Pro 3",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "verdict": "Best noise cancelling",
+      "verdictLevel": "great",
+      "note": "Silicone tips that seal in the ear. Amazon price refreshed every morning."
+    }
+  ]
+}

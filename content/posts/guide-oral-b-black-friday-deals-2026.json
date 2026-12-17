@@ -1,53 +1,80 @@
 {
   "type": "guide",
   "date": "2026-10-22",
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "slug": "oral-b-black-friday-deals-2026",
-  "title": "Oral-B deals for Christmas 2026 UK: the best iO toothbrush prices",
-  "seoTitle": "Oral-B iO Deals for Christmas 2026 UK: Prices Today",
-  "description": "Oral-B deals for Christmas 2026: iO2 {{d:0}} and iO3 {{d:1}} at Amazon today, against last Black Friday's lows, and which iO is worth buying.",
+  "title": "Oral-B deals UK: iO toothbrush prices today and which to buy",
+  "seoTitle": "Oral-B Deals UK Today: iO2 {{p:B0F24ZVQSL}}, iO3 {{p:B0D5QV14TK}}",
+  "description": "Oral-B deals on Amazon UK today: iO2 {{p:B0F24ZVQSL}}, iO3 {{p:B0D5QV14TK}}, iO6 twin pack, iO9 and kids' brushes, with the price each is worth paying.",
   "tags": [
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer: the Oral-B iO2 is {{d:0}} and the iO3 {{d:1}} at Amazon today, both level with last year's Black Friday prices, so they're good buys for Christmas.** If you're buying for two, the iO Series 2 twin pack is {{d:2}}.\n\nTop-end models have gone back up after Black Friday: the iO9 with travel case is now {{d:0}} (it was £165 in November) and the Philips Sonicare DiamondClean 9000 is {{d:3}} (it hit £109.99), so wait for Boxing Day on those unless it's a present. Oral-B's 'was' prices are high and rarely charged, so we judge each deal against what it actually sold for. Amazon prices checked on Friday 4 December 2026. More offers on our [Christmas live deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer (checked {{checked}}): the best Oral-B deal on Amazon is the iO2 with travel case at {{p:B0F24ZVQSL}}, less than it cost last Black Friday (about £35). The iO3 is {{p:B0D5QV14TK}}, and the cheapest Oral-B rechargeable brush is the Vitality Pro at {{p:B0B18V92KS}}.**\n\nThe iO2 is enough for most people. Oral-B's 'was' prices are high and rarely charged, so we judge each deal against what it has really sold for.",
   "deals": [
     {
-      "name": "Oral-B iO2 Electric Toothbrush with Travel Case (Night Black)",
+      "name": "Oral-B iO2 with travel case (Night Black)",
       "retailer": "Amazon",
-      "price": 34.99,
-      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO2+Night+Black",
-      "verdict": "Lowest price",
+      "price": 31.5,
+      "url": "https://www.amazon.co.uk/dp/B0F24ZVQSL",
+      "verdict": "Best value",
       "verdictLevel": "great",
-      "note": "£34.99 at Amazon on 4 December, level with last Black Friday's £35 and a pound less than in November. The best-value iO."
+      "note": "Same round head as the dearer iO models. Amazon price refreshed every morning."
     },
     {
-      "name": "Oral-B iO3 Electric Toothbrush (Matt Black)",
+      "name": "Oral-B iO3 with travel case (Ice Blue)",
       "retailer": "Amazon",
-      "price": 49.99,
-      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+3",
+      "price": 50,
+      "url": "https://www.amazon.co.uk/dp/B0D5QV14TK",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£49.99 at Amazon on 4 December, the same as last Black Friday. A few more cleaning modes than the iO2."
+      "note": "More cleaning modes than the iO2. Amazon price refreshed every morning."
     },
     {
-      "name": "Oral-B iO Series 2 Twin Pack",
+      "name": "Oral-B Vitality Pro",
       "retailer": "Amazon",
-      "price": 76.27,
-      "url": "https://www.amazon.co.uk/s?k=Oral-B+iO+Series+2+duo+pack",
-      "verdict": "Good price",
+      "price": 20,
+      "url": "https://www.amazon.co.uk/dp/B0B18V92KS",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Simple rechargeable brush with a timer. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Oral-B iO6 twin pack",
+      "retailer": "Amazon",
+      "price": 170,
+      "url": "https://www.amazon.co.uk/dp/B0G3QTZ5FF",
+      "verdict": "For couples",
       "verdictLevel": "good",
-      "note": "£76.27 at Amazon on 4 December, about £38 a brush. Handy if you're buying for a couple."
+      "note": "Two brushes with Bluetooth and the app. Amazon price refreshed every morning."
     },
     {
-      "name": "Philips Sonicare DiamondClean 9000",
+      "name": "Oral-B iO9 Christmas edition with 4 heads",
       "retailer": "Amazon",
-      "price": 143.99,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Sonicare+DiamondClean+9000",
-      "verdict": "Wait",
-      "verdictLevel": "wait",
-      "note": "£143.99 at Amazon on 4 December, up from a record-low £109.99 in November. The best sonic alternative, but wait for a drop unless it's a present."
+      "price": 152.94,
+      "url": "https://www.amazon.co.uk/dp/B0HH9YN7R4",
+      "verdict": "Top of the range",
+      "verdictLevel": "good",
+      "note": "Colour screen, more modes. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Oral-B iO Kids Stitch (ages 6+)",
+      "retailer": "Amazon",
+      "price": 30.56,
+      "url": "https://www.amazon.co.uk/dp/B0FND987SC",
+      "verdict": "For children",
+      "verdictLevel": "good",
+      "note": "A gentler iO for ages 6 and up. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Oral-B Pro Kids Spider-Man",
+      "retailer": "Amazon",
+      "price": 21,
+      "url": "https://www.amazon.co.uk/dp/B0C142MV9W",
+      "verdict": "Cheaper kids' brush",
+      "verdictLevel": "good",
+      "note": "Comes with stickers. Amazon price refreshed every morning."
     }
   ],
-  "body": "## Oral-B prices to aim for\n\nThese are the lowest prices we've seen. Anything at or below them is a genuinely good deal.\n\n- **iO2:** about £35 with a travel case on Black Friday 2025, and as low as £28 in the last three months. Aim for under £32.\n- **iO3:** about £50 on Black Friday 2025, and £44.99 since. Aim for £50 or less.\n- **iO5:** £79.99 at Amazon on Black Friday 2025. Aim for £80.\n- **iO6:** £90 at Boots on Black Friday 2025. Aim for £90 or less.\n- **iO9 with travel case:** about £146 at Boots on Black Friday 2025 and £158 in the last three months. Anything under £170 is good; it's £229.99 at Amazon today, so wait.\n- **iO10:** £280 on Black Friday 2025, and as low as £240 recently. Only worth it under £250.\n\nIgnore Oral-B's 'was' prices. The iO2 is often listed as 'was £100' and the iO5 as 'was £280', but they rarely sell for anywhere near that.\n\n## Which Oral-B iO should you buy?\n\n**iO2:** the best value. You get the same round head and smooth magnetic motor as the more expensive models, with a timer and a pressure sensor. It has fewer modes and no app, which most people won't miss.\n\n**iO3:** a few more cleaning modes than the iO2. A worthwhile step up at around £50, not at £65.\n\n**iO5 and iO6:** add Bluetooth and the app, which shows the areas you've missed. Useful if you want coaching on technique; skip them if not.\n\n**iO9 and iO10:** more modes, a colour screen and (on the iO9 bundle) a charging travel case. Mostly about extras rather than a cleaner clean. Buy one only at a good price, under about £170 for the iO9.\n\nWhichever you choose, check the cost of brush heads. iO heads cost more than the older Pro and Vitality heads, so a cheap iO brush can still cost more over a few years.\n\n## When are Oral-B toothbrushes cheapest?\n\nOral-B prices drop in all the big sales: Black Friday, Prime Day in July and October, and sometimes Boxing Day. Last year the best prices arrived in the week of Black Friday and lasted through Cyber Monday. Toothbrushes are popular Christmas gifts, so bundles with travel cases or extra heads tend to sell out first.\n\n### Is the Oral-B iO worth it over a cheaper brush?\n\nFor most people the iO2 is the sweet spot. It cleans like the expensive iO models, and on Black Friday it often costs only a little more than a basic brush.\n\n### Is an Oral-B iO a good Christmas present?\n\nYes, at the right price. The iO2 at £34.99 and the iO3 at £49.99 are both at their Black Friday level today, and toothbrush bundles tend to sell out in the last weeks before Christmas.\n\n### Should I buy the iO9 now?\n\nNot at today's £229.99 unless it's a present. It was £165 in November and about £146 at Boots last Black Friday, so the Boxing Day sales are likely to be cheaper.\n\n### Do old Oral-B brush heads fit the iO?\n\nNo. iO brushes only take iO heads, and older heads won't fit. Factor in the cost of replacements.\n\nSee also our [Christmas live deals](/guides/black-friday-2026-live-deals-uk/), [Dyson deals for Christmas](/guides/dyson-black-friday-deals-2026/), [Christmas gifts for him under £50](/guides/christmas-gifts-for-him-under-50/) and [all our Christmas gift guides](/christmas-gifts/).\n\nMore: [electric toothbrush deals](/guides/electric-toothbrush-deals-uk/).\n\nSee also: [best electric toothbrush for kids](/guides/best-electric-toothbrush-for-kids-uk/)."
+  "body": "## Which Oral-B should you buy?\n\n| Brush | Amazon today | Best for |\n|---|---|---|\n| Vitality Pro | {{p:B0B18V92KS}} | The lowest price |\n| iO2 | {{p:B0F24ZVQSL}} | Most people |\n| iO3 | {{p:B0D5QV14TK}} | More cleaning modes |\n| iO6 twin pack | {{p:B0G3QTZ5FF}} | Two people who want the app |\n| iO9 | {{p:B0HH9YN7R4}} | A bigger present |\n| iO Kids | {{p:B0FND987SC}} | Ages 6 and up |\n\n- **iO2:** the same round head and magnetic motor idea as the dearer models, with a timer and a pressure sensor. No app.\n- **iO3:** worth it at around £50, not at £65 or more.\n- **iO5 and iO6:** add Bluetooth and an app that shows missed areas.\n- **iO9 and iO10:** a colour screen and extra modes rather than a cleaner clean.\n\n## What's a good Oral-B price?\n\n- **iO2:** under £32. Our daily checks: {{range:B0F24ZVQSL}}.\n- **iO3:** £50 or less. Our daily checks: {{range:B0D5QV14TK}}. The colour matters: the Matt Black version has cost far more than Ice Blue this month.\n- **iO6:** £90 or less for one brush.\n- **iO9:** under £170. Our daily checks: {{range:B0HH9YN7R4}}.\n\nCheck the cost of heads before you choose. iO heads cost more than the older Pro and Vitality heads.\n\n## Oral-B FAQs\n\n### What is the cheapest Oral-B iO in the UK today?\n\nThe iO2 at {{p:B0F24ZVQSL}} on Amazon.\n\n### Is the Oral-B iO2 good enough?\n\nYes for most people. It has the pressure sensor and two-minute timer that help you brush well. The dearer models mainly add modes, a screen and an app.\n\n### Is it worth paying more for the iO9?\n\nOnly as a present or if you like the screen and extra modes. It won't clean noticeably better than an iO2 used properly.\n\n### Will Oral-B toothbrushes be cheaper on Boxing Day?\n\nThe iO2 and iO3 are already at or below last Black Friday's prices, so there's little to gain by waiting. The top models are more likely to move.\n\n### Do old Oral-B heads fit an iO?\n\nNo. iO brushes only take iO heads.\n\n### Oral-B or Philips Sonicare?\n\nOral-B uses a small round head that turns and vibrates; Sonicare uses a longer head that vibrates from side to side. Both clean well, so go by comfort and the price of heads.\n\nSee also: [electric toothbrush deals](/guides/electric-toothbrush-deals-uk/), [Oral-B vs Philips Sonicare](/guides/oral-b-vs-philips-sonicare-uk/), [best electric toothbrush for kids](/guides/best-electric-toothbrush-for-kids-uk/), [Philips Sonicare deals](/guides/philips-sonicare-deals-uk/), [Christmas gifts for him under £50](/guides/christmas-gifts-for-him-under-50/), [SURI toothbrush deals](/guides/suri-toothbrush-deals-uk/)."
 }

@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "dji-neo-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "DJI Neo deals UK: today's prices and which to buy",
+  "seoTitle": "DJI Neo Deals UK: Cheapest Price Today {{p:B07FTRYVT5}}",
+  "description": "DJI Neo deals in the UK: today's Amazon prices, what each has cost on our daily checks, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): the DJI Neo Fly More Combo is {{p:B07FTRYVT5}} on Amazon UK and the newer Neo 2 Fly More Combo {{p:B0FJ1F5QZM}}. The first Neo was £179.99 until 12 December, so wait for that price to return if it isn't a present.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest DJI drone:** DJI Neo Fly More Combo ({{p:B07FTRYVT5}}).\n- **Newer model:** DJI Neo 2 Fly More Combo (Drone Only) ({{p:B0FJ1F5QZM}}).\n- **Step up:** DJI Flip Fly More Combo with RC 2 ({{p:B0DJ1FKDGP}}).\n- **Traditional drone:** DJI Mini 4K Fly More Combo ({{p:B0CXJBF6NQ}}).\n\n### What is the cheapest DJI drone in the UK?\n\nOf the models we track, the DJI Neo Fly More Combo at {{p:B07FTRYVT5}}. Our daily checks have it {{range:B07FTRYVT5}}.\n\n### DJI Neo or Neo 2?\n\nThe Neo 2 is the newer drone and worth the extra if you want to film yourself moving. The first Neo is fine for a beginner or an older child with an adult.\n\n### Do I need to register a DJI Neo in the UK?\n\nYes. It weighs 135g and has a camera, and since 1 January 2026 the Civil Aviation Authority's registration rules cover drones from 100g. Check register-drones.caa.co.uk before the first flight.\n\n### Does the Neo come with a controller?\n\nNot in these combos. It flies from your palm or with a phone app; a separate controller gives more range.\n\n## What each has cost on Amazon\n\nFrom our own daily checks:\n\n- **DJI Neo Fly More Combo:** {{range:B07FTRYVT5}}.\n- **DJI Neo 2 Fly More Combo (Drone Only):** {{range:B0FJ1F5QZM}}.\n- **DJI Flip Fly More Combo with RC 2:** {{range:B0DJ1FKDGP}}.\n- **DJI Mini 4K Fly More Combo:** {{range:B0CXJBF6NQ}}.\n\nSee also: [DJI deals](/guides/dji-deals-uk/), [DJI Mini 4K vs Mini 4 Pro](/guides/dji-mini-4k-vs-mini-4-pro-uk/), [tech gifts under £100](/guides/tech-gifts-under-100-uk/).",
+  "deals": [
+    {
+      "name": "DJI Neo Fly More Combo",
+      "retailer": "Amazon",
+      "price": 209,
+      "url": "https://www.amazon.co.uk/dp/B07FTRYVT5",
+      "verdict": "Cheapest DJI drone",
+      "verdictLevel": "good",
+      "note": "£179.99 until 12 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Neo 2 Fly More Combo (Drone Only)",
+      "retailer": "Amazon",
+      "price": 289,
+      "url": "https://www.amazon.co.uk/dp/B0FJ1F5QZM",
+      "verdict": "Newer model",
+      "verdictLevel": "great",
+      "note": "Flies from your palm, without a controller. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Flip Fly More Combo with RC 2",
+      "retailer": "Amazon",
+      "price": 425,
+      "url": "https://www.amazon.co.uk/dp/B0DJ1FKDGP",
+      "verdict": "Step up",
+      "verdictLevel": "good",
+      "note": "Controller with its own screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Mini 4K Fly More Combo",
+      "retailer": "Amazon",
+      "price": 344.35,
+      "url": "https://www.amazon.co.uk/dp/B0CXJBF6NQ",
+      "verdict": "Traditional drone",
+      "verdictLevel": "good",
+      "note": "Three batteries, under 249g. Amazon price refreshed every morning."
+    }
+  ]
+}

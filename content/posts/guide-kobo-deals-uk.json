@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "generated": "model_pages",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "kobo-deals-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "Kobo eReader deals UK: today's cheapest prices",
+  "seoTitle": "Kobo eReader Deals UK: Cheapest Price Today {{p:B0CZXYV8GT}}",
+  "description": "Kobo eReader deals in the UK: today's Amazon prices for 4 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest Kobo eReader product on Amazon UK today is the Kobo Clara BW eReader at {{p:B0CZXYV8GT}}. We compare 4 products below, from {{p:B0CZXYV8GT}} to {{p:B0C15G7J3V}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Kobo eReader prices on Amazon UK today\n\n- **Kobo Clara BW eReader:** {{p:B0CZXYV8GT}} on Amazon. Our daily checks: {{range:B0CZXYV8GT}}.\n- **Kobo Clara Colour eReader:** {{p:B0CZY1LRT4}} on Amazon. Our daily checks: {{range:B0CZY1LRT4}}.\n- **Kobo Libra Colour eReader:** {{p:B0CZXX465Z}} on Amazon. Our daily checks: {{range:B0CZXX465Z}}.\n- **Kobo Elipsa 2E eReader + Stylus 2:** {{p:B0C15G7J3V}} on Amazon. Our daily checks: {{range:B0C15G7J3V}}.\n\n### What's the cheapest Kobo eReader in the UK today?\n\nOn Amazon UK it's the Kobo Clara BW eReader at {{p:B0CZXYV8GT}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Kobo eReader prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Kobo eReader on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [kindle vs kobo](/guides/kindle-vs-kobo-uk/), [kindle paperwhite deals](/guides/kindle-paperwhite-deals-uk/), [all product deals pages](/guides/product-deals-uk/).",
+  "deals": [
+    {
+      "name": "Kobo Clara BW eReader",
+      "retailer": "Amazon",
+      "price": 129.99,
+      "url": "https://www.amazon.co.uk/dp/B0CZXYV8GT",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kobo Clara Colour eReader",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0CZY1LRT4",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kobo Libra Colour eReader",
+      "retailer": "Amazon",
+      "price": 239,
+      "url": "https://www.amazon.co.uk/dp/B0CZXX465Z",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kobo Elipsa 2E eReader + Stylus 2",
+      "retailer": "Amazon",
+      "price": 322.18,
+      "url": "https://www.amazon.co.uk/dp/B0C15G7J3V",
+      "verdict": "Top-priced pick",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    }
+  ]
+}

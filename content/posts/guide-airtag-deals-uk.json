@@ -1,17 +1,17 @@
 {
   "type": "guide",
   "date": "2026-12-07",
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "slug": "airtag-deals-uk",
   "tags": [
     "tech",
     "christmas"
   ],
-  "title": "Apple AirTag deals UK (Christmas 2026)",
-  "seoTitle": "AirTag Deals UK Today: AirTag {{d:0}}, 4-Pack {{d:1}} (Christmas 2026)",
+  "title": "Apple AirTag deals UK: single and 4-pack prices today",
+  "seoTitle": "AirTag Deals UK Today: AirTag {{p:B0GJTCB2QM}}, 4-Pack {{p:B0GJTMMWRS}}",
   "description": "Apple AirTag (2nd generation) prices on Amazon UK, checked {{checked}}: single AirTag {{d:0}}, 4-pack {{d:1}}.",
-  "intro": "**Short answer (checked Monday 7 December 2026): a single Apple AirTag (2nd generation) is {{d:0}} on Amazon and the 4-pack {{d:1}} (£19.25 each).**\n\nAmazon prices on each card refresh every morning.",
-  "body": "## Which to buy\n\n- **One for the keys:** AirTag, £20.50.\n- **Keys, bag, wallet, suitcase:** 4-pack, £77.\n\n### Does AirTag work with Android?\n\nNo. AirTag needs an iPhone or iPad to set up and track.\n\n### Will it be cheaper in the Boxing Day sale?\n\nPossibly by 10–20%, but stock and delivery get tight. If it's a Christmas present, today's price is the one that arrives in time.\n\nSee also: [stocking fillers for men](/guides/stocking-fillers-for-men/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [gifts for men who have everything](/guides/gifts-for-men-who-have-everything-uk/), [AirTag accessories](/guides/airtag-accessories-uk/).\n\nMore: [Apple deals today](/guides/apple-deals-uk/).",
+  "intro": "**Short answer (checked {{checked}}): a single Apple AirTag (2nd generation) is {{p:B0GJTCB2QM}} on Amazon UK and the 4-pack is {{p:B0GJTMMWRS}}. Buy the 4-pack if you need more than three; for one or two, buy singles.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **One or two things to track:** single AirTag ({{p:B0GJTCB2QM}}).\n- **Keys, bag, wallet and suitcase:** 4-pack ({{p:B0GJTMMWRS}}).\n- **You'll also need a holder:** an AirTag has no hole for a key ring. See [AirTag holders and accessories](/guides/airtag-accessories-uk/).\n\n## What AirTags have cost this month\n\n- **Single:** {{range:B0GJTCB2QM}}.\n- **4-pack:** {{range:B0GJTMMWRS}}.\n\n### What is the cheapest AirTag price in the UK today?\n\n{{p:B0GJTCB2QM}} for one and {{p:B0GJTMMWRS}} for four on Amazon, both the 2nd-generation model.\n\n### Is the AirTag 4-pack worth it?\n\nDivide the 4-pack price by four and compare it with a single. The saving per tag is small at the moment, so buy the number you'll use.\n\n### Do AirTags work with Android?\n\nNo. You need an iPhone or iPad to set up and track an AirTag. Android owners should look for a tracker made for Google's Find Hub network.\n\n### Do AirTags need a subscription?\n\nNo. There's no monthly fee. The battery is a standard CR2032 coin cell that lasts about a year and can be changed at home.\n\n### Will AirTags be cheaper on Boxing Day?\n\nThe price hasn't moved on our December checks. If it's a present, buy now; if it isn't, there's little risk in waiting until 26 December.\n\n### Can you put an AirTag in checked luggage?\n\nYes, airlines allow them. It's one of the best uses for a spare tag.\n\nSee also: [AirTag accessories](/guides/airtag-accessories-uk/), [Apple deals today](/guides/apple-deals-uk/), [stocking fillers for men](/guides/stocking-fillers-for-men/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [gifts for men who have everything](/guides/gifts-for-men-who-have-everything-uk/).",
   "deals": [
     {
       "name": "Apple AirTag (2nd generation)",
@@ -20,16 +20,16 @@
       "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
       "verdict": "Stocking filler",
       "verdictLevel": "great",
-      "note": "Find keys with an iPhone. Amazon price checked 7 Dec 2026."
+      "note": "Find keys, bags and luggage with an iPhone. Amazon price refreshed every morning."
     },
     {
       "name": "Apple AirTag 4-pack (2nd generation)",
       "retailer": "Amazon",
       "price": 77,
       "url": "https://www.amazon.co.uk/dp/B0GJTMMWRS",
-      "verdict": "Best value per tag",
+      "verdict": "For four or more things",
       "verdictLevel": "great",
-      "note": "Four tags at £19.25 each. Amazon price checked 7 Dec 2026."
+      "note": "Four tags in one box. Amazon price refreshed every morning."
     }
   ]
 }

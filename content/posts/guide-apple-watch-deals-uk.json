@@ -1,63 +1,80 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-12-08",
+  "updated": "2026-12-17",
   "slug": "apple-watch-deals-uk",
-  "title": "Apple Watch deals UK: which model to buy and the price to pay",
-  "seoTitle": "Apple Watch Deals UK Today: SE 3 {{p:B0HJ9SC198}}, Series 11 {{p:B0FQFNPWC8}} (Christmas 2026)",
-  "description": "Apple Watch deals on Amazon UK, checked {{checked}}: Apple Watch SE 3 {{p:B0HJ9SC198}}, Series 11 {{p:B0FQFNPWC8}}, Ultra 3 and Series 12 prices.",
+  "title": "Apple Watch deals UK: which model to buy and today's prices",
+  "seoTitle": "Apple Watch Deals UK Today: SE 3 {{p:B0HJ9VKGVW}}, Series 11 {{p:B0FQFNPWC8}}",
+  "description": "Apple Watch deals on Amazon UK today: SE 3 {{p:B0HJ9VKGVW}}, Series 11 {{p:B0FQFNPWC8}}, Series 12 {{p:B0HJBD17FW}} and Ultra 4, with what each has cost on our daily checks.",
   "tags": [
     "apple",
     "smartwatches"
   ],
-  "intro": "**Short answer (checked {{checked}}): the best-value Apple Watch on Amazon is the SE 3 (40mm) at {{p:B0HJ9SC198}}; the Series 11 (42mm) is {{p:B0FQFNPWC8}} and adds an always-on display and more health sensors.** The Ultra 3 is for outdoor and endurance use.\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): the best Apple Watch deal on Amazon is the Series 11 (42mm) at {{p:B0FQFNPWC8}}, down from £319 on 9 December. The cheapest Apple Watch is the SE 3 (40mm) at {{p:B0HJ9VKGVW}}, and the new Series 12 starts at {{p:B0HJBD17FW}}.**\n\nBuy the Series 11 if it's a main watch for an adult. Buy the SE 3 for a first watch, a teenager or someone who mainly wants notifications and workouts.",
   "deals": [
-    {
-      "name": "Apple Watch Ultra 3 (GPS + Cellular, 49mm)",
-      "retailer": "Amazon",
-      "price": 429.0,
-      "was": 749,
-      "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Ultra+3",
-      "verdict": "Cheaper now",
-      "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £429.00, down from £519.00 when we last checked. £230 under its old £749 price and the lowest we've seen. It's been replaced by the Ultra 4, but it's still a superb outdoor and sports watch with a battery that lasts up to three days in low-power mode."
-    },
     {
       "name": "Apple Watch Series 11 (GPS, 42mm)",
       "retailer": "Amazon",
-      "price": 319,
+      "price": 269,
       "url": "https://www.amazon.co.uk/dp/B0FQFNPWC8",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "The main Apple Watch, with sleep and health tracking. Amazon price checked 5 Dec 2026."
-    },
-    {
-      "name": "Apple Watch Series 12 (GPS, 42mm)",
-      "retailer": "Amazon",
-      "price": 329.0,
-      "url": "https://www.amazon.co.uk/s?k=Apple+Watch+Series+12+GPS+42mm",
-      "verdict": "Cheaper now",
+      "verdict": "Best deal",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £329.00, down from £369.00 when we last checked. Apple's full price. New models rarely drop much in their first Black Friday, so buy the Series 11 unless you want the latest."
+      "note": "£319 until 9 December. ECG, sleep tracking and an always-on screen. Amazon price refreshed every morning."
     },
     {
       "name": "Apple Watch SE 3 (GPS, 40mm)",
       "retailer": "Amazon",
-      "price": 199,
-      "url": "https://www.amazon.co.uk/dp/B0HJ9SC198",
-      "verdict": "Best value",
+      "price": 219,
+      "url": "https://www.amazon.co.uk/dp/B0HJ9VKGVW",
+      "verdict": "Cheapest",
       "verdictLevel": "great",
-      "note": "Everything most people use, for £199. Amazon price checked 5 Dec 2026."
+      "note": "Does the basics well. Amazon price refreshed every morning."
     },
     {
       "name": "Apple Watch SE 3 (GPS, 44mm)",
       "retailer": "Amazon",
-      "price": 229.0,
-      "url": "https://www.amazon.co.uk/s?k=Apple+Watch+SE+3+GPS+44mm",
-      "verdict": "Cheaper now",
+      "price": 249,
+      "url": "https://www.amazon.co.uk/dp/B0HJBN5H87",
+      "verdict": "Cheapest large size",
+      "verdictLevel": "good",
+      "note": "Same watch, bigger screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Series 11 (GPS, 46mm)",
+      "retailer": "Amazon",
+      "price": 289,
+      "url": "https://www.amazon.co.uk/dp/B0FQFM22W2",
+      "verdict": "Best large watch",
       "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £229.00, down from £249.00 when we last checked. Full price today. It has been as low as about £189, so a Black Friday cut of £40 to £60 is realistic."
+      "note": "Often only a little more than the 42mm. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Series 12 (GPS, 42mm)",
+      "retailer": "Amazon",
+      "price": 369,
+      "url": "https://www.amazon.co.uk/dp/B0HJBD17FW",
+      "verdict": "Newest",
+      "verdictLevel": "good",
+      "note": "Little or no discount so far. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Series 12 (GPS, 46mm)",
+      "retailer": "Amazon",
+      "price": 409.99,
+      "url": "https://www.amazon.co.uk/dp/B0HJBHN45P",
+      "verdict": "Newest, large",
+      "verdictLevel": "good",
+      "note": "£419 at full price. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Ultra 4 (GPS + Cellular, 49mm)",
+      "retailer": "Amazon",
+      "price": 699,
+      "url": "https://www.amazon.co.uk/dp/B0HJBB82TZ",
+      "verdict": "For outdoor sport",
+      "verdictLevel": "good",
+      "note": "£749 at full price. Titanium, with the longest battery life. Amazon price refreshed every morning."
     }
   ],
-  "body": "## Which Apple Watch should you buy?\n\nThere are four watches to choose from this Christmas. Apple launched the Series 12 and Ultra 4 in September 2026, so the Series 11 and Ultra 3 are now last year's models. Retailers are clearing them at lower prices, which is where the best value is.\n\n- **Apple Watch SE 3 (from £219):** the cheapest. It does the essentials well: notifications, workouts, heart rate, sleep tracking, fall and crash detection. A good first watch, or one for a child or older relative using Family Setup (you'll need a cellular model for that).\n- **Apple Watch Series 11 (from £319 at Amazon):** a bigger, brighter screen and extra health sensors, such as the ECG app, that the SE lacks. The best value for most adults.\n- **Apple Watch Series 12 (from £369):** the newest standard model. A modest yearly upgrade over the Series 11, so it's only worth the extra £50 if you want the latest.\n- **Apple Watch Ultra 3 (£519 at Amazon) and Ultra 4 (£749 RRP):** bigger, tougher titanium watches with much longer battery life, a brighter screen and an extra button. Ideal for runners, hikers, swimmers and anyone who hates charging daily.\n\n## Apple Watch prices to aim for\n\nThese are today's prices at Amazon and the recent lows, so you know when a deal is real.\n\n- **SE 3 40mm (RRP £219):** £219 today. Aim for £199 or less.\n- **SE 3 44mm (RRP £249):** £249 today. It has been about £189; under £210 is good.\n- **Series 11 42mm:** £319 today. It was £259 in October; under £280 is good.\n- **Series 12 42mm (RRP £369) and 46mm (RRP £419):** full price, with no UK discounts yet.\n- **Ultra 3:** £519, its lowest price so far. Buy now if you want one.\n- **Ultra 4 (RRP £749):** around £719 to £729 at Amazon, a small saving.\n\n## GPS or cellular?\n\nGPS models need your iPhone nearby for calls and data. Cellular models can make calls, stream music and send messages on their own, but you'll need a separate mobile plan for the watch, which costs extra each month. Most people are fine with GPS. Go cellular only if you want to run or walk without your phone, or for a child using Family Setup.\n\n## Which size?\n\nThe smaller size (40 or 42mm) suits smaller wrists and costs less; the larger (44 or 46mm) has a bigger screen and slightly longer battery. Try one on in a shop if you can. Remember an Apple Watch only works with an iPhone, not Android.\n\n## When are Apple Watch prices lowest?\n\nBlack Friday and Amazon's Prime sales in July and October bring the deepest cuts, mostly at Amazon, with Currys, Argos and John Lewis usually matching. Apple itself doesn't discount. Many of Amazon's Black Friday prices are for Prime members only, so if you're not a member, start the [free Prime trial](https://www.amazon.co.uk/amazonprime) just before you buy. Our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) explains the timing.\n\nBuying as a gift? Check the retailer's Christmas returns window, and buy from a big retailer rather than a marketplace seller.\n\nFor Apple's earbuds, see our [AirPods Pro deals guide](/guides/airpods-pro-deals-uk/). For more Black Friday prices, see our [Boxing Day sales guide](/guides/boxing-day-sales-2026-uk/) and our [Black Friday 2026 live deals page](/guides/black-friday-2026-live-deals-uk/).\n\n### What is the cheapest Apple Watch in the UK?\n\nThe Apple Watch SE 3 40mm GPS at £219 (checked 16 November 2026). It's been £199 in past sales, so it could drop by Black Friday.\n\n### Should I buy the Series 11 or Series 12?\n\nThe Series 11 at £319 is better value. The Series 12 is a small step up and £50 more. Choose it only if you want the newest model.\n\n### Will Apple Watches be cheaper on Black Friday?\n\nThe SE 3 and Series 11 very likely, as both have been cheaper in past sales. The new Series 12 and Ultra 4 may see only small cuts. The Ultra 3 is already at its lowest price.\n\n### Does Apple Watch work with Android?\n\nNo. You need an iPhone to set up and use an Apple Watch.\n\nMore: [Apple Watch SE 3 vs Series 11](/guides/apple-watch-se-3-vs-series-11/).\n\nMore: [Apple deals today](/guides/apple-deals-uk/).\n\nSee also: [Apple Watch Series 11 vs Series 12](/guides/apple-watch-series-11-vs-series-12-uk/), [Apple Watch straps and accessories](/guides/apple-watch-straps-uk/), [Apple Watch SE 3 deals](/guides/apple-watch-se-3-deals-uk/).\n\nNew: [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/)."
+  "body": "## Which Apple Watch should you buy?\n\n| Model | Amazon today | Best for |\n|---|---|---|\n| SE 3, 40mm | {{p:B0HJ9VKGVW}} | First watch, teenagers, notifications and workouts |\n| SE 3, 44mm | {{p:B0HJBN5H87}} | The same, with bigger text |\n| Series 11, 42mm | {{p:B0FQFNPWC8}} | Most adults |\n| Series 11, 46mm | {{p:B0FQFM22W2}} | Most adults who want a bigger screen |\n| Series 12, 42mm | {{p:B0HJBD17FW}} | People who want the latest model |\n| Series 12, 46mm | {{p:B0HJBHN45P}} | The latest model in the larger size |\n| Ultra 4, 49mm | {{p:B0HJBB82TZ}} | Long runs, hiking, open-water swimming |\n\nApple brought out the Series 12 and Ultra 4 in September 2026, so the Series 11 is now last year's watch. That's why it has the best discount.\n\n## What's a good Apple Watch price?\n\nWhat each has cost on Amazon at our daily checks:\n\n- **Series 11, 42mm:** {{range:B0FQFNPWC8}}. It was £259 in October, so anything under £280 is good.\n- **SE 3, 40mm:** {{range:B0HJ9VKGVW}}. It has been £199 in past sales.\n- **SE 3, 44mm:** {{range:B0HJBN5H87}}. Under £210 is good.\n- **Series 12, 42mm:** {{range:B0HJBD17FW}}. Full price is £369.\n- **Ultra 4:** {{range:B0HJBB82TZ}}. Full price is £749.\n\nWe've left out the Ultra 3. Amazon's listing has shown about £430, which looks too low for a new one, so check the seller and condition carefully if you see it.\n\n## GPS or cellular?\n\nGPS models need your iPhone nearby for calls and data. Cellular ones can make calls and stream music on their own, but you pay for a separate monthly plan. Most people are fine with GPS. Go cellular if you want to leave your phone at home, or for a child using Family Setup.\n\n## Apple Watch FAQs\n\n### What is the cheapest Apple Watch in the UK today?\n\nThe Apple Watch SE 3 40mm GPS at {{p:B0HJ9VKGVW}} on Amazon.\n\n### Which Apple Watch is the best value right now?\n\nThe Series 11 42mm at {{p:B0FQFNPWC8}}. It adds an always-on display, the ECG app and a brighter screen to what the SE 3 does.\n\n### Should I buy the Series 11 or the Series 12?\n\nThe Series 11, unless battery life matters most to you. The Series 12 lasts longer but starts at {{p:B0HJBD17FW}}.\n\n### Will Apple Watches be cheaper on Boxing Day?\n\nThe Series 11 and SE 3 could dip again, as both have been lower in past sales. Don't expect much off the Series 12. If it's a Christmas present, buy now and check the delivery date.\n\n### Which Apple Watch is best for a child?\n\nThe SE 3 with cellular, set up through Family Setup on a parent's iPhone. The GPS-only models need the child to have their own iPhone.\n\n### Which size should I get?\n\n40mm or 42mm for smaller wrists, 44mm or 46mm if you want bigger text and a little more battery.\n\n### Does an Apple Watch work with Android?\n\nNo. You need an iPhone to set up and use it.\n\nSee also: [Apple Watch Series 11 deals](/guides/apple-watch-series-11-deals-uk/), [Apple Watch SE 3 deals](/guides/apple-watch-se-3-deals-uk/), [Series 11 vs Series 12](/guides/apple-watch-series-11-vs-series-12-uk/), [SE 3 vs Series 11](/guides/apple-watch-se-3-vs-series-11/), [Apple Watch straps](/guides/apple-watch-straps-uk/), [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/), [AirPods Pro deals](/guides/airpods-pro-deals-uk/), [Apple deals today](/guides/apple-deals-uk/)."
 }

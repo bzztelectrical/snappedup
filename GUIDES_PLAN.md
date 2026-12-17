@@ -31,6 +31,10 @@
 - [x] tech-gifts-under-50-uk (15 Dec evening: 11 Amazon ASIN cards, Fire TV Stick 4K Select £21.99 lead; search-link cards replaced)
 - [x] oled-tv-deals-uk (16 Dec evening: 5 Amazon ASIN cards, Samsung S83H £886.84 / LG B6 £899 lead; LG.com and Currys cards removed; B6 65 and 48-inch dropped, no Amazon price from the API)
 - [x] fitness-tracker-deals-uk (16 Dec evening: 10 Amazon ASIN cards, Fitbit Charge 6 £74 / Inspire 3 £59.97 lead; search-link cards replaced; Pixel Watch 5 dropped, query returns a case)
+- [x] apple-watch-deals-uk (17 Dec evening: full rewrite, 7 Amazon ASIN cards, Series 11 £269 / SE 3 £219 lead; Ultra 3 left out, £430 implausible)
+- [x] oral-b-black-friday-deals-2026 (17 Dec evening: 7 Amazon ASIN cards, iO2 £31.50 / iO3 £50 lead; Sonicare card removed)
+- [x] airtag-deals-uk, nintendo-switch-2-black-friday-deals-2026 (17 Dec evening: copy now uses live prices)
+- [ ] NEXT LANDERS: pokemon-tcg-black-friday-deals-2026 (9 Dec), meta-quest-3s-deals-uk (7 Dec, 2 cards), christmas-gifts-for-her-under-50 (8 Dec; season ends 24 Dec)
 - [ ] NEXT: smart-home-gifts-uk (search-link cards; copy still says the Echo Dot Max is back to £119.99, recorded at £49.99 on 16 Dec), christmas page refreshes only if still landing traffic
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 

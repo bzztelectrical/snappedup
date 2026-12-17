@@ -504,3 +504,83 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Pinterest at volume:** 86 pins rendered (static/pins/), CSV bulk upload accepted, scheduled ~15/day 18–23 Dec across 'Best Tech Deals UK' and 'Christmas Gift Ideas UK 2026'. tools/pin_bulk.py builds the next batch.
 - **Pinterest:** website claimed (meta tag p:domain_verify, verified 17 Dec). RSS feed built at /pins.xml (60 newest guides not already pinned) but no RSS option appears on the account even after claiming → weekly CSV batches instead (batch 2 scheduled 22 Dec via send_later).
 - **Links (Track 2):** owner signed in to Qwoted (free: 7 pitch credits). Profile topics set (Business & Industry Trends, Technology, Lifestyle; company Snapped Up). Two pitches drafted for owner approval: Tom's Guide 'using ChatGPT to save money' (DA 89, deadline 18 Dec 21:09) and Reach PLC 'returning Christmas presents without a receipt' (DA 58, deadline 24 Dec). Featured.com blocked by the Chrome extension's site permissions.
+
+## 17 Dec 2026: evening growth run (no browser, no live price API)
+- **Not done:** no browser in this session, so no Bing submission, no Google indexing, no Cloudflare or Bing AI Performance figures, no Google autocomplete. The shell can't reach the site's /api/amz either, so every price comes from data/amz-prices.json dated 16-17 Dec. Nothing tonight has been measured.
+- **Families added (47):** acer-laptop-deals-uk, amazon-echo-deals-uk, asus-laptop-deals-uk, barbie-deals-uk, bose-headphones-deals-uk, brio-deals-uk, chromebook-deals-uk, coros-deals-uk, cosori-air-fryer-deals-uk, dreame-deals-uk, fisher-price-deals-uk, instant-pot-deals-uk, instax-mini-camera-deals-uk, jbl-headphones-deals-uk, kobo-deals-uk, le-creuset-casserole-deals-uk, lenovo-laptop-deals-uk, lenovo-tablet-deals-uk, lg-ultragear-monitor-deals-uk, marshall-deals-uk, melissa-and-doug-deals-uk, microsoft-surface-deals-uk, molton-brown-deals-uk, nextbase-dash-cam-deals-uk, nothing-ear-and-headphone-deals-uk, nutribullet-deals-uk, play-doh-deals-uk, playmobil-deals-uk, polaroid-camera-deals-uk, razer-deals-uk, roborock-deals-uk, russell-hobbs-deals-uk, sage-coffee-machine-deals-uk, samsung-ssd-deals-uk, shokz-deals-uk, silentnight-heated-throw-and-blanket-deals-uk, steelseries-deals-uk, super-mario-switch-games-deals-uk, sylvanian-families-deals-uk, tapo-deals-uk, theragun-deals-uk, tineco-deals-uk, tower-air-fryer-deals-uk, ugreen-deals-uk, whoop-deals-uk, yankee-candle-deals-uk, yeti-deals-uk. The generator now owns 98 pages. Product lists were read one by one: funko-pop dropped (titles can't tell characters apart), bluey and peppa dropped (hand-written guides exist), oura-ring waiting on a third product.
+- **Hand-built (13, tools/new_pages_1217e.py):** nintendo-switch-2-console-deals-uk, ray-ban-meta-deals-uk, apple-watch-series-11-deals-uk, airpods-5-deals-uk, shark-cryoglow-deals-uk, remarkable-tablet-deals-uk, owala-freesip-deals-uk, yoto-player-deals-uk, echo-dot-max-deals-uk, suri-toothbrush-deals-uk, fitbit-charge-6-deals-uk, bose-quietcomfort-ultra-deals-uk, dji-neo-deals-uk. 31 links from parent pages, 62 more from parents to families.
+- **Landers refreshed (4, slugs unchanged):** apple-watch-deals-uk (the #2 ChatGPT lander: its copy still said Series 11 £319 and "checked 16 November", while Amazon is £269), oral-b-black-friday-deals-2026 (copy contradicted its own cards), airtag-deals-uk (date frozen at 7 Dec), nintendo-switch-2-black-friday-deals-2026. Apple Watch and Oral-B now have comparison tables; build.mjs can now print them.
+- **Price fix, whole site:** a product could be priced twice a day, by ID and by search, and cards showed the ID price even when it was older (Ninja Crispi £109.99 shown, £100.75 read later). The newest reading now wins, and new pages show a checked price on day one.
+- **Generator:** names no longer stop at the brand ("Barbie", "Polaroid") or split "10,000mAh"; each line shows our own price range; original publish dates are kept.
+- **Hot models (TechRadar and Tom's Guide UK Amazon round-ups, 11 Dec, plus our own price moves; not search demand):** (1) Shark CryoGlow £299.99 to £239.99 on 17 Dec; (2) Echo Dot Max, about half price since 14 Dec; (3) Apple Watch Series 11 £319 to £269; (4) Switch 2, where the Mario Kart bundle rose from £439 to £449.95 and now saves almost nothing; (5) Fitbit Charge 6 £74; (6) SURI; (7) reMarkable 2 £399; (8) Bose QC Ultra; (9) Shokz OpenRun Pro 2; (10) Galaxy Buds 4 Pro, not priced yet.
+- **Tracking:** +57 queries. The run had grown to 3,787 keys, over the 3,500 limit. New tools/prune_track.py dropped 495 repeat queries and 72 that never returned a price; now about 3,465. Run it after every batch of pages.
+- **Rejected:** Apple Watch Ultra 3 £430 (implausible), Echo Pop £72.90 (reseller), Lenovo Legion 5 £2,034.86 (reseller), Acer Aspire 5 11th gen £230.58 (too old or not new), Jellycat (reseller prices), Meta Quest 3 £940 (reseller).
+- **Judge by:** /src/chatgpt/ page views/day (17 Dec ~350) and Amazon clicks/visit. Check on 24 Dec which of the 60 new pages have become landers, then clone those.
+- **3 new ideas (IDEAS PIPELINE):** stale-copy check on landers; "new at this price" block; under-£X pages from families.
+- **BING LIST for the morning run (new pages first, then refreshed; 65 URLs):**
+  - https://snappedupdeals.co.uk/guides/nintendo-switch-2-console-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ray-ban-meta-deals-uk/
+  - https://snappedupdeals.co.uk/guides/apple-watch-series-11-deals-uk/
+  - https://snappedupdeals.co.uk/guides/airpods-5-deals-uk/
+  - https://snappedupdeals.co.uk/guides/shark-cryoglow-deals-uk/
+  - https://snappedupdeals.co.uk/guides/remarkable-tablet-deals-uk/
+  - https://snappedupdeals.co.uk/guides/owala-freesip-deals-uk/
+  - https://snappedupdeals.co.uk/guides/yoto-player-deals-uk/
+  - https://snappedupdeals.co.uk/guides/echo-dot-max-deals-uk/
+  - https://snappedupdeals.co.uk/guides/suri-toothbrush-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fitbit-charge-6-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bose-quietcomfort-ultra-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dji-neo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/apple-watch-deals-uk/
+  - https://snappedupdeals.co.uk/guides/oral-b-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/airtag-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nintendo-switch-2-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/acer-laptop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/amazon-echo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/asus-laptop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/barbie-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bose-headphones-deals-uk/
+  - https://snappedupdeals.co.uk/guides/brio-deals-uk/
+  - https://snappedupdeals.co.uk/guides/chromebook-deals-uk/
+  - https://snappedupdeals.co.uk/guides/coros-deals-uk/
+  - https://snappedupdeals.co.uk/guides/cosori-air-fryer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dreame-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fisher-price-deals-uk/
+  - https://snappedupdeals.co.uk/guides/instant-pot-deals-uk/
+  - https://snappedupdeals.co.uk/guides/instax-mini-camera-deals-uk/
+  - https://snappedupdeals.co.uk/guides/jbl-headphones-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kobo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/le-creuset-casserole-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lenovo-laptop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lenovo-tablet-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lg-ultragear-monitor-deals-uk/
+  - https://snappedupdeals.co.uk/guides/marshall-deals-uk/
+  - https://snappedupdeals.co.uk/guides/melissa-and-doug-deals-uk/
+  - https://snappedupdeals.co.uk/guides/microsoft-surface-deals-uk/
+  - https://snappedupdeals.co.uk/guides/molton-brown-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nextbase-dash-cam-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nothing-ear-and-headphone-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nutribullet-deals-uk/
+  - https://snappedupdeals.co.uk/guides/play-doh-deals-uk/
+  - https://snappedupdeals.co.uk/guides/playmobil-deals-uk/
+  - https://snappedupdeals.co.uk/guides/polaroid-camera-deals-uk/
+  - https://snappedupdeals.co.uk/guides/razer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/roborock-deals-uk/
+  - https://snappedupdeals.co.uk/guides/russell-hobbs-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sage-coffee-machine-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-ssd-deals-uk/
+  - https://snappedupdeals.co.uk/guides/shokz-deals-uk/
+  - https://snappedupdeals.co.uk/guides/silentnight-heated-throw-and-blanket-deals-uk/
+  - https://snappedupdeals.co.uk/guides/steelseries-deals-uk/
+  - https://snappedupdeals.co.uk/guides/super-mario-switch-games-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sylvanian-families-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tapo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/theragun-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tineco-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tower-air-fryer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ugreen-deals-uk/
+  - https://snappedupdeals.co.uk/guides/whoop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/yankee-candle-deals-uk/
+  - https://snappedupdeals.co.uk/guides/yeti-deals-uk/
+  - https://snappedupdeals.co.uk/guides/product-deals-uk/
+- **GOOGLE INDEXING for the morning run (5):** shark-cryoglow-deals-uk, apple-watch-series-11-deals-uk, airpods-5-deals-uk, nintendo-switch-2-console-deals-uk, echo-dot-max-deals-uk.

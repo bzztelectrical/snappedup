@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "echo-dot-max-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Echo Dot Max deals UK: today's prices and which to buy",
+  "seoTitle": "Echo Dot Max Deals UK: Cheapest Price Today {{p:B0DKLNNB4Y}}",
+  "description": "Echo Dot Max deals in the UK: today's Amazon prices, what each has cost on our daily checks, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Dot Max is {{p:B0DKLNNB4Y}} in Amethyst and {{p:B0DKLH4NPS}} in Graphite on Amazon UK. The Graphite one was £119.99 until 13 December. If you only want timers and radio, the older Echo Dot is {{p:B09B96TG33}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest Dot Max:** Amazon Echo Dot Max (Amethyst) ({{p:B0DKLNNB4Y}}).\n- **Plain colour:** Amazon Echo Dot Max (Graphite) ({{p:B0DKLH4NPS}}).\n- **Smaller:** Amazon Echo Dot (newest gen) ({{p:B0GMKJ3T9X}}).\n- **Cheapest Echo:** Amazon Echo Dot (5th gen) ({{p:B09B96TG33}}).\n- **Best sound:** Amazon Echo Studio ({{p:B0DXMSWMDT}}).\n\n### What is the cheapest Echo Dot Max in the UK?\n\nCheck both colours: Amethyst is {{p:B0DKLNNB4Y}} and Graphite {{p:B0DKLH4NPS}} today.\n\n### Is the Echo Dot Max worth it over the Echo Dot?\n\nYes when the prices are close. It has a separate woofer and tweeter and a built-in smart home hub. The standard Dot is {{p:B0GMKJ3T9X}}.\n\n### Will the Echo Dot Max be cheaper on Boxing Day?\n\nIt has already been cut to about half its usual price, so there's little to gain by waiting.\n\n### Does Alexa need a subscription?\n\nNo. Timers, radio and smart home control are free. Music services such as Spotify Premium cost extra.\n\n## What each has cost on Amazon\n\nFrom our own daily checks:\n\n- **Amazon Echo Dot Max (Amethyst):** {{range:B0DKLNNB4Y}}.\n- **Amazon Echo Dot Max (Graphite):** {{range:B0DKLH4NPS}}.\n- **Amazon Echo Dot (newest gen):** {{range:B0GMKJ3T9X}}.\n- **Amazon Echo Dot (5th gen):** {{range:B09B96TG33}}.\n- **Amazon Echo Studio:** {{range:B0DXMSWMDT}}.\n\nSee also: [Echo Dot deals](/guides/echo-dot-deals-uk/), [Echo Dot vs Echo Dot Max](/guides/echo-dot-vs-echo-dot-max-uk/), [Echo Show deals](/guides/echo-show-deals-uk/), [Amazon Echo deals](/guides/amazon-echo-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Echo Dot Max (Amethyst)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKLNNB4Y",
+      "verdict": "Cheapest Dot Max",
+      "verdictLevel": "great",
+      "note": "Same speaker, purple finish. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot Max (Graphite)",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKLH4NPS",
+      "verdict": "Plain colour",
+      "verdictLevel": "great",
+      "note": "£119.99 until 13 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot (newest gen)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
+      "verdict": "Smaller",
+      "verdictLevel": "good",
+      "note": "Simpler speaker, no hub. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot (5th gen)",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B09B96TG33",
+      "verdict": "Cheapest Echo",
+      "verdictLevel": "great",
+      "note": "The older Dot. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Studio",
+      "retailer": "Amazon",
+      "price": 159.99,
+      "url": "https://www.amazon.co.uk/dp/B0DXMSWMDT",
+      "verdict": "Best sound",
+      "verdictLevel": "good",
+      "note": "For music in a big room. Amazon price refreshed every morning."
+    }
+  ]
+}

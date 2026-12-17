@@ -1,0 +1,44 @@
+{
+  "type": "guide",
+  "generated": "model_pages",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "whoop-deals-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "WHOOP deals UK: today's cheapest prices",
+  "seoTitle": "WHOOP Deals UK: Cheapest Price Today {{p:B0DY2VVZWZ}}",
+  "description": "WHOOP deals in the UK: today's Amazon prices for 3 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest WHOOP product on Amazon UK today is the WHOOP One 12-Month Membership at {{p:B0DY2VVZWZ}}. We compare 3 products below, from {{p:B0DY2VVZWZ}} to {{p:B0DY2PB7RB}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## WHOOP prices on Amazon UK today\n\n- **WHOOP One 12-Month Membership:** {{p:B0DY2VVZWZ}} on Amazon. Our daily checks: {{range:B0DY2VVZWZ}}.\n- **WHOOP Peak 12-Month Membership:** {{p:B0DY2SWV16}} on Amazon. Our daily checks: {{range:B0DY2SWV16}}.\n- **WHOOP Life 12-Month Membership:** {{p:B0DY2PB7RB}} on Amazon. Our daily checks: {{range:B0DY2PB7RB}}.\n\n### What's the cheapest WHOOP in the UK today?\n\nOn Amazon UK it's the WHOOP One 12-Month Membership at {{p:B0DY2VVZWZ}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are WHOOP prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy WHOOP on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [fitness tracker deals](/guides/fitness-tracker-deals-uk/), [all product deals pages](/guides/product-deals-uk/).",
+  "deals": [
+    {
+      "name": "WHOOP One 12-Month Membership",
+      "retailer": "Amazon",
+      "price": 169,
+      "url": "https://www.amazon.co.uk/dp/B0DY2VVZWZ",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "WHOOP Peak 12-Month Membership",
+      "retailer": "Amazon",
+      "price": 194,
+      "url": "https://www.amazon.co.uk/dp/B0DY2SWV16",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "WHOOP Life 12-Month Membership",
+      "retailer": "Amazon",
+      "price": 289.99,
+      "url": "https://www.amazon.co.uk/dp/B0DY2PB7RB",
+      "verdict": "Top-priced pick",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    }
+  ]
+}

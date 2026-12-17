@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "slug": "fitbit-charge-6-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Fitbit Charge 6 deals UK: today's prices and which to buy",
+  "seoTitle": "Fitbit Charge 6 Deals UK: Cheapest Price Today {{p:B0CHN2F11G}}",
+  "description": "Fitbit Charge 6 deals in the UK: today's Amazon prices, what each has cost on our daily checks, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): the Fitbit Charge 6 is {{p:B0CHN2F11G}} on Amazon UK. The slimmer Inspire 3 is {{p:B0B6WRPS2L}} and the screen-free Fitbit Air {{p:B0GHSNQKXX}}. The Charge 6 is worth the small extra over the Inspire 3 for its built-in GPS.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best Fitbit for most:** Fitbit Charge 6 ({{p:B0CHN2F11G}}).\n- **Cheapest:** Fitbit Inspire 3 ({{p:B0B6WRPS2L}}).\n- **No screen:** Fitbit Air ({{p:B0GHSNQKXX}}).\n\n### What is the cheapest Fitbit Charge 6 price in the UK?\n\n{{p:B0CHN2F11G}} on Amazon today. Our daily checks have it {{range:B0CHN2F11G}}.\n\n### Does the Fitbit Charge 6 have GPS?\n\nYes, built in, though you get better battery life and accuracy if you take your phone.\n\n### Charge 6 or Inspire 3?\n\nCharge 6 for runs, walks and contactless payments. Inspire 3 for steps, sleep and heart rate on a smaller band.\n\n### Do I need to pay for a subscription?\n\nNo. Steps, sleep and heart rate work without one. The membership that comes free for a few months renews at a price, so cancel it if you don't want it.\n\n### Does it work with iPhone?\n\nYes, and with Android. You need a Google account.\n\n## What each has cost on Amazon\n\nFrom our own daily checks:\n\n- **Fitbit Charge 6:** {{range:B0CHN2F11G}}.\n- **Fitbit Inspire 3:** {{range:B0B6WRPS2L}}.\n- **Fitbit Air:** {{range:B0GHSNQKXX}}.\n\nSee also: [Fitbit deals](/guides/fitbit-deals-uk/), [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/), [fitness tracker deals](/guides/fitness-tracker-deals-uk/).",
+  "deals": [
+    {
+      "name": "Fitbit Charge 6",
+      "retailer": "Amazon",
+      "price": 74,
+      "url": "https://www.amazon.co.uk/dp/B0CHN2F11G",
+      "verdict": "Best Fitbit for most",
+      "verdictLevel": "great",
+      "note": "Built-in GPS and ECG. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fitbit Inspire 3",
+      "retailer": "Amazon",
+      "price": 59.97,
+      "url": "https://www.amazon.co.uk/dp/B0B6WRPS2L",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "Slimmer, no built-in GPS. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fitbit Air",
+      "retailer": "Amazon",
+      "price": 84.99,
+      "url": "https://www.amazon.co.uk/dp/B0GHSNQKXX",
+      "verdict": "No screen",
+      "verdictLevel": "good",
+      "note": "Tracks in the background; check the app for your stats. Amazon price refreshed every morning."
+    }
+  ]
+}

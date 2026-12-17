@@ -103,6 +103,9 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - Every daily run must ship at least ONE new idea of our own aimed at the weakest number, from the IDEAS PIPELINE below, and add a fresh idea to it.
 
 ## IDEAS PIPELINE (Claude's own; execute, don't ask)
+- [ ] 17 Dec evening (Track 1, ChatGPT): stale-copy check in check.mjs. Flag any top-10 lander whose text has a hard-coded £ price or "checked <date>" instead of a live token. Apple Watch, our #2 lander, quoted a price £50 too high for over a week.
+- [ ] 17 Dec evening (Track 2, Google + AI search): "price just dropped" line at the top of each product deals page, written by the build when a product is 10%+ below its 7-day price. Dated, unique and quotable, and it re-dates the page only when something really changed.
+- [ ] 17 Dec evening (Track 3, everywhere else): turn the families into "under £50 / £100 / £200" pages (headphones, air fryers, smartwatches, vacuums) for the January sales, and make each a Pinterest pin in the 22 Dec batch.
 - [x] 6 Dec: Amazon search box under the header on every page (tagged search; any purchase after it earns).
 - [x] 6 Dec: Christmas countdown + Prime free trial strip (Prime trial bounty; free one-day delivery is the December hook).
 - [x] 6 Dec: daily price history in data/amz-prices.json → auto page /amazon-price-drops-today/ (goes live by itself once 6+ genuine drops ≥8% vs 14-day high exist). Then: add to nav, submit to Bing/GSC, pin it, make it the "Take me to the deal" target for daily posts.

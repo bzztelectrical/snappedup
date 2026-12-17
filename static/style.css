@@ -392,6 +392,8 @@ body{padding-bottom:76px}
 
 /* 7 Dec: price tracker pages */
 .price-hist{width:100%;max-width:420px;border-collapse:collapse;margin:.5rem 0 1.5rem}
+.tbl{overflow-x:auto}
+.price-hist.cmp{max-width:100%}
 .price-hist th,.price-hist td{padding:.45rem .6rem;border-bottom:1px solid var(--line);text-align:left}
 .price-index{columns:2 320px;list-style:none;padding:0}
 .price-index li{break-inside:avoid;padding:.3rem 0;border-bottom:1px solid var(--line)}

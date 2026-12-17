@@ -64,8 +64,19 @@ function md(src = "") {
   let html = "", para = [], list = null;
   const flushP = () => { if (para.length) { html += `<p>${inline(para.join(" "))}</p>\n`; para = []; } };
   const flushL = () => { if (list) { html += `<${list.t}>${list.items.map((i) => `<li>${inline(i)}</li>`).join("")}</${list.t}>\n`; list = null; } };
-  for (const line of lines) {
+  // 17 Dec: comparison tables (| a | b | rows; the second row is the |---| divider). Used on the ChatGPT lander rebuilds.
+  const cells = (l) => l.trim().replace(/^\||\|$/g, "").split("|").map((c) => inline(c.trim()));
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
     let m;
+    if (/^\|.*\|\s*$/.test(line) && /^\|[\s:|-]+\|\s*$/.test(lines[i + 1] || "")) {
+      flushP(); flushL();
+      const head = cells(line), rows = []; i += 2;
+      for (; i < lines.length && /^\|.*\|\s*$/.test(lines[i]); i++) rows.push(cells(lines[i]));
+      i--;
+      html += `<div class="tbl"><table class="price-hist cmp"><thead><tr>${head.map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>\n`;
+      continue;
+    }
     if (!line.trim()) { flushP(); flushL(); continue; }
     if ((m = line.match(/^(#{2,3})\s+(.*)/))) { flushP(); flushL(); const lv = m[1].length; const id = m[2].toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); html += `<h${lv} id="${id}">${inline(m[2])}</h${lv}>\n`; continue; }
     if ((m = line.match(/^>\s?(.*)/))) { flushP(); flushL(); html += `<blockquote>${inline(m[1])}</blockquote>\n`; continue; }
@@ -525,6 +536,13 @@ for (const p of posts) {
 {
   let live = {};
   try { live = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
+  // 17 Dec: one product can be priced twice a day (by ID and by a search that returned it). Use the newest reading, and let a
+  // product only ever priced by search fill in for its ID, so new pages show a checked price on day one.
+  for (const [k, v] of Object.entries(live)) {
+    if (!k.startsWith("q=") || !v.asin || !(v.p > 0) || !v.at) continue;
+    const id = `asin=${v.asin}`, cur = live[id];
+    if (!cur || !(cur.at >= v.at)) live[id] = { ...v, h: (cur && cur.h) || [] };
+  }
   const fresh = new Date(Date.now() - 2 * 864e5).toISOString();
   // 16 Dec growth run. match(): share of the card name's own words found in the title of the Amazon listing we priced.
   const toks = (t) => [...new Set(String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/\([^)]*\)/g, " ").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !/^(the|and|for|with|new|in|of|uk|amazon|apple|set|pack|inch|gen|generation|newest|latest|edition)$/.test(w)))];
