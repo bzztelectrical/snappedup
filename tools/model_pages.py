@@ -108,8 +108,8 @@ for slug, name, inc, exc, see in F:
     deals = [{"name": short_name(r["title"]), "retailer": "Amazon", "price": r["p"], "url": f"https://www.amazon.co.uk/dp/{r['asin']}",
               "verdict": ("Cheapest today" if i == 0 else "Top-priced pick" if i == len(picks) - 1 else "Also on Amazon"),
               "verdictLevel": "great" if i == 0 else "good", "note": "Amazon price refreshed every morning."} for i, r in enumerate(picks)]
-    short = (f"the cheapest {name} on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
-             f"We compare {len(picks)} {name} products below, from {P(lo['asin'])} to {P(hi['asin'])}, and re-check every price each morning.")
+    short = (f"the cheapest {name} product on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
+             f"We compare {len(picks)} products below, from {P(lo['asin'])} to {P(hi['asin'])}, and re-check every price each morning.")
     lines = "\n".join(f"- **{short_name(r['title'])}:** {P(r['asin'])} on Amazon." for r in picks)
     faqs = [(f"What's the cheapest {name} in the UK today?", f"On Amazon UK it's the {short_name(lo['title'])} at {P(lo['asin'])} (checked {{{{checked}}}}). Prices change daily; every card on this page refreshes each morning."),
             (f"When are {name} prices lowest?", f"Amazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal."),
@@ -120,7 +120,7 @@ for slug, name, inc, exc, see in F:
     p = {"type": "guide", "generated": "model_pages", "date": TODAY, "updated": TODAY, "slug": slug, "tags": ["deals"],
          "title": f"{name} deals UK: today's cheapest prices",
          "seoTitle": f"{name} Deals UK: Cheapest Price Today {P(lo['asin'])}",
-         "description": f"{name} deals in the UK: today's Amazon prices for {len(picks)} {name} products, from cheapest up, checked every morning.",
+         "description": f"{name} deals in the UK: today's Amazon prices for {len(picks)} products, cheapest first, checked every morning.",
          "intro": f"**Short answer (checked {{{{checked}}}}): {short}**\n\nAmazon prices on each card refresh every morning.", "body": body, "deals": deals}
     json.dump(p, open(f"content/posts/guide-{slug}.json", "w"), indent=2, ensure_ascii=False); made.append((slug, len(picks), fmt(lo["p"])))
 # Index page of every product deals page (generated + hand-written "-deals-uk")
