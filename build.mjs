@@ -1144,7 +1144,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   // OG image; skips slugs already scheduled through a bulk CSV so nothing is pinned twice. Pinterest reads it daily.
   {
     const bulk = new Set();
-    for (const f of fs.readdirSync(path.join(ROOT, "pinterest")).filter((f) => /^bulk-.*\.csv$/.test(f)))
+    for (const f of fs.readdirSync(path.join(ROOT, "pinterest")).filter((f) => /^(bulk-.*\.csv|pins-.*\.json)$/.test(f)))
       for (const m of fs.readFileSync(path.join(ROOT, "pinterest", f), "utf8").matchAll(/\/guides\/([a-z0-9-]+)\//g)) bulk.add(m[1]);
     const xmlEsc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     const items = posts.filter((q) => q.type === "guide" && !bulk.has(q.slug))
