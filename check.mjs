@@ -11,6 +11,7 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, "site.json"), "utf8"));
 const errors = [], warnings = [];
 const err = (f, m) => errors.push(`${f}: ${m}`);
 const warn = (f, m) => warnings.push(`${f}: ${m}`);
+const STALE = [];
 
 if (!fs.existsSync(DIST)) { console.error("Run node build.mjs first."); process.exit(1); }
 
@@ -48,6 +49,14 @@ for (const p of posts) {
     if (!/\]\(\/guides\//.test(text) && !(site.hubs || []).map((h) => h.slug).some((s) => text.includes(`](/${s}/`))) warn(p.f, "guide doesn't link to any other guide or hub");
     if (!/black.friday|christmas|gift|\b20\d\d\b|uk/i.test(p.title)) warn(p.f, "guide title has no search hook (year, 'UK', event, gift…)");
     if ((p.updated || p.date) < new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10)) warn(p.f, `not refreshed since ${p.updated || p.date}`);
+    // 17 Dec: stale-card sweep. Amazon cards get today's price from the price bot; other shops' cards keep the price typed
+    // on the day the guide was last updated. Flag guides whose non-Amazon cards are over 7 days old, and list them in
+    // data/stale-cards.json so the next run refreshes (or swaps to Amazon) the busiest ones first.
+    const nonAmz = (p.deals || []).filter((d) => !d.soldOut && !/amazon\.co\.uk|amzn\.to|audible\.co\.uk/.test(d.url || "") && !(d.until && d.until < today));
+    if (nonAmz.length && (p.updated || p.date) < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10)) {
+      warn(p.f, `${nonAmz.length} non-Amazon card(s) with prices from ${p.updated || p.date}`);
+      STALE.push({ slug: p.slug, updated: p.updated || p.date, cards: nonAmz.map((d) => `${d.retailer || "?"}: ${d.name}`.slice(0, 80)) });
+    }
   }
   if (p.type === "daily") {
     if ((p.deals || []).length < 4) warn(p.f, `daily post has only ${(p.deals || []).length} deals`);
@@ -80,7 +89,8 @@ for (const f of htmlFiles) {
 const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 for (const m of sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)) { const u = m[1].replace(site.url, "") || "/"; if (!exists(u)) err("sitemap.xml", `lists missing page ${u}`); }
 
-console.log(`Checked ${posts.length} posts, ${htmlFiles.length} pages.`);
+fs.writeFileSync("data/stale-cards.json", JSON.stringify(STALE.sort((a, b) => a.updated.localeCompare(b.updated)), null, 1));
+console.log(`Checked ${posts.length} posts, ${htmlFiles.length} pages. Stale non-Amazon cards: ${STALE.reduce((n, x) => n + x.cards.length, 0)} on ${STALE.length} guides (data/stale-cards.json).`);
 if (warnings.length) console.log(`\nWARNINGS (${warnings.length}):\n- ` + warnings.join("\n- "));
 if (errors.length) { console.log(`\nERRORS (${errors.length}):\n- ` + errors.join("\n- ")); process.exit(1); }
 console.log("\nNo errors.");
