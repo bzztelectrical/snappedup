@@ -67,3 +67,5 @@ Flow (owner 4 Dec: "can you not just send them"): research the batch → create 
 ## Qwoted (owner signed in 17 Dec; free plan, pitch credits)
 - 17 Dec 2026 16:40 — Tom's Guide (DA 89): "Seeking experts on using ChatGPT to save money on everyday purchases" — PITCHED (owner approved "send both"). Expert shown as "Kyle, Founder, Snapped Up" — owner: never use his surname in pitches.
 - 17 Dec 2026 — Reach PLC (DA 58): "How to return Christmas presents without a receipt" — approved; Pitch Now disabled (daily limit?) → retry 18 Dec 09:20 (scheduled).
+
+- 18 Dec 09:21: Reach PLC Qwoted pitch NOT sent. Pitch Now → Start Pitching redirected to the dashboard with "Account temporarily disabled. Please chat with our support team to re-enable your account." (Tom's Guide pitch from 17 Dec still shows under Your Pitched Opportunities.) Did not contact Qwoted support (needs owner's yes). Deadline 24 Dec 09:54; approved text is in trigger trig_01LeLDLQw3mnm1Fm55VXRmSM.
