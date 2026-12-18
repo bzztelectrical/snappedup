@@ -596,3 +596,47 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 ## 18 Dec 2026: afternoon (owner: "do what you need to do also check emails")
 - Emails (bzztelectrical inbox, which receives hello@): Tom's Guide read our Qwoted pitch; Qwoted "confirm your email" never clicked (likely why the account is disabled) → asked owner to click it; Leapsly/Tinggly asked our rate for a placement on when-is-black-friday-2026-uk → drafted a £75 labelled-sponsored (rel=sponsored) reply, awaiting owner's yes; Awin IT-Supplies invite ignored.
 - Shipped idea (2) from this morning: 7 Boxing Day model pages (boxing-day-ipad/airpods/kindle/fire-tv-stick/meta-quest/pokemon/dyson-deals-uk), honest "today's price, re-checked through the sale" framing, prices dated 18 Dec; 27 links from parents. Bing: 7 submitted (90/100 today).
+
+## 18 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session (no Chrome, built-in browser or page scripting), and Google autocomplete couldn't be fetched. So no Bing submission (only 10 of today's 100 were left anyway), no GSC indexing, no Cloudflare or Bing AI Performance numbers, no live /api/amz checks. Every price comes from data/amz-prices.json dated 17-18 Dec, and the generator checks the dates. Nothing tonight has been measured.
+- **Families added (17, tools/model_pages.py, now 117 pages):** amazon-ember-tv, amazon-alexa-tablet (Amazon's new tablet line), hotel-chocolat, little-live-pets, kitchenaid, smeg, lilo-and-stitch-toys, gabbys-dollhouse-toys, tonies, logitech-g-gaming, dyson-hair-care, meaco-dehumidifier, philips-air-purifier, bissell, elemis, ninja-kettle-and-toaster, xbox-game-pass (all -deals-uk). Each product list read: a Renewed Dyson Corrale (title cut to "(Ren") and a £87 Little Live Pets "value pack" (reseller) excluded by regex. 22 links from parents.
+- **Hand-built model pages (8, tools/new_pages_1218e.py):** samsung-galaxy-watch-8, google-pixel-watch-4 (41mm £349 to £290 on 16 Dec), oura-ring-4, ring-indoor-camera, apple-watch-series-12, echo-show-11, kitchenaid-artisan-stand-mixer, nespresso-vertuo-pop (all -deals-uk). 23 links from parent pages.
+- **Landers refreshed (2, slugs unchanged):** pokemon-tcg-black-friday-deals-2026 (#4 ChatGPT lander: 3 of 7 cards were search links, copy dated 9 Dec, title still Christmas; now 9 Amazon product cards, ETB/tin prices in the title, "prices to avoid" block for £132 ETB and £64.99 Chaos Rising bundle listings, FAQs worded as ChatGPT questions) and ps5-black-friday-deals-2026 (#6: Hogwarts Legacy and FC 26 cards had no price since 16 Dec; now GTA 6 £62.95 code-in-box, Black Ops 7, Silksong, PS Store card, Portal White; GTA 6 and controller FAQs).
+- **Hot (web: Which? trending toys 17 Nov, Retail Times "top 10 gifts Brits are buying" 15 Dec, our own price moves; not live search demand):** (1) tablets and e-readers, the #6 category Brits are buying, so the new Amazon Alexa Tablet 8/11/12 Pro; (2) LEGO Smart Play Star Wars; (3) Pokémon Phantasmal Flames and Pikachu plush; (4) Toy Story 5 Woody; (5) KPop Demon Hunters Rumi doll; (6) Pixel Watch 4 price cut; (7) Blink Mini 2K+ £29.99 to £16.99 today; (8) games consoles (GTA 6 on PS5); (9) hair tech (Dyson hair care); (10) chocolate gifts (Hotel Chocolat).
+- **Tracking:** +34 queries (hot products above + variants of the new families: Smeg, KitchenAid, Tonies, Logitech G, Dyson hair, Meaco, Philips purifier, Bissell, ELEMIS, Ninja kettle/toaster, Game Pass). prune_track.py then dropped 166 duplicate queries and 1 dead one: 1,689 queries + 466 IDs, well inside the ~3,500 budget.
+- **Rejected:** Galaxy Z Flip 8 £720 / Z Fold 8 £1,219.99 (look like imports), Z Fold7 (Renewed), fenix 8 (Renewed only), Galaxy Watch Ultra 2024 (EU model code), iPhone 17/17 Pro (Renewed "SIM Global"), Dyson V11 £666.59 (implausible), Apple Watch Ultra 3 £430 (implausible), PS5 consoles (no Amazon listing).
+- **Judge by:** /src/chatgpt/ page views/day (17 Dec ~350, 18 Dec 233) and Amazon clicks/visit. 3-day rule from the Bing submission date.
+- **3 new ideas (IDEAS PIPELINE):**
+  1. *ChatGPT:* "<family> under £X" pages generated from the same family data (Dyson hair under £300, Logitech G under £50, Ember TV under £300). They're the next question after "<product> deals UK", and the data is already there.
+  2. *Google + AI:* a "price dropped today" page fed by the daily price diff (today's Blink Mini, Pixel Watch 4): new every day, quotable, and something to submit to Bing and GSC each morning.
+  3. *Everywhere else:* make Pinterest batch 2 (due 22 Dec) from the 25 new model and family pages: one pin per product line with its live price image.
+- **BING LIST for the morning run (new first, then refreshed; 28 URLs):**
+  - https://snappedupdeals.co.uk/guides/samsung-galaxy-watch-8-deals-uk/
+  - https://snappedupdeals.co.uk/guides/google-pixel-watch-4-deals-uk/
+  - https://snappedupdeals.co.uk/guides/oura-ring-4-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ring-indoor-camera-deals-uk/
+  - https://snappedupdeals.co.uk/guides/apple-watch-series-12-deals-uk/
+  - https://snappedupdeals.co.uk/guides/echo-show-11-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kitchenaid-artisan-stand-mixer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nespresso-vertuo-pop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/amazon-ember-tv-deals-uk/
+  - https://snappedupdeals.co.uk/guides/amazon-alexa-tablet-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hotel-chocolat-deals-uk/
+  - https://snappedupdeals.co.uk/guides/little-live-pets-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kitchenaid-deals-uk/
+  - https://snappedupdeals.co.uk/guides/smeg-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lilo-and-stitch-toys-deals-uk/
+  - https://snappedupdeals.co.uk/guides/gabbys-dollhouse-toys-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tonies-deals-uk/
+  - https://snappedupdeals.co.uk/guides/logitech-g-gaming-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dyson-hair-care-deals-uk/
+  - https://snappedupdeals.co.uk/guides/meaco-dehumidifier-deals-uk/
+  - https://snappedupdeals.co.uk/guides/philips-air-purifier-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bissell-deals-uk/
+  - https://snappedupdeals.co.uk/guides/elemis-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ninja-kettle-and-toaster-deals-uk/
+  - https://snappedupdeals.co.uk/guides/xbox-game-pass-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pokemon-tcg-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/ps5-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/product-deals-uk/
+- **GOOGLE INDEXING for the morning run (5):** pokemon-tcg-black-friday-deals-2026, ps5-black-friday-deals-2026, amazon-alexa-tablet-deals-uk, apple-watch-series-12-deals-uk, echo-show-11-deals-uk.

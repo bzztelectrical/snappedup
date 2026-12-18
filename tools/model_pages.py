@@ -129,6 +129,24 @@ F = [
  ("amazon-echo-deals-uk", "Amazon Echo", r"^(amazon )?echo (dot|spot|show|studio|pop)", r"echo pop|kids", ["echo-dot-deals-uk", "echo-show-deals-uk"]),
  ("lg-ultragear-monitor-deals-uk", "LG UltraGear monitor", r"^lg .*ultragear", None, ["gaming-monitor-deals-uk"]),
  ("samsung-ssd-deals-uk", "Samsung SSD", r"^samsung .*ssd", None, ["ps5-accessories-uk"]),
+ # 18 Dec evening: 16 more families (uncovered lines in the price feed with >=3 new, priced products)
+ ("amazon-ember-tv-deals-uk", "Amazon Ember TV", r"^amazon ember \d\d", r"remote|soundbar", ["tv-black-friday-deals-2026", "43-inch-tv-deals-uk", "fire-tv-stick-deals-uk"]),
+ ("amazon-alexa-tablet-deals-uk", "Amazon Alexa Tablet", r"^(all-new )?amazon alexa tablet", r"kids", ["amazon-kids-tablet-deals-uk", "best-tablet-for-kids-uk", "lenovo-tablet-deals-uk"]),
+ ("hotel-chocolat-deals-uk", "Hotel Chocolat", r"^hotel chocolat", None, ["hotel-chocolat-velvetiser-deals-uk", "luxury-chocolate-gifts-uk", "christmas-chocolate-deals-uk"]),
+ ("little-live-pets-deals-uk", "Little Live Pets", r"^little live pets", r"value pack", ["best-soft-toys-2026"]),
+ ("kitchenaid-deals-uk", "KitchenAid", r"^kitchenaid", None, ["kitchenaid-black-friday-deals-2026"]),
+ ("smeg-deals-uk", "Smeg", r"^smeg .*(kettle|toaster|blender|coffee|espresso|mixer|frother|juicer)", None, ["smeg-black-friday-deals-2026"]),
+ ("lilo-and-stitch-toys-deals-uk", "Lilo & Stitch toys", r"\bstitch\b", r"cross.?stitch|stitch(ed|ing)", ["best-soft-toys-2026", "lego-disney-deals-uk"]),
+ ("gabbys-dollhouse-toys-deals-uk", "Gabby's Dollhouse toys", r"gabby'?s dollhouse", None, ["best-gifts-for-3-year-olds-2026"]),
+ ("tonies-deals-uk", "Tonies and Toniebox", r"^tonies", None, ["toniebox-2-deals-uk", "yoto-vs-toniebox-uk"]),
+ ("logitech-g-gaming-deals-uk", "Logitech G gaming gear", r"^logitech g\b", r"microphone|blue yeti", ["logitech-mouse-deals-uk", "logitech-keyboard-deals-uk", "gifts-for-gamers-uk"]),
+ ("dyson-hair-care-deals-uk", "Dyson hair care", r"^dyson (airstrait|corrale|airwrap|supersonic)", r"\(ren",  ["dyson-airwrap-deals-uk", "hair-dryer-deals-uk"]),
+ ("meaco-dehumidifier-deals-uk", "Meaco dehumidifier", r"meaco", None, ["dehumidifier-deals-uk"]),
+ ("philips-air-purifier-deals-uk", "Philips air purifier", r"^philips air purifier", None, ["air-purifier-deals-uk"]),
+ ("bissell-deals-uk", "BISSELL carpet and floor cleaner", r"^bissell", None, ["wet-dry-floor-cleaner-deals-uk"]),
+ ("elemis-deals-uk", "ELEMIS", r"^elemis", None, ["beauty-gift-sets-uk"]),
+ ("ninja-kettle-and-toaster-deals-uk", "Ninja kettle, toaster and grill", r"^ninja .*(kettle|toaster|grill)", r"air fryer|knife", ["ninja-black-friday-deals-2026"]),
+ ("xbox-game-pass-deals-uk", "Xbox Game Pass and gift cards", r"game pass|^xbox gift card", None, ["xbox-gifts-uk", "gifts-for-gamers-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"

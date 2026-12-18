@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "echo-show-11-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Echo Show 11 deals UK: today's prices and which to buy",
+  "seoTitle": "Echo Show 11 Deals UK: Cheapest Price Today {{p:B0DTQM7MHB}}",
+  "description": "Echo Show 11 deals in the UK: today's Amazon prices, what each has cost on our daily checks, and which one to buy.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Show 11 is {{p:B0DTQM7MHB}} on Amazon UK today. The Echo Show 8 is {{p:B0DTQFN969}} and the wall-mountable Echo Show 15 is {{p:B0C7XNR559}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **The one to buy:** Amazon Echo Show 11 (newest gen), Graphite ({{p:B0DTQM7MHB}}).\n- **Smaller and cheaper:** Amazon Echo Show 8 (newest gen) ({{p:B0DTQFN969}}).\n- **For the wall:** Amazon Echo Show 15 (newest gen) ({{p:B0C7XNR559}}).\n- **For the bedside:** Amazon Echo Show 5 (newest gen), Charcoal ({{p:B09B2R18PG}}).\n\n### What is the cheapest price for the Echo Show 11?\n\n{{p:B0DTQM7MHB}} on Amazon UK (checked {{checked}}). Our daily checks have it {{range:B0DTQM7MHB}}.\n\n### Echo Show 11 or Echo Show 8?\n\nThe Show 11 has a larger Full HD screen, better for recipes, video calls and cameras. The Show 8 ({{p:B0DTQFN969}}) is fine for a smaller kitchen or bedroom.\n\n### Can the Echo Show 11 show my Ring or Blink camera?\n\nYes. Ask Alexa to show the camera and the live view appears on screen.\n\n### Will the Echo Show 11 be cheaper on Boxing Day?\n\nAmazon devices are usually cut for big sales, so it may drop again. If today's price is near the bottom of its range on our checks, it's a fair buy now.\n\n### Which Echo Show should I buy?\n\nSee our full guide below: Show 5 for the bedside, Show 8 for most rooms, Show 11 for the kitchen, Show 15 for the wall.\n\n## What each has cost on Amazon\n\nFrom our own daily checks:\n\n- **Amazon Echo Show 11 (newest gen), Graphite:** {{range:B0DTQM7MHB}}.\n- **Amazon Echo Show 8 (newest gen):** {{range:B0DTQFN969}}.\n- **Amazon Echo Show 15 (newest gen):** {{range:B0C7XNR559}}.\n- **Amazon Echo Show 5 (newest gen), Charcoal:** {{range:B09B2R18PG}}.\n\nSee also: [Echo Show deals](/guides/echo-show-deals-uk/), [which Echo Show to buy](/guides/which-echo-show-to-buy-uk/), [Echo Show 5 deals](/guides/echo-show-5-deals-uk/), [Amazon Echo deals](/guides/amazon-echo-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Echo Show 11 (newest gen), Graphite",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
+      "verdict": "The one to buy",
+      "verdictLevel": "great",
+      "note": "Full HD 11-inch screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 8 (newest gen)",
+      "retailer": "Amazon",
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
+      "verdict": "Smaller and cheaper",
+      "verdictLevel": "good",
+      "note": "8.7-inch screen with spatial audio. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 15 (newest gen)",
+      "retailer": "Amazon",
+      "price": 239.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7XNR559",
+      "verdict": "For the wall",
+      "verdictLevel": "good",
+      "note": "15.6-inch family organiser. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 5 (newest gen), Charcoal",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "For the bedside",
+      "verdictLevel": "good",
+      "note": "Compact alarm-clock size. Amazon price refreshed every morning."
+    }
+  ]
+}

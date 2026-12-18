@@ -34,7 +34,8 @@
 - [x] apple-watch-deals-uk (17 Dec evening: full rewrite, 7 Amazon ASIN cards, Series 11 £269 / SE 3 £219 lead; Ultra 3 left out, £430 implausible)
 - [x] oral-b-black-friday-deals-2026 (17 Dec evening: 7 Amazon ASIN cards, iO2 £31.50 / iO3 £50 lead; Sonicare card removed)
 - [x] airtag-deals-uk, nintendo-switch-2-black-friday-deals-2026 (17 Dec evening: copy now uses live prices)
-- [ ] NEXT LANDERS: pokemon-tcg-black-friday-deals-2026 (9 Dec), meta-quest-3s-deals-uk (7 Dec, 2 cards), christmas-gifts-for-her-under-50 (8 Dec; season ends 24 Dec)
+- [x] pokemon-tcg-black-friday-deals-2026, ps5-black-friday-deals-2026 (18 Dec evening: 9 Amazon ASIN cards each, live prices in titles, ChatGPT-worded FAQs; search-link and unpriced cards replaced)
+- [ ] NEXT LANDERS: meta-quest-3s-deals-uk (7 Dec, 2 cards; title refreshed 18 Dec am), airpods-black-friday-deals-2026, fire-tv-stick-deals-uk, christmas-gifts-for-her-under-50 (season ends 24 Dec)
 - [ ] NEXT: smart-home-gifts-uk (search-link cards; copy still says the Echo Dot Max is back to £119.99, recorded at £49.99 on 16 Dec), christmas page refreshes only if still landing traffic
 - [ ] NEW: xbox-deals-uk (7 Dec: xbox-gifts-uk shipped with controller/gift card/headsets; console prices still marketplace junk — Series X query returned a £519 Series S), meta-quest-3-deals-uk (API returned marketplace junk on 5 Dec; find real ASINs first)
 
