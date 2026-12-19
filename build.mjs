@@ -1124,7 +1124,8 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
   // 19 Dec: never 404 a /price/ URL we have published (Cloudflare AI Crawl Control: ~1,050 crawler 404s in 7 days,
   // nearly all vanished price pages; ChatGPT cites them). data/price-registry.json (tools/price_registry.py) lists
   // every slug ever generated. Old slug of a live product → 301 to the live page; product no longer priced → a
-  // "last checked" page with an Amazon button (out of the sitemap, so no stale "today" claims get submitted).
+  // "last checked" page with an Amazon button (out of the sitemap and noindex: Google has 1,758 pages "Discovered - not indexed",
+  // so thin pages must not dilute the site; ChatGPT/visitors following old links still land on a working page).
   {
     let reg = {}; try { reg = JSON.parse(fs.readFileSync(path.join(ROOT, "data/price-registry.json"), "utf8")); } catch {}
     const live = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); const liveSlugs = new Set(PRICE_PAGES.map((pp) => pp.slug));
@@ -1145,7 +1146,7 @@ ${guides.length ? `<h2>In our guides</h2><ul>${guides.map((g) => `<li><a href="$
 <p><a href="/prices/">All Amazon prices we check every morning →</a></p>
 ${amazonMore({ slug: "x", amazonQuery: name.split(" ").slice(0, 4).join(" ") })}
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.last.p, verdictLevel: "good" }] })}`;
-      write(path.join("price", target, "index.html"), layout({ title: `${name} price UK`, seoTitle: `${name.slice(0, 60)} (${asin}) Price UK: Last Checked ${gbp(r.last.p)}`, description: `${name}: last checked at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}. See today's Amazon price.`, pathname: `/price/${target}/`, body }));
+      write(path.join("price", target, "index.html"), (layout({ title: `${name} price UK`, seoTitle: `${name.slice(0, 60)} (${asin}) Price UK: Last Checked ${gbp(r.last.p)}`, description: `${name}: last checked at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}. See today's Amazon price.`, pathname: `/price/${target}/`, body })).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">'));
       stale++;
     }
     globalThis.PRICE_REDIRECTS = redirects;
