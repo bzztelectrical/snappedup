@@ -655,3 +655,41 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Track 2 Google:** 48 indexed; 1,758 "Discovered - currently not indexed" = Google won't spend crawl on us (low authority + thousands of thin URLs; Googlebot only ~200 hits/7d). Action: last-checked price pages noindex; backlinks remain the real fix. GSC indexing quota hit after 2 requests today.
 - **Track 3:** 14 pins today (last-minute + Boxing Day). Qwoted still disabled; support contacted 18 Dec, no reply yet.
 - **Ideas:** (1) Google crawl budget: split sitemap so guides are submitted first and price pages only for the top 500 products by clicks; (2) "Order by" helper: one evergreen page "Amazon Christmas delivery: how to check if it arrives in time" linked from every gift guide; (3) post-Christmas "new <device>? best accessories" pages for the top gifts (Kindle, iPad, Switch 2, AirPods) live by 24 Dec.
+
+## 19 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session, so no Bing URL submission, no GSC indexing, no Cloudflare or Bing AI Performance numbers and no live /api/amz checks. Google autocomplete couldn't be fetched either (the fetch needs a permission nobody was there to give). Every price comes from data/amz-prices.json dated 18-19 Dec, and the scripts check the dates.
+- **Families added (13, tools/model_pages.py, 129 generated pages now):** funko-pop, paco-rabanne, rainbow-high, lego-ideas, lego-super-mario, le-toy-van, board-game (Asmodee/Mattel: UNO, Dobble, Ticket to Ride), zelda-games, michael-paul-dressing-gown, baileys, sanctuary-spa, apple-magic-keyboard-and-mouse (all -deals-uk); oura-ring-deals-uk also went live (enough products today). ember-mug didn't make it: its 3 listings collapse to 2 names. Fixes: samsung-tv-deals-uk was missing every "Samsung Smart TV ..." listing (now 13 TVs) and a US "65-Inch Class" import is excluded; Switch 2 editions are now labelled "(Switch 2)" so Zelda TotK Switch 1 and Switch 2 cards no longer look identical. Product lists read: Baileys £26 1L reseller listing excluded. 18 parent links.
+- **Hand-built model pages (5, tools/new_pages_1219e.py):** nintendo-switch-online (individual £17.99, Family £31.49, codes work on Christmas Day), nintendo-switch-2-controller (Pro and Joy-Con 2 both £54.99 since 14 Dec), jbl-flip-7 (£89.99), pokemon-mega-moonlit-tin (Gengar/Clefable £19.99; warns about the £40.44 marketplace listing), amazon-kids-tablet-8 (£124.99; on Amazon's 2026 top toys list) (all -deals-uk). 17 parent links.
+- **Landers refreshed (2, slugs unchanged):** airpods-black-friday-deals-2026 (#3: copy dated 14 Dec with Pro 3 "£189", Royal Mail 18 Dec cut-off passed, Max 2 card on a listing stale since 15 Dec; now AirPods 5 £109, Pro 3 £179, wireless case warning at £129, Powerbeats Pro 2 added, price-history block, FAQs worded as ChatGPT questions; "Christmas" dropped from the title) and fire-tv-stick-deals-uk (#10: **4K Max cut to £59.99 today from £99.99**; now leads the short answer and title; Fire TV Cube added; history block; Christmas-only title replaced).
+- **Hot (web: Amazon's top toys list for Christmas 2026 via ChannelX, Retail Times; not live search demand):** Flip 7 With A Vengeance, UNO Liar's, Disney Yuyus, Grogu Action Buddy, Mega Moonlit Tin Gengar, Schleich Horse Club, Amazon Kids Tablet 8, Hot Wheels Brick Shop Miura, LEGO Botanicals Rocking Plants, Playmobil ESA rocket; plus Fire TV Stick 4K Max price cut.
+- **Tracking:** +37 queries (the hot 10 + variants of tonight's families + Switch Online Expansion Pack, Joy-Con 2, Charge 6, Kids Tablet 11). prune_track.py dropped 277 duplicate queries: 1,473 queries + 704 IDs (~2,180 keys, inside ~3,500).
+- **Rejected:** Phantasmal Flames single booster £14.76 (reseller), Mega Moonlit Gengar "English Edition" £40.44, Pokémon Center ETBs £132.99/£279.99, PlayStation Pulse Elite £141.92/£199.64 and Pulse 3D £185 (above RRP), Schleich Little Horseshoe (jumping £39.99/£99.99), Labubu £169, NeeDoh £33-£125, Quality Street 10×2kg £33.89, EA FC 27 "|English" listings (import style), North Face Nuptse NF0A listings.
+- **Judge by:** /src/chatgpt/ page views/day (17 Dec ~350, 18 Dec 126/24h) and Amazon clicks/visit; 3-day rule from the Bing submission date.
+- **3 new ideas (IDEAS PIPELINE):**
+  1. *ChatGPT:* "Christmas Day setup" pages for the top gifts (new Switch 2: Switch Online + controllers + case; new Kindle; new iPad; new Kids Tablet) live by 24 Dec, linked from the matching deals pages. Tonight's Switch Online and controller pages are the first two.
+  2. *Google + AI:* auto-flag big overnight price cuts (like 4K Max £99.99 → £59.99) in the price run and write them into the matching lander's short answer automatically: fresher pages for OAI-SearchBot and a daily reason to resubmit to Bing.
+  3. *Everywhere else:* Pinterest batch 2 (due 22 Dec): pins for the 18 family/model pages from 18-19 Dec with the live price on the image, led by Fire TV Stick 4K Max and AirPods.
+- **BING LIST for the morning run (new first, then refreshed; 22 URLs):**
+  - https://snappedupdeals.co.uk/guides/nintendo-switch-online-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nintendo-switch-2-controller-deals-uk/
+  - https://snappedupdeals.co.uk/guides/jbl-flip-7-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pokemon-mega-moonlit-tin-deals-uk/
+  - https://snappedupdeals.co.uk/guides/amazon-kids-tablet-8-deals-uk/
+  - https://snappedupdeals.co.uk/guides/funko-pop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/paco-rabanne-deals-uk/
+  - https://snappedupdeals.co.uk/guides/rainbow-high-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lego-ideas-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lego-super-mario-deals-uk/
+  - https://snappedupdeals.co.uk/guides/le-toy-van-deals-uk/
+  - https://snappedupdeals.co.uk/guides/board-game-deals-uk/
+  - https://snappedupdeals.co.uk/guides/zelda-games-deals-uk/
+  - https://snappedupdeals.co.uk/guides/michael-paul-dressing-gown-deals-uk/
+  - https://snappedupdeals.co.uk/guides/baileys-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sanctuary-spa-deals-uk/
+  - https://snappedupdeals.co.uk/guides/apple-magic-keyboard-and-mouse-deals-uk/
+  - https://snappedupdeals.co.uk/guides/oura-ring-deals-uk/
+  - https://snappedupdeals.co.uk/guides/airpods-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/fire-tv-stick-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-tv-deals-uk/
+  - https://snappedupdeals.co.uk/guides/product-deals-uk/
+- **GOOGLE INDEXING for the morning run (5):** fire-tv-stick-deals-uk, airpods-black-friday-deals-2026, nintendo-switch-online-deals-uk, nintendo-switch-2-controller-deals-uk, pokemon-mega-moonlit-tin-deals-uk.

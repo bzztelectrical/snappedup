@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "generated": "model_pages",
+  "date": "2026-12-19",
+  "updated": "2026-12-19",
+  "slug": "baileys-deals-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "Baileys deals UK: today's cheapest prices",
+  "seoTitle": "Baileys Deals UK: Cheapest Price Today {{p:B0C6QS8YTN}}",
+  "description": "Baileys deals in the UK: today's Amazon prices for 4 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest Baileys product on Amazon UK today is the Baileys Salted Caramel Liqueur at {{p:B0C6QS8YTN}}. We compare 4 products below, from {{p:B0C6QS8YTN}} to {{p:B0049NYI7K}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Baileys prices on Amazon UK today\n\n- **Baileys Salted Caramel Liqueur:** {{p:B0C6QS8YTN}} on Amazon. Our daily checks: {{range:B0C6QS8YTN}}.\n- **Baileys Chocolate Collection 135g:** {{p:B0CH3D3DSV}} on Amazon. Our daily checks: {{range:B0CH3D3DSV}}.\n- **Baileys Original Irish Cream Liqueur Gift Set:** {{p:B0HJ2SR1Z5}} on Amazon. Our daily checks: {{range:B0HJ2SR1Z5}}.\n- **Baileys Original Irish Cream Liqueur:** {{p:B0049NYI7K}} on Amazon. Our daily checks: {{range:B0049NYI7K}}.\n\n### What's the cheapest Baileys in the UK today?\n\nOn Amazon UK it's the Baileys Salted Caramel Liqueur at {{p:B0C6QS8YTN}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Baileys prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Baileys on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [christmas chocolate deals](/guides/christmas-chocolate-deals-uk/), [all product deals pages](/guides/product-deals-uk/).",
+  "deals": [
+    {
+      "name": "Baileys Salted Caramel Liqueur",
+      "retailer": "Amazon",
+      "price": 11,
+      "url": "https://www.amazon.co.uk/dp/B0C6QS8YTN",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Baileys Chocolate Collection 135g",
+      "retailer": "Amazon",
+      "price": 12.95,
+      "url": "https://www.amazon.co.uk/dp/B0CH3D3DSV",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Baileys Original Irish Cream Liqueur Gift Set",
+      "retailer": "Amazon",
+      "price": 12.99,
+      "url": "https://www.amazon.co.uk/dp/B0HJ2SR1Z5",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Baileys Original Irish Cream Liqueur",
+      "retailer": "Amazon",
+      "price": 13,
+      "url": "https://www.amazon.co.uk/dp/B0049NYI7K",
+      "verdict": "Top-priced pick",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    }
+  ]
+}

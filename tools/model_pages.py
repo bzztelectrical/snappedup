@@ -19,7 +19,7 @@ F = [
  ("imac-deals-uk", "iMac", r"^apple imac", None, ["apple-deals-uk", "mac-mini-deals-uk"]),
  ("samsung-galaxy-s26-deals-uk", "Samsung Galaxy S26", r"galaxy s26", None, ["samsung-galaxy-tab-deals-uk"]),
  ("samsung-galaxy-watch-deals-uk", "Samsung Galaxy Watch", r"samsung galaxy watch", None, ["smartwatch-deals-uk"]),
- ("samsung-tv-deals-uk", "Samsung TV", r"^samsung .*\b(qled|oled|crystal|neo qled|frame|uhd)\b.*tv|^samsung \d\d.{0,4}inch", r"monitor", ["tv-black-friday-deals-2026", "55-inch-tv-deals-uk"]),
+ ("samsung-tv-deals-uk", "Samsung TV", r"^samsung .*\b(qled|oled|crystal|neo qled|frame|uhd)\b.*tv|^samsung \d\d.{0,4}inch|^samsung smart tv", r"monitor|inch class", ["tv-black-friday-deals-2026", "55-inch-tv-deals-uk"]),
  ("lg-tv-deals-uk", "LG TV", r"^lg .*(oled|qned|nanocell|uhd|smart tv)", r"monitor", ["oled-tv-deals-uk", "tv-black-friday-deals-2026"]),
  ("hisense-tv-deals-uk", "Hisense TV", r"^hisense", r"soundbar|monitor", ["tv-black-friday-deals-2026", "55-inch-tv-deals-uk"]),
  ("tcl-tv-deals-uk", "TCL TV", r"^tcl", None, ["tv-black-friday-deals-2026", "43-inch-tv-deals-uk"]),
@@ -147,6 +147,20 @@ F = [
  ("elemis-deals-uk", "ELEMIS", r"^elemis", None, ["beauty-gift-sets-uk"]),
  ("ninja-kettle-and-toaster-deals-uk", "Ninja kettle, toaster and grill", r"^ninja .*(kettle|toaster|grill)", r"air fryer|knife", ["ninja-black-friday-deals-2026"]),
  ("xbox-game-pass-deals-uk", "Xbox Game Pass and gift cards", r"game pass|^xbox gift card", None, ["xbox-gifts-uk", "gifts-for-gamers-uk"]),
+ # 19 Dec evening: 13 more families (uncovered lines in the price feed; resellers, multipacks and odd listings excluded)
+ ("funko-pop-deals-uk", "Funko Pop", r"^(pop funko|funko)", None, ["kpop-demon-hunters-toys-uk", "stocking-fillers-uk"]),
+ ("paco-rabanne-deals-uk", "Paco Rabanne aftershave", r"^paco rabanne", None, ["perfume-deals-uk", "aftershave-deals-uk"]),
+ ("rainbow-high-deals-uk", "Rainbow High dolls", r"^rainbow high", None, ["barbie-deals-uk", "trending-toys-christmas-2026-uk"]),
+ ("lego-ideas-deals-uk", "LEGO Ideas", r"^lego ideas", None, ["lego-icons-deals-uk", "lego-black-friday-deals-2026"]),
+ ("lego-super-mario-deals-uk", "LEGO Super Mario", r"^lego super mario", None, ["super-mario-switch-games-deals-uk", "lego-black-friday-deals-2026"]),
+ ("ember-mug-deals-uk", "Ember Mug", r"^ember mug", None, ["tech-gifts-under-100-uk", "gifts-for-coffee-lovers-uk"]),
+ ("le-toy-van-deals-uk", "Le Toy Van wooden toys", r"^le toy van", None, ["wooden-toys-christmas-2026-uk", "melissa-and-doug-deals-uk"]),
+ ("board-game-deals-uk", "Board and card games (Asmodee, Mattel)", r"^(asmodee|mattel games)", None, ["board-games-for-families-uk", "hasbro-games-deals-uk"]),
+ ("zelda-games-deals-uk", "The Legend of Zelda games", r"^the legend of zelda", r"amiibo|guide", ["nintendo-switch-2-games-deals-uk", "super-mario-switch-games-deals-uk"]),
+ ("michael-paul-dressing-gown-deals-uk", "Michael Paul men's dressing gown", r"^michael paul", None, ["dressing-gown-deals-uk"]),
+ ("baileys-deals-uk", "Baileys", r"^baileys", r"fine irish whiskey|pack of", ["christmas-chocolate-deals-uk"]),
+ ("sanctuary-spa-deals-uk", "Sanctuary Spa gift sets", r"^sanctuary spa", None, ["beauty-gift-sets-uk", "christmas-gifts-for-her-under-50"]),
+ ("apple-magic-keyboard-and-mouse-deals-uk", "Apple Magic Keyboard, Mouse and Trackpad", r"^apple magic (keyboard|mouse|trackpad)", None, ["apple-deals-uk", "mac-mini-deals-uk", "macbook-air-deals-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
@@ -161,6 +175,7 @@ def short_name(t):
         if x.strip(): n = f"{n} {x.strip()}"
     if n.count("(") > n.count(")"): n = n[:n.rindex("(")]
     n = n[:72].rstrip(" ,-(") if len(n) <= 72 else n[:72].rsplit(" ", 1)[0].rstrip(" ,-(")
+    if re.search(r"nintendo switch 2", t, re.I) and "switch 2" not in n.lower(): n += " (Switch 2)"  # 19 Dec: tell Switch 1 and Switch 2 editions apart
     return n + (" (download code)" if re.search(r"download cod", t, re.I) and "download" not in n.lower() else "")
 made, skipped = [], []
 for slug, name, inc, exc, see in F:
