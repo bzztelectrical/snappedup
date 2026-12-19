@@ -640,3 +640,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/ps5-black-friday-deals-2026/
   - https://snappedupdeals.co.uk/guides/product-deals-uk/
 - **GOOGLE INDEXING for the morning run (5):** pokemon-tcg-black-friday-deals-2026, ps5-black-friday-deals-2026, amazon-alexa-tablet-deals-uk, apple-watch-series-12-deals-uk, echo-show-11-deals-uk.
+
+## 19 Dec 2026 07:55: owner "huge drop in Amazon clicks yesterday, fix it NOW"
+- Fri 18 Dec: 63 Amazon clicks (Thu 124, Wed 166) but +£46.08 earned (MTD £431.58, 394 ordered, 1,779 clicks).
+- Checked first: Amazon links on all top landers are intact (60–77 tagged links each, tag=snappedup-21) and robots/canonical/noindex are fine. Cloudflare AI Crawl Control shows nothing blocked: OAI-SearchBot crawling +77% week on week, ChatGPT-User 1.76k fetches/7d.
+- Cause = fewer ChatGPT visitors: /src/chatgpt/ 348 → 233 → 126 per 24h. Old top landers (ipad, apple-watch, meta-quest, fire-tv-stick) are out of the top 15; new model pages (apple-watch-series-11-deals-uk 16, airpods-4 6) now lead. Seasonal (last week before Christmas) is likely a big part; apple-watch-deals-uk lost traffic with an unchanged title, so title changes aren't the obvious cause.
+- FOUND + FIXED: ~1,050 crawler 404s in 7 days, nearly all /price/ pages that vanished when a product's price went stale (>3 days), was pruned from tracking (17 Dec), or its Amazon title changed the slug. Added tools/price_registry.py (data/price-registry.json from git history: 3,244 products, 3,276 slugs), build.mjs now writes 783 "last checked" pages with an Amazon button + 33 301s (_redirects); 0 published price URLs missing. Prices workflow runs the registry after each refresh.
