@@ -4,7 +4,7 @@
 # static/pins/ (served at /pins/), and writes pinterest/bulk-<MMDD>.csv for Settings > Bulk create Pins (upload after the
 # images have deployed; Media URLs carry ?v=1 so a cached 404 can't stick). Boards must already exist.
 import json, glob, re, datetime, csv, os, sys, subprocess
-start = datetime.datetime.fromisoformat(sys.argv[1] + "T08:07:00"); per = int(sys.argv[2]) if len(sys.argv) > 2 else 15
+start = datetime.datetime.fromisoformat(sys.argv[1] + "T" + os.environ.get("PIN_TIME", "08:07") + ":00"); per = int(sys.argv[2]) if len(sys.argv) > 2 else 15
 posts = {}
 for f in glob.glob("content/posts/guide-*.json"):
     p = json.load(open(f)); posts[p["slug"]] = p
@@ -12,7 +12,7 @@ done = {os.path.basename(f)[:-4] for f in glob.glob("static/pins/*.jpg")}
 cands = [s for s, p in posts.items() if s not in done and s != "product-deals-uk" and p.get("deals")]
 cands.sort(key=lambda s: (not s.endswith("-deals-uk"), posts[s].get("updated", ""), s), reverse=False)
 cands.sort(key=lambda s: posts[s].get("updated", ""), reverse=True)
-sel = cands[: per * 7]
+sel = os.environ["PIN_ONLY"].split(",") if os.environ.get("PIN_ONLY") else cands[: per * 7]
 TECH = re.compile(r"ipad|mac|airpods|kindle|apple|watch|tv|pixel|sony|samsung|google|ring|blink|eufy|anker|soundcore|edifier|sonos|logitech|dji|sandisk|garmin|amazfit|dualsense|fire-tv|ps5|quest|tech|laptop|monitor|headphone|speaker|earbud|camera", re.I)
 def big(name):
     w = [x for x in re.sub(r"[^A-Za-z0-9' ]", " ", name).upper().split() if x not in ("DEALS", "UK", "AND", "THE", "TODAY'S", "CHEAPEST", "PRICES", "BEST", "2026", "2027")][:3]

@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "gifts-that-arrive-before-christmas-uk",
+  "tags": [
+    "gifts",
+    "christmas"
+  ],
+  "title": "Gifts that arrive before Christmas: Amazon picks and instant gifts UK 2026",
+  "seoTitle": "Gifts That Arrive Before Christmas UK 2026: Amazon + Instant Gifts (Checked {{checked}})",
+  "description": "Christmas gifts that still arrive in time: Amazon picks to check for delivery dates, plus digital gifts that arrive instantly by email.",
+  "intro": "**Short answer (checked {{checked}}): for guaranteed on-time gifts, go digital: an Amazon gift card, a Nintendo eShop code ({{p:B07VGTDH4G}}) or PlayStation Store code ({{p:B00GUXZUSS}}) arrive in minutes. For physical gifts, check the delivery date on each Amazon listing: popular picks like Lindor truffles ({{p:B0812562RR}}), an AirTag ({{p:B0GJTCB2QM}}) or a Kindle ({{p:B0G4SHH6YH}}) usually have fast Prime delivery.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Instant:** Nintendo eShop £25 code ({{p:B07VGTDH4G}}).\n- **Instant:** PlayStation Store £20 code ({{p:B00GUXZUSS}}).\n- **Fast delivery:** Lindt Lindor milk truffles 337g ({{p:B0812562RR}}).\n- **Fast delivery:** Apple AirTag (2nd generation) ({{p:B0GJTCB2QM}}).\n- **Fast delivery:** Amazon Kindle 16GB (newest gen) ({{p:B0G4SHH6YH}}).\n\n### Will it arrive before Christmas?\n\nCheck the delivery date Amazon shows on each listing before you order: it's the only reliable cut-off. Prime members usually get the fastest dates. If the date says after the 25th, pick a digital code or e-gift card: they arrive by email in minutes and you can schedule them for Christmas morning.\n\n### What if I've left it too late?\n\nGo digital: an Amazon e-gift card, a Nintendo eShop or PlayStation Store code, or an Uber e-gift card arrive instantly. See our [digital Christmas gifts](/guides/digital-christmas-gifts-uk/) and [gift cards](/guides/gift-cards-christmas-uk/) guides.\n\n### Can I schedule a gift card for Christmas Day?\n\nYes: Amazon e-gift cards let you pick a delivery date, so you can buy now and have it land on the 25th.\n\nSee also: [Last minute Christmas gifts](/guides/last-minute-christmas-gifts-uk/), [Digital Christmas gifts](/guides/digital-christmas-gifts-uk/), [Gift cards](/guides/gift-cards-christmas-uk/), [What to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/).",
+  "deals": [
+    {
+      "name": "Nintendo eShop £25 code",
+      "retailer": "Amazon",
+      "price": 25,
+      "url": "https://www.amazon.co.uk/dp/B07VGTDH4G",
+      "verdict": "Instant",
+      "verdictLevel": "great",
+      "note": "Arrives by email. Amazon price refreshed every morning."
+    },
+    {
+      "name": "PlayStation Store £20 code",
+      "retailer": "Amazon",
+      "price": 20,
+      "url": "https://www.amazon.co.uk/dp/B00GUXZUSS",
+      "verdict": "Instant",
+      "verdictLevel": "great",
+      "note": "Arrives by email. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Lindt Lindor milk truffles 337g",
+      "retailer": "Amazon",
+      "price": 8,
+      "url": "https://www.amazon.co.uk/dp/B0812562RR",
+      "verdict": "Fast delivery",
+      "verdictLevel": "good",
+      "note": "Check the date shown. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirTag (2nd generation)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "Fast delivery",
+      "verdictLevel": "good",
+      "note": "Check the date shown. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle 16GB (newest gen)",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "url": "https://www.amazon.co.uk/dp/B0G4SHH6YH",
+      "verdict": "Fast delivery",
+      "verdictLevel": "good",
+      "note": "Check the date shown. Amazon price refreshed every morning."
+    }
+  ]
+}
