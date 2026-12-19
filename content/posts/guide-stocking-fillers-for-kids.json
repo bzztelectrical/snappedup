@@ -1,24 +1,33 @@
 {
   "type": "guide",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-19",
   "slug": "stocking-fillers-for-kids",
-  "title": "Stocking fillers for kids UK 2026: 10 best ideas under £21",
-  "seoTitle": "Stocking Fillers for Kids UK 2026: 10 Best Under £21",
-  "description": "The best stocking fillers for kids in the UK this Christmas, from a £15 LEGO Back to the Future set to toddler toys, with Amazon prices checked today.",
+  "title": "Stocking fillers for kids UK 2026: 14 best ideas under £20",
+  "seoTitle": "Stocking Fillers for Kids UK 2026: 14 Best Under £20",
+  "description": "The best stocking fillers for kids in the UK this Christmas, from a £15 LEGO Back to the Future set to UNO and toddler toys. Amazon prices checked today.",
   "tags": [
     "gifts"
   ],
-  "intro": "**The best stocking fillers for kids this Christmas are the LEGO Speed Champions Back to the Future Time Machine at {{d:0}}, a National Geographic crystal growing kit at £16.99 and the Exploding Kittens card game at {{d:2}}, all at Amazon today (4 December 2026).** For toddlers, the LEGO DUPLO Number Train is {{d:5}}, and every pick here is under £21.\n\nEvery price below was checked on Amazon UK on 4 December 2026, and each card shows today's price as it changes.",
+  "intro": "**The best stocking fillers for kids this Christmas are the LEGO Speed Champions Back to the Future Time Machine at {{d:0}}, Exploding Kittens at {{d:1}} and a National Geographic crystal growing kit at {{d:2}}, all at Amazon (checked Saturday 19 December 2026).** For toddlers, the LEGO DUPLO Number Train is {{d:3}}, and for under £5, UNO is {{d:6}}.\n\nEvery pick is under £20 and each card shows the latest Amazon price. Ordering for Christmas? Check the delivery date on each product page: Royal Mail's last 1st Class posting day is Monday 21 December.",
   "deals": [
     {
-      "name": "LEGO Speed Champions Back to the Future Time Machine 77256",
+      "name": "LEGO Speed Champions Back to the Future Time Machine (77256)",
       "retailer": "Amazon",
-      "price": 14.99,
-      "url": "https://www.amazon.co.uk/s?k=Lego+77256+Back+to+the+Future+Time+Machine",
+      "price": 14.98,
+      "url": "https://www.amazon.co.uk/dp/B0FPXDXXYR",
+      "verdict": "Stocking filler",
+      "verdictLevel": "great",
+      "note": "£14.98 at Amazon on 19 December, the same all week. The DeLorean from the films as a small build for ages 9+; parents will want a go too."
+    },
+    {
+      "name": "Exploding Kittens card game (original edition)",
+      "retailer": "Amazon",
+      "price": 9.99,
+      "url": "https://www.amazon.co.uk/dp/B010TQY7A8",
       "verdict": "Good price",
       "verdictLevel": "great",
-      "note": "A quick build with a minifigure, for ages 9+. One of the best-value LEGO sets for a stocking. £14.99 at Amazon UK on 4 December."
+      "note": "£9.99 at Amazon on 19 December, well under the £16 it cost at the start of the month. A quick, silly card game for ages 7+ that the whole family can play on Christmas afternoon."
     },
     {
       "name": "National Geographic Jumbo glow-in-the-dark crystal growing kit",
@@ -27,80 +36,108 @@
       "url": "https://www.amazon.co.uk/dp/B0F98634C7",
       "verdict": "Stocking filler",
       "verdictLevel": "good",
-      "note": "Grows crystals over a few days, so it keeps them busy after Christmas. Ages 8+. £16.99 at Amazon UK on 4 December."
+      "note": "£16.99 at Amazon on 19 December (it was £13.59 last week). Grows crystals over a few days, so it keeps them busy after Christmas. Ages 8+."
     },
     {
-      "name": "Exploding Kittens card game (original edition)",
-      "retailer": "Amazon",
-      "price": 16,
-      "url": "https://www.amazon.co.uk/dp/B010TQY7A8",
-      "verdict": "Stocking filler",
-      "verdictLevel": "good",
-      "note": "A fast, silly card game for ages 7+ that the whole family ends up playing on Boxing Day. £16.00 at Amazon UK on 4 December."
-    },
-    {
-      "name": "Star Wars Grogu 16.5cm action figure",
-      "retailer": "Amazon",
-      "price": 16.99,
-      "url": "https://www.amazon.co.uk/s?k=Star+Wars+Action+Buddy+Grogu",
-      "verdict": "Stocking filler",
-      "verdictLevel": "good",
-      "note": "Fits a stocking and suits Star Wars fans of any age. £16.99 at Amazon UK on 4 December."
-    },
-    {
-      "name": "Playmobil Pirates Danger from Giant Shark 71793",
-      "retailer": "Amazon",
-      "price": 18.99,
-      "url": "https://www.amazon.co.uk/s?k=Playmobil+71793+Giant+Shark",
-      "verdict": "Stocking filler",
-      "verdictLevel": "good",
-      "note": "A small Playmobil set with a shark and a pirate, for ages 4+. Works in the bath too. £18.99 at Amazon UK on 4 December."
-    },
-    {
-      "name": "LEGO DUPLO Number Train 10954",
+      "name": "LEGO DUPLO Number Train (10954)",
       "retailer": "Amazon",
       "price": 12.99,
       "url": "https://www.amazon.co.uk/dp/B08W5FV9GN",
+      "verdict": "Toddler pick",
+      "verdictLevel": "good",
+      "note": "£12.99 at Amazon on 19 December. Chunky bricks with numbers 1 to 10 for ages 18 months and up."
+    },
+    {
+      "name": "Star Wars Action Buddy Grogu 25cm animatronic plush",
+      "retailer": "Amazon",
+      "price": 13.49,
+      "url": "https://www.amazon.co.uk/dp/B0FDFJC9PB",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "For toddlers aged 18 months+: chunky bricks with numbers to count and stack. £12.99 at Amazon UK on 4 December."
+      "note": "£13.49 at Amazon on 19 December. A soft Grogu that moves and makes sounds, for younger Star Wars fans."
     },
     {
-      "name": "Hedbanz Junior PAW Patrol game",
+      "name": "Rubik's Cube, the original 3x3",
       "retailer": "Amazon",
-      "price": 20.5,
-      "url": "https://www.amazon.co.uk/s?k=Hedbanz+Junior+PAW+Patrol",
-      "verdict": "Stocking filler",
+      "price": 7.5,
+      "url": "https://www.amazon.co.uk/dp/B09FG5L5ZX",
+      "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "A guess-who-you-are headband game for ages 4+ that needs no reading. £20.50 at Amazon UK on 4 December."
+      "note": "£7.50 at Amazon on 19 December, down from £9.99. Cheap, classic and a puzzle they can spend weeks on."
     },
     {
-      "name": "LEGO Botanicals Happy Plants 10349",
+      "name": "UNO card game",
       "retailer": "Amazon",
-      "price": 11.99,
-      "url": "https://www.amazon.co.uk/s?k=Lego+10349+Happy+Plants",
+      "price": 4.97,
+      "url": "https://www.amazon.co.uk/dp/B005I5M2F8",
+      "verdict": "Under £5",
+      "verdictLevel": "good",
+      "note": "£4.97 at Amazon on 19 December. The family card game every stocking can fit; ages 7+."
+    },
+    {
+      "name": "Pokémon 8-inch Winking Pikachu plush",
+      "retailer": "Amazon",
+      "price": 16.53,
+      "url": "https://www.amazon.co.uk/dp/B085ZDVKBL",
       "verdict": "Stocking filler",
       "verdictLevel": "good",
-      "note": "Cute little plant pots with faces, for ages 9+. A good one for tweens and teens. £11.99 at Amazon UK on 4 December."
+      "note": "£16.53 at Amazon on 19 December, steady all week. Official Pikachu plush for younger Pokémon fans; for card collectors see our [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/)."
+    },
+    {
+      "name": "Playmobil Pirates Danger from Giant Shark (71793)",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B0DLGMVR4C",
+      "verdict": "Stocking filler",
+      "verdictLevel": "good",
+      "note": "£19.99 at Amazon on 19 December. A pirate, a raft and a big shark for ages 4 to 10; works in the bath too."
+    },
+    {
+      "name": "Hedbanz Junior PAW Patrol picture-guessing game",
+      "retailer": "Amazon",
+      "price": 19.25,
+      "url": "https://www.amazon.co.uk/dp/B097PHYGZ2",
+      "verdict": "Stocking filler",
+      "verdictLevel": "good",
+      "note": "£19.25 at Amazon on 19 December, up from about £14.50 earlier in the week. A picture game for ages 4+ that needs no reading."
+    },
+    {
+      "name": "LEGO Botanicals Happy Plants (10349)",
+      "retailer": "Amazon",
+      "price": 11.47,
+      "url": "https://www.amazon.co.uk/dp/B0DWDRZDZC",
+      "verdict": "Teen pick",
+      "verdictLevel": "good",
+      "note": "£11.47 at Amazon when we checked on 18 December. Three tiny potted plants with faces: a nice small build for tweens and teens.",
+      "pricedOn": "2026-12-18"
     },
     {
       "name": "Glocusent clip-on book light",
       "retailer": "Amazon",
-      "price": 9.99,
+      "price": 11.99,
       "url": "https://www.amazon.co.uk/dp/B09ZPDMMRW",
       "verdict": "Stocking filler",
       "verdictLevel": "good",
-      "note": "For kids who read in bed. Rechargeable and gentle on the eyes, and it saves arguments about the big light. £9.99 at Amazon UK on 4 December."
+      "note": "£11.99 at Amazon on 19 December (it was £7.99 until yesterday). Rechargeable, with warm light, for reading under the covers."
+    },
+    {
+      "name": "Cadbury Large Stocking Selection Box, 179g",
+      "retailer": "Amazon",
+      "price": 9.69,
+      "url": "https://www.amazon.co.uk/dp/B0968V1265",
+      "verdict": "Treat",
+      "verdictLevel": "good",
+      "note": "£9.69 at Amazon on 19 December. The traditional stocking chocolate; check the delivery date before you order."
     },
     {
       "name": "Amazon Basics AA batteries, 48 pack",
       "retailer": "Amazon",
-      "price": 11.01,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Basics+AA+48+pack",
+      "price": 11.1,
+      "url": "https://www.amazon.co.uk/dp/B00MNV8E0C",
       "verdict": "Don't forget",
       "verdictLevel": "good",
-      "note": "Not exciting, but half the toys on Christmas morning need batteries. 48 should get you to Easter. £11.01 at Amazon UK on 4 December."
+      "note": "£11.10 at Amazon on 19 December. The most useful thing in any stocking on Christmas morning."
     }
   ],
-  "body": "## Stocking fillers for kids: how to choose\n\nA good stocking filler is small, cheap and keeps them busy while the adults put the kettle on. The best ones are things they'll still use in January: a small LEGO set, a game the family can play together, or a science kit. Avoid anything that needs a screen or a parent to set it up at 6am.\n\n**By age:**\n\n- **Toddlers (1–3):** LEGO DUPLO Number Train (£12.99). Chunky, safe and educational without being boring.\n- **Ages 4–6:** the Playmobil Giant Shark set (£18.99) or Hedbanz Junior PAW Patrol (£20.50), which needs no reading.\n- **Ages 7–10:** Exploding Kittens (£16), the crystal growing kit (£16.99), the Grogu figure (£16.99) or the LEGO Back to the Future Time Machine (£14.99).\n- **Tweens and teens:** LEGO Botanicals Happy Plants (£11.99) or a clip-on book light (£9.99). For more, see our [gifts for teenage boys](/guides/gifts-for-teenage-boys-2026/) and [gifts for teenage girls](/guides/gifts-for-teenage-girls-2026/).\n\n**Don't forget the batteries.** A 48-pack of Amazon Basics AA batteries is £11.01 today, and it's the most useful thing in any stocking on Christmas morning.\n\n## How much should you spend on a stocking?\n\nA common approach is to keep the stocking to £20–£50 per child, on top of the main present. Mix one \"proper\" item (a small LEGO set or game, £12–£20) with a few very cheap extras. Our [stocking fillers under £5](/guides/stocking-fillers-under-5/) page has the cheap extras.\n\n## Is it a good price?\n\nToy prices on Amazon change daily in December, and popular LEGO sets can sell out. Each card above shows the price we checked on 4 December and updates every morning: if a price goes up, the card says so. Buy small LEGO sets and games now rather than waiting; they rarely get cheaper in the last fortnight before Christmas.\n\n## More gift guides for kids\n\nNeed a main present too? See our [Christmas gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [best gifts for 10 year olds](/guides/best-gifts-for-10-year-olds-2026/) and [STEM gifts for kids](/guides/stem-gifts-for-kids/). Filling the grown-ups' stockings as well? Try [stocking fillers for adults](/guides/stocking-fillers-for-adults-uk/). Every guide is on our [Christmas gift guides](/christmas-gifts/) page.\n\n## FAQs\n\n### What are good stocking fillers for kids?\n\nSmall LEGO sets, card games, science kits and toy figures. The LEGO Back to the Future Time Machine (£14.99), Exploding Kittens (£16) and a crystal growing kit (£16.99) are three of the best at Amazon UK today.\n\n### What do you put in a child's Christmas stocking?\n\nOne main small toy, a game or activity, something to read or make, a few treats, and batteries for the big present. A satsuma in the toe is optional but traditional.\n\n### What are good stocking fillers for toddlers?\n\nChunky, safe toys with no small parts: the LEGO DUPLO Number Train (£12.99) is a good pick for ages 18 months and up. Always check the age label for under-3s.\n\n### How many stocking fillers should a child get?\n\nThere's no rule, but five to eight small items is typical in the UK. One better item plus a few cheap extras looks generous without costing much.\n\n### When should I buy stocking fillers?\n\nNow. Small toys and LEGO sets sell out in mid-December, and prices rarely fall in the last two weeks. See our [Christmas last posting dates 2026](/guides/christmas-last-posting-dates-2026-uk/) for delivery cut-offs.\n\nShopping for him? See our [stocking fillers for men](/guides/stocking-fillers-for-men/), from £7.\n\nMore: [Squishmallows deals](/guides/squishmallows-deals-uk/).\n\nMore: [Christmas Eve box ideas](/guides/christmas-eve-box-ideas-uk/), [Christmas pyjamas](/guides/christmas-pyjamas-uk/).\n\nSee also: [stocking fillers for teenage boys](/guides/stocking-fillers-for-teenage-boys-uk/), [Crocs deals](/guides/crocs-deals-uk/)."
+  "body": "## Stocking fillers for kids: how to choose\n\nA good stocking filler is small, cheap and keeps them busy while the adults put the kettle on. The best ones are still in use in January: a small LEGO set, a game the family can play together, or a science kit. Avoid anything that needs a screen or a parent to set it up at 6am.\n\n**By age:**\n\n- **Toddlers (1–3):** the LEGO DUPLO Number Train ({{p:B08W5FV9GN}}). Chunky, safe and educational without being boring.\n- **Ages 4–6:** the Playmobil Giant Shark set ({{p:B0DLGMVR4C}}), the Grogu animatronic plush ({{p:B0FDFJC9PB}}) or Hedbanz Junior PAW Patrol ({{p:B097PHYGZ2}}), which needs no reading.\n- **Ages 7–10:** Exploding Kittens ({{p:B010TQY7A8}}), UNO ({{p:B005I5M2F8}}), the crystal growing kit ({{p:B0F98634C7}}), a Pikachu plush ({{p:B085ZDVKBL}}) or the LEGO Back to the Future Time Machine ({{p:B0FPXDXXYR}}).\n- **Tweens and teens:** a Rubik's Cube ({{p:B09FG5L5ZX}}), LEGO Botanicals Happy Plants ({{p:B0DWDRZDZC}}) or a clip-on book light ({{p:B09ZPDMMRW}}). For more, see our [gifts for teenage boys](/guides/gifts-for-teenage-boys-2026/), [gifts for teenage girls](/guides/gifts-for-teenage-girls-2026/) and [stocking fillers for teenage boys](/guides/stocking-fillers-for-teenage-boys-uk/).\n\n**Don't forget the batteries.** A 48-pack of Amazon Basics AA batteries is {{p:B00MNV8E0C}}, and nothing else in the stocking will matter more if the big present needs them. A Cadbury stocking selection box ({{p:B0968V1265}}) covers the chocolate.\n\n## How much should you spend on a stocking?\n\nA common approach is to keep the stocking to £20–£50 per child, on top of the main present. Mix one \"proper\" item (a small LEGO set or game, £12–£20) with a few very cheap extras. Our [stocking fillers under £5](/guides/stocking-fillers-under-5/) page has the cheap extras.\n\n## Is it a good price?\n\nToy prices on Amazon change daily in December. Exploding Kittens has dropped from £16 to under £10 this month and the Rubik's Cube is down from £9.99, while the crystal kit and the book light have gone up a few pounds this week. With Christmas a few days away, don't wait for small toys to get cheaper: they rarely do now, and popular ones sell out.\n\n## More gift guides for kids\n\nNeed a main present too? See our [Christmas gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [best gifts for 10 year olds](/guides/best-gifts-for-10-year-olds-2026/), [STEM gifts for kids](/guides/stem-gifts-for-kids/) and [Squishmallows deals](/guides/squishmallows-deals-uk/). Filling the grown-ups' stockings as well? Try [stocking fillers for adults](/guides/stocking-fillers-for-adults-uk/) or [stocking fillers for men](/guides/stocking-fillers-for-men/). For Christmas Eve, see our [Christmas Eve box ideas](/guides/christmas-eve-box-ideas-uk/) and [Christmas pyjamas](/guides/christmas-pyjamas-uk/). Every guide is on our [Christmas gift guides](/christmas-gifts/) page, and today's best bargains are on our [Christmas deals live page](/guides/black-friday-2026-live-deals-uk/).\n\n## FAQs\n\n### What are good stocking fillers for kids?\n\nSmall LEGO sets, card games, science kits and toy figures. The LEGO Back to the Future Time Machine, Exploding Kittens and a crystal growing kit are three of the best at Amazon UK right now, all under £17.\n\n### What do you put in a child's Christmas stocking?\n\nOne main small toy, a game or activity, something to read or make, a few treats, and batteries for the big present. A satsuma in the toe is optional but traditional.\n\n### What are good stocking fillers for toddlers?\n\nChunky, safe toys with no small parts: the LEGO DUPLO Number Train is a good pick for ages 18 months and up. Always check the age label for under-3s.\n\n### How many stocking fillers should a child get?\n\nThere's no rule, but five to eight small items is typical in the UK. One better item plus a few cheap extras looks generous without costing much.\n\n### Is it too late to order stocking fillers for Christmas?\n\nNot yet, but don't leave it. Amazon shows a delivery date on each product page, so go by that. Royal Mail's last recommended posting day for 1st Class is Monday 21 December. See our [Christmas last posting dates 2026](/guides/christmas-last-posting-dates-2026-uk/) for every shop and carrier."
 }
