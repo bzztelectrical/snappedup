@@ -17,11 +17,13 @@ jobs:
           node-version: 20
       - name: Fetch today's Amazon prices
         run: node tools/refresh_prices.mjs
+      - name: Keep every published price URL alive (registry)
+        run: python3 tools/price_registry.py
       - name: Build check
         run: node build.mjs > /dev/null && node check.mjs | tail -3
       - name: Commit
         run: |
           git config user.name "Snapped Up prices bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/amz-prices.json
+          git add data/amz-prices.json data/price-registry.json
           git diff --cached --quiet || (git commit -m "Daily Amazon prices $(date -u +%F)" && git pull --rebase origin main && git push)

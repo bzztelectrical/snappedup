@@ -1121,6 +1121,36 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
     const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } }, { "@type": "FAQPage", mainEntity: pfaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
     write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. Price history and whether to buy now.`, pathname: `/price/${pp.slug}/`, body, jsonld }));
   }
+  // 19 Dec: never 404 a /price/ URL we have published (Cloudflare AI Crawl Control: ~1,050 crawler 404s in 7 days,
+  // nearly all vanished price pages; ChatGPT cites them). data/price-registry.json (tools/price_registry.py) lists
+  // every slug ever generated. Old slug of a live product → 301 to the live page; product no longer priced → a
+  // "last checked" page with an Amazon button (out of the sitemap, so no stale "today" claims get submitted).
+  {
+    let reg = {}; try { reg = JSON.parse(fs.readFileSync(path.join(ROOT, "data/price-registry.json"), "utf8")); } catch {}
+    const live = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); const liveSlugs = new Set(PRICE_PAGES.map((pp) => pp.slug));
+    const redirects = []; let stale = 0;
+    for (const [asin, r] of Object.entries(reg)) {
+      const target = live.get(asin) || (r.last && r.last.slug) || r.slugs[r.slugs.length - 1];
+      for (const sl of r.slugs) if (sl !== target && !liveSlugs.has(sl)) redirects.push(`/price/${sl}/ /price/${target}/ 301`);
+      if (live.has(asin) || liveSlugs.has(target) || !r.last || !r.last.title) continue;
+      const name = String(r.last.title).split(/\s[|–-]\s|, (?=[A-Z0-9])/)[0].replace(/\s+/g, " ").trim().slice(0, 70);
+      const day = String(r.last.at || "").slice(0, 10); const amz = `https://www.amazon.co.uk/dp/${asin}`;
+      const guides = posts.filter((p) => p.type === "guide" && !p.archived && (p.deals || []).some((d) => String(d.url || "").includes(asin))).slice(0, 5);
+      const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
+<p class="kicker">Amazon UK price · last checked ${day ? fmtDate(day) : "recently"}</p>
+<h1>${esc(name)} price UK</h1>
+<div class="prose lede"><p><strong>We last checked the ${esc(name)} at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}.</strong> We're no longer checking it every morning, so the price may have changed: tap below for today's Amazon price.</p></div>
+<div class="deals" id="deals">${dealCard({ name, retailer: "Amazon", price: r.last.p, url: amz, verdict: "See today's price", verdictLevel: "good", note: `Last checked ${day ? fmtDate(day) : "recently"}; today's price may differ.`, checked: day ? fmtDate(day) : "" })}</div>
+${guides.length ? `<h2>In our guides</h2><ul>${guides.map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
+<p><a href="/prices/">All Amazon prices we check every morning →</a></p>
+${amazonMore({ slug: "x", amazonQuery: name.split(" ").slice(0, 4).join(" ") })}
+${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.last.p, verdictLevel: "good" }] })}`;
+      write(path.join("price", target, "index.html"), layout({ title: `${name} price UK`, seoTitle: `${name.slice(0, 60)} (${asin}) Price UK: Last Checked ${gbp(r.last.p)}`, description: `${name}: last checked at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}. See today's Amazon price.`, pathname: `/price/${target}/`, body }));
+      stale++;
+    }
+    globalThis.PRICE_REDIRECTS = redirects;
+    console.log(`price URL keep-alive: ${stale} last-checked pages, ${redirects.length} redirects`);
+  }
   // 9 Dec growth experiment: homepage strip "At their lowest price today" — products in our guides whose Amazon price
   // today is the lowest we've tracked (3+ days of history, and below their recent high). Each row links the /price/
   // page (internal links for crawl/ChatGPT) and Amazon (a click that earns). Judge: Amazon clicks from / and /price/ visits.
@@ -1178,6 +1208,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
 write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !p.archived && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
+if ((globalThis.PRICE_REDIRECTS || []).length) write("_redirects", globalThis.PRICE_REDIRECTS.slice(0, 1900).join("\n") + "\n");
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
