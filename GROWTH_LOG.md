@@ -693,3 +693,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/samsung-tv-deals-uk/
   - https://snappedupdeals.co.uk/guides/product-deals-uk/
 - **GOOGLE INDEXING for the morning run (5):** fire-tv-stick-deals-uk, airpods-black-friday-deals-2026, nintendo-switch-online-deals-uk, nintendo-switch-2-controller-deals-uk, pokemon-mega-moonlit-tin-deals-uk.
+
+## 20 Dec 2026: morning mirror
+- Sat 19 Dec £27.84, 66 clicks, 19 ordered; MTD £459.42. /src/chatgpt/ 158 (recovering). Owner: "really aggressive… other AI searches, Google, Bing… £1000 a week by February no excuses".
+- Diagnosis: authority is the gate for Google/Bing/Copilot/Gemini/Perplexity (48 + 61 indexed, 2 backlinks). Shipped data-PR study + 7 pitches (OUTREACH.md). IndexNow spam fixed.
+- Demand (autocomplete): "christmas eve gifts for kids/adults/teens/men/her", "boxing day deals nintendo switch 2", "boxing day deals vs black friday", "what to buy with amazon gift card". Shipped 5 Christmas Eve pages + Boxing Day Switch 2; 10 model pages; 39 links; 16 pins; +17 tracked.
+- Ideas: (1) 27 Dec study "Boxing Day vs early December: real or fake discounts" from our daily data + pitch; (2) "what to buy with a £25/£50/£100 Amazon gift card UK" pages for 25-27 Dec (gift-card balance spend); (3) auto "price dropped today" page fed by the price diff, submitted via IndexNow daily.
