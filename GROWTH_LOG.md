@@ -699,3 +699,44 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Diagnosis: authority is the gate for Google/Bing/Copilot/Gemini/Perplexity (48 + 61 indexed, 2 backlinks). Shipped data-PR study + 7 pitches (OUTREACH.md). IndexNow spam fixed.
 - Demand (autocomplete): "christmas eve gifts for kids/adults/teens/men/her", "boxing day deals nintendo switch 2", "boxing day deals vs black friday", "what to buy with amazon gift card". Shipped 5 Christmas Eve pages + Boxing Day Switch 2; 10 model pages; 39 links; 16 pins; +17 tracked.
 - Ideas: (1) 27 Dec study "Boxing Day vs early December: real or fake discounts" from our daily data + pitch; (2) "what to buy with a £25/£50/£100 Amazon gift card UK" pages for 25-27 Dec (gift-card balance spend); (3) auto "price dropped today" page fed by the price diff, submitted via IndexNow daily.
+
+## 20 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session, so no Bing URL submission, no GSC indexing, no Cloudflare or Bing AI Performance numbers, no Google autocomplete and no live /api/amz checks. Every price comes from data/amz-prices.json dated 19-20 Dec; the scripts assert the dates.
+- **Families added (20, tools/model_pages.py):** tefal-air-fryer, thermos, ferrero-rocher, kodak-instant-camera, micro-scooter, monopoly, crayola, rituals-gift-set, clinique, neom, dimplex, dreamland-electric-blanket, hp-laptop, celebrations-chocolate, iniu-power-bank, toblerone, haribo, instax-film, polar-watch, jlab (all -deals-uk). Disaronno didn't make it (70cl and 1L collapse to one name). Product lists read; excluded: Ferrero Rocher Moments 16 at £21.62 (reseller), multipacks ("pack of"), Wahl Senior Clipper outlier. Jellycat, Schleich and EA FC 26/27 left out on purpose: reseller-inflated or import-style listings. 31 parent links (link_model_pages.py).
+- **Hand-built model pages (7, tools/new_pages_1220e.py):** mario-kart-world (game card and download code £59.99; bundle £449.95), astro-bot (£44.95), sennheiser-momentum-4 (£179), bose-soundlink-max (£279), beats-pill (£89), hogwarts-legacy (PS5 £14.50), pokemon-legends-z-a (Switch 2 Edition £39.99) (all -deals-uk). 18 parent links. Rejected: Astro Bot "/PS5" listing, Hogwarts Legacy Switch 2 [AT-PEGI] import, Ghost of Yōtei English/Arabic box, Xbox Series X £769.99, Meta Quest 3 512GB £940, Quest 3S 256GB £627.17 (marketplace), iPad Pro 11 M5 256GB £1,299 (above Apple's price).
+- **Landers refreshed (2, slugs unchanged):** ipad-deals-uk (#1: Renewed iPad mini card removed; short answer notes the A16 moving from £409.97 to £419; 7 FAQs worded as ChatGPT questions) and meta-quest-3s-deals-uk (body had hard-coded £319/£409.99, now live tokens: 128GB £286.99, the lowest tracked; Elite Strap card; history block; "Christmas" dropped from the title).
+- **Hot (web, not live search demand: Which? trending toys 2026, Retail Times top gift categories):** LEGO Star Wars Smart Play (75423/75422/75427), Pokémon Battle Academy, Phantasmal Flames booster bundle, Jellycat Bartholomew Bear, Woody interactive figure, Super Mario Galaxy 1+2, The Traitors board game, Primal Hatch, Clickeez, LEGO Doctor Doom bust. All added to tracking for tomorrow's price run.
+- **Tracking:** +43 queries (hot 20 + variants of tonight's families) + Quest 3S 256GB ASIN: ~2,238 keys, inside ~3,500.
+- **Judge by:** /src/chatgpt/ page views/day (17 Dec ~350; 19 Dec 158) and Amazon clicks/visit; 3-day rule from the Bing submission date.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: games family, one page per top-30 Switch 2/PS5 game, before Christmas Day; (2) Google + AI: Product/Offer JSON-LD on generated pages; (3) Everywhere else: Pinterest batch 2 leads with January-intent family pages.
+- **BING LIST for the morning run (new first, then refreshed; 29 URLs):**
+  - https://snappedupdeals.co.uk/guides/mario-kart-world-deals-uk/
+  - https://snappedupdeals.co.uk/guides/astro-bot-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sennheiser-momentum-4-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bose-soundlink-max-deals-uk/
+  - https://snappedupdeals.co.uk/guides/beats-pill-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hogwarts-legacy-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pokemon-legends-z-a-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tefal-air-fryer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/thermos-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ferrero-rocher-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kodak-instant-camera-deals-uk/
+  - https://snappedupdeals.co.uk/guides/micro-scooter-deals-uk/
+  - https://snappedupdeals.co.uk/guides/monopoly-deals-uk/
+  - https://snappedupdeals.co.uk/guides/crayola-deals-uk/
+  - https://snappedupdeals.co.uk/guides/rituals-gift-set-deals-uk/
+  - https://snappedupdeals.co.uk/guides/clinique-deals-uk/
+  - https://snappedupdeals.co.uk/guides/neom-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dimplex-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dreamland-electric-blanket-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hp-laptop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/celebrations-chocolate-deals-uk/
+  - https://snappedupdeals.co.uk/guides/iniu-power-bank-deals-uk/
+  - https://snappedupdeals.co.uk/guides/toblerone-deals-uk/
+  - https://snappedupdeals.co.uk/guides/haribo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/instax-film-deals-uk/
+  - https://snappedupdeals.co.uk/guides/polar-watch-deals-uk/
+  - https://snappedupdeals.co.uk/guides/jlab-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ipad-deals-uk/
+  - https://snappedupdeals.co.uk/guides/meta-quest-3s-deals-uk/
+- **GOOGLE INDEXING for the morning run (5):** ipad-deals-uk, meta-quest-3s-deals-uk, mario-kart-world-deals-uk, pokemon-legends-z-a-deals-uk, astro-bot-deals-uk.

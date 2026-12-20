@@ -161,6 +161,28 @@ F = [
  ("baileys-deals-uk", "Baileys", r"^baileys", r"fine irish whiskey|pack of", ["christmas-chocolate-deals-uk"]),
  ("sanctuary-spa-deals-uk", "Sanctuary Spa gift sets", r"^sanctuary spa", None, ["beauty-gift-sets-uk", "christmas-gifts-for-her-under-50"]),
  ("apple-magic-keyboard-and-mouse-deals-uk", "Apple Magic Keyboard, Mouse and Trackpad", r"^apple magic (keyboard|mouse|trackpad)", None, ["apple-deals-uk", "mac-mini-deals-uk", "macbook-air-deals-uk"]),
+ # 20 Dec evening: 21 more families (uncovered brands in the price feed; resellers, multipacks, accessories and implausible prices excluded)
+ ("tefal-air-fryer-deals-uk", "Tefal air fryer", r"^tefal .*(air fryer|easy fry)", None, ["air-fryer-deals-uk", "boxing-day-air-fryer-deals-uk"]),
+ ("thermos-deals-uk", "Thermos flask and travel mug", r"^thermos ", None, ["stanley-cup-deals-uk", "owala-freesip-deals-uk"]),
+ ("ferrero-rocher-deals-uk", "Ferrero Rocher and Ferrero Collection", r"^ferrero (rocher|collection)", r"moments|pack of", ["christmas-chocolate-deals-uk", "luxury-chocolate-gifts-uk"]),
+ ("kodak-instant-camera-deals-uk", "KODAK instant camera", r"^kodak .*(camera|printomatic)", None, ["instant-camera-deals-uk", "polaroid-camera-deals-uk"]),
+ ("micro-scooter-deals-uk", "Micro scooter", r"^micro, (mini|maxi|micro)", None, ["kids-scooter-deals-uk"]),
+ ("disaronno-deals-uk", "Disaronno", r"^disaronno", r"pack of", ["liqueur-gifts-uk", "baileys-deals-uk"]),
+ ("monopoly-deals-uk", "Monopoly", r"^monopoly", None, ["board-game-deals-uk", "board-games-for-families-uk"]),
+ ("crayola-deals-uk", "Crayola", r"^crayola", None, ["kids-craft-kits-uk", "paw-patrol-toys-deals-uk"]),
+ ("rituals-gift-set-deals-uk", "Rituals gift set", r"^rituals ", None, ["beauty-gift-sets-uk", "christmas-gifts-for-her-under-50"]),
+ ("clinique-deals-uk", "Clinique", r"^clinique", None, ["beauty-gift-sets-uk", "perfume-deals-uk"]),
+ ("neom-deals-uk", "NEOM candles and diffusers", r"^neom", None, ["yankee-candle-deals-uk", "beauty-gift-sets-uk"]),
+ ("dimplex-deals-uk", "Dimplex heater and electric blanket", r"^dimplex", None, ["cheapest-heater-to-run-uk", "electric-blanket-deals-uk"]),
+ ("dreamland-electric-blanket-deals-uk", "Dreamland electric blanket and heated throw", r"^dreamland", None, ["electric-blanket-deals-uk"]),
+ ("hp-laptop-deals-uk", "HP laptop", r"^hp .*laptop", None, ["laptop-deals-uk", "lenovo-laptop-deals-uk"]),
+ ("celebrations-chocolate-deals-uk", "Celebrations chocolates", r"^celebrations", r"pack of", ["chocolate-tubs-prices-uk", "christmas-chocolate-deals-uk"]),
+ ("iniu-power-bank-deals-uk", "INIU power bank", r"^iniu .*(power bank|portable charger)", None, ["power-bank-deals-uk", "anker-charger-deals-uk"]),
+ ("toblerone-deals-uk", "Toblerone", r"^toblerone", r"pack of", ["christmas-chocolate-deals-uk", "chocolate-tubs-prices-uk"]),
+ ("haribo-deals-uk", "Haribo sweets", r"^haribo", r"pack of", ["stocking-fillers-uk", "chocolate-tubs-prices-uk"]),
+ ("instax-film-deals-uk", "INSTAX film", r"^instax .*film", r"printer|camera", ["instax-mini-camera-deals-uk", "instax-mini-12-deals-uk"]),
+ ("polar-watch-deals-uk", "Polar running watch and tracker", r"^polar (pacer|loop|h10|vantage|grit|ignite|verity)", None, ["garmin-deals-uk", "fitness-tracker-deals-uk"]),
+ ("jlab-deals-uk", "JLab earbuds, headphones and speakers", r"^jlab", None, ["kids-headphones-deals-uk", "wireless-earbuds-deals-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"

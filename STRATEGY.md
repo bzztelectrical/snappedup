@@ -119,6 +119,9 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 - Every daily run must ship at least ONE new idea of our own aimed at the weakest number, from the IDEAS PIPELINE below, and add a fresh idea to it.
 
 ## IDEAS PIPELINE (Claude's own; execute, don't ask)
+- [ ] 20 Dec evening (Track 1, ChatGPT): a games family in tools/model_pages.py keyed on title (one "<game> deals UK" page per top-30 Switch 2 / PS5 game, game card + download code + bundle). Tonight's Mario Kart World, Astro Bot, Hogwarts Legacy and Pokémon Legends: Z-A are the hand-built first four; Christmas Day is the biggest game-buying day for new consoles.
+- [ ] 20 Dec evening (Track 2, Google + AI search): Product + Offer JSON-LD (price, priceCurrency GBP, availability, priceValidUntil tomorrow) on every generated family/model page if build.mjs doesn't emit it yet; AI answer engines and Google shopping snippets read structured prices first.
+- [ ] 20 Dec evening (Track 3, everywhere else): Pinterest batch 2 (22 Dec) leads with the 20 Dec family pages that fit January intent (Tefal air fryer, Dreamland/Dimplex heating, Polar watches, Thermos, INSTAX film for new instant cameras) rather than more Christmas pins.
 - [ ] 17 Dec evening (Track 1, ChatGPT): stale-copy check in check.mjs. Flag any top-10 lander whose text has a hard-coded £ price or "checked <date>" instead of a live token. Apple Watch, our #2 lander, quoted a price £50 too high for over a week.
 - [ ] 17 Dec evening (Track 2, Google + AI search): "price just dropped" line at the top of each product deals page, written by the build when a product is 10%+ below its 7-day price. Dated, unique and quotable, and it re-dates the page only when something really changed.
 - [ ] 17 Dec evening (Track 3, everywhere else): turn the families into "under £50 / £100 / £200" pages (headphones, air fryers, smartwatches, vacuums) for the January sales, and make each a Pinterest pin in the 22 Dec batch.
