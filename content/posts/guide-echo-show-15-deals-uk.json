@@ -1,0 +1,34 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "echo-show-15-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Amazon Echo Show 15 deals UK: today's cheapest prices",
+  "seoTitle": "Amazon Echo Show 15 Deals UK: Cheapest Price Today {{p:B0C7XNR559}} (Checked {{checked}})",
+  "description": "Amazon Echo Show 15 deals in the UK: today's Amazon price, the alternatives, and whether to buy now or wait for Boxing Day. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Show 15 is {{p:B0C7XNR559}} on Amazon UK today; the Echo Show 8 is {{p:B0DTQFN969}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Family hub:** Echo Show 15 (newest gen) ({{p:B0C7XNR559}}).\n- **Smaller:** Echo Show 8 (newest gen) ({{p:B0DTQFN969}}).\n\n### Does it come with a stand?\n\nIt's designed for wall mounting; check the listing for a stand bundle.\n\n### Will it arrive before Christmas?\n\nCheck the delivery date Amazon shows on the listing before you order; Prime usually gets the fastest dates.\n\n### Will it be cheaper on Boxing Day?\n\nSometimes: Amazon's Boxing Day sale starts on 26 December and some prices drop, but many match today's. This page is re-checked every morning.\n\nSee also: [Echo Show 8 deals](/guides/echo-show-8-deals-uk/), [Which Echo Show to buy](/guides/which-echo-show-to-buy-uk/).",
+  "deals": [
+    {
+      "name": "Echo Show 15 (newest gen)",
+      "retailer": "Amazon",
+      "price": 239.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7XNR559",
+      "verdict": "Family hub",
+      "verdictLevel": "good",
+      "note": "15.6-inch, wall or stand. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 8 (newest gen)",
+      "retailer": "Amazon",
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
+      "verdict": "Smaller",
+      "verdictLevel": "great",
+      "note": "Kitchen size. Amazon price refreshed every morning."
+    }
+  ]
+}
