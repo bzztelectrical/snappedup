@@ -78,3 +78,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 | 16 Dec 2026 19:05 | Reel | 16-wed-1930-audible (offer to 17 Dec checked in site.json) | shared ✓ |
 | 17 Dec 2026 19:05 | Reel | 17-thu-1930-stocking (no prices) | shared ✓ |
 | 18 Dec 2026 19:05 | Reel | 18-fri-1930-instant (no prices) | shared ✓ |
+| 19 Dec 2026 19:05 | Reel | 19-sat-1930-kids (no prices) | shared ✓ |
