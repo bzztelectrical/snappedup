@@ -71,3 +71,15 @@ Flow (owner 4 Dec: "can you not just send them"): research the batch → create 
 - 18 Dec 09:21: Reach PLC Qwoted pitch NOT sent. Pitch Now → Start Pitching redirected to the dashboard with "Account temporarily disabled. Please chat with our support team to re-enable your account." (Tom's Guide pitch from 17 Dec still shows under Your Pitched Opportunities.) Did not contact Qwoted support (needs owner's yes). Deadline 24 Dec 09:54; approved text is in trigger trig_01LeLDLQw3mnm1Fm55VXRmSM.
 - 18 Dec 19:25: still disabled. Owner said "yes support" → sent the approved message in Qwoted's support chat (Intercom/Fin; replies go to hello@snappedupdeals.co.uk, 'usual reply a few minutes', waiting for a teammate). When re-enabled, send the Reach pitch (text in trig_01LeLDLQw3mnm1Fm55VXRmSM) before 24 Dec 09:54.
 - 19 Dec 13:55: still disabled (email confirmed; dashboard loads, Pitch Now → disabled). Owner said "sure send it" → emailed Shelby Bridges (Qwoted success manager, shelby@qwoted.com) from hello@ asking to re-enable pitching. Signed "Kyle, Snapped Up" (no surname).
+
+## 20 Dec 2026: data study pitch (owner: "Pitch it")
+Study: https://snappedupdeals.co.uk/guides/amazon-christmas-price-changes-2026-study/ (866 Amazon gifts, 7-19 Dec, 59% changed price).
+Sent from hello@ as "Kyle, founder of Snapped Up", subject "Data: 59% of Amazon's top Christmas gifts changed price in 13 days", ~08:30:
+- news@moneysavingexpert.com (MSE news tips, from MSE site contacts page)
+- news@cityam.com (City AM press releases, cityam.com/tips)
+- newsdesk@men-news.co.uk (Manchester Evening News, MEN about-us page)
+- webhomepage@mirror.co.uk (Mirror web desk, mirror.co.uk about-us)
+- newsdesk@birminghammail.net (Birmingham Mail, media.info)
+- newsdesk@nottinghampostgroup.co.uk (Nottingham Post, media.info; may be outdated)
+- editorial@moneymagpie.com (MoneyMagpie press/PR, contact page)
+Follow up: check hello@ replies/bounces daily; no chasing emails without owner yes. Next study: Boxing Day real vs fake discounts (27 Dec).
