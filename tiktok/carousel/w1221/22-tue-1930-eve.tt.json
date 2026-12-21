@@ -1,0 +1,45 @@
+{
+ "kicker": "CHRISTMAS EVE BOX",
+ "hook": "What goes in a Christmas Eve box",
+ "sub": "The night-before tradition",
+ "countup": true,
+ "picks": [
+  {
+   "label": "MUST HAVE",
+   "shop": "Amazon",
+   "big": "PJS",
+   "name": "New Christmas pyjamas",
+   "line": "The whole family in matching ones, if you dare."
+  },
+  {
+   "label": "TREAT",
+   "shop": "Amazon",
+   "big": "COCOA",
+   "name": "Hot chocolate kit",
+   "line": "Marshmallows, a mug and a film."
+  },
+  {
+   "label": "COSY",
+   "shop": "Amazon",
+   "big": "SOCKS",
+   "name": "Fluffy socks or slippers",
+   "line": "Warm feet for Christmas morning."
+  }
+ ],
+ "tip": {
+  "label": "EVE BOX RULES",
+  "title": "Keep it small",
+  "rows": [
+   "One thing to wear",
+   "One thing to eat",
+   "One thing to do before bed"
+  ]
+ },
+ "endq": "Do you do Christmas Eve boxes?",
+ "endsub": "Box ideas for kids, teens and adults",
+ "footpre": "Box ideas → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Box ideas → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

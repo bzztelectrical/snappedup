@@ -1,0 +1,45 @@
+{
+ "kicker": "BOXING DAY",
+ "hook": "How to spot a real Boxing Day deal",
+ "sub": "Not every 'was' price is real",
+ "countup": true,
+ "picks": [
+  {
+   "label": "CHECK 1",
+   "shop": "",
+   "big": "HISTORY",
+   "name": "Check the price history",
+   "line": "Compare with the last few weeks, not the 'was' price."
+  },
+  {
+   "label": "CHECK 2",
+   "shop": "",
+   "big": "MODEL",
+   "name": "Check the exact model",
+   "line": "Older or cut-down versions often get the biggest 'discount'."
+  },
+  {
+   "label": "CHECK 3",
+   "shop": "",
+   "big": "SELLER",
+   "name": "Check who sells it",
+   "line": "Sold by Amazon is safest for returns."
+  }
+ ],
+ "tip": {
+  "label": "OUR DATA",
+  "title": "We track Amazon prices daily",
+  "rows": [
+   "59% of 866 gifts changed price in 13 days",
+   "Some went UP before Christmas",
+   "Free price history on our site"
+  ]
+ },
+ "endq": "Best Boxing Day bargain you've ever had?",
+ "endsub": "Free Amazon price history",
+ "footpre": "Price history → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Price history → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

@@ -1,0 +1,44 @@
+{
+ "kicker": "BOXING DAY SALES",
+ "hook": "3 Boxing Day buys that are usually worth it",
+ "sub": "Based on our price tracking",
+ "countup": true,
+ "picks": [
+  {
+   "label": "READERS",
+   "shop": "Amazon",
+   "big": "KINDLE",
+   "name": "Kindles",
+   "line": "Amazon's own devices hit some of their lowest prices of the month."
+  },
+  {
+   "label": "TV",
+   "shop": "Amazon",
+   "big": "FIRE TV",
+   "name": "Fire TV Sticks",
+   "line": "Cheap upgrade for any older TV."
+  },
+  {
+   "label": "SMART HOME",
+   "shop": "Amazon",
+   "big": "ECHO",
+   "name": "Echo speakers and displays",
+   "line": "Often near their best prices in the sales."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Check, then buy",
+  "rows": [
+   "Look at the price history",
+   "Newest generation is in the title",
+   "Returns still apply"
+  ]
+ },
+ "endq": "What are you buying in the sales?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

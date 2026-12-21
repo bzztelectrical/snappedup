@@ -1,0 +1,45 @@
+{
+ "kicker": "CHRISTMAS EVE",
+ "hook": "Do these 3 things tonight",
+ "sub": "Save Christmas morning",
+ "countup": true,
+ "picks": [
+  {
+   "label": "BATTERIES",
+   "shop": "Amazon",
+   "big": "AA",
+   "name": "Check the batteries",
+   "line": "Toys, remotes and controllers. Find them now, not at 7am."
+  },
+  {
+   "label": "UPDATES",
+   "shop": "",
+   "big": "UPDATE",
+   "name": "Update new consoles",
+   "line": "Set up and update a Switch or PS5 tonight so it's ready to play."
+  },
+  {
+   "label": "CHARGE",
+   "shop": "",
+   "big": "CHARGE",
+   "name": "Charge the gadgets",
+   "line": "Kindles, headphones and tablets: plug them in before bed."
+  }
+ ],
+ "tip": {
+  "label": "ALSO",
+  "title": "Before bed",
+  "rows": [
+   "Keep gift receipts in one place",
+   "Hide the scissors (you'll need them)",
+   "Leave a mince pie out"
+  ]
+ },
+ "endq": "What's the first present you'll open?",
+ "endsub": "Merry Christmas from Snapped Up",
+ "footpre": "Setup guides → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Setup guides → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

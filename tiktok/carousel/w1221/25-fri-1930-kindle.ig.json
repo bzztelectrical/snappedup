@@ -1,0 +1,45 @@
+{
+ "kicker": "MERRY CHRISTMAS",
+ "hook": "Got a new Kindle? Do this first",
+ "sub": "3 quick tips",
+ "countup": true,
+ "picks": [
+  {
+   "label": "STEP 1",
+   "shop": "",
+   "big": "WI-FI",
+   "name": "Connect and register",
+   "line": "It updates itself and links to your Amazon account."
+  },
+  {
+   "label": "STEP 2",
+   "shop": "",
+   "big": "FREE",
+   "name": "Find free books",
+   "line": "Thousands of classics cost nothing in the Kindle Store."
+  },
+  {
+   "label": "STEP 3",
+   "shop": "",
+   "big": "SEND",
+   "name": "Send your own files",
+   "line": "Email PDFs and documents straight to your Kindle."
+  }
+ ],
+ "tip": {
+  "label": "BONUS",
+  "title": "Worth knowing",
+  "rows": [
+   "Borrow ebooks from your library app",
+   "Turn on dark mode at night",
+   "A cover protects the screen"
+  ]
+ },
+ "endq": "What will you read first?",
+ "endsub": "Kindle tips and accessories",
+ "footpre": "Kindle guide → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Kindle guide → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

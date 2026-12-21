@@ -1,0 +1,45 @@
+{
+ "kicker": "INSTANT GIFTS",
+ "hook": "3 gifts for gamers that arrive by email",
+ "sub": "No delivery needed",
+ "countup": true,
+ "picks": [
+  {
+   "label": "NINTENDO",
+   "shop": "Amazon",
+   "big": "ESHOP",
+   "name": "Nintendo eShop code",
+   "line": "Code arrives by email. Spend it on any Switch game."
+  },
+  {
+   "label": "PLAYSTATION",
+   "shop": "Amazon",
+   "big": "PSN",
+   "name": "PlayStation Store code",
+   "line": "Games, add-ons or PS Plus, their choice."
+  },
+  {
+   "label": "XBOX",
+   "shop": "Amazon",
+   "big": "XBOX",
+   "name": "Xbox gift card",
+   "line": "Works for Game Pass or any Xbox game."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Check their console",
+  "rows": [
+   "UK codes only work on UK accounts",
+   "Check which console they play",
+   "Write the code inside a card"
+  ]
+ },
+ "endq": "What console is under your tree?",
+ "endsub": "Instant gifts that still feel special",
+ "footpre": "Gift ideas → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Gift ideas → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}
