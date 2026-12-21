@@ -740,3 +740,7 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/ipad-deals-uk/
   - https://snappedupdeals.co.uk/guides/meta-quest-3s-deals-uk/
 - **GOOGLE INDEXING for the morning run (5):** ipad-deals-uk, meta-quest-3s-deals-uk, mario-kart-world-deals-uk, pokemon-legends-z-a-deals-uk, astro-bot-deals-uk.
+
+## 21 Dec 2026: weekly social batch w1221
+- Verdict: IG/TikTok still not in Cloudflare's top 15 paths or referrers (7d); kept at 1/day, low-effort build.
+- 7 reels (21 gamers instant gifts, 22 Christmas Eve box, 23 digital gifts for the 24th, 24 Christmas Eve checklist, 25 new Kindle tips, 26 how to spot a real Boxing Day deal (uses our 59% study), 27 Amazon devices in the sales). Copied to Desktop\\snapped-up\\w1221; 19:00 jobs set for each day.
