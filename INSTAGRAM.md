@@ -80,3 +80,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 | 18 Dec 2026 19:05 | Reel | 18-fri-1930-instant (no prices) | shared ✓ |
 | 19 Dec 2026 19:05 | Reel | 19-sat-1930-kids (no prices) | shared ✓ |
 | 20 Dec 2026 19:10 | Reel | 20-sun-1930-boxingday (no prices) | shared ✓ |
+| 21 Dec 2026 19:10 | Reel | 21-mon-1930-gamers (no prices) | shared ✓ |
