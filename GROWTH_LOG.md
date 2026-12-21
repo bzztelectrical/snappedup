@@ -744,3 +744,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 ## 21 Dec 2026: weekly social batch w1221
 - Verdict: IG/TikTok still not in Cloudflare's top 15 paths or referrers (7d); kept at 1/day, low-effort build.
 - 7 reels (21 gamers instant gifts, 22 Christmas Eve box, 23 digital gifts for the 24th, 24 Christmas Eve checklist, 25 new Kindle tips, 26 how to spot a real Boxing Day deal (uses our 59% study), 27 Amazon devices in the sales). Copied to Desktop\\snapped-up\\w1221; 19:00 jobs set for each day.
+
+## 21 Dec 2026: morning review (clicks collapse, owner: "fix it asap")
+- Diagnosis: ChatGPT-User fetches UP (413/24h vs ~250), /src/chatgpt/ visits DOWN (348 → 48). Zero-click answers, not a block. Metric now = /src/chatgpt/ ÷ ChatGPT-User fetches (12% today).
+- Shipped: title A/B on 8 top pages (seoTitleOld kept, judge 23 Dec vs 5 controls); 59%-price-change study line in every top-picks box (reason to click for today's price); robots Disallow /api/.
+- Pages: 7 Boxing Day product pages (apple-watch, ps5, airtag, oral-b, robot-vacuum, echo, samsung-tablet) + 6 Christmas Day pages (what-to-buy-with-25/50/100-amazon-gift-card-uk; new-ipad / new-nintendo-switch-2 / new-airpods-what-to-do-first-uk); 66 + 18 links.
+- Bing 53 URLs (35 incl. the 29 evening list); Google indexing: gift card £50, new Switch 2, new iPad; pins 7 + 6.
+- Inbox: no journalist replies or bounces to the 20 Dec study pitch; Qwoted only sending digests.
+- 3 ideas: (1) "Is this a real deal?" price-history answer box at the top of each model page so ChatGPT has to send people for the live price; (2) 27 Dec Boxing Day real-vs-fake discount study from the registry (pitch needs owner yes); (3) January price-drop watch auto page from 27 Dec.
