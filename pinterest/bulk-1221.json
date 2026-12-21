@@ -1,85 +1,15 @@
 [
  {
-  "out": "static/pins/what-to-buy-with-25-amazon-gift-card-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "What to buy with a \u00a325 Amazon gift card (UK, 2026)",
-  "sub": "Prices checked every morning",
+  "out": "static/pins/boxing-day-vs-black-friday-prices-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Boxing Day vs Black Friday 2026",
+  "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "WHAT",
-   "TO",
-   "BUY"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/what-to-buy-with-50-amazon-gift-card-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "What to buy with a \u00a350 Amazon gift card (UK, 2026)",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "WHAT",
-   "TO",
-   "BUY"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/what-to-buy-with-100-amazon-gift-card-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "What to buy with a \u00a3100 Amazon gift card (UK, 2026)",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "WHAT",
-   "TO",
-   "BUY"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/new-ipad-what-to-do-first-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Got a new iPad for Christmas? What to do first (UK)",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "GOT",
-   "A",
-   "NEW"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/new-nintendo-switch-2-what-to-do-first-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Got a Nintendo Switch 2 for Christmas? What to do first (UK)",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "GOT",
-   "A",
-   "NINTENDO"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/new-airpods-what-to-do-first-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Got new AirPods for Christmas? What to do first (UK)",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "GOT",
-   "NEW",
-   "AIRPODS"
+   "BOXING",
+   "DAY",
+   "VS"
   ],
   "size": 96
  }
