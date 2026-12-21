@@ -1,0 +1,80 @@
+{
+  "type": "guide",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "slug": "boxing-day-laptop-deals-uk",
+  "tags": [
+    "tech",
+    "boxing-day"
+  ],
+  "title": "Boxing Day laptop deals UK 2026: MacBook, Windows and Chromebook prices",
+  "seoTitle": "Boxing Day Laptop Deals UK 2026: MacBook Air from {{p:B0F5YXSLRN}} (Checked {{checked}})",
+  "description": "Boxing Day laptop deals in the UK: today's Amazon prices for the MacBook Air M4, MacBook Neo, HP, ASUS, Acer and Chromebooks, re-checked every morning through the sales.",
+  "intro": "**Short answer (checked {{checked}}): on Amazon UK today the MacBook Air M4 (13-inch, 16GB) is {{p:B0F5YXSLRN}}, the MacBook Neo {{p:B0GR6DBM61}}, a 16GB HP 15 with a Ryzen 5 {{p:B0HJ6CYNQX}} and a Chromebook from {{p:B0GLP59KM8}}. The deal check above each pick shows whether today's price is below its recent high; we re-check every morning through Boxing Day**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best laptop for most people:** Apple MacBook Air M4 13-inch (16GB, 256GB) ({{p:B0F5YXSLRN}}).\n- **Cheapest new MacBook:** Apple MacBook Neo 13-inch (A18 Pro) ({{p:B0GR6DBM61}}).\n- **Best value Windows:** HP 15 (Ryzen 5 7520U, 16GB, 512GB) ({{p:B0HJ6CYNQX}}).\n- **OLED screen:** Acer Swift Go 14 OLED (Ryzen 7, 16GB, 1TB) ({{p:B0F4RHNJFX}}).\n- **Budget Windows:** ASUS Vivobook 15 (Core 5, 8GB, 256GB) ({{p:B0GYFCJN4N}}).\n- **For kids and browsing:** Acer Chromebook 315 (8GB, 128GB) ({{p:B0GLP59KM8}}).\n- **Gaming:** Lenovo LOQ Essential gaming laptop ({{p:B0GQGQB2KS}}).\n\n### Are laptops cheaper on Boxing Day?\n\nSome are, but not by as much as people expect: in our tracking of Amazon prices, most products cost the same or more on 21 December than in Black Friday week. Laptops that drop on Boxing Day are usually last year's models and Windows laptops being cleared; MacBooks rarely go much lower than their Black Friday price. See our [Boxing Day vs Black Friday price data](/guides/boxing-day-vs-black-friday-prices-uk/).\n\n### Which laptop should I buy in the Boxing Day sales?\n\nFor most people, the MacBook Air M4: fast, silent and lasts all day. On Windows, look for 16GB of RAM (the HP 15 above has it) and an SSD. For children or simple browsing, a Chromebook is the cheapest sensible option.\n\n### Is 8GB of RAM enough in 2026?\n\nFor browsing, email and documents, yes. For lots of tabs, photo editing or keeping a laptop for five years or more, get 16GB.\n\n### When does the Amazon Boxing Day sale start?\n\nUsually on the morning of 26 December. See our [Amazon Boxing Day sale 2026](/guides/amazon-boxing-day-sale-2026/) guide.\n\nSee also: [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/), [Amazon Boxing Day sale](/guides/amazon-boxing-day-sale-2026/), [Boxing Day vs Black Friday](/guides/boxing-day-vs-black-friday-prices-uk/), [Boxing Day Apple deals](/guides/boxing-day-apple-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple MacBook Air M4 13-inch (16GB, 256GB)",
+      "retailer": "Amazon",
+      "price": 929.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5YXSLRN",
+      "verdict": "Best laptop for most people",
+      "verdictLevel": "great",
+      "note": "All-day battery, silent, fast. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple MacBook Neo 13-inch (A18 Pro)",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0GR6DBM61",
+      "verdict": "Cheapest new MacBook",
+      "verdictLevel": "good",
+      "note": "Fine for school, browsing and office work. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP 15 (Ryzen 5 7520U, 16GB, 512GB)",
+      "retailer": "Amazon",
+      "price": 619,
+      "url": "https://www.amazon.co.uk/dp/B0HJ6CYNQX",
+      "verdict": "Best value Windows",
+      "verdictLevel": "good",
+      "note": "16GB RAM at this price is rare. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Acer Swift Go 14 OLED (Ryzen 7, 16GB, 1TB)",
+      "retailer": "Amazon",
+      "price": 748.36,
+      "url": "https://www.amazon.co.uk/dp/B0F4RHNJFX",
+      "verdict": "OLED screen",
+      "verdictLevel": "good",
+      "note": "Light, sharp OLED display. Amazon price refreshed every morning."
+    },
+    {
+      "name": "ASUS Vivobook 15 (Core 5, 8GB, 256GB)",
+      "retailer": "Amazon",
+      "price": 384,
+      "url": "https://www.amazon.co.uk/dp/B0GYFCJN4N",
+      "verdict": "Budget Windows",
+      "verdictLevel": "good",
+      "note": "Basics only; 8GB RAM. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Acer Chromebook 315 (8GB, 128GB)",
+      "retailer": "Amazon",
+      "price": 279.99,
+      "url": "https://www.amazon.co.uk/dp/B0GLP59KM8",
+      "verdict": "For kids and browsing",
+      "verdictLevel": "good",
+      "note": "Simple, cheap, long battery. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Lenovo LOQ Essential gaming laptop",
+      "retailer": "Amazon",
+      "price": 1049.99,
+      "url": "https://www.amazon.co.uk/dp/B0GQGQB2KS",
+      "verdict": "Gaming",
+      "verdictLevel": "good",
+      "note": "Ryzen 7 with NVIDIA graphics. Amazon price refreshed every morning."
+    }
+  ]
+}
