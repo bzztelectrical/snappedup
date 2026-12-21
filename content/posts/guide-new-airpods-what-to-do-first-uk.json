@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "new-airpods-what-to-do-first-uk",
+  "tags": [
+    "tech",
+    "christmas"
+  ],
+  "title": "Got new AirPods for Christmas? What to do first (UK)",
+  "seoTitle": "New AirPods? What to Do First + Best Accessories UK (Checked {{checked}})",
+  "description": "Set up new AirPods 4 or AirPods Pro 3: pairing, fit test, Find My and the accessories worth having, with today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): open the case next to your iPhone to pair, run the Ear Tip Fit Test (AirPods Pro), turn on Find My and update the firmware by charging near your iPhone. If they're not what you wanted: AirPods 4 are {{p:B0DGHWD7CT}} and AirPods Pro 3 {{p:B0FQF32239}} today.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Open fit:** Apple AirPods 4 ({{p:B0DGHWD7CT}}).\n- **Best AirPods:** Apple AirPods Pro 3 ({{p:B0FQF32239}}).\n\n### How do I pair AirPods with Android?\n\nHold the button on the case until the light flashes white, then pair in Bluetooth settings.\n\n### How do I find lost AirPods?\n\nUse the Find My app; AirPods Pro 3 cases can play a sound.\n\nSee also: [AirPods accessories](/guides/airpods-accessories-uk/), [AirPods 4 deals](/guides/airpods-4-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirPods 4",
+      "retailer": "Amazon",
+      "price": 85.94,
+      "url": "https://www.amazon.co.uk/dp/B0DGHWD7CT",
+      "verdict": "Open fit",
+      "verdictLevel": "good",
+      "note": "Cheaper. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirPods Pro 3",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0FQF32239",
+      "verdict": "Best AirPods",
+      "verdictLevel": "great",
+      "note": "ANC, heart-rate. Amazon price refreshed every morning."
+    }
+  ]
+}

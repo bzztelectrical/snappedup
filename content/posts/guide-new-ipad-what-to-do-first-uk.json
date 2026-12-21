@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "new-ipad-what-to-do-first-uk",
+  "tags": [
+    "tech",
+    "christmas"
+  ],
+  "title": "Got a new iPad for Christmas? What to do first (UK)",
+  "seoTitle": "New iPad? What to Do First + Best Accessories UK (Checked {{checked}})",
+  "description": "Set up your new iPad: the first things to do, and the accessories worth buying with today's Amazon UK prices.",
+  "intro": "**Short answer (checked {{checked}}): update iPadOS, set up Face ID or Touch ID and iCloud backup, then protect it: a case and screen protector first. For drawing or notes, the Apple Pencil Pro is {{p:B0D3J7CKFR}} (newer iPad Air/Pro/mini only).**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **For notes and drawing:** Apple Pencil Pro ({{p:B0D3J7CKFR}}).\n- **Small extra:** Apple AirTag (2nd generation) ({{p:B0GJTCB2QM}}).\n\n### What should I do first with a new iPad?\n\nCharge it, update iPadOS (Settings → General → Software Update), sign in with your Apple ID, turn on iCloud Backup and Find My, then add a case.\n\n### Which Apple Pencil works with my iPad?\n\nApple Pencil Pro works with recent iPad Air, iPad Pro and iPad mini; the standard iPad uses Apple Pencil (USB-C). See our iPad accessories guide.\n\nSee also: [iPad accessories](/guides/ipad-accessories-uk/), [iPad deals](/guides/ipad-deals-uk/), [Apple Pencil Pro deals](/guides/apple-pencil-pro-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "For notes and drawing",
+      "verdictLevel": "good",
+      "note": "Check your iPad model. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirTag (2nd generation)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "Small extra",
+      "verdictLevel": "good",
+      "note": "For the iPad bag. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,99 +1,85 @@
 [
  {
-  "out": "static/pins/boxing-day-apple-watch-deals-uk.jpg",
+  "out": "static/pins/what-to-buy-with-25-amazon-gift-card-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day Apple Watch deals UK 2026",
+  "title": "What to buy with a \u00a325 Amazon gift card (UK, 2026)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "APPLE"
+   "WHAT",
+   "TO",
+   "BUY"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/boxing-day-ps5-deals-uk.jpg",
+  "out": "static/pins/what-to-buy-with-50-amazon-gift-card-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day PS5 deals UK 2026",
+  "title": "What to buy with a \u00a350 Amazon gift card (UK, 2026)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "PS5"
+   "WHAT",
+   "TO",
+   "BUY"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/boxing-day-airtag-deals-uk.jpg",
+  "out": "static/pins/what-to-buy-with-100-amazon-gift-card-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day AirTag deals UK 2026",
+  "title": "What to buy with a \u00a3100 Amazon gift card (UK, 2026)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "AIRTAG"
+   "WHAT",
+   "TO",
+   "BUY"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/boxing-day-oral-b-deals-uk.jpg",
+  "out": "static/pins/new-ipad-what-to-do-first-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day Oral-B deals UK 2026",
+  "title": "Got a new iPad for Christmas? What to do first (UK)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "ORAL"
+   "GOT",
+   "A",
+   "NEW"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/boxing-day-robot-vacuum-deals-uk.jpg",
+  "out": "static/pins/new-nintendo-switch-2-what-to-do-first-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day robot vacuum deals UK 2026",
+  "title": "Got a Nintendo Switch 2 for Christmas? What to do first (UK)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "ROBOT"
+   "GOT",
+   "A",
+   "NINTENDO"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/boxing-day-echo-deals-uk.jpg",
+  "out": "static/pins/new-airpods-what-to-do-first-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day Amazon Echo deals UK 2026",
+  "title": "Got new AirPods for Christmas? What to do first (UK)",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "AMAZON"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/boxing-day-samsung-tablet-deals-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day Samsung Galaxy Tab deals UK 2026",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "BOXING",
-   "DAY",
-   "SAMSUNG"
+   "GOT",
+   "NEW",
+   "AIRPODS"
   ],
   "size": 96
  }

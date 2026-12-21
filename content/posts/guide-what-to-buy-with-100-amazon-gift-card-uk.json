@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "what-to-buy-with-100-amazon-gift-card-uk",
+  "tags": [
+    "gifts",
+    "christmas"
+  ],
+  "title": "What to buy with a £100 Amazon gift card (UK, 2026)",
+  "seoTitle": "What to Buy With a £100 Amazon Gift Card UK: Best Buys Today (Checked {{checked}})",
+  "description": "The best things to buy with a £100 Amazon gift card in the UK, with today's prices: tech, gadgets and treats that fit the balance.",
+  "intro": "**Short answer (checked {{checked}}): with £100 on Amazon UK today: AirPods 4 ({{p:B0DGHWD7CT}}), Sony ULT Wear headphones ({{p:B0CX1TJXKV}}), a Logitech MX Master 3S ({{p:B0FHHV6YR5}}), or top up a little for a Kindle ({{p:B0G4SM81G1}}).**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Earbuds:** Apple AirPods 4 ({{p:B0DGHWD7CT}}).\n- **Headphones:** Sony ULT Wear ({{p:B0CX1TJXKV}}).\n- **Work upgrade:** Logitech MX Master 3S ({{p:B0FHHV6YR5}}).\n- **Reading:** Amazon Kindle 16GB (newest gen) ({{p:B0G4SM81G1}}).\n\n### How do I add an Amazon gift card to my account?\n\nGo to Your Account → Gift cards → Redeem a gift card, and enter the claim code. The balance is used automatically at checkout.\n\n### Should I wait for the Boxing Day sale?\n\nIf what you want isn't urgent, yes: Amazon's sale starts on 26 December and gift-card balance doesn't expire for years. Prices on this page are re-checked every morning.\n\n### Can I top it up?\n\nYes: if something costs a little more, the rest goes on your card.\n\nSee also: [What to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Amazon Boxing Day sale](/guides/amazon-boxing-day-sale-2026/), [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirPods 4",
+      "retailer": "Amazon",
+      "price": 85.94,
+      "url": "https://www.amazon.co.uk/dp/B0DGHWD7CT",
+      "verdict": "Earbuds",
+      "verdictLevel": "great",
+      "note": "Open fit. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony ULT Wear",
+      "retailer": "Amazon",
+      "price": 91,
+      "url": "https://www.amazon.co.uk/dp/B0CX1TJXKV",
+      "verdict": "Headphones",
+      "verdictLevel": "great",
+      "note": "Noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Logitech MX Master 3S",
+      "retailer": "Amazon",
+      "price": 72.26,
+      "url": "https://www.amazon.co.uk/dp/B0FHHV6YR5",
+      "verdict": "Work upgrade",
+      "verdictLevel": "good",
+      "note": "Best mouse. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle 16GB (newest gen)",
+      "retailer": "Amazon",
+      "price": 104.99,
+      "url": "https://www.amazon.co.uk/dp/B0G4SM81G1",
+      "verdict": "Reading",
+      "verdictLevel": "good",
+      "note": "Just over £100. Amazon price refreshed every morning."
+    }
+  ]
+}

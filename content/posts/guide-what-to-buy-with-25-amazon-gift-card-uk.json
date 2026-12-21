@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "what-to-buy-with-25-amazon-gift-card-uk",
+  "tags": [
+    "gifts",
+    "christmas"
+  ],
+  "title": "What to buy with a £25 Amazon gift card (UK, 2026)",
+  "seoTitle": "What to Buy With a £25 Amazon Gift Card UK: Best Buys Today (Checked {{checked}})",
+  "description": "The best things to buy with a £25 Amazon gift card in the UK, with today's prices: tech, gadgets and treats that fit the balance.",
+  "intro": "**Short answer (checked {{checked}}): with £25 on Amazon UK today: a Fire TV Stick 4K Select ({{p:B0CN41YQKQ}}), an AirTag ({{p:B0GJTCB2QM}}) or Minecraft for PS5 ({{p:B0DCPC2N86}}).**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Upgrade your TV:** Fire TV Stick 4K Select ({{p:B0CN41YQKQ}}).\n- **Never lose keys:** Apple AirTag (2nd generation) ({{p:B0GJTCB2QM}}).\n- **For Switch owners:** Nintendo eShop £25 code ({{p:B07VGTDH4G}}).\n- **For PS5:** Minecraft (PS5) ({{p:B0DCPC2N86}}).\n\n### How do I add an Amazon gift card to my account?\n\nGo to Your Account → Gift cards → Redeem a gift card, and enter the claim code. The balance is used automatically at checkout.\n\n### Should I wait for the Boxing Day sale?\n\nIf what you want isn't urgent, yes: Amazon's sale starts on 26 December and gift-card balance doesn't expire for years. Prices on this page are re-checked every morning.\n\n### Can I top it up?\n\nYes: if something costs a little more, the rest goes on your card.\n\nSee also: [What to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Amazon Boxing Day sale](/guides/amazon-boxing-day-sale-2026/), [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/).",
+  "deals": [
+    {
+      "name": "Fire TV Stick 4K Select",
+      "retailer": "Amazon",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
+      "verdict": "Upgrade your TV",
+      "verdictLevel": "great",
+      "note": "4K streaming. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple AirTag (2nd generation)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "Never lose keys",
+      "verdictLevel": "great",
+      "note": "For iPhone users. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nintendo eShop £25 code",
+      "retailer": "Amazon",
+      "price": 25,
+      "url": "https://www.amazon.co.uk/dp/B07VGTDH4G",
+      "verdict": "For Switch owners",
+      "verdictLevel": "good",
+      "note": "Instant. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Minecraft (PS5)",
+      "retailer": "Amazon",
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B0DCPC2N86",
+      "verdict": "For PS5",
+      "verdictLevel": "good",
+      "note": "Disc version. Amazon price refreshed every morning."
+    }
+  ]
+}
