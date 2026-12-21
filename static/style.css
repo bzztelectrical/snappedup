@@ -465,3 +465,6 @@ body{padding-bottom:76px}
 /* 15 Dec: compare box under the short answer */
 .compare-box{margin:10px 0 14px;padding:10px 12px;border:1px solid #f0d9cf;border-radius:10px;background:#fff7f3;font-size:.95rem;line-height:1.5}
 .compare-box a{white-space:nowrap}
+
+/* 21 Dec deal check on top picks */
+.qp-check{margin:.1rem 0 .5rem;font-size:.85rem;line-height:1.35}.qp-chk{display:inline-block;margin-left:.35rem;padding:.05rem .4rem;border-radius:999px;font-size:.75rem;font-weight:600;text-decoration:none;white-space:nowrap}.qp-low{background:#e3f6e8;color:#11632b}.qp-up{background:#fdeceb;color:#9b1c13}.qp-ok{background:#eef0f3;color:#3d4450}

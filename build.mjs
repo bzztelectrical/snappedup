@@ -223,8 +223,8 @@ function quickPicks(list = []) {
   const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1);
   const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
   const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare on Amazon</a>` : ""; };
-  const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
-  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above; Amazon changes them daily (59% of popular gifts changed price in 13 days in our <a href="/guides/amazon-christmas-price-changes-2026-study/">tracking study</a>), so tap <strong>See deal</strong> for today\'s price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
+  const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--QPH:${m[1]}-->` : ""; })()}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
+  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><!--QPSUM--><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above; Amazon changes them daily (59% of popular gifts changed price in 13 days in our <a href="/guides/amazon-christmas-price-changes-2026-study/">tracking study</a>), so tap <strong>See deal</strong> for today\'s price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
 }
 
 // Bounty ads (owner 2 Dec: "show adverts … that link to the amazon bounties, so we can get revenue from that too").
@@ -1176,9 +1176,18 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
 // 9 Dec: "Price history" link on every Amazon card that has a /price/ page (internal links into 1,000+ price pages).
 {
   const bySlug = new Map(PRICE_PAGES.map((pp) => [pp.asin.toUpperCase(), pp]));
-  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:")) continue; const bset = new Map(); for (const m of t.matchAll(/<!--PH:([A-Z0-9]{10})-->/g)) { const pp = bySlug.get(m[1]); if (pp && pp.brandUrl) bset.set(pp.brand, pp.brandUrl); }
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:") && !t.includes("<!--QPH:")) continue; const bset = new Map(); for (const m of t.matchAll(/<!--PH:([A-Z0-9]{10})-->/g)) { const pp = bySlug.get(m[1]); if (pp && pp.brandUrl) bset.set(pp.brand, pp.brandUrl); }
           const blinks = bset.size && !f.includes(path.join("brand", "")) ? `<p class="brand-links">Today's Amazon prices by brand: ${[...bset].slice(0, 8).map(([b, u]) => `<a href="${u}">${esc(b)}</a>`).join(" · ")}</p>` : "";
-          fs.writeFileSync(f, t.replace("</article>", blinks + "</article>").replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
+          fs.writeFileSync(f, t.replace("</article>", blinks + "</article>").replace(/<!--QPSUM-->([\s\S]*?)<\/ol>/g, (_, inner) => { // 21 Dec: daily "deal check" on the top picks (owner: content ChatGPT reads must make people click through)
+            const ps = [...inner.matchAll(/<!--QPH:([A-Z0-9]{10})-->/g)].map((m) => bySlug.get(m[1])).filter((pp) => pp && pp.hist && pp.hist.length >= 3);
+            if (!ps.length) return inner + "</ol>";
+            const day = ps.map((pp) => pp.at).sort().pop(), lows = ps.filter((pp) => pp.level === "great").length, ups = ps.filter((pp) => pp.level === "wait").length;
+            const msg = lows ? `${lows} of these ${ps.length === 1 ? "picks" : ps.length + " picks"} ${lows === 1 ? "is" : "are"} at the lowest Amazon price we've tracked` : `None of these is at its lowest tracked price right now`;
+            return `<p class="qp-check"><strong>Snapped Up deal check, ${esc(fmtDate(day))}:</strong> ${msg}${ups ? `; ${ups} ${ups === 1 ? "is" : "are"} above ${ups === 1 ? "its" : "their"} usual price` : ""}. Amazon prices move during the day, so the live price is on the button.</p>` + inner + "</ol>"; })
+          .replace(/<!--QPH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || !pp.hist || pp.hist.length < 3) return "";
+            const lab = pp.level === "great" ? ["low", "✓ Lowest we've tracked"] : pp.level === "wait" ? ["up", `Above usual · low ${gbp(pp.lo)}`] : ["ok", `Usual price · low ${gbp(pp.lo)}`];
+            return ` <a class="qp-chk qp-${lab[0]}" href="/price/${pp.slug}/">${lab[1]}</a>`; })
+          .replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
   walk(OUT);
 }
 
