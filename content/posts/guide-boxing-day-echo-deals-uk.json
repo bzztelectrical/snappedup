@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "boxing-day-echo-deals-uk",
+  "tags": [
+    "tech",
+    "boxing-day"
+  ],
+  "title": "Boxing Day Amazon Echo deals UK 2026: today's price and what to expect",
+  "seoTitle": "Boxing Day Amazon Echo Deals UK 2026: From {{p:B0C2GGRBZR}} Today (Checked {{checked}})",
+  "description": "Boxing Day 2026 Amazon Echo deals in the UK: today's Amazon prices, re-checked every morning through the sales, plus which model to buy and whether to wait.",
+  "intro": "**Short answer (checked {{checked}}): Echo devices on Amazon UK today: Echo Spot {{p:B0C2GGRBZR}}, Echo Show 5 {{p:B09B2R18PG}}, Show 11 {{p:B0DTQM7MHB}}, Show 15 {{p:B0C7XNR559}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Bedside:** Echo Spot ({{p:B0C2GGRBZR}}).\n- **Small screen:** Echo Show 5 (newest gen) ({{p:B09B2R18PG}}).\n- **Big screen:** Echo Show 11 (newest gen) ({{p:B0DTQM7MHB}}).\n- **Family hub:** Echo Show 15 (newest gen) ({{p:B0C7XNR559}}).\n\n### Will Amazon Echo be cheaper on Boxing Day 2026?\n\nSometimes, but not always: Amazon's Boxing Day sale usually starts on 26 December and many prices match what you can already get. The prices on this page are re-checked every morning, so you can compare today's price with the sale price on the day.\n\n### When does the Amazon Boxing Day sale start?\n\nAmazon UK's Boxing Day deals usually go live early on 26 December and run into early January. See our Amazon Boxing Day sale guide for dates.\n\n### Buy now or wait?\n\nOur price tracking shows Amazon's own devices are already near their lowest prices of the month.\n\nSee also: [Amazon Boxing Day sale 2026](/guides/amazon-boxing-day-sale-2026/), [Echo Show deals](/guides/echo-show-deals-uk/), [Which Echo Show to buy](/guides/which-echo-show-to-buy-uk/).",
+  "deals": [
+    {
+      "name": "Echo Spot",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0C2GGRBZR",
+      "verdict": "Bedside",
+      "verdictLevel": "great",
+      "note": "Smart alarm clock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 5 (newest gen)",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Small screen",
+      "verdictLevel": "good",
+      "note": "Video calls. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 11 (newest gen)",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
+      "verdict": "Big screen",
+      "verdictLevel": "good",
+      "note": "Full HD. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 15 (newest gen)",
+      "retailer": "Amazon",
+      "price": 239.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7XNR559",
+      "verdict": "Family hub",
+      "verdictLevel": "good",
+      "note": "15.6-inch. Amazon price refreshed every morning."
+    }
+  ]
+}
