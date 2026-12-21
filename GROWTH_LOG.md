@@ -796,3 +796,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/apple-watch-deals-uk/
   - https://snappedupdeals.co.uk/guides/pokemon-tcg-black-friday-deals-2026/
 - **GOOGLE INDEXING for the morning run (5):** apple-watch-deals-uk, nintendo-switch-2-pro-controller-deals-uk, ninja-dual-zone-air-fryer-deals-uk, magna-tiles-deals-uk, whisky-deals-uk.
+- PULSE 21:40: ChatGPT visits 62 (up), reads 359 (down 14%, evening dip) but click-through up to 17.3%; Googlebot 14 (up from 9); Claude-User fetched us 6 times (first time). TRENDS 21:31: autocomplete "boxing day laptop deals uk" → shipped boxing-day-laptop-deals-uk; "boxing day iphone deals uk" skipped (Amazon iPhone 16 £799, above Apple's price). Bing 25 (laptop + evening run's 24 new pages; quota used), 1 pin 22 Dec 08:23.
