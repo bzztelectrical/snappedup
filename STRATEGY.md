@@ -9,6 +9,13 @@ Every daily review has three sections, each with a number that must move and tod
 Daily report format: three lines (ChatGPT / Google+AI / Everywhere else) — number, what worked, what we're doing bigger.
 
 
+
+## CHATGPT CLICK-THROUGH FIX (owner 21 Dec 07:45: "start working out how to fix it asap")
+Finding 21 Dec: ChatGPT-User fetched our pages 413 times in 24h (more than ever) but /src/chatgpt/ visits fell 348 → 48/day: ChatGPT answers from our pages without the click. Daily metric from now: ChatGPT click-through = /src/chatgpt/ page views ÷ ChatGPT-User allowed requests (Cloudflare AI Crawl Control → Security, Last 24 hours). 21 Dec baseline: 48 / 413 = 12%.
+Test A (live 21 Dec): 8 landers' titles promise what the answer can't contain ("Today's Cheapest + Price History"): ipad, airpods-pro, airtag, oral-b, robot-vacuum, samsung-galaxy-tab, apple-watch-series-11, airpods-4 (old titles kept in seoTitleOld). Control: apple-watch, meta-quest-3s, fire-tv-stick, pokemon-tcg, instant-pot keep price-in-title. Judge on 23 Dec by landing visits per page; keep the winner site-wide.
+Test B (live 21 Dec): quick-picks note says prices change daily (study link) so users tap through for today's price.
+/api/ disallowed in robots.txt (crawlers hit /api/amz ~1,500 times a day, wasting crawl budget).
+
 ## AGGRESSIVE PLAN (owner 20 Dec 07:35: "ramp things up… other AI searches, Google, Bing… really aggressive… £1000 a week by February no excuses")
 Diagnosis (20 Dec): the site is ~2 months old with 2 known backlinks. Google has indexed 48 pages (1,758 "Discovered - not indexed"), Bing 61. Copilot, Gemini, Perplexity and Google AI Overviews all draw on those indexes, so authority is the gate for every non-ChatGPT source. On-page CTAs are already strong (checked on iPhone 14), so the click drop is visitor intent, not layout.
 1. AUTHORITY (biggest lever): data-led digital PR. Our daily Amazon price checks are unique data. Study 1 live: /guides/amazon-christmas-price-changes-2026-study/ (866 gifts, 59% changed price in 13 days). Pitch to UK consumer/money journalists in batches (owner yes per batch). Next studies: Boxing Day "real vs fake discounts" (26-28 Dec), January sales, "Valentine's price creep" (Feb). Plus Qwoted/Featured requests daily.
