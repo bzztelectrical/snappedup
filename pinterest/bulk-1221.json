@@ -1,15 +1,27 @@
 [
  {
-  "out": "static/pins/boxing-day-vs-black-friday-prices-uk.jpg",
-  "kicker": "COMPARED",
-  "title": "Boxing Day vs Black Friday 2026",
-  "sub": "Which one to buy?",
+  "out": "static/pins/luke-littler-darts-deals-uk.jpg",
+  "kicker": "TODAY'S AMAZON PRICES",
+  "title": "Luke Littler darts deals UK",
+  "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "VS"
+   "LUKE",
+   "LITTLER",
+   "DARTS"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/dartboard-deals-uk.jpg",
+  "kicker": "TODAY'S AMAZON PRICES",
+  "title": "Dartboard deals UK",
+  "sub": "Prices checked every morning",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "DARTBOARD"
   ],
   "size": 96
  }
