@@ -1,16 +1,16 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "slug": "black-friday-2026-live-deals-uk",
   "title": "Christmas Deals 2026 UK: Best Live Deals (Updated Today)",
   "seoTitle": "Christmas Deals 2026 UK: Best Live Deals Today",
-  "description": "The best UK Christmas deals live today: Kindle Paperwhite {{d:0}}, Echo Dot Max {{d:1}}, Fire TV Stick 4K Select {{d:2}}, Kindle Scribe {{d:3}}.",
+  "description": "The best UK Christmas deals live today: Kindle Paperwhite {{d:0}}, Echo Dot Max {{d:1}}, Dyson V8 Origin {{d:2}}, Fire TV Stick 4K Select {{d:3}}.",
   "tags": [
     "black-friday",
     "christmas"
   ],
-  "intro": "**Last checked: Sunday 20 December, 1pm (Amazon prices from our checks this morning).** The three standouts right now: **Amazon's Kindle Paperwhite at {{p:B0CFPWLGF2}}** (from £199.99), the **Echo Dot Max at {{p:B0DKLH4NPS}}**, half price, and the **Fire TV Stick 4K Select at {{p:B0CN41YQKQ}}**. All at Amazon.\n\n**Next Christmas cut-offs:** John Lewis standard delivery closes at **10pm on Sunday 20 December**. Royal Mail's last recommended posting day for 1st Class and Tracked 24 is **Monday 21 December** (Special Delivery Guaranteed: Wednesday 23 December). Amazon has no single deadline, so go by the delivery date on each product page. More shops and carriers are in our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/).\n\n**New on the list:** the **Fire TV Soundbar** at {{p:B0CWVZRMCX}} (from £119.99) and the **Kindle Paperwhite Kids** at {{p:B0CFPL588V}} (from £209.99). **Ticket to Ride Europe** is still {{p:B0GKBFFRBW}} (from £44.99).\n\nBlack Friday prices have ended, but the Nespresso Vertuo Pop ({{p:B0BB7KK5Y6}}) is still about £2 below its Black Friday price. Off the list because the price went up: the Instant Vortex Plus dual-basket air fryer (back to £99.99), Glenmorangie 10 (back to £39.99) and Philips Hue Festavia tree lights (back to £149.99 this morning). Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
+  "intro": "**Last checked: Monday 21 December, 1pm (Amazon prices from our checks this morning).** The three standouts right now: **Amazon's Kindle Paperwhite at {{p:B0CFPWLGF2}}** (from £199.99), the **Dyson V8 Origin at {{p:B0C144B7XQ}}**, back down from £298.80 over the weekend, and the **Echo Dot Max at {{p:B0DKLH4NPS}}**, half price. All at Amazon.\n\n**Next Christmas cut-offs:** today, **Monday 21 December**, is Royal Mail's last recommended posting day for 1st Class and Tracked 24. After that, Royal Mail Special Delivery Guaranteed runs to **Wednesday 23 December**, and Currys' next-day delivery until 9pm on Tuesday 22 December. Amazon has no single deadline, so go by the delivery date on each product page. More shops and carriers are in our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/).\n\n**New on the list:** the **Dyson V8 Origin** at {{p:B0C144B7XQ}} and the **Ninja CREAMi Deluxe** at {{p:B0CRTL6WQ6}} (down from £209 since Thursday). The **Kindle Scribe** is still {{p:B0FC254WQH}} (from £499.99) and **Ticket to Ride Europe** {{p:B0GKBFFRBW}} (from £44.99).\n\nBlack Friday prices have ended, but the Nespresso Vertuo Pop ({{p:B0BB7KK5Y6}}) is still about £2 below its Black Friday price. Off the list because the price went up: **Exploding Kittens** (back to £19.99 from £9.99). Still off: the Instant Vortex Plus dual-basket air fryer ({{p:B09CLGK3G5}}) and Philips Hue Festavia tree lights ({{p:B0CGXBL44Z}}). Looking for presents rather than bargains? Start with our [Christmas gift guides](/christmas-gifts/).",
   "deals": [
     {
       "name": "Amazon Kindle Paperwhite (2024 model, 16GB)",
@@ -20,7 +20,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "Still £134.99 at Amazon on 20 December, down from £199.99 until 13 December. A 7-inch screen, warm light and waterproofing: the Kindle most people should buy. See every model in our [Kindle deals](/guides/kindle-black-friday-deals-2026/)."
+      "note": "Still £134.99 at Amazon on 21 December, down from £199.99 until 13 December. A 7-inch screen, warm light and waterproofing: the Kindle most people should buy. See every model in our [Kindle deals](/guides/kindle-black-friday-deals-2026/)."
     },
     {
       "name": "Amazon Echo Dot Max (newest gen)",
@@ -30,7 +30,17 @@
       "url": "https://www.amazon.co.uk/dp/B0DKLH4NPS",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£59.99 at Amazon on 20 December, half its £119.99 list price. The best-sounding Echo Dot yet, and a smart speaker that suits almost any room; more in our [Echo deals](/guides/echo-dot-deals-uk/)."
+      "note": "£59.99 at Amazon on 21 December, half its £119.99 list price. The best-sounding Echo Dot yet, and a smart speaker that suits almost any room; more in our [Echo deals](/guides/echo-dot-deals-uk/)."
+    },
+    {
+      "name": "Dyson V8 Origin cordless vacuum",
+      "retailer": "Amazon",
+      "price": 209.99,
+      "was": 298.8,
+      "url": "https://www.amazon.co.uk/dp/B0C144B7XQ",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£209.99 at Amazon on 21 December, back down from £298.80 over the weekend and the same price it held from 11 to 17 December. Dyson's simplest cordless with up to 40 minutes' run time; more in our [Dyson V8 deals](/guides/dyson-v8-deals-uk/)."
     },
     {
       "name": "Amazon Fire TV Stick 4K Select",
@@ -39,7 +49,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£21.99 at Amazon on 20 December, the same price every day this week. The cheapest way to add 4K streaming to an older TV; see our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
+      "note": "£21.99 at Amazon on 21 December, the same price every day this week. The cheapest way to add 4K streaming to an older TV; see our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
     },
     {
       "name": "Amazon Kindle Scribe (newest gen, 64GB)",
@@ -49,7 +59,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FC254WQH",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£349 at Amazon on 19 December, down from £499.99 until 13 December and steady since. An 11-inch Kindle you can write on, for note-takers and readers alike; compare models in our [Kindle Scribe deals](/guides/kindle-scribe-deals-uk/)."
+      "note": "£349 at Amazon on 21 December, down from £499.99 until 13 December and steady since. An 11-inch Kindle you can write on, for note-takers and readers alike; compare models in our [Kindle Scribe deals](/guides/kindle-scribe-deals-uk/)."
     },
     {
       "name": "Amazon Fire TV Soundbar (2.0, Dolby Audio, Bluetooth)",
@@ -59,7 +69,17 @@
       "url": "https://www.amazon.co.uk/dp/B0CWVZRMCX",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£64.99 at Amazon on 20 December, down from £119.99 until 13 December and steady since. A compact soundbar that fixes thin TV speakers and plugs into one HDMI port; more in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
+      "note": "£64.99 at Amazon on 21 December, down from £119.99 until 13 December and steady since. A compact soundbar that fixes thin TV speakers and plugs into one HDMI port; more in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/)."
+    },
+    {
+      "name": "Ninja CREAMi Deluxe ice cream maker (NC501UK)",
+      "retailer": "Amazon",
+      "price": 179,
+      "was": 209,
+      "url": "https://www.amazon.co.uk/dp/B0CRTL6WQ6",
+      "verdict": "Good price",
+      "verdictLevel": "great",
+      "note": "£179 at Amazon on 21 December, down from £209 since 17 December and matching its lowest on our checks this month. Makes ice cream, sorbet and frozen drinks from the larger 24oz tubs; more in our [Ninja Creami deals](/guides/ninja-creami-deals-uk/)."
     },
     {
       "name": "Ticket to Ride Europe board game",
@@ -69,7 +89,7 @@
       "url": "https://www.amazon.co.uk/dp/B0GKBFFRBW",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£30 at Amazon on 20 December, down from £44.99 every day last week, and the same again today. The classic train-route game for 2 to 5 players aged 8 and up, and a safe family present; more in our [family board games](/guides/board-games-for-families-uk/)."
+      "note": "£30 at Amazon on 21 December, down from £44.99 every day last week, and the same again today. The classic train-route game for 2 to 5 players aged 8 and up, and a safe family present; more in our [family board games](/guides/board-games-for-families-uk/)."
     },
     {
       "name": "Amazon Kindle (newest gen, 16GB)",
@@ -79,7 +99,7 @@
       "url": "https://www.amazon.co.uk/dp/B0G4SM81G1",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£104.99 at Amazon on 19 December, down from £134.99 until 15 December. The small, light Kindle: the right pick if you mainly read novels."
+      "note": "£104.99 at Amazon on 21 December, down from £134.99 until 15 December. The small, light Kindle: the right pick if you mainly read novels."
     },
     {
       "name": "Amazon Kindle Paperwhite Kids (2024 model, 16GB)",
@@ -89,7 +109,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CFPL588V",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£124.99 at Amazon on 20 December, down from £209.99 until 13 December. The full Paperwhite with a kids' cover, a 2-year worry-free guarantee and a year of Kids+ books: a present that lasts well past Christmas."
+      "note": "£124.99 at Amazon on 21 December, down from £209.99 until 13 December. The full Paperwhite with a kids' cover, a 2-year worry-free guarantee and a year of Kids+ books: a present that lasts well past Christmas."
     },
     {
       "name": "ghd Platinum+ Hair Straightener (Black)",
@@ -99,7 +119,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CFFXF7WB",
       "verdict": "Below last year's low",
       "verdictLevel": "great",
-      "note": "£186.99 at Amazon on 20 December, down from £249. ghd's smart straightener adjusts its heat as it goes, so it's kinder to hair; see our [ghd deals](/guides/ghd-black-friday-deals-2026/)."
+      "note": "£186.99 at Amazon on 21 December, down from £249. ghd's smart straightener adjusts its heat as it goes, so it's kinder to hair; see our [ghd deals](/guides/ghd-black-friday-deals-2026/)."
     },
     {
       "name": "Ring Battery Video Doorbell 2K (newest gen)",
@@ -108,7 +128,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FHJ91JY5",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£39.99 at Amazon on 19 December. Ring's newest battery doorbell with 2K video, at the price it has held since the devices sale began; more in our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/)."
+      "note": "£39.99 at Amazon on 21 December. Ring's newest battery doorbell with 2K video, at the price it has held since the devices sale began; more in our [Ring doorbell deals](/guides/ring-doorbell-black-friday-deals-2026/)."
     },
     {
       "name": "Nothing Ear (3a) noise-cancelling earbuds",
@@ -117,7 +137,7 @@
       "url": "https://www.amazon.co.uk/dp/B0GZW9B97V",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£69 at Amazon on 19 December, down from £99.99 until 15 December. Strong noise cancelling for the money; see our [noise-cancelling headphone deals](/guides/noise-cancelling-headphones-deals-uk/)."
+      "note": "£69 at Amazon on 21 December, down from £99.99 until 15 December. Strong noise cancelling for the money; see our [noise-cancelling headphone deals](/guides/noise-cancelling-headphones-deals-uk/)."
     },
     {
       "name": "ghd Gold Hair Straightener (Black)",
@@ -126,7 +146,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CFFTMVJN",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£159 at Amazon on 19 December, down from £199 until 15 December. The ghd most people buy as a present: one heat setting, quick to heat up, hard to get wrong."
+      "note": "£159 at Amazon on 21 December, down from £199 until 15 December. The ghd most people buy as a present: one heat setting, quick to heat up, hard to get wrong."
     },
     {
       "name": "Amazon Kindle Colorsoft (2024 model, 16GB)",
@@ -136,7 +156,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CX8MQF7R",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£144.99 at Amazon on 20 December, down from £259.99 until 13 December. The colour-screen Kindle, best for comics, cookbooks and magazines."
+      "note": "£144.99 at Amazon on 21 December, down from £259.99 until 13 December. The colour-screen Kindle, best for comics, cookbooks and magazines."
     },
     {
       "name": "Armorsaurs Armor-Up T-Rex Ajax action figure",
@@ -146,7 +166,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FGXX6M24",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£29.99 at Amazon on 20 December, down from £49.99 most of last week. A big T-Rex with 7 removable armour pieces, a hit with dinosaur-mad 4 to 8-year-olds; more in our [best toys for 5-year-olds](/guides/best-toys-for-5-year-olds-2026/)."
+      "note": "£29.99 at Amazon on 21 December, down from £49.99 most of last week. A big T-Rex with 7 removable armour pieces, a hit with dinosaur-mad 4 to 8-year-olds; more in our [best toys for 5-year-olds](/guides/best-toys-for-5-year-olds-2026/)."
     },
     {
       "name": "Molton Brown Delicious Rhubarb & Rose Fragrance Layering Set (3 piece)",
@@ -156,7 +176,7 @@
       "url": "https://www.amazon.co.uk/dp/B0H4LN5FPB",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£29.75 at Amazon on 20 December, down from £35 last week. A boxed Molton Brown trio that's ready to wrap; see more in our [beauty gift sets](/guides/beauty-gift-sets-uk/)."
+      "note": "£29.75 at Amazon on 21 December, down from £35 last week. A boxed Molton Brown trio that's ready to wrap; see more in our [beauty gift sets](/guides/beauty-gift-sets-uk/)."
     },
     {
       "name": "LEGO Star Wars SMART Play: Throne Room Duel & A-Wing (75427)",
@@ -166,7 +186,7 @@
       "url": "https://www.amazon.co.uk/dp/B0FPXRW6LL",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£99.99 at Amazon on 19 December, down from about £119 a week ago. One of the new SMART Play sets with two SMART Bricks that add sounds and lights; more in our [LEGO SMART Play deals](/guides/lego-smart-play-deals-uk/)."
+      "note": "£99.99 at Amazon on 21 December, down from about £119 a week ago. One of the new SMART Play sets with two SMART Bricks that add sounds and lights; more in our [LEGO SMART Play deals](/guides/lego-smart-play-deals-uk/)."
     },
     {
       "name": "Beats Studio Pro noise-cancelling headphones",
@@ -175,7 +195,7 @@
       "url": "https://www.amazon.co.uk/dp/B0C95J98LV",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£125 at Amazon on 19 December, down from £159 until 14 December. Comfortable over-ears with noise cancelling and 40-hour battery; a good iPhone match."
+      "note": "£125 at Amazon on 21 December, down from £159 until 14 December. Comfortable over-ears with noise cancelling and 40-hour battery; a good iPhone match."
     },
     {
       "name": "Amazon Ember 50-inch 4-Series 4K Fire TV (newest gen)",
@@ -185,7 +205,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DFNB2JCM",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£289.99 at Amazon on 19 December, down from £499.99. A 50-inch 4K TV with Fire TV built in; for more sizes see our [TV deals for Christmas](/guides/tv-black-friday-deals-2026/)."
+      "note": "£289.99 at Amazon on 21 December, down from £499.99. A 50-inch 4K TV with Fire TV built in; for more sizes see our [TV deals for Christmas](/guides/tv-black-friday-deals-2026/)."
     },
     {
       "name": "Sol de Janeiro Cheirosa 68 Hair & Body Mist, 90ml",
@@ -194,7 +214,7 @@
       "url": "https://www.amazon.co.uk/dp/B0B1HB719V",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£18.75 at Amazon on 20 December, down from £23.95 last week. The 90ml mist of the scent everyone asks for, and a stocking filler that looks generous; more in our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/)."
+      "note": "£18.75 at Amazon on 21 December, down from £23.95 last week. The 90ml mist of the scent everyone asks for, and a stocking filler that looks generous; more in our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/)."
     },
     {
       "name": "Clinique Healthy Skin Routine Gift Set (very dry to dry skin)",
@@ -204,7 +224,7 @@
       "url": "https://www.amazon.co.uk/dp/B0H4MQXXF5",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£19.50 at Amazon on 19 December, down from £26 until 15 December. Clinique's 3-step cleanser, lotion and moisturiser routine in a gift box: an easy present under £20."
+      "note": "£19.50 at Amazon on 21 December, down from £26 until 15 December. Clinique's 3-step cleanser, lotion and moisturiser routine in a gift box: an easy present under £20."
     },
     {
       "name": "Squishmallows Original 20-inch (Brenda the Butterfly)",
@@ -214,7 +234,7 @@
       "url": "https://www.amazon.co.uk/dp/B0GTQDJKKQ",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£37.49 at Amazon on 20 December, down from £49.99 last week. A huge 20-inch Squishmallow for a teen or a younger fan; more in our [Christmas gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/) for smaller ones."
+      "note": "£37.49 at Amazon on 21 December, down from £49.99 last week. A huge 20-inch Squishmallow for a teen or a younger fan; more in our [Christmas gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/) for smaller ones."
     },
     {
       "name": "Nespresso Vertuo Pop",
@@ -224,7 +244,7 @@
       "url": "https://www.amazon.co.uk/dp/B0BB7KK5Y6",
       "verdict": "Lowest price",
       "verdictLevel": "great",
-      "note": "£44.98 at Amazon on 20 December, about £2 below its Black Friday price of £47. A small pod machine and an easy present for a coffee drinker; more in our [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
+      "note": "£44.98 at Amazon on 21 December, about £2 below its Black Friday price of £47. A small pod machine and an easy present for a coffee drinker; more in our [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
     },
     {
       "name": "Toniebox 2 Starter Set, Bluey (Sky Blue)",
@@ -233,17 +253,8 @@
       "url": "https://www.amazon.co.uk/dp/B0HBCWBZ28",
       "verdict": "Big drop",
       "verdictLevel": "great",
-      "note": "£85.79 at Amazon on 19 December, down from £109.99 until 13 December. The new Toniebox 2 with a Bluey figure: screen-free stories for 3 to 7-year-olds; see our [Toniebox 2 deals](/guides/toniebox-2-deals-uk/)."
-    },
-    {
-      "name": "Exploding Kittens Original Edition card game",
-      "retailer": "Amazon",
-      "price": 9.99,
-      "url": "https://www.amazon.co.uk/dp/B010TQY7A8",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£9.99 at Amazon on 20 December. A fast, silly card game that works for Secret Santa or a stocking; more in our [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/)."
+      "note": "£85.79 at Amazon on 21 December, down from £109.99 until 13 December. The new Toniebox 2 with a Bluey figure: screen-free stories for 3 to 7-year-olds; see our [Toniebox 2 deals](/guides/toniebox-2-deals-uk/)."
     }
   ],
-  "body": "## Tech\n\nAmazon's own devices are still the story this week. The **Kindle Paperwhite** is {{p:B0CFPWLGF2}}, the newest **basic Kindle** {{p:B0G4SM81G1}}, the **Paperwhite Signature** {{p:B0CFPN47NY}}, the colour **Kindle Colorsoft** {{p:B0CX8MQF7R}} the 64GB **Kindle Scribe** {{p:B0FC254WQH}} and the **Kindle Paperwhite Kids** {{p:B0CFPL588V}} (from £209.99). On Echo, the **Dot Max** is {{p:B0DKLH4NPS}}, the Echo Dot Kids {{p:B09B97BPSW}} and the standard Echo Dot {{p:B0GMKJ3T9X}}. The **Fire TV Stick 4K Select** is {{p:B0CN41YQKQ}}, the **Ring Battery Video Doorbell 2K** {{p:B0FHJ91JY5}} and the **Blink Mini 2K+** camera {{p:B0F3BQK4R4}}. Want a whole TV? The **50-inch Ember** is {{p:B0DFNB2JCM}}, and the **Fire TV Soundbar** {{p:B0CWVZRMCX}} (from £119.99) fixes thin TV sound.\n\nFrom other brands, the **Beats Studio Pro** are {{p:B0C95J98LV}}, the **Nothing Ear (3a)** earbuds {{p:B0GZW9B97V}} and the **Braun Series 7** shaver {{p:B0F6YGBS42}}. The **AirPods Pro 3** are {{p:B0FQF32239}}, still a little more than the £175 of 13 December, so they just miss the list.\n\nHunting for a PS5? Stock is still patchy, so check our [PS5 stock page](/guides/ps5-stock-uk/). Already got one? The **SteelSeries Arctis Nova 5** wireless headset has gone back up to {{p:B0D1KBNWHF}}, so we've taken it off the list.\n\nMore: [Kindle deals](/guides/kindle-black-friday-deals-2026/), [Echo deals](/guides/echo-dot-deals-uk/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nThe **Instant Vortex Plus dual-basket air fryer** has gone back up to {{p:B09CLGK3G5}} (it was £55.72 on Friday), so it's off the list; if one basket is enough, **Tower's Vortx 4.2L** is {{p:B0CTS3W442}}. The **Nespresso Vertuo Pop** is {{p:B0BB7KK5Y6}}. **Philips Hue Festavia** 20m smart string lights went back up to {{p:B0CGXBL44Z}} this morning after a day at £124.99, so they're off the list for now. **Glenmorangie 10** is back to {{p:B001LM1FKU}} after two days at £29.99.\n\nMore: [Dyson deals](/guides/dyson-black-friday-deals-2026/), [Shark deals](/guides/shark-black-friday-deals-2026/), [robot vacuums](/guides/robot-vacuum-deals-uk/), [air fryers](/guides/air-fryer-deals-uk/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/) and [heated throws](/guides/heated-throw-deals-uk/).\n\n## Beauty\n\nThe **ghd Platinum+** is {{p:B0CFFXF7WB}} (from £249) and the **ghd Gold** {{p:B0CFFTMVJN}} (from £199). On a smaller budget, look at the **BaByliss Smooth Style 1000** hot-air brush at {{p:B0HGGFD9HG}}. For a stocking filler, **Sol de Janeiro Cheirosa 68** mist is {{p:B0B1HB719V}}, and **Clinique Happy** perfume is {{p:B000273PEO}}. Boxed sets: the **Molton Brown Rhubarb & Rose** trio is {{p:B0H4LN5FPB}} and Clinique's **Healthy Skin** routine set {{p:B0H4MQXXF5}}.\n\nMore: [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [hair straighteners](/guides/hair-straightener-deals-uk/), [perfume deals](/guides/perfume-deals-uk/), [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd deals](/guides/ghd-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nFor little ones, the **Bluey Toniebox 2 starter set** is {{p:B0HBCWBZ28}}. Dinosaur fans get the **Armorsaurs T-Rex Ajax** at {{p:B0FGXX6M24}} (from £49.99), and LEGO Star Wars fans the **Throne Room Duel** SMART Play set at {{p:B0FPXRW6LL}}. For big kids, a **20-inch Squishmallow** is {{p:B0GTQDJKKQ}} (from £49.99). For the whole family, **Ticket to Ride Europe** has dropped to {{p:B0GKBFFRBW}}, and **Exploding Kittens** at {{p:B010TQY7A8}} covers Secret Santa. For readers, new Audible members can usually get a [30-day free trial](/guides/audible-free-trial-deals-uk/). For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [family board games](/guides/board-games-for-families-uk/), [Toniebox 2 deals](/guides/toniebox-2-deals-uk/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [LEGO deals](/guides/lego-black-friday-deals-2026/), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/), [last-minute gifts](/guides/last-minute-christmas-gifts-uk/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nAmazon prices on this page come from Amazon's own price feed, checked on the morning of 20 December. We compare each one with what it sold for over the past week or so, and leave out deals where the 'was' price is inflated or the price has gone back up. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets eligible new members free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended, and many prices went back up. Amazon's own devices have been cut again, though: Fire TV, Ring and Blink since 11 December, Kindle Paperwhite and Echo since 14 December, the newest basic Kindle since 16 December, and the Fire TV Soundbar and Kindle Paperwhite Kids since 14 December.\n\n### Will prices drop again before Christmas?\n\nSome will: Amazon prices move daily. The next big sale is Boxing Day. If something here is at a good price and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nIt depends on the shop. John Lewis standard delivery closes at 10pm on Sunday 20 December, and Currys' next-day delivery runs until 9pm on Tuesday 22 December. Royal Mail recommends posting by Monday 21 December for 1st Class and Wednesday 23 December for Special Delivery Guaranteed; the 2nd Class date (Friday 18 December) has passed. Amazon varies by item and postcode. Our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nDaily until Christmas Eve, often more than once a day. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget.\n\nSee also: [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/)."
+  "body": "## Tech\n\nAmazon's own devices are still the story this week. The **Kindle Paperwhite** is {{p:B0CFPWLGF2}}, the newest **basic Kindle** {{p:B0G4SM81G1}}, the **Paperwhite Signature** {{p:B0CFPN47NY}}, the colour **Kindle Colorsoft** {{p:B0CX8MQF7R}} the 64GB **Kindle Scribe** {{p:B0FC254WQH}} and the **Kindle Paperwhite Kids** {{p:B0CFPL588V}} (from £209.99). On Echo, the **Dot Max** is {{p:B0DKLH4NPS}}, the Echo Dot Kids {{p:B09B97BPSW}} and the standard Echo Dot {{p:B0GMKJ3T9X}}. The **Fire TV Stick 4K Select** is {{p:B0CN41YQKQ}}, the **Ring Battery Video Doorbell 2K** {{p:B0FHJ91JY5}} and the **Blink Mini 2K+** camera {{p:B0F3BQK4R4}}. Want a whole TV? The **50-inch Ember** is {{p:B0DFNB2JCM}}, and the **Fire TV Soundbar** {{p:B0CWVZRMCX}} (from £119.99) fixes thin TV sound.\n\nGamers: the **PlayStation Portal** is down to {{p:B0CJJCZMKJ}} today (from £219 last week); see our [PlayStation Portal deals](/guides/playstation-portal-deals-uk/). From other brands, the **Beats Studio Pro** are {{p:B0C95J98LV}}, the **Nothing Ear (3a)** earbuds {{p:B0GZW9B97V}} and the **Braun Series 7** shaver {{p:B0F6YGBS42}}. The **AirPods Pro 3** are {{p:B0FQF32239}}, still a little more than the £175 of 13 December, so they just miss the list. The **JBL Flip 7** speaker has slipped to {{p:B0DXKMXPXW}} (from £93).\n\nHunting for a PS5? Stock is still patchy, so check our [PS5 stock page](/guides/ps5-stock-uk/). Already got one? The **SteelSeries Arctis Nova 5** wireless headset has gone back up to {{p:B0D1KBNWHF}}, so we've taken it off the list.\n\nMore: [Kindle deals](/guides/kindle-black-friday-deals-2026/), [Echo deals](/guides/echo-dot-deals-uk/), [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [Ring doorbells](/guides/ring-doorbell-black-friday-deals-2026/), [AirPods](/guides/airpods-black-friday-deals-2026/), [Apple Watch](/guides/apple-watch-deals-uk/), [smartwatches](/guides/smartwatch-deals-uk/), [noise-cancelling headphones](/guides/noise-cancelling-headphones-deals-uk/), [smart home gifts](/guides/smart-home-gifts-uk/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/) and [gifts for gamers](/guides/gifts-for-gamers-uk/).\n\n## Home & kitchen\n\nTwo new drops this morning: the **Dyson V8 Origin** cordless is back to {{p:B0C144B7XQ}} after three days at about £299, and the **Ninja CREAMi Deluxe** is {{p:B0CRTL6WQ6}} (from £209). The **nutribullet 600** blender has also dipped to {{p:B01N27W15O}} (from £69). The **Nespresso Vertuo Pop** is {{p:B0BB7KK5Y6}}, and if you want an air fryer, **Tower's Vortx 4.2L** is {{p:B0CTS3W442}} while the **Instant Vortex Plus dual-basket** stays at {{p:B09CLGK3G5}} (it was £55.72 on Friday). **Philips Hue Festavia** 20m string lights are {{p:B0CGXBL44Z}} today, well above last week's £124.99, and **Glenmorangie 10** is {{p:B001LM1FKU}}, so neither is on the list.\n\nMore: [Dyson deals](/guides/dyson-black-friday-deals-2026/), [Dyson V8 deals](/guides/dyson-v8-deals-uk/), [Ninja Creami deals](/guides/ninja-creami-deals-uk/), [Shark deals](/guides/shark-black-friday-deals-2026/), [robot vacuums](/guides/robot-vacuum-deals-uk/), [air fryers](/guides/air-fryer-deals-uk/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/), [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/) and [heated throws](/guides/heated-throw-deals-uk/).\n\n## Beauty\n\nThe **ghd Platinum+** is {{p:B0CFFXF7WB}} (from £249) and the **ghd Gold** {{p:B0CFFTMVJN}} (from £199). On a smaller budget, look at the **BaByliss Smooth Style 1000** hot-air brush at {{p:B0HGGFD9HG}}. For a stocking filler, **Sol de Janeiro Cheirosa 68** mist is {{p:B0B1HB719V}}, and **Clinique Happy** perfume is {{p:B000273PEO}}. Boxed sets: the **Molton Brown Rhubarb & Rose** trio is {{p:B0H4LN5FPB}} and Clinique's **Healthy Skin** routine set {{p:B0H4MQXXF5}}.\n\nMore: [Dyson Airwrap prices](/guides/dyson-airwrap-deals-uk/), [hair straighteners](/guides/hair-straightener-deals-uk/), [perfume deals](/guides/perfume-deals-uk/), [perfume gift sets](/guides/perfume-gift-sets-black-friday-2026/), [ghd deals](/guides/ghd-black-friday-deals-2026/), [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/), [Christmas gifts for her under £50](/guides/christmas-gifts-for-her-under-50/) and [gifts for Mum](/guides/christmas-gifts-for-mum-2026/).\n\n## Toys & gifts\n\nFor little ones, the **Bluey Toniebox 2 starter set** is {{p:B0HBCWBZ28}}. Dinosaur fans get the **Armorsaurs T-Rex Ajax** at {{p:B0FGXX6M24}} (from £49.99), and LEGO Star Wars fans the **Throne Room Duel** SMART Play set at {{p:B0FPXRW6LL}}. For big kids, a **20-inch Squishmallow** is {{p:B0GTQDJKKQ}} (from £49.99). For the whole family, **Ticket to Ride Europe** has dropped to {{p:B0GKBFFRBW}}, and the newer **Ticket to Ride Refresh** (the original US map) is back to {{p:B0F8PKN4B7}} today after three days at £43.99. **Exploding Kittens** has gone back up to {{p:B010TQY7A8}}, so it's off the list; the **Gabby's Dollhouse Kitty Care playset** at {{p:B0DBLS4RXG}} is a cheaper Secret Santa or stocking pick. For readers, new Audible members can usually get a [30-day free trial](/guides/audible-free-trial-deals-uk/). For toys, see what's good at Hamleys in our [Hamleys top toys guide](/guides/hamleys-top-toys-christmas-2026/).\n\nMore: [family board games](/guides/board-games-for-families-uk/), [Toniebox 2 deals](/guides/toniebox-2-deals-uk/), [gifts for kids under £20](/guides/christmas-gifts-for-kids-under-20/), [LEGO deals](/guides/lego-black-friday-deals-2026/), [LEGO gifts for adults](/guides/lego-gifts-for-adults-uk/), [Pokémon TCG deals](/guides/pokemon-tcg-black-friday-deals-2026/), [gifts for 10-year-olds](/guides/best-gifts-for-10-year-olds-2026/), [last-minute gifts](/guides/last-minute-christmas-gifts-uk/) and [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/).\n\n## How we pick these deals\n\nAmazon prices on this page come from Amazon's own price feed, checked on the morning of 21 December. We compare each one with what it sold for over the past week or so, and leave out deals where the 'was' price is inflated or the price has gone back up. A [free Prime trial](https://www.amazon.co.uk/amazonprime) gets eligible new members free fast delivery in the run-up to Christmas.\n\n### Are Black Friday deals still on?\n\nBlack Friday (27 November) and Cyber Monday (30 November) have ended, and many prices went back up. Amazon's own devices have been cut again, though: Fire TV, Ring and Blink since 11 December, Kindle Paperwhite and Echo since 14 December, the newest basic Kindle since 16 December, and the Fire TV Soundbar and Kindle Paperwhite Kids since 14 December.\n\n### Will prices drop again before Christmas?\n\nSome will: Amazon prices move daily. The next big sale is Boxing Day. If something here is at a good price and you need it for Christmas, buying now is the safe choice.\n\n### When is the last order date for Christmas delivery?\n\nIt depends on the shop. Royal Mail recommends posting by today, Monday 21 December, for 1st Class and Tracked 24, and by Wednesday 23 December for Special Delivery Guaranteed; the 2nd Class date and John Lewis standard delivery have passed. Currys' next-day delivery runs until 9pm on Tuesday 22 December. Amazon varies by item and postcode. Our [last posting dates guide](/guides/christmas-last-posting-dates-2026-uk/) has the full list.\n\n### How often is this page updated?\n\nDaily until Christmas Eve, often more than once a day. Deals that end or go up in price are removed.\n\nSee all our [Christmas gift guides](/christmas-gifts/) for presents by person and budget.\n\nSee also: [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/)."
 }
