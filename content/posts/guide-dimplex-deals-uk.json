@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "slug": "dimplex-deals-uk",
   "tags": [
     "deals"
@@ -25,7 +25,7 @@
     {
       "name": "Dimplex HeatLite Convector Heater",
       "retailer": "Amazon",
-      "price": 49.99,
+      "price": 49,
       "url": "https://www.amazon.co.uk/dp/B0G6MF666L",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",

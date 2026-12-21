@@ -757,3 +757,42 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - TRENDS 10:15 (owner 10:13: "looking into what's trending… align to that… moving things rapidly"): Google UK autocomplete → "boxing day sales vs black friday / better than black friday / amazon boxing day vs black friday / january sales vs black friday" (no page) → shipped boxing-day-vs-black-friday-prices-uk from our own data (33 Amazon products listed in Black Friday week vs today: 24% cheaper, 18% same, 58% dearer, avg +22%; re-run tools/bf_vs_boxing_1221.py on 26-27 Dec). Google Trends UK 24h → World Darts Championship (Littler, Greaves) → shipped luke-littler-darts-deals-uk + dartboard-deals-uk (API prices 21 Dec). Skipped Raspberry Pi (store-closure news; only overpriced third-party kits on Amazon). 18 links, Bing 8 URLs, GSC 2 indexing, 3 pins. Pulse checks now start with trends (Google Trends + autocomplete) every time.
 - PULSE 14:50 (12:31 slot, delayed): ChatGPT visits 48 → 57, click-through 12% → 13.7%; Perplexity now sends visits (11) from 977 PerplexityBot reads; Googlebot only 9 requests/24h (Google crawl is the bottleneck → authority/links); 666 of 887 page views are a China bot. TRENDS 14:45: nothing with buying intent (news only). Shipped: Boxing-Day-vs-Black-Friday data FAQ on 14 top landers + Bing 14.
 - PULSE 16:40: ChatGPT 59 visits (up), click-through 14.2% (up from 12% this morning); Bing indexed 73 (up from 61), Copilot cited us 6 times on 19 Dec (first since 2 Dec); Google flat-to-down (2 clicks/7d, 48 indexed, Googlebot 9 req/day). TRENDS 16:31: darts still rising; autocomplete "will amazon have a boxing day sale" → FAQ shipped; Black Friday data added to Amazon Boxing Day + January sales pages; GSC 2 requests.
+
+## 21 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser and no network to snappedupdeals.co.uk in this session (WebFetch to Google autocomplete and news pages was refused), so no Bing URL submission, no GSC indexing, no Cloudflare / Bing AI Performance numbers, no autocomplete and no live /api/amz checks. Every price comes from data/amz-prices.json dated 20–21 Dec; the scripts assert the dates.
+- **Families added (16, tools/model_pages.py):** whisky (12 products), gin (11), rum, pokemon-plush, quality-street, dior, lego-wednesday, lancome, chanel, lavazza, bosch, galt, belkin, lego-creator, fortnite, adidas (all -deals-uk). Excluded by regex: whisky stones/glasses/advent calendars/personalised bottles/Baileys, gin crackers/tasting sets, rum glasses, Quality Street "pack of 10" 2kg tins (reseller), Pokémon plush from tonies/Funko. Left out: Levoit, Huawei Watch, XGIMI, Canon printers (2 products each), Rubik's (three listings of one cube). 31 parent links (link_model_pages.py).
+- **Hand-built model pages (9, tools/new_pages_1221e.py):** nintendo-switch-2-pro-controller (£54.99), ghost-of-yotei (£59.95), donkey-kong-bananza (£49.99), super-mario-party-jamboree (Switch 2 Edition £49.95), kirby-air-riders (code £58.99), ninja-dual-zone-air-fryer (AF300/AF400/AF500), shark-powerdetect (cordless £319, robot+mop £399.99), magna-tiles (32pc £35, 100pc £95), samsung-galaxy-s25-fe (256GB £494.99). 24 parent links. Rejected: Apple Watch Ultra 3 £430 (too low for new), Xbox Series S 512GB £429.99 (above RRP), Ghost of Yōtei English/Arabic box, Call of Duty BO7 "/PS5" and EA FC 26 "| Disc| | VideoGame" listings (import-style), Galaxy S25 256GB "ICYBLUE Unlocked Cell Phone" (US import), PS5 Pro (no console listing priced, only faceplates), LEGO Titanic (only a third-party light kit).
+- **Landers refreshed (2, slugs and Test A control titles unchanged):** apple-watch-deals-uk (#2: Series 11 42mm jumped £269 → £319 today, so the short answer was wrong; now leads with Series 11 46mm £280.33, cheaper than the 42mm; new FAQs "best Apple Watch deal right now", "Amazon gift card"), pokemon-tcg-black-friday-deals-2026 (#4: Destined Rivals ETB + 12-inch Pikachu cards, cheapest-ETB and which-set FAQs, Boxing Day line, link to the new plush page).
+- **Hot (no live demand data tonight):** Boxing Day sale headliners + post-Christmas setup items: Switch 2 Pro Controller, Joy-Con 2, Switch 2 games (DK Bananza, Mario Party, Kirby Air Riders), Ninja Dual Zone, Shark PowerDetect, Magna-Tiles, Galaxy S25 FE, Sony XM6, Bose QC Ultra 2. Pages shipped for the ones with clean prices.
+- **Tracking:** +46 queries (variants of tonight's 16 families + Boxing Day headliners): ~2,284 keys, inside ~3,500.
+- **Judge by:** /src/chatgpt/ page views/day and ChatGPT click-through (21 Dec 14.2%) plus Amazon clicks/visit; 3-day rule from the Bing submission date.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: "the bigger size is cheaper today" auto-callout on model pages when a larger variant is priced under the smaller one (Apple Watch 46mm vs 42mm tonight): a quotable, dated fact that pulls the click; (2) Google + AI: family pages for spirits/fragrance (whisky, gin, Dior, Chanel) feed January "gift card spend" and Valentine's pages, so link them from what-to-buy-with-amazon-gift-card pages on 25 Dec; (3) Everywhere else: Pinterest batch for 24 Dec start should lead with the Switch 2 accessories/games pages ("got a Switch 2 for Christmas?").
+- **BING LIST for the morning run (new first, then refreshed; 27 URLs):**
+  - https://snappedupdeals.co.uk/guides/nintendo-switch-2-pro-controller-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ghost-of-yotei-deals-uk/
+  - https://snappedupdeals.co.uk/guides/donkey-kong-bananza-deals-uk/
+  - https://snappedupdeals.co.uk/guides/super-mario-party-jamboree-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kirby-air-riders-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ninja-dual-zone-air-fryer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/shark-powerdetect-deals-uk/
+  - https://snappedupdeals.co.uk/guides/magna-tiles-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-galaxy-s25-fe-deals-uk/
+  - https://snappedupdeals.co.uk/guides/whisky-deals-uk/
+  - https://snappedupdeals.co.uk/guides/gin-deals-uk/
+  - https://snappedupdeals.co.uk/guides/rum-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pokemon-plush-deals-uk/
+  - https://snappedupdeals.co.uk/guides/quality-street-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dior-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lego-wednesday-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lancome-deals-uk/
+  - https://snappedupdeals.co.uk/guides/chanel-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lavazza-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bosch-deals-uk/
+  - https://snappedupdeals.co.uk/guides/galt-deals-uk/
+  - https://snappedupdeals.co.uk/guides/belkin-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lego-creator-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fortnite-deals-uk/
+  - https://snappedupdeals.co.uk/guides/adidas-deals-uk/
+  - https://snappedupdeals.co.uk/guides/apple-watch-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pokemon-tcg-black-friday-deals-2026/
+- **GOOGLE INDEXING for the morning run (5):** apple-watch-deals-uk, nintendo-switch-2-pro-controller-deals-uk, ninja-dual-zone-air-fryer-deals-uk, magna-tiles-deals-uk, whisky-deals-uk.

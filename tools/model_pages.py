@@ -183,6 +183,23 @@ F = [
  ("instax-film-deals-uk", "INSTAX film", r"^instax .*film", r"printer|camera", ["instax-mini-camera-deals-uk", "instax-mini-12-deals-uk"]),
  ("polar-watch-deals-uk", "Polar running watch and tracker", r"^polar (pacer|loop|h10|vantage|grit|ignite|verity)", None, ["garmin-deals-uk", "fitness-tracker-deals-uk"]),
  ("jlab-deals-uk", "JLab earbuds, headphones and speakers", r"^jlab", None, ["kids-headphones-deals-uk", "wireless-earbuds-deals-uk"]),
+ # 21 Dec evening: 16 more families (brands/lines with >=3 fresh priced products and no page yet)
+ ("whisky-deals-uk", "Whisky", r"\bwhiske?y\b", r"stones|glass|baileys|advent|personalised|liqueur|hip flask", ["whisky-gifts-uk", "christmas-drinks-deals-uk"]),
+ ("gin-deals-uk", "Gin", r"\bgin\b", r"glass|crackers|liqueur|tasting|miniatures", ["gin-gifts-uk", "christmas-drinks-deals-uk"]),
+ ("rum-deals-uk", "Rum", r"\brum\b", r"glass|raisin", ["christmas-drinks-deals-uk", "whisky-gifts-uk"]),
+ ("pokemon-plush-deals-uk", "Pokémon plush", r"pok.{1,2}mon.*plush", r"tonies|funko|keychain|clip", ["pokemon-gifts-uk", "pokemon-tcg-black-friday-deals-2026"]),
+ ("quality-street-deals-uk", "Quality Street", r"^quality street", r"pack of (\d\d|[3-9])", ["chocolate-tubs-prices-uk", "christmas-chocolate-deals-uk"]),
+ ("dior-deals-uk", "Dior", r"\bdior\b", None, ["aftershave-deals-uk", "perfume-deals-uk"]),
+ ("lego-wednesday-deals-uk", "LEGO Wednesday", r"^lego wednesday", None, ["lego-black-friday-deals-2026", "lego-gifts-for-adults-uk"]),
+ ("lancome-deals-uk", "Lancôme", r"^lanc[oô]me", None, ["perfume-deals-uk", "perfume-gift-sets-black-friday-2026"]),
+ ("chanel-deals-uk", "Chanel", r"^chanel", None, ["perfume-deals-uk", "aftershave-deals-uk"]),
+ ("lavazza-deals-uk", "Lavazza", r"^lavazza", None, ["gifts-for-coffee-lovers-uk", "bean-to-cup-coffee-machine-deals-uk"]),
+ ("bosch-deals-uk", "Bosch", r"^bosch", r"wiper|blade|bit set", ["gifts-for-dad-uk", "stocking-fillers-for-men"]),
+ ("galt-deals-uk", "Galt", r"^galt", None, ["stocking-fillers-for-kids", "craft-kits-for-kids-uk"]),
+ ("belkin-deals-uk", "Belkin", r"^belkin", None, ["anker-charger-deals-uk", "iphone-17-accessories-uk"]),
+ ("lego-creator-deals-uk", "LEGO Creator", r"^lego creator", None, ["lego-black-friday-deals-2026", "lego-icons-deals-uk"]),
+ ("fortnite-deals-uk", "Fortnite", r"fortnite", r"v-?bucks code generator", ["gaming-gifts-under-25-uk", "lego-black-friday-deals-2026"]),
+ ("adidas-deals-uk", "adidas", r"^adidas", None, ["stocking-fillers-for-men", "gifts-for-teenage-boys-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
