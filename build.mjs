@@ -193,7 +193,7 @@ function dealCard(d) {
       ${d.was ? `<span class="was">was <s>${gbp(d.was)}</s></span>` : ""}
     </div>
     ${off ? `<span class="off">−${off}%</span>` : ""}
-    <a class="btn${amzAttr(d) ? " btn-amz" : ""}" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${amzAttr(d) ? "View on Amazon" : "See deal"}<span aria-hidden="true"> →</span></a>
+    <a class="btn${amzAttr(d) ? " btn-amz" : ""}" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${amzAttr(d) ? "Take me to the deal" : "See deal"}<span aria-hidden="true"> →</span></a>
   </div>
   ${amazonCompare(d)}
 </article>`;
@@ -206,7 +206,7 @@ function amazonCompare(d) {
   const q = String(d.name || "").replace(/\([^)]*\)/g, " ").replace(/[+–—|]/g, " ").replace(/\s+/g, " ").trim();
   if (!q) return "";
   const url = affiliate(`https://www.amazon.co.uk/s?k=${encodeURIComponent(q).replace(/%20/g, "+")}`);
-  return `<a class="amz-compare" href="${esc(url)}" rel="sponsored nofollow noopener" target="_blank">Compare today's price on Amazon<span aria-hidden="true"> →</span></a>`;
+  return `<a class="amz-compare" href="${esc(url)}" rel="sponsored nofollow noopener" target="_blank">Compare today's cheapest price<span aria-hidden="true"> →</span></a>`;
 }
 
 // "Our top picks" box at the top of guides: 3 direct product links (great verdicts first, then Amazon), above the intro.
@@ -222,7 +222,7 @@ function quickPicks(list = []) {
   // and a non-earning pick gets an "or compare on Amazon" link so the three most-clicked buttons on a page can still pay.
   const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1);
   const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
-  const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare on Amazon</a>` : ""; };
+  const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare price</a>` : ""; };
   const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--QPH:${m[1]}-->` : ""; })()}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
   return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><!--QPSUM--><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above; Amazon changes them daily (59% of popular gifts changed price in 13 days in our <a href="/guides/amazon-christmas-price-changes-2026-study/">tracking study</a>), so tap <strong>See deal</strong> for today\'s price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
 }
@@ -361,13 +361,13 @@ function topAmazonPick(list = []) {
 function stickyAmazon(p) {
   const t = p && topAmazonPick(p.deals);
   const href = t ? affiliate(t.url) : AMZ_DEALS;
-  const label = t ? `<span class="sa-name">Top pick: ${esc(t.name)}</span><span class="sa-price">${gbp(t.price)}</span>` : `<span class="sa-name">Amazon's deals today</span>`;
-  return `<a class="sticky-amz" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${label}<span class="sa-btn">View on Amazon →</span></a>`;
+  const label = t ? `<span class="sa-name">Top pick: ${esc(t.name)}</span><span class="sa-price">${gbp(t.price)}</span>` : `<span class="sa-name">Today's best deals</span>`;
+  return `<a class="sticky-amz" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${label}<span class="sa-btn">Take me to the deal →</span></a>`;
 }
 function amazonMore(p) {
   const q = p.amazonQuery || String(p.slug || "").replace(/^guide-/, "").split("-").filter((w) => !/^(black|friday|cyber|monday|deals?|uk|20\d\d|best|cheapest|prices?|today|sale|sales|vs|review|free|trial|when|is|the|guide)$/.test(w)).join(" ").trim();
   const skipQ = /^(after|amazon|argos|boots|currys|very|hamleys|broadband|full fibre broadband|sim only|christmas last posting dates|amazon boxing day|boxing day|amazon prime|prime student|prime video|amazon music unlimited|audible|audible kindle unlimited|kindle unlimited)$/.test(q);
-  return `<div class="amz-more"><p><strong>Not quite what you're after?</strong> Amazon's prices change through the day.</p><div class="amz-more-btns">${q && !skipQ ? `<a class="btn btn-amz" href="${esc(amzSearch(q))}" rel="sponsored nofollow noopener" target="_blank">See all ${esc(q)} on Amazon →</a>` : ""}<a class="btn btn-amz-alt" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank">Today's Amazon deals →</a></div></div>`;
+  return `<div class="amz-more"><p><strong>Not quite what you're after?</strong> Prices change through the day.</p><div class="amz-more-btns">${q && !skipQ ? `<a class="btn btn-amz" href="${esc(amzSearch(q))}" rel="sponsored nofollow noopener" target="_blank">See all ${esc(q)} deals →</a>` : ""}<a class="btn btn-amz-alt" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank">More of today's deals →</a></div></div>`;
 }
 
 // 12 Dec (owner): Whatnot referral poster on every page. 13 Dec (owner: "redesign it, move the Whatnot thing"): below the page content so the first screen is the answer + Amazon picks. New users get credit, we get a small credit after their
@@ -731,9 +731,9 @@ fs.cpSync(path.join(ROOT, "static"), OUT, { recursive: true });
 function postTeaser(p) {
   const n = (p.deals || []).length;
   const pic = (p.deals || []).find((d) => amzAttr(d) && !d.soldOut);
-  // 6 Dec (owner): every card offers "take me to the Amazon deal" straight away, or read the article.
+  // 6 Dec (owner): every card offers "take me to the deal" straight away (22 Dec owner: fewer "Amazon"s on buttons; retailer still named on the card), or read the article.
   const go = topAmazonPick(p.deals) || pic;
-  const btns = go ? `<div class="teaser-btns"><a class="btn btn-amz" href="${esc(affiliate(go.url))}" rel="sponsored nofollow noopener" target="_blank">Take me to the Amazon deal →</a><a class="btn btn-read" href="${postUrl(p)}">Read the ${p.type === "guide" ? "guide" : "article"}</a></div>` : "";
+  const btns = go ? `<div class="teaser-btns"><a class="btn btn-amz" href="${esc(affiliate(go.url))}" rel="sponsored nofollow noopener" target="_blank">Take me to the deal →</a><a class="btn btn-read" href="${postUrl(p)}">Read the ${p.type === "guide" ? "guide" : "article"}</a></div>` : "";
   return `<div class="teaser-wrap${go ? " has-btns" : ""}"><a class="teaser ${p.type}${pic ? " has-pic" : ""}" href="${postUrl(p)}"${pic ? amzAttr(pic) : ""}>
   ${pic ? `<span class="teaser-img" aria-hidden="true"></span>` : ""}
   <span class="teaser-meta">${LABEL[p.type] || "Daily deals"} · ${p.type === "guide" ? "Updated " + shortDate(p.updated || p.date) : shortDate(p.date)}${n ? ` · ${n} picks` : ""}</span>
@@ -1075,7 +1075,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     const sorted = [...list].sort((x, y) => (y.level === "great") - (x.level === "great") || (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi);
     const drops = sorted.filter((pp) => pp.hist.length >= 3 && pp.p < pp.hi * 0.97 && pp.hi <= pp.p * 1.6 && pp.lo >= pp.p * 0.6).slice(0, 3);
     const day = sorted.map((pp) => pp.at).sort().pop();
-    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td><strong>${gbp(pp.p)}</strong></td><td>${pp.hist.length >= 3 ? gbp(pp.lo) : "–"}</td><td>${esc(pp.verdict)}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">Amazon →</a></td></tr>`).join("");
+    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td><strong>${gbp(pp.p)}</strong></td><td>${pp.hist.length >= 3 ? gbp(pp.lo) : "–"}</td><td>${esc(pp.verdict)}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></td></tr>`).join("");
     const lede = `<p><strong>We track ${list.length} ${esc(b)} products on Amazon UK and check every price each morning (last checked ${fmtDate(day)}).</strong> ${drops.length ? `Biggest drops below their recent high right now: ${drops.map((pp) => `${esc(pp.name)} at ${gbp(pp.p)} (was up to ${gbp(pp.hi)})`).join("; ")}.` : `No big drops right now: most ${esc(b)} prices are at their normal level.`}</p>`;
     const faq = [[`Are there any ${b} deals on Amazon UK today?`, drops.length ? `Yes: ${drops.map((pp) => `${pp.name} is ${gbp(pp.p)}, below its recent high of ${gbp(pp.hi)}`).join("; ")} (checked ${fmtDate(day)}).` : `Not big ones: most of the ${list.length} ${b} products we track are at their usual price (checked ${fmtDate(day)}).`], [`When are ${b} products cheapest?`, `Usually Black Friday and Prime Day, then the Boxing Day and January sales. Each product's page below shows the lowest price we've tracked.`]];
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a> › <a href="/brands/">Brands</a></nav>
@@ -1163,7 +1163,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
       .sort((a, b) => (b.hi - b.p) / b.hi - (a.hi - a.p) / a.hi).slice(0, 8);
     const f = path.join(OUT, "index.html");
     if (lows.length >= 3 && fs.existsSync(f)) {
-      const rows = lows.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">View on Amazon →</a></li>`).join("");
+      const rows = lows.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">Take me to the deal →</a></li>`).join("");
       const html = `<section class="more lows"><div class="section-head"><h2>At their lowest price today</h2><a href="/prices/">Price tracker →</a></div><p class="lw-note">Lowest Amazon UK price we've tracked for these gifts, checked ${esc(fmtDate(lows[0].at))}. Struck-through price = highest we've seen recently, not a "was" price.</p><ol class="lows-list">${rows}</ol></section>`;
       fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--lows-->", html));
       console.log(`homepage lows strip: ${lows.length}`);
