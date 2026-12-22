@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "echo-spot-vs-echo-dot-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Echo Spot vs Echo Dot vs Echo Dot Max (UK): which small Echo?",
+  "seoTitle": "Echo Spot vs Echo Dot UK: {{p:B0C2GGRBZR}} vs {{p:B0GMKJ3T9X}} (Checked {{checked}})",
+  "description": "Echo Spot vs Echo Dot vs Echo Dot Max in the UK: alarm clock screen, sound and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): for a bedside table, the Echo Spot ({{p:B0C2GGRBZR}}) wins: it's a smart alarm clock with a small screen for the time and weather. For music in a kitchen or living room, the Echo Dot ({{p:B0GMKJ3T9X}}) or the louder Echo Dot Max ({{p:B0DKLH4NPS}}). The older Echo Dot (5th gen) is the cheapest at {{p:B09B96TG33}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Echo Spot | Echo Dot (newest) | Echo Dot Max |\n|---|---|---|---|\n| Screen | Small screen (clock, weather) | No | No |\n| Best for | Bedside | Any room | Room-filling sound |\n| Amazon UK today | {{p:B0C2GGRBZR}} | {{p:B0GMKJ3T9X}} | {{p:B0DKLH4NPS}} |\n\n## Which to buy\n\n- **Best bedside:** Amazon Echo Spot ({{p:B0C2GGRBZR}}).\n- **Best all-rounder:** Amazon Echo Dot (newest gen) ({{p:B0GMKJ3T9X}}).\n- **Best sound:** Amazon Echo Dot Max (newest gen) ({{p:B0DKLH4NPS}}).\n- **Cheapest:** Amazon Echo Dot (5th Gen) ({{p:B09B96TG33}}).\n\n### Is the Echo Spot better than the Echo Dot?\n\nFor a bedroom, yes, because of the clock screen. For music, the Echo Dot Max sounds better.\n\n### Echo Dot vs Echo Dot Max?\n\nSee [Echo Dot vs Echo Dot Max](/guides/echo-dot-vs-echo-dot-max-uk/).\n\nSee also: [Echo Spot deals](/guides/echo-spot-deals-uk/), [Echo Dot deals](/guides/echo-dot-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Echo Spot",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0C2GGRBZR",
+      "verdict": "Best bedside",
+      "verdictLevel": "great",
+      "note": "Smart alarm clock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot (newest gen)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMKJ3T9X",
+      "verdict": "Best all-rounder",
+      "verdictLevel": "good",
+      "note": "Compact speaker. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot Max (newest gen)",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0DKLH4NPS",
+      "verdict": "Best sound",
+      "verdictLevel": "good",
+      "note": "Room-filling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Dot (5th Gen)",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B09B96TG33",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "Previous model. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "kindle-colorsoft-vs-kindle-paperwhite-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Kindle Colorsoft vs Kindle Paperwhite (UK): is colour worth it?",
+  "seoTitle": "Kindle Colorsoft vs Paperwhite UK: {{p:B0CX8MQF7R}} vs {{p:B0CFPXBJ9Y}} (Checked {{checked}})",
+  "description": "Kindle Colorsoft vs Kindle Paperwhite in the UK: colour screen, price and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): for novels, the Kindle Paperwhite ({{p:B0CFPXBJ9Y}}, 2024 model) is the better buy. The Kindle Colorsoft ({{p:B0CX8MQF7R}}, 2024 model) is worth the extra only if you read comics, cookbooks or kids' books where colour matters; the newest-generation Colorsoft is {{p:B0GV642G9D}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Kindle Colorsoft (2024) | Kindle Paperwhite (2024) |\n|---|---|---|\n| Screen | 7\" colour | 7\" black and white, glare-free |\n| Storage | 16GB | 16GB |\n| Amazon UK today | {{p:B0CX8MQF7R}} | {{p:B0CFPXBJ9Y}} |\n\n## Which to buy\n\n- **Best for most readers:** Amazon Kindle Paperwhite (2024, 16GB) ({{p:B0CFPXBJ9Y}}).\n- **For comics and cookbooks:** Amazon Kindle Colorsoft (2024, 16GB) ({{p:B0CX8MQF7R}}).\n- **Premium:** Amazon Kindle Paperwhite Signature Edition (2024, 32GB) ({{p:B0CFPN47NY}}).\n- **Newest colour Kindle:** Amazon Kindle Colorsoft (newest gen) ({{p:B0GV642G9D}}).\n\n### Is the Kindle Colorsoft worth it over the Paperwhite?\n\nOnly for colour content. For text, the Paperwhite is just as good to read on and costs less.\n\n### Which Kindle should I buy?\n\nSee [Kindle vs Kindle Paperwhite](/guides/kindle-vs-kindle-paperwhite/) and [Kindle vs Kindle Colorsoft](/guides/kindle-vs-kindle-colorsoft-uk/).\n\nSee also: [Kindle Colorsoft deals](/guides/kindle-colorsoft-deals-uk/), [Kindle Paperwhite deals](/guides/kindle-paperwhite-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Kindle Paperwhite (2024, 16GB)",
+      "retailer": "Amazon",
+      "price": 89.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPXBJ9Y",
+      "verdict": "Best for most readers",
+      "verdictLevel": "great",
+      "note": "Sharp, glare-free. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Colorsoft (2024, 16GB)",
+      "retailer": "Amazon",
+      "price": 144.99,
+      "url": "https://www.amazon.co.uk/dp/B0CX8MQF7R",
+      "verdict": "For comics and cookbooks",
+      "verdictLevel": "good",
+      "note": "Colour screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Paperwhite Signature Edition (2024, 32GB)",
+      "retailer": "Amazon",
+      "price": 139.99,
+      "url": "https://www.amazon.co.uk/dp/B0CFPN47NY",
+      "verdict": "Premium",
+      "verdictLevel": "good",
+      "note": "Auto-brightness, wireless charging. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Colorsoft (newest gen)",
+      "retailer": "Amazon",
+      "price": 259.99,
+      "url": "https://www.amazon.co.uk/dp/B0GV642G9D",
+      "verdict": "Newest colour Kindle",
+      "verdictLevel": "good",
+      "note": "7\" colour. Amazon price refreshed every morning."
+    }
+  ]
+}

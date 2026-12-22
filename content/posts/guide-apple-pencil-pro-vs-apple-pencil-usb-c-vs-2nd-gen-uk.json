@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "apple-pencil-pro-vs-apple-pencil-usb-c-vs-2nd-gen-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Apple Pencil Pro vs USB-C vs 2nd generation (UK): which one fits your iPad?",
+  "seoTitle": "Apple Pencil Pro vs USB-C vs 2nd Gen UK: From {{p:B0CL7DZXB2}} (Checked {{checked}})",
+  "description": "Apple Pencil Pro vs Apple Pencil (USB-C) vs Apple Pencil 2nd generation in the UK: features, which iPads they work with and today's Amazon prices.",
+  "intro": "**Short answer (checked {{checked}}): check your iPad first: newer iPads work with the Apple Pencil Pro ({{p:B0D3J7CKFR}}) and the Apple Pencil USB-C ({{p:B0CL7DZXB2}}), older iPad Pro and Air models with the 2nd generation ({{p:B0DX253H7T}}). If your iPad supports it, the Pro is the one to get: pressure sensitivity plus squeeze and barrel roll. The USB-C model is the cheapest but has no pressure sensitivity, so it's for notes rather than drawing**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Apple Pencil Pro | Apple Pencil (USB-C) | Apple Pencil (2nd gen) |\n|---|---|---|---|\n| Pressure sensitivity | Yes | No | Yes |\n| Extras | Squeeze, barrel roll, haptics, Find My | Hover on supported iPads | Double-tap |\n| Charging | Magnetic, wireless | USB-C cable | Magnetic, wireless |\n| Amazon UK today | {{p:B0D3J7CKFR}} | {{p:B0CL7DZXB2}} | {{p:B0DX253H7T}} |\n\n## Which to buy\n\n- **Best if your iPad supports it:** Apple Pencil Pro ({{p:B0D3J7CKFR}}).\n- **Cheapest:** Apple Pencil (USB-C) ({{p:B0CL7DZXB2}}).\n- **For older iPad Pro and Air:** Apple Pencil (2nd generation) ({{p:B0DX253H7T}}).\n- **Alternative for school:** Logitech Crayon (USB-C) ({{p:B07W7L3HJP}}).\n\n### Which Apple Pencil works with my iPad?\n\nIt depends on the model: check Settings → General → About for your iPad's model name, then Apple's compatibility list. The Pro and USB-C models suit recent iPads; the 2nd generation suits older iPad Pro and iPad Air models.\n\n### Is the Apple Pencil USB-C good for drawing?\n\nNot really: without pressure sensitivity, lines don't get thicker as you press. It's fine for notes and marking up.\n\n### Is the Apple Pencil Pro worth it?\n\nIf your iPad supports it and you draw or annotate a lot, yes. For occasional notes, the USB-C Pencil saves money.\n\nSee also: [Apple Pencil deals](/guides/apple-pencil-deals-uk/), [Apple Pencil Pro deals](/guides/apple-pencil-pro-deals-uk/), [Apple Pencil vs Logitech Crayon](/guides/apple-pencil-vs-logitech-crayon-uk/).",
+  "deals": [
+    {
+      "name": "Apple Pencil Pro",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D3J7CKFR",
+      "verdict": "Best if your iPad supports it",
+      "verdictLevel": "great",
+      "note": "Squeeze, barrel roll, Find My. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "retailer": "Amazon",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0CL7DZXB2",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "No pressure sensitivity. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Pencil (2nd generation)",
+      "retailer": "Amazon",
+      "price": 129,
+      "url": "https://www.amazon.co.uk/dp/B0DX253H7T",
+      "verdict": "For older iPad Pro and Air",
+      "verdictLevel": "good",
+      "note": "Check compatibility. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Logitech Crayon (USB-C)",
+      "retailer": "Amazon",
+      "price": 71.65,
+      "url": "https://www.amazon.co.uk/dp/B07W7L3HJP",
+      "verdict": "Alternative for school",
+      "verdictLevel": "good",
+      "note": "Works with iPads with USB-C. Amazon price refreshed every morning."
+    }
+  ]
+}

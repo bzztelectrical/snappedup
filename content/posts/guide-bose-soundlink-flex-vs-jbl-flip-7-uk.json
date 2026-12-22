@@ -1,0 +1,34 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "bose-soundlink-flex-vs-jbl-flip-7-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Bose SoundLink Flex vs JBL Flip 7 (UK): which portable speaker?",
+  "seoTitle": "Bose SoundLink Flex vs JBL Flip 7 UK: {{p:B0D6WB7BV6}} vs {{p:B0DXKMXPXW}} (Checked {{checked}})",
+  "description": "Bose SoundLink Flex (2nd gen) vs JBL Flip 7 in the UK: sound, battery, toughness and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): the JBL Flip 7 ({{p:B0DXKMXPXW}}) is cheaper today, louder with more bass, and rated IP68 with up to 16 hours of playtime. The Bose SoundLink Flex ({{p:B0D6WB7BV6}}) is smaller and lighter with clearer vocals; pick it for travel and the Flip 7 for parties**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Bose SoundLink Flex (2nd gen) | JBL Flip 7 |\n|---|---|---|\n| Water/dust | IP67 | IP68 |\n| Battery (maker) | About 12 hours | Up to 16 hours |\n| Best for | Travel, clear vocals | Louder, more bass |\n| Amazon UK today | {{p:B0D6WB7BV6}} | {{p:B0DXKMXPXW}} |\n\n## Which to buy\n\n- **Louder, cheaper:** JBL Flip 7 ({{p:B0DXKMXPXW}}).\n- **Lighter, clearer:** Bose SoundLink Flex (2nd Gen) ({{p:B0D6WB7BV6}}).\n\n### Which is louder, Bose Flex or JBL Flip 7?\n\nThe JBL Flip 7, with noticeably more bass.\n\n### Which is more waterproof?\n\nBoth survive a dunk; the Flip 7's IP68 rating is a step above the Flex's IP67.\n\nSee also: [Bose SoundLink Flex deals](/guides/bose-soundlink-flex-deals-uk/), [JBL Flip 7 deals](/guides/jbl-flip-7-deals-uk/), [Bluetooth speaker deals](/guides/bluetooth-speaker-deals-uk/).",
+  "deals": [
+    {
+      "name": "JBL Flip 7",
+      "retailer": "Amazon",
+      "price": 82.9,
+      "url": "https://www.amazon.co.uk/dp/B0DXKMXPXW",
+      "verdict": "Louder, cheaper",
+      "verdictLevel": "great",
+      "note": "IP68, 16 hours. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bose SoundLink Flex (2nd Gen)",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0D6WB7BV6",
+      "verdict": "Lighter, clearer",
+      "verdictLevel": "good",
+      "note": "IP67, floats. Amazon price refreshed every morning."
+    }
+  ]
+}

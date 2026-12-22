@@ -1,127 +1,85 @@
 [
  {
-  "out": "static/pins/kindle-scribe-colorsoft-vs-remarkable-paper-pro-uk.jpg",
+  "out": "static/pins/apple-pencil-pro-vs-apple-pencil-usb-c-vs-2nd-gen-uk.jpg",
   "kicker": "COMPARED",
-  "title": "Kindle Scribe Colorsoft vs reMarkable Paper Pro (UK)",
+  "title": "Apple Pencil Pro vs USB-C vs 2nd generation (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "KINDLE",
-   "SCRIBE",
-   "COLORSOFT"
+   "APPLE",
+   "PENCIL",
+   "PRO"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/amazon-kids-tablet-8-vs-11-uk.jpg",
+  "out": "static/pins/bose-soundlink-flex-vs-jbl-flip-7-uk.jpg",
   "kicker": "COMPARED",
-  "title": "Amazon Kids Tablet 8 vs 11 (UK)",
+  "title": "Bose SoundLink Flex vs JBL Flip 7 (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "AMAZON",
-   "KIDS",
-   "TABLET"
+   "BOSE",
+   "SOUNDLINK",
+   "FLEX"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/echo-show-5-vs-8-vs-11-uk.jpg",
+  "out": "static/pins/echo-spot-vs-echo-dot-uk.jpg",
   "kicker": "COMPARED",
-  "title": "Echo Show 5 vs 8 vs 11 (UK)",
+  "title": "Echo Spot vs Echo Dot vs Echo Dot Max (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
    "ECHO",
-   "SHOW",
-   "5"
+   "SPOT",
+   "VS"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/fire-tv-cube-vs-fire-tv-stick-4k-max-uk.jpg",
+  "out": "static/pins/kindle-colorsoft-vs-kindle-paperwhite-uk.jpg",
   "kicker": "COMPARED",
-  "title": "Fire TV Cube vs Fire TV Stick 4K Max (UK)",
+  "title": "Kindle Colorsoft vs Kindle Paperwhite (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "FIRE",
-   "TV",
-   "CUBE"
+   "KINDLE",
+   "COLORSOFT",
+   "VS"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/jbl-go-4-vs-clip-5-uk.jpg",
+  "out": "static/pins/garmin-forerunner-55-vs-165-uk.jpg",
   "kicker": "COMPARED",
-  "title": "JBL Go 4 vs JBL Clip 5 (UK)",
+  "title": "Garmin Forerunner 55 vs 165 (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "JBL",
-   "GO",
-   "4"
+   "GARMIN",
+   "FORERUNNER",
+   "55"
   ],
   "size": 96
  },
  {
-  "out": "static/pins/sennheiser-momentum-4-vs-sony-wh-1000xm5-uk.jpg",
+  "out": "static/pins/dualsense-edge-vs-dualsense-uk.jpg",
   "kicker": "COMPARED",
-  "title": "Sennheiser Momentum 4 vs Sony WH-1000XM5 (UK)",
+  "title": "DualSense Edge vs DualSense (UK)",
   "sub": "Which one to buy?",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "SENNHEISER",
-   "MOMENTUM",
-   "4"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/yankee-candle-gift-set-deals-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Yankee Candle gift sets UK",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "YANKEE",
-   "CANDLE",
-   "GIFT"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/molton-brown-gift-set-deals-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Molton Brown gift sets UK",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "MOLTON",
-   "BROWN",
-   "GIFT"
-  ],
-  "size": 96
- },
- {
-  "out": "static/pins/brio-train-set-deals-uk.jpg",
-  "kicker": "TODAY'S AMAZON PRICES",
-  "title": "BRIO train sets UK",
-  "sub": "Prices checked every morning",
-  "foot": "Amazon prices checked daily",
-  "imgs": [],
-  "big": [
-   "BRIO",
-   "TRAIN",
-   "SETS"
+   "DUALSENSE",
+   "EDGE",
+   "VS"
   ],
   "size": 96
  }

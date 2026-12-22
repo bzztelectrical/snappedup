@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "dualsense-edge-vs-dualsense-uk",
+  "tags": [
+    "gaming"
+  ],
+  "title": "DualSense Edge vs DualSense (UK): is the Edge worth three times the price?",
+  "seoTitle": "DualSense Edge vs DualSense UK: {{p:B0HL8TWPPR}} vs {{p:B094WLFGD3}} (Checked {{checked}})",
+  "description": "PS5 DualSense Edge vs standard DualSense in the UK: back buttons, swappable sticks and today's Amazon prices.",
+  "intro": "**Short answer (checked {{checked}}): for most players, the standard DualSense ({{p:B094WLFGD3}}) is plenty. The DualSense Edge ({{p:B0HL8TWPPR}}) adds back buttons, adjustable trigger stops and replaceable stick modules, which matter if you play competitive shooters or want sticks you can replace when they drift**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | DualSense Edge | DualSense |\n|---|---|---|\n| Back buttons | Yes (swappable) | No |\n| Trigger stops | Adjustable | No |\n| Replaceable sticks | Yes (modules) | No |\n| Amazon UK today | {{p:B0HL8TWPPR}} | {{p:B094WLFGD3}} |\n\n## Which to buy\n\n- **For competitive players:** PlayStation DualSense Edge ({{p:B0HL8TWPPR}}).\n- **Best for most:** PlayStation DualSense (Midnight Black) ({{p:B094WLFGD3}}).\n- **Cheaper colour:** PlayStation DualSense (Cosmic Red) ({{p:B094WRT8PD}}).\n\n### Is the DualSense Edge worth it?\n\nOnly if you'll use the back buttons and trigger stops; otherwise the standard DualSense does everything else.\n\n### Does the DualSense Edge last longer?\n\nIts stick modules can be replaced, which helps if you get stick drift.\n\nSee also: [DualSense Edge deals](/guides/dualsense-edge-deals-uk/), [DualSense controller deals](/guides/dualsense-controller-deals-uk/), [PS5 accessories](/guides/ps5-accessories-uk/).",
+  "deals": [
+    {
+      "name": "PlayStation DualSense Edge",
+      "retailer": "Amazon",
+      "price": 169.99,
+      "url": "https://www.amazon.co.uk/dp/B0HL8TWPPR",
+      "verdict": "For competitive players",
+      "verdictLevel": "good",
+      "note": "Back buttons, swappable sticks. Amazon price refreshed every morning."
+    },
+    {
+      "name": "PlayStation DualSense (Midnight Black)",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B094WLFGD3",
+      "verdict": "Best for most",
+      "verdictLevel": "great",
+      "note": "The standard pad. Amazon price refreshed every morning."
+    },
+    {
+      "name": "PlayStation DualSense (Cosmic Red)",
+      "retailer": "Amazon",
+      "price": 53.99,
+      "url": "https://www.amazon.co.uk/dp/B094WRT8PD",
+      "verdict": "Cheaper colour",
+      "verdictLevel": "good",
+      "note": "Same controller. Amazon price refreshed every morning."
+    }
+  ]
+}

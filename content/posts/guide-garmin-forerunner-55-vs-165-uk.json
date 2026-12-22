@@ -1,0 +1,44 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "garmin-forerunner-55-vs-165-uk",
+  "tags": [
+    "tech",
+    "fitness"
+  ],
+  "title": "Garmin Forerunner 55 vs 165 (UK): which running watch?",
+  "seoTitle": "Garmin Forerunner 55 vs 165 UK: {{p:B0953X73TP}} vs {{p:B0CT3SGHXL}} (Checked {{checked}})",
+  "description": "Garmin Forerunner 55 vs Forerunner 165 in the UK: screen, features and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): the Forerunner 165 ({{p:B0CT3SGHXL}}) is worth the extra over the Forerunner 55 ({{p:B0953X73TP}}) for most runners: a bright AMOLED touchscreen and newer training features. The 55 is the budget pick: simple, with long battery life and the same core GPS running tracking**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Forerunner 55 | Forerunner 165 |\n|---|---|---|\n| Screen | Always-on colour (not AMOLED), buttons | AMOLED touchscreen + buttons |\n| Music version | No | Yes (Forerunner 165 Music) |\n| Amazon UK today | {{p:B0953X73TP}} | {{p:B0CT3SGHXL}} |\n\n## Which to buy\n\n- **Best for most:** Garmin Forerunner 165 ({{p:B0CT3SGHXL}}).\n- **Budget:** Garmin Forerunner 55 ({{p:B0953X73TP}}).\n- **Music on your wrist:** Garmin Forerunner 165 Music ({{p:B0CWB662HK}}).\n\n### Is the Forerunner 165 worth it over the 55?\n\nYes if you'll use the screen and training features; the 55 is enough for simple GPS runs.\n\n### Forerunner 70 vs 165 vs 265?\n\nSee [Garmin Forerunner 70 vs 165 vs 265](/guides/garmin-forerunner-70-vs-165-vs-265-uk/).\n\nSee also: [Garmin Forerunner deals](/guides/garmin-forerunner-deals-uk/), [Garmin Forerunner 165 deals](/guides/garmin-forerunner-165-deals-uk/), [Garmin deals](/guides/garmin-deals-uk/).",
+  "deals": [
+    {
+      "name": "Garmin Forerunner 165",
+      "retailer": "Amazon",
+      "price": 147.98,
+      "url": "https://www.amazon.co.uk/dp/B0CT3SGHXL",
+      "verdict": "Best for most",
+      "verdictLevel": "great",
+      "note": "AMOLED touchscreen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin Forerunner 55",
+      "retailer": "Amazon",
+      "price": 103.99,
+      "url": "https://www.amazon.co.uk/dp/B0953X73TP",
+      "verdict": "Budget",
+      "verdictLevel": "good",
+      "note": "Simple and light. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Garmin Forerunner 165 Music",
+      "retailer": "Amazon",
+      "price": 215.89,
+      "url": "https://www.amazon.co.uk/dp/B0CWB662HK",
+      "verdict": "Music on your wrist",
+      "verdictLevel": "good",
+      "note": "Stores music. Amazon price refreshed every morning."
+    }
+  ]
+}
