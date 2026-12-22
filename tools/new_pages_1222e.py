@@ -24,7 +24,7 @@ cmp("fire-tv-stick-4k-plus-vs-4k-max-uk", "Fire TV Stick 4K Plus vs 4K Max (UK):
     "Fire TV Stick 4K Plus vs 4K Max UK: {{p:B0F7ZFCZNL}} vs {{p:B0CW4BT33G}} (Checked {{checked}})",
     "Amazon Fire TV Stick 4K Plus vs 4K Max in the UK: picture, speed and today's Amazon prices side by side.",
     f"both stream in 4K with Dolby Vision and Dolby Atmos. The 4K Plus ({P('B0F7ZFCZNL')}) is the better value for most TVs; the 4K Max ({P('B0CW4BT33G')}) is faster with Wi-Fi 6E, so it's worth it if your Wi-Fi is busy or you want the snappiest menus. The cheapest 4K option is the 4K Select at {P('B0CN41YQKQ')}",
-    [["", "Fire TV Stick 4K Plus", "Fire TV Stick 4K Max"], ["4K, Dolby Vision, Atmos", "Yes", "Yes"], ["Wi-Fi", "Wi-Fi 6", "Wi-Fi 6E"], ["Amazon UK today", P('B0F7ZFCZNL'), P('B0CW4BT33G')]],
+    [["", "Fire TV Stick 4K Plus", "Fire TV Stick 4K Max"], ["4K, Dolby Vision, Atmos", "Yes", "Yes"], ["Wi-Fi", "See the Amazon listing", "Wi-Fi 6E"], ["Amazon UK today", P('B0F7ZFCZNL'), P('B0CW4BT33G')]],
     [("Amazon Fire TV Stick 4K Plus", "B0F7ZFCZNL", "Best value", "great", "Dolby Vision and Atmos."), ("Amazon Fire TV Stick 4K Max (newest gen)", "B0CW4BT33G", "Fastest", "good", "Wi-Fi 6E."), ("Amazon Fire TV Stick 4K Select", "B0CN41YQKQ", "Cheapest 4K", "good", "Basic 4K.")],
     [("Which Fire TV Stick should I buy?", "The 4K Plus for most people; the 4K Max if you want the fastest one. See also [Fire TV Stick HD vs 4K vs 4K Max](/guides/fire-tv-stick-hd-vs-4k-vs-4k-max-uk/)."),
      ("Is the Fire TV Cube better?", "See [Fire TV Cube vs Fire TV Stick 4K Max](/guides/fire-tv-cube-vs-fire-tv-stick-4k-max-uk/).")],
