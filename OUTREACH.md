@@ -83,3 +83,9 @@ Sent from hello@ as "Kyle, founder of Snapped Up", subject "Data: 59% of Amazon'
 - newsdesk@nottinghampostgroup.co.uk (Nottingham Post, media.info; may be outdated)
 - editorial@moneymagpie.com (MoneyMagpie press/PR, contact page)
 Follow up: check hello@ replies/bounces daily; no chasing emails without owner yes. Next study: Boxing Day real vs fake discounts (27 Dec).
+
+## 27 Dec study pitch: "Boxing Day vs Black Friday: are the Boxing Day deals real?" (DRAFT, owner yes needed before sending)
+Data: re-run `python3 tools/bf_vs_boxing_1221.py` on 27 Dec morning (Black Friday-week prices we listed vs Boxing Day prices); 21 Dec preview: 33 Amazon products, 58% dearer than Black Friday week (avg +22%), 18% same, 24% cheaper; toys up most (LEGO Duplo, Yoto, Magna-Tiles +25-58%). Page: /guides/boxing-day-vs-black-friday-prices-uk/ (updates itself).
+List (10): news@moneysavingexpert.com, news@cityam.com, newsdesk@men-news.co.uk, webhomepage@mirror.co.uk, newsdesk@birminghammail.net, newsdesk@nottinghampostgroup.co.uk, editorial@moneymagpie.com (all pitched the 20 Dec study, no replies yet), + 3 new: consumer/money desks at the Daily Express, The Sun and the Evening Standard (find published desk addresses on 26 Dec; never guess an address).
+Subject: Data: most "Boxing Day deals" on Amazon cost more than on Black Friday
+Body (sign "Kyle, founder of Snapped Up", remove Gmail signature): We tracked the Amazon UK price of the products we listed in Black Friday week and checked them again on Boxing Day. [X]% cost more than in Black Friday week (on average [Y]% more), [Z]% were the same and only [W]% were cheaper. Biggest rises: [3 examples]. Biggest real drops: [3 examples]. Full table and method: https://snappedupdeals.co.uk/guides/boxing-day-vs-black-friday-prices-uk/ . Happy to send the raw data or comment. Kyle, founder of Snapped Up
