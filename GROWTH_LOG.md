@@ -813,3 +813,45 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - PULSE 12:45: 6 sweep pages (comparisons) + 29 links + 6 pins; Bing 12 (incl. /lowest-prices-today/ and 5 heating pages). TRENDS 12:31: "uk winter weather charts snow" → heating pages resubmitted; rest news (Xbox outage, tax, cricket). ChatGPT visits 59 (up), click-through 16.2% (up); PerplexityBot crawl down 55% (watch; visits steady); Googlebot 16.
 - PULSE 16:45: 4 sweep pages; Bing 8 (42 today); 4 pins. TRENDS 16:31: Zelda movie → zelda-games-deals-uk, GTA VI → gta-6-ps5-price-uk, darts (Justin Hood) → darts page, Avengers → lego-marvel (all re-sent to Bing); rest news. Google: position 48.6 → 40.3, sitemap-top read (250). Bing indexed 73 → 80, backlinks 3 → 4. Claude-User 14, Applebot 149 (both up). ChatGPT visits 59 → 48 with reads up (12.6% click-through): watch at 21:31.
 - 20:26 owner parked US/Canada (OneLink needs separate US/CA Associates accounts; US real traffic ~50 page views/day). Notes in STRATEGY.md → US / CANADA.
+
+## 22 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and WebFetch to Google autocomplete was refused, so no Bing URL submission, no GSC indexing, no Cloudflare / Bing AI Performance numbers, no autocomplete and no live /api/amz checks. Every price comes from data/amz-prices.json dated 21-22 Dec (scripts assert the dates). Demand signal tonight: Argos Top Toys 2026 list + Retail Times "top 10 gifts Brits are buying" (via web search).
+- **Families added (19, tools/model_pages.py):** jellycat (7 products), minecraft (10, LEGO excluded: own page), bluey (9), peppa-pig (5), harry-potter (8), turtle-beach (3), spidey (5), kpop-demon-hunters (7), toy-story (7), drone (6, cheap no-name drones dropped as price outliers), hot-water-bottle (4), electric-heater (9), kettle (7), toaster (4), photo-printer (5), backpack (5), levoit-air-purifier (3), huawei-watch (3), xgimi-projector (3) (all -deals-uk). New per-family BAD overrides (OVR) so "cover" (hot water bottles), "filter" (Levoit), "band"/"case" (Huawei), "stand" (XGIMI) and "for Xbox/PS5" (Turtle Beach) don't throw out the products themselves. Dropped Armani (only US-size "4.2 oz" listings). 21 parent links (link_model_pages.py).
+- **Fix:** family pages are rewritten every run, so hand-added links on them vanished. model_pages.py now links back from each family page to up to 6 hand-built -deals-uk pages that link to it (BACK map). Also fixed the product-deals-uk index showing a raw {{until}} token for the Audible page, and an unrendered {{p:}} token in a deal note on best-christmas-gifts-for-wife-2026.
+- **Hand-built model pages (7, tools/new_pages_1222e.py):** delonghi-magnifica (S £299.99 → Plus £687.99, 5 models), sage-barista-express (Impress £589, Express £629, Bambino alternatives), samsung-galaxy-watch-8 (£188.95, 44mm £219, Classic 46mm £286), ghd-chronos (£203.15 white, Max gift set £192, Platinum+ £186.99), dji-neo-2 (£209, Fly More £289), dji-mini-5-pro (RC 2 bundle £865, Mini 4 Pro £589), shark-stratos (Pet Pro £269, IZ400UK £389). 19 parent links (tools/link_new_1222e.py). Rejected: Steam Deck OLED £839.99 (reseller), Pixel 10 £399 (implausible vs RRP), LEGO Millennium Falcon German import listing, Stanley Quencher (stanley-cup page already covers it).
+- **Landers refreshed (2, slugs and titles unchanged; Oral-B keeps its Test A title):** ps5-black-friday-deals-2026 (DualSense Cosmic Red fell £53.99 → £37.67, so it now leads the short answer as today's best PS5 deal; card prices synced; new FAQs "Is there a PS5 console deal on Amazon UK right now?", "What should I buy for a new PS5?", "cheapest PS5 game worth buying"; links to Minecraft + Turtle Beach families), oral-b-black-friday-deals-2026 (short answer adds iO9 Christmas edition and iO Kids Stitch; FAQs "best Oral-B deal right now", "which Oral-B is best for kids").
+- **Hot:** Argos Top Toys 2026 (KPop Demon Hunters Golden dolls, Toy Story 5 Bullseye, Ready Pedal Peppa, Toniebox Lite, LEGO Donkey Kong Arcade, Hot Wheels T-Rex Garage, Little Live Pets dragon, Primal Hatch Megalodon); Retail Times top 10 (building sets, spirits, consoles/GTA 6, cosy gifts, fragrance, LED face masks, karaoke). KPop/Toy Story/Peppa now have family pages; the rest are tracked from tomorrow.
+- **Tracking:** +53 queries (Argos list, LED face mask, variants of tonight's 19 families and 7 model pages): ~2,340 keys, inside ~3,500.
+- **Build:** 758 posts, check "No errors", Cloudflare Pages check success (ec3792a).
+- **Judge by:** /src/chatgpt/ page views/day and ChatGPT click-through (22 Dec pulse 12.6-16.2%) plus Amazon clicks per real UK visitor (~0.2); 3-day rule from the Bing submission date.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: "Got a <console/device> for Christmas?" setup + first-buys pages for 25-27 Dec (PS5, Switch 2, iPad, Kindle, Apple Watch) linking to the model pages: that's the question people will ask ChatGPT on Christmas Day; (2) Google + AI: category families (kettle, toaster, heater, hot water bottle) are evergreen, so add the next 10 categories (air purifier, dehumidifier sizes, electric blanket, slow cooker, microwave, vacuum by type) once tracking returns 3+ products; (3) Everywhere else: Pinterest batch 3 (start 31 Dec) should lead with the new toy families (Jellycat, Bluey, KPop, Toy Story) for "spend your Christmas money" pins.
+- **BING LIST for the morning run (new first, then refreshed; 28 URLs):**
+  - https://snappedupdeals.co.uk/guides/delonghi-magnifica-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sage-barista-express-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-galaxy-watch-8-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ghd-chronos-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dji-neo-2-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dji-mini-5-pro-deals-uk/
+  - https://snappedupdeals.co.uk/guides/shark-stratos-deals-uk/
+  - https://snappedupdeals.co.uk/guides/jellycat-deals-uk/
+  - https://snappedupdeals.co.uk/guides/minecraft-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bluey-deals-uk/
+  - https://snappedupdeals.co.uk/guides/peppa-pig-deals-uk/
+  - https://snappedupdeals.co.uk/guides/harry-potter-deals-uk/
+  - https://snappedupdeals.co.uk/guides/turtle-beach-deals-uk/
+  - https://snappedupdeals.co.uk/guides/spidey-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kpop-demon-hunters-deals-uk/
+  - https://snappedupdeals.co.uk/guides/toy-story-deals-uk/
+  - https://snappedupdeals.co.uk/guides/drone-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hot-water-bottle-deals-uk/
+  - https://snappedupdeals.co.uk/guides/electric-heater-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kettle-deals-uk/
+  - https://snappedupdeals.co.uk/guides/toaster-deals-uk/
+  - https://snappedupdeals.co.uk/guides/photo-printer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/backpack-deals-uk/
+  - https://snappedupdeals.co.uk/guides/levoit-air-purifier-deals-uk/
+  - https://snappedupdeals.co.uk/guides/huawei-watch-deals-uk/
+  - https://snappedupdeals.co.uk/guides/xgimi-projector-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ps5-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/oral-b-black-friday-deals-2026/
+- **GOOGLE INDEXING for the morning run (5):** ps5-black-friday-deals-2026, delonghi-magnifica-deals-uk, samsung-galaxy-watch-8-deals-uk, kpop-demon-hunters-deals-uk, electric-heater-deals-uk.
