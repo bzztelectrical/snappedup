@@ -1,0 +1,9 @@
+const SL=__SLUGS__.map(s=>new Set(s.split('-')));
+const STOP=new Set('uk deals deal best cheap cheapest sale sales 2026 2027 the a an for and of in on to with price prices discount offers offer buy amazon co today black friday'.split(' '));
+const BAD=/canada|australia|\bnz\b|near me|reddit|usa|\bus\b|ireland|india|dubai|africa|kenya|bangladesh|nepal|philippines|pakistan|nigeria|ghana|malaysia|singapore|bd\b|walmart|target|best buy|costco|meaning|history|lyrics|recipe|tsunami|football|cricket|\btest\b|film|movie|episode|wiki|login|sign in|customer service|phone number|jobs?\b|hours|opening|tickets?|cast|net worth|\bage\b|wife|husband|died|death|news|stock|share price|weather|not working|not turning|how to|reset|charger|manual|setup|app\b|apk/;
+const INTENT=/deal|sale|best|cheap|price|boxing day|\bvs\b|gift|for (kids|men|women|him|her|dad|mum|mom|teen|boys|girls|toddlers|babies)|bundle|under £?\d|worth it|which|offers|discount|black friday|january|set\b/;
+const sc={},sd={};
+for(const [seed,lst] of Object.entries(window.__sug)){if(!Array.isArray(lst))continue;lst.forEach((s,i)=>{s=s.toLowerCase().trim();if(BAD.test(s)||!INTENT.test(s))return;sc[s]=(sc[s]||0)+10-i;sd[s]=seed;});}
+const cov=s=>{const t=(s.match(/[a-z0-9]+/g)||[]).filter(w=>!STOP.has(w)&&w.length>1);if(!t.length)return true;return SL.some(st=>t.every(w=>st.has(w)));};
+const g=Object.entries(sc).filter(([s])=>!cov(s)).sort((a,b)=>b[1]-a[1]);
+const __t=Object.keys(sc).length+' intent; '+g.length+' gaps\n'+g.slice(0,250).map(([s,v])=>v+' | '+s+' | '+sd[s]).join('\n');const pre=document.createElement('pre');pre.textContent=__t;document.body.textContent='';document.body.appendChild(pre);'ok '+g.length
