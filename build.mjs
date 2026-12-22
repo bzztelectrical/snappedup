@@ -1201,7 +1201,8 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
           const isGuide = f.includes(path.sep + "guides" + path.sep), slugNow = path.basename(path.dirname(f));
           let t2 = t.replace(/<article class="deal"([^>]*)>((?:(?!<\/article>)[\s\S])*?)Take me to the deal<span/g, (m, at, mid) => { const a = (mid.match(/<!--PH:([A-Z0-9]{10})-->/) || [])[1]; const v = saveOf(bySlug.get(a)); return v ? `<article class="deal"${at}>${mid}Take me to the deal · save ${money(v)}<span` : m; });
           // 22 Dec 21:31: moved to the end of the article (was mid-page before the answer/FAQ) and same-brand only: ChatGPT visits fell after it went live.
-          if (isGuide && t2.includes('<aside class="how-we-check">')) t2 = t2.replace('<aside class="how-we-check">', (/^(boxing-day|amazon-boxing-day|january-sales)/.test(slugNow) ? lowsBox() : "") + dropsBox(new Set(bset.keys()), true) + '<aside class="how-we-check">');
+          // 22 Dec 23:13 owner: "put it back where it was and see what happens" → mid-page again (after the product cards), brand or sitewide fallback.
+          if (isGuide && t2.includes('<div class="amz-more">')) t2 = t2.replace('<div class="amz-more">', (/^(boxing-day|amazon-boxing-day|january-sales)/.test(slugNow) ? lowsBox() : "") + dropsBox(new Set(bset.keys())) + '<div class="amz-more">');
           fs.writeFileSync(f, t2.replace("</article>", blinks + "</article>").replace(/<!--QPSUM-->([\s\S]*?)<\/ol>/g, (_, inner) => { // 21 Dec: daily "deal check" on the top picks (owner: content ChatGPT reads must make people click through)
             const ps = [...inner.matchAll(/<!--QPH:([A-Z0-9]{10})-->/g)].map((m) => bySlug.get(m[1])).filter((pp) => pp && pp.hist && pp.hist.length >= 3);
             if (!ps.length) return inner + "</ol>";
