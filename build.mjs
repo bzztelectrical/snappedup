@@ -780,8 +780,8 @@ for (const p of posts) {
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${compareBox(p)}
-  ${(p.__ads = bountyAds(p)).top}
-  ${deals(p.deals, p)}
+  ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
+  ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
   ${stickyAmazon(p.type === "guide" ? p : null)}
   ${p.type === "guide" ? signupBox("post") : ""}
