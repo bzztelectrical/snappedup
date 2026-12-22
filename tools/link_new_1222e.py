@@ -1,13 +1,10 @@
-# 22 Dec evening: parent links for the 7 hand-built model pages.
+# 22 Dec 21:31: sweep batch 4 links.
 import json, re
 L = {
- "delonghi-magnifica-deals-uk": ("De'Longhi Magnifica deals", ["delonghi-coffee-machine-deals-uk", "bean-to-cup-coffee-machine-deals-uk", "boxing-day-coffee-machine-deals-uk"]),
- "sage-barista-express-deals-uk": ("Sage Barista Express deals", ["sage-coffee-machine-deals-uk", "bean-to-cup-coffee-machine-deals-uk", "boxing-day-coffee-machine-deals-uk", "sage-bambino-vs-delonghi-dedica-uk"]),
- "samsung-galaxy-watch-8-deals-uk": ("Samsung Galaxy Watch8 deals", ["samsung-galaxy-watch-deals-uk", "smartwatch-deals-uk"]),
- "ghd-chronos-deals-uk": ("ghd Chronos deals", ["ghd-deals-uk", "hair-straightener-deals-uk"]),
- "dji-neo-2-deals-uk": ("DJI Neo 2 deals", ["dji-deals-uk", "dji-neo-deals-uk", "drone-deals-uk"]),
- "dji-mini-5-pro-deals-uk": ("DJI Mini 5 Pro deals", ["dji-deals-uk", "drone-deals-uk"]),
- "shark-stratos-deals-uk": ("Shark Stratos deals", ["shark-cordless-vacuum-deals-uk", "shark-powerdetect-deals-uk", "boxing-day-vacuum-deals-uk", "shark-vs-dyson-cordless"]),
+ "fire-tv-stick-4k-plus-vs-4k-max-uk": ("Fire TV Stick 4K Plus vs 4K Max", ["fire-tv-stick-deals-uk", "fire-tv-stick-4k-max-deals-uk", "fire-tv-stick-hd-vs-4k-vs-4k-max-uk"]),
+ "powerbeats-pro-2-vs-airpods-pro-3-uk": ("Powerbeats Pro 2 vs AirPods Pro 3", ["powerbeats-pro-2-deals-uk", "airpods-pro-deals-uk", "gifts-for-runners-uk", "beats-deals-uk"]),
+ "mario-kart-world-vs-mario-kart-8-deluxe-uk": ("Mario Kart World vs Mario Kart 8 Deluxe", ["mario-kart-world-deals-uk", "nintendo-switch-2-mario-kart-bundle-deals-uk", "nintendo-switch-2-games-deals-uk", "super-mario-switch-games-deals-uk"]),
+ "toniebox-2-starter-set-deals-uk": ("Toniebox 2 starter sets", ["toniebox-2-deals-uk", "tonies-deals-uk", "yoto-vs-toniebox-uk"]),
 }
 n = 0
 for slug, (text, hosts) in L.items():

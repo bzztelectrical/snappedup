@@ -1,0 +1,58 @@
+[
+ {
+  "out": "static/pins/fire-tv-stick-4k-plus-vs-4k-max-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Fire TV Stick 4K Plus vs 4K Max (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "FIRE",
+   "TV",
+   "STICK"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/powerbeats-pro-2-vs-airpods-pro-3-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Powerbeats Pro 2 vs AirPods Pro 3 (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "POWERBEATS",
+   "PRO",
+   "2"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/mario-kart-world-vs-mario-kart-8-deluxe-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Mario Kart World vs Mario Kart 8 Deluxe (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "MARIO",
+   "KART",
+   "WORLD"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/toniebox-2-starter-set-deals-uk.jpg",
+  "kicker": "TODAY'S AMAZON PRICES",
+  "title": "Toniebox 2 starter sets UK",
+  "sub": "Prices checked every morning",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "TONIEBOX",
+   "2",
+   "STARTER"
+  ],
+  "size": 96
+ }
+]
