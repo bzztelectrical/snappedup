@@ -69,18 +69,28 @@
     {
       "until": "2026-12-24",
       "label": "Amazon",
-      "text": "Amazon Christmas deals",
-      "cta": "See today's Amazon deals",
+      "text": "Christmas deals",
+      "cta": "See today's deals",
       "url": "https://www.amazon.co.uk/deals",
       "browseCta": "Shop every deal",
-      "browseTitle": "Amazon Christmas deals",
+      "browseTitle": "Christmas deals",
       "browseSub": "New deals every day until Christmas"
+    },
+    {
+      "until": "2027-01-04",
+      "label": "Amazon",
+      "text": "Boxing Day deals",
+      "cta": "See today's deals",
+      "url": "https://www.amazon.co.uk/deals",
+      "browseCta": "Shop every deal",
+      "browseTitle": "Boxing Day deals",
+      "browseSub": "Sale prices checked every morning"
     },
     {
       "until": "2099-12-31",
       "label": "Amazon",
-      "text": "Amazon's deals of the day",
-      "cta": "See today's Amazon deals",
+      "text": "Today's deals",
+      "cta": "See today's deals",
       "url": "https://www.amazon.co.uk/deals",
       "browseCta": "Shop today's deals",
       "browseTitle": "Amazon deals of the day",

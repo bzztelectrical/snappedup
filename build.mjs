@@ -424,7 +424,7 @@ ${topBanner}
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span>Snapped&nbsp;Up</a>
-    <a class="nav-cta nav-amz" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank"><span>Amazon deals today →</span></a>
+    <a class="nav-cta nav-amz" href="${esc(AMZ_DEALS)}" rel="sponsored nofollow noopener" target="_blank"><span>Today's best deals →</span></a>
     <nav>
       <a href="/deals/">Daily deals</a>
 ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK)).map((h) => `      <a href="/${h.slug}/">${esc(h.navLabel || h.title)}</a>`).join("\n")}
@@ -438,10 +438,10 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
 <div class="amz-strip"><div class="wrap amz-strip-in">
   <form class="amz-search" action="https://www.amazon.co.uk/s" method="get" target="_blank" rel="sponsored">
     <input type="hidden" name="tag" value="${esc((site.affiliate || {}).amazonTag || "")}">
-    <input type="search" name="k" placeholder="Search Amazon…" aria-label="Search Amazon" required>
-    <button type="submit">Search Amazon</button>
+    <input type="search" name="k" placeholder="Search any product…" aria-label="Search products on Amazon" required>
+    <button type="submit">Find deals</button>
   </form>
-  <a class="xmas-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank"><span class="xd"></span> Free one-day delivery with a Prime free trial →</a>
+  <a class="xmas-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank"><span class="xd"></span> Free one-day delivery with a Prime trial →</a>
 </div></div>
 <script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
@@ -1185,13 +1185,22 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
             const ps = [...inner.matchAll(/<!--QPH:([A-Z0-9]{10})-->/g)].map((m) => bySlug.get(m[1])).filter((pp) => pp && pp.hist && pp.hist.length >= 3);
             if (!ps.length) return inner + "</ol>";
             const day = ps.map((pp) => pp.at).sort().pop(), moved = (pp) => pp.hi > pp.lo * 1.02, lows = ps.filter((pp) => moved(pp) && /Lowest|Below/.test(pp.verdict)).length, ups = ps.filter((pp) => pp.level === "wait").length;
-            const msg = lows ? `${lows} of ${ps.length === 1 ? "these picks" : "these " + ps.length + " picks"} ${lows === 1 ? "is" : "are"} below ${lows === 1 ? "its" : "their"} recent Amazon high` : `none of these is cheaper than usual today`;
-            return `<p class="qp-check"><strong>Snapped Up deal check, ${esc(fmtDate(day))}:</strong> ${msg}${ups ? `; ${ups} ${ups === 1 ? "is" : "are"} above ${ups === 1 ? "its" : "their"} usual price` : ""}. Amazon prices move during the day, so the live price is on the button.</p>` + inner + "</ol>"; })
+            const msg = lows ? `${lows} of ${ps.length === 1 ? "these picks" : "these " + ps.length + " picks"} ${lows === 1 ? "is" : "are"} below ${lows === 1 ? "its" : "their"} recent high` : null;
+            if (!msg) return `<p class="qp-check"><strong>Prices re-checked ${esc(fmtDate(day))}.</strong> They move during the day, so tap through for the live price.</p>` + inner + "</ol>";
+            return `<p class="qp-check"><strong>Snapped Up deal check, ${esc(fmtDate(day))}:</strong> ${msg}. Prices move during the day, so tap through for the live price.</p>` + inner + "</ol>"; })
           .replace(/<!--QPH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || !pp.hist || pp.hist.length < 3) return "";
             const mv = pp.hi > pp.lo * 1.02;
             const lab = !mv ? ["ok", "Steady price"] : /Lowest/.test(pp.verdict) ? ["low", `✓ Lowest we've tracked (high ${gbp(pp.hi)})`] : /Below/.test(pp.verdict) ? ["low", `Below recent high of ${gbp(pp.hi)}`] : pp.level === "wait" ? ["up", `Above usual · low ${gbp(pp.lo)}`] : ["ok", `Usual price · low ${gbp(pp.lo)}`];
             return ` <a class="qp-chk qp-${lab[0]}" href="/price/${pp.slug}/">${lab[1]}</a>`; })
-          .replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); return pp && !f.includes(path.join("price", pp.slug)) ? `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>` : ""; })); } } };
+          .replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || f.includes(path.join("price", pp.slug))) return "";
+            // 22 Dec (owner: "make it more tempting… lure people into clicking"): a true, dated reason to tap, from our own price history.
+            // Swings over 1.6-1.8x are shown without the big number (could be a listing swap rather than a real saving).
+            const h = pp.hist || [], moved = pp.hi > pp.lo * 1.02, prev = h.length >= 2 ? h[h.length - 2][1] : null;
+            let chip = "";
+            if (prev && prev - pp.p >= 1 && (prev - pp.p) / prev >= 0.03 && prev / pp.p <= 1.6) chip = `<p class="deal-save hot">↓ ${gbp(prev - pp.p)} since the day before · now ${gbp(pp.p)}</p>`;
+            else if (moved && h.length >= 3 && pp.p <= pp.lo + 0.005) chip = `<p class="deal-save hot">✓ Lowest price we've tracked · ${gbp(pp.p)}${pp.hi / pp.p <= 1.8 ? ` (was up to ${gbp(pp.hi)})` : ""}</p>`;
+            else if (moved && pp.p <= pp.hi * 0.95 && pp.hi / pp.p <= 1.8) chip = `<p class="deal-save">${gbp(pp.hi - pp.p)} below its recent high · now ${gbp(pp.p)}</p>`;
+            return chip + `<p class="deal-hist"><a href="/price/${pp.slug}/">Price history: lowest ${gbp(pp.lo)} →</a></p>`; })); } } };
   walk(OUT);
 }
 
