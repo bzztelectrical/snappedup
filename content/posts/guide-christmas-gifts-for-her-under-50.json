@@ -1,115 +1,121 @@
 {
   "type": "guide",
   "date": "2026-11-02",
-  "updated": "2026-12-08",
+  "updated": "2026-12-22",
   "slug": "christmas-gifts-for-her-under-50",
   "seoTitle": "Christmas Gifts for Her Under £50 UK 2026: 11 Ideas",
   "tags": [
     "gifts"
   ],
   "title": "Christmas gifts for her under £50: 11 ideas, prices checked today",
-  "description": "Christmas 2026 gifts for her under £50 on Amazon UK, prices checked {{checked}}: Charlotte Tilbury {{d:0}}, Jo Malone {{d:1}}, a {{d:4}} heated throw and more.",
-  "intro": "**Our top Christmas gift for her under £50 this year is the Charlotte Tilbury Mini Pillow Talk Lip Kit at {{d:0}} at Amazon, a big-name beauty present for about £20.** For something cosy, the Carmen heated throw is {{d:4}}, and the Jo Malone cologne discovery set is {{d:1}}.\n\nEvery price below is Amazon's own price on 8 December 2026. Black Friday has ended, so these are today's prices, not sale prices that have since gone back up. Royal Mail's last recommended 2nd Class posting date is Friday 18 December.",
+  "description": "Christmas 2026 gifts for her under £50 on Amazon UK, prices checked {{checked}}: Nespresso Vertuo Pop {{d:0}}, Charlotte Tilbury {{d:1}}, Jo Malone {{d:2}}.",
+  "intro": "**Our top Christmas gift for her under £50 right now is the Nespresso Vertuo Pop at {{d:0}} at Amazon, cheaper than it was on Black Friday.** For beauty, the Charlotte Tilbury Pillow Talk Lip Kit is {{d:1}} and the Jo Malone cologne discovery set {{d:2}}; for something cosy, the Carmen heated throw is {{d:3}}.\n\nEvery price below is Amazon's own price on 22 December 2026 (two from 21 December). Royal Mail's 1st and 2nd Class posting dates have passed, so check the delivery date on each Amazon page before you buy.",
   "deals": [
     {
-      "name": "Charlotte Tilbury Mini Pillow Talk Lip Kit",
+      "name": "Nespresso Vertuo Pop coffee machine",
       "retailer": "Amazon",
-      "price": 21.45,
-      "url": "https://www.amazon.co.uk/s?k=Charlotte+Tilbury+Pillow+Talk",
+      "price": 43.75,
+      "was": 99,
+      "url": "https://www.amazon.co.uk/dp/B0BB7KK5Y6",
+      "verdict": "Big drop",
+      "verdictLevel": "great",
+      "note": "£43.75 at Amazon on 22 December, under its £47 Black Friday price. A compact pod machine for the coffee lover; more in our [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/)."
+    },
+    {
+      "name": "Charlotte Tilbury Pillow Talk Lip Kit (mini lipstick and liner)",
+      "retailer": "Amazon",
+      "price": 24.79,
+      "url": "https://www.amazon.co.uk/dp/B098K19R45",
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "£21.45 at Amazon on 8 December. The famous Pillow Talk lipstick and liner in mini sizes: a big-name beauty present for about £20."
+      "note": "£24.79 at Amazon on 22 December, the same all week. The famous Pillow Talk lipstick and liner in mini sizes: a big-name beauty present for about £25."
     },
     {
       "name": "Jo Malone London Cologne Discovery Collection (travel sizes)",
       "retailer": "Amazon",
-      "price": 29.99,
-      "url": "https://www.amazon.co.uk/s?k=Jo+Malone",
+      "price": 29.3,
+      "url": "https://www.amazon.co.uk/dp/B0BT866B4R",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£29.99 at Amazon on 8 December. Five mini colognes, so she can find her favourite; a luxury name for under £30."
-    },
-    {
-      "name": "Lancôme La Vie Est Belle Eau de Parfum gift set, 30ml",
-      "retailer": "Amazon",
-      "price": 48.3,
-      "url": "https://www.amazon.co.uk/s?k=Lancome+La+Vie+Est+Belle+30ml",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£48.30 at Amazon on 8 December. One of the UK's best-selling perfumes; more in our [perfume gift sets guide](/guides/perfume-gift-sets-black-friday-2026/)."
-    },
-    {
-      "name": "ELEMIS Midnight Glow gift set",
-      "retailer": "Amazon",
-      "price": 44,
-      "url": "https://www.amazon.co.uk/s?k=Elemis+gift+set",
-      "verdict": "Seasonal pick",
-      "verdictLevel": "good",
-      "note": "£44 at Amazon on 8 December. A boxed skincare set that looks far dearer than it is."
+      "note": "£29.30 at Amazon on 22 December. Mini colognes so she can find her favourite: a luxury name for under £30."
     },
     {
       "name": "Carmen Core Fleece Electric Heated Throw",
       "retailer": "Amazon",
       "price": 40,
-      "url": "https://www.amazon.co.uk/s?k=Carmen+C81148+heated+throw",
+      "was": 50,
+      "url": "https://www.amazon.co.uk/dp/B09JSY9FLX",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£40 at Amazon on 22 December, down from £50 last week. Nine heat settings and cheap to run, for cold evenings on the sofa; see [heated throw deals](/guides/heated-throw-deals-uk/)."
+    },
+    {
+      "name": "ELEMIS Midnight Glow gift set",
+      "retailer": "Amazon",
+      "price": 44,
+      "url": "https://www.amazon.co.uk/dp/B0DYPLGSZQ",
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "£40 at Amazon on 8 December. Nine heat settings and cheap to run, for cold evenings on the sofa; see [heated throw deals](/guides/heated-throw-deals-uk/)."
+      "note": "£44 at Amazon on 22 December. A boxed skincare set that looks far dearer than it is."
+    },
+    {
+      "name": "Wavytalk Thermal Brush 38mm (heated round brush)",
+      "retailer": "Amazon",
+      "price": 33.99,
+      "url": "https://www.amazon.co.uk/dp/B0DW7RJ8SZ",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£33.99 at Amazon on 22 December, £6 less than on 8 December. A heated round brush that dries and smooths in one go, for a fraction of a Dyson."
     },
     {
       "name": "Swarovski Attract round pendant necklace",
       "retailer": "Amazon",
       "price": 34.07,
-      "url": "https://www.amazon.co.uk/s?k=Swarovski+necklace",
+      "url": "https://www.amazon.co.uk/dp/B078SCH7SB",
+      "pricedOn": "2026-12-21",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£34.07 at Amazon on 8 December. A simple sparkly pendant in a branded box, easy to wear every day."
-    },
-    {
-      "name": "Wavytalk Thermal Brush 38mm (heated round brush)",
-      "retailer": "Amazon",
-      "price": 39.99,
-      "url": "https://www.amazon.co.uk/dp/B0DW7RJ8SZ",
-      "verdict": "Good gift",
-      "verdictLevel": "good",
-      "note": "£39.99 at Amazon on 8 December. A heated round brush that dries and smooths in one go, for a fraction of a Dyson."
+      "note": "£34.07 at Amazon on 21 December. A simple sparkly pendant in a branded box, easy to wear every day."
     },
     {
       "name": "Le Creuset stoneware mugs, set of 4 (380ml, cream)",
       "retailer": "Amazon",
-      "price": 47.39,
-      "url": "https://www.amazon.co.uk/s?k=Le+Creuset+stoneware+mugs+set+of+4+380ml",
+      "price": 43.25,
+      "url": "https://www.amazon.co.uk/dp/B0H9SP7NJQ",
+      "pricedOn": "2026-12-21",
       "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£47.39 at Amazon on 8 December for four mugs, under £12 each. For the tea drinker who likes nice things."
+      "note": "£43.25 at Amazon on 21 December for four mugs, under £11 each. For the tea drinker who likes nice things."
+    },
+    {
+      "name": "Molton Brown Delicious Rhubarb & Rose Fragrance Layering Set (3 piece)",
+      "retailer": "Amazon",
+      "price": 29.75,
+      "was": 35,
+      "url": "https://www.amazon.co.uk/dp/B0H4LN5FPB",
+      "verdict": "Good price",
+      "verdictLevel": "good",
+      "note": "£29.75 at Amazon on 22 December, down from £35 last week. A boxed Molton Brown trio that's ready to wrap; more in our [Molton Brown deals](/guides/molton-brown-deals-uk/)."
     },
     {
       "name": "SOL DE JANEIRO Jet Set (Cheirosa '40)",
       "retailer": "Amazon",
-      "price": 21,
-      "url": "https://www.amazon.co.uk/s?k=Sol+de+Janeiro",
-      "verdict": "Seasonal pick",
+      "price": 22.5,
+      "was": 28.5,
+      "url": "https://www.amazon.co.uk/dp/B0CZMNGCSB",
+      "verdict": "Good price",
       "verdictLevel": "good",
-      "note": "£21 at Amazon on 8 December. Travel-size body cream, wash and mist in the cult Bum Bum scent."
+      "note": "£22.50 at Amazon on 22 December, down from £28.50. Travel-size body cream, wash and mist in the cult Bum Bum scent."
     },
     {
       "name": "Hotel Chocolat Everything Chocolate box, 18 pieces",
       "retailer": "Amazon",
-      "price": 19.92,
-      "url": "https://www.amazon.co.uk/s?k=Hotel+Chocolat",
-      "verdict": "Good price",
+      "price": 24,
+      "url": "https://www.amazon.co.uk/dp/B0GH8M6471",
+      "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "£19.92 at Amazon on 8 December. A posh chocolate box that's an easy add-on to any present."
-    },
-    {
-      "name": "Molton Brown Discovery Body Care Collection, 10 x 30ml",
-      "retailer": "Amazon",
-      "price": 18.75,
-      "url": "https://www.amazon.co.uk/s?k=Molton+Brown+gift+set",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£18.75 at Amazon on 8 December. Ten mini shower gels and lotions from a brand she'll know."
+      "note": "£24 at Amazon on 22 December. A posh chocolate box that's an easy add-on to any present."
     }
   ],
-  "body": "**More ideas:** our full list of [Christmas gifts for women 2026](/guides/christmas-gifts-for-women-2026/), from a £199 Dyson Supersonic down, with Amazon prices checked daily.\n\n## How to choose a gift for her under £50\n\nUnder £50 is the sweet spot for Christmas presents: enough for something from a brand she knows, but not so much that it's a risk if you're unsure. A few ways to narrow it down:\n\n- **Think about what she already uses.** A gift set from a brand or scent she already wears is a safer bet than something new. If you don't know, a discovery set (like the Jo Malone minis) lets her try several.\n- **Treat over buying more stuff.** For mums, grandmothers and friends who say they have everything, a heated throw, good chocolate or nice mugs tend to go down better than another gadget.\n- **Small but good beats big but cheap.** A £21 Charlotte Tilbury lip kit or a £34 Swarovski pendant will be used more than a £45 bundle of unknown brands.\n- **Keep the gift receipt.** Most big retailers, Amazon included, extend returns over Christmas, so presents bought now can usually be returned in January.\n\n## What's a good price?\n\nBlack Friday has ended, and most beauty sets are back at their normal prices. That's fine for gifts: the picks above are all fair prices today, and luxury minis like the Jo Malone and Charlotte Tilbury kits rarely get discounted much anyway. For a basic heated throw from a known brand, £25–£40 is a fair price, so £40 for the Carmen with nine heat settings is reasonable.\n\n## When to buy\n\nNow, for anything that's popular or limited edition: beauty gift sets and branded chocolate sell out in mid-December and don't come back before Christmas. Royal Mail's last recommended posting dates are Friday 18 December (2nd Class) and Monday 21 December (1st Class); see our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/). If you're not a Prime member, a [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you fast free delivery for the run-up to Christmas. For a present that can't arrive late, an [Audible membership](/guides/audible-free-trial-deals-uk/) can be sent as a gift by email.\n\n## More ideas\n\nOur [perfume gift sets guide](/guides/perfume-gift-sets-black-friday-2026/) covers designer fragrance, and our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) are good for smaller extras. For tiny budgets, try our [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/). Every gift guide is on our [Christmas gift guides](/christmas-gifts/) page.\n\n### What's a good Christmas present for her under £50?\n\nA beauty gift from a brand she already likes is the most popular choice, such as the Charlotte Tilbury Mini Pillow Talk Lip Kit (£21.45 at Amazon on 8 December) or a Jo Malone discovery set (£29.99). If you're unsure of her taste, a heated throw or a box of good chocolates is lower risk.\n\n### Will gifts get cheaper before Christmas?\n\nNot much. Most Black Friday prices have ended, and the next big sale is Boxing Day, which is too late for presents. If something on this list is at a fair price, buying now is the safe choice.\n\n### What's a good last-minute gift for her under £50?\n\nAnything that arrives next day with Prime, a gift set picked up in store, or something sent by email, such as an Audible membership.\n\n### Is perfume a good gift if I don't know her favourite?\n\nGo for a discovery or mini set rather than a full bottle. It lets her try several scents, and she can buy the full size of the one she likes.\n\nMore: [gifts for your sister](/guides/christmas-gifts-for-sister-uk/).\n\nSee also: [last-minute gifts for her](/guides/last-minute-christmas-gifts-for-her-uk/), [Valentine's gifts for her](/guides/valentines-gifts-for-her-uk/), [Yankee Candle deals](/guides/yankee-candle-deals-uk/), [Molton Brown deals](/guides/molton-brown-deals-uk/), [Last minute gifts for your mother-in-law](/guides/last-minute-christmas-gifts-for-mother-in-law-uk/), [Sanctuary Spa gift sets deals](/guides/sanctuary-spa-deals-uk/), [Rituals gift set deals](/guides/rituals-gift-set-deals-uk/)."
+  "body": "**More ideas:** our full list of [Christmas gifts for women 2026](/guides/christmas-gifts-for-women-2026/), from a £199 Dyson Supersonic down, with Amazon prices checked daily.\n\n## How to choose a gift for her under £50\n\nUnder £50 is the sweet spot for Christmas presents: enough for something from a brand she knows, but not so much that it's a risk if you're unsure. A few ways to narrow it down:\n\n- **Think about what she already uses.** A gift set from a brand or scent she already wears is a safer bet than something new. If you don't know, a discovery set (like the Jo Malone minis) lets her try several.\n- **Treat over buying more stuff.** For mums, grandmothers and friends who say they have everything, a heated throw, good chocolate or nice mugs tend to go down better than another gadget.\n- **Small but good beats big but cheap.** A £25 Charlotte Tilbury lip kit or a £34 Swarovski pendant will be used more than a £45 bundle of unknown brands.\n- **Keep the gift receipt.** Most big retailers, Amazon included, extend returns over Christmas, so presents bought now can usually be returned in January.\n\n## What's a good price?\n\nBlack Friday has ended, and most beauty sets are back at their normal prices. That's fine for gifts: the picks above are all fair prices today, and luxury minis like the Jo Malone and Charlotte Tilbury kits rarely get discounted much anyway. For a basic heated throw from a known brand, £25–£40 is a fair price, so {{d:3}} for the Carmen with nine heat settings (it was £50 last week) is reasonable. The real bargain is the Nespresso Vertuo Pop at {{d:0}}, below its Black Friday price.\n\n## When to buy\n\nToday. Royal Mail's 2nd and 1st Class posting dates have passed and Special Delivery runs to Wednesday 23 December, so for anything you're posting on, use that. Amazon's delivery date depends on the item and your postcode, so check it on each product page; see our [Christmas last posting dates](/guides/christmas-last-posting-dates-2026-uk/). If you're not a Prime member, a [free Prime trial](https://www.amazon.co.uk/amazonprime) gets you fast free delivery for the run-up to Christmas. For a present that can't arrive late, an [Audible membership](/guides/audible-free-trial-deals-uk/) can be sent as a gift by email.\n\n## More ideas\n\nOur [perfume gift sets guide](/guides/perfume-gift-sets-black-friday-2026/) covers designer fragrance, and our [beauty stocking fillers](/guides/beauty-stocking-fillers-uk/) are good for smaller extras. For tiny budgets, try our [Secret Santa gifts under £10](/guides/secret-santa-gifts-under-10/). Every gift guide is on our [Christmas gift guides](/christmas-gifts/) page.\n\n### What's a good Christmas present for her under £50?\n\nA beauty gift from a brand she already likes is the most popular choice, such as the Charlotte Tilbury Pillow Talk Lip Kit ({{d:1}} at Amazon) or a Jo Malone discovery set ({{d:2}}). If you're unsure of her taste, a heated throw or a box of good chocolates is lower risk.\n\n### Will gifts get cheaper before Christmas?\n\nNot before Christmas Day: the next big sale is Boxing Day, which is too late for presents. A few things are cheaper than on Black Friday already, such as the Nespresso Vertuo Pop ({{d:0}}). If something on this list is at a fair price, buying now is the safe choice.\n\n### What's a good last-minute gift for her under £50?\n\nAnything that arrives next day with Prime, a gift set picked up in store, or something sent by email, such as an Audible membership.\n\n### Is perfume a good gift if I don't know her favourite?\n\nGo for a discovery or mini set rather than a full bottle. It lets her try several scents, and she can buy the full size of the one she likes.\n\nMore: [gifts for your sister](/guides/christmas-gifts-for-sister-uk/).\n\nSee also: [last-minute gifts for her](/guides/last-minute-christmas-gifts-for-her-uk/), [Valentine's gifts for her](/guides/valentines-gifts-for-her-uk/), [Yankee Candle deals](/guides/yankee-candle-deals-uk/), [Molton Brown deals](/guides/molton-brown-deals-uk/), [Last minute gifts for your mother-in-law](/guides/last-minute-christmas-gifts-for-mother-in-law-uk/), [Sanctuary Spa gift sets deals](/guides/sanctuary-spa-deals-uk/), [Rituals gift set deals](/guides/rituals-gift-set-deals-uk/)."
 }
