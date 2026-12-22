@@ -1,15 +1,127 @@
 [
  {
-  "out": "static/pins/boxing-day-ninja-deals-uk.jpg",
+  "out": "static/pins/kindle-scribe-colorsoft-vs-remarkable-paper-pro-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Kindle Scribe Colorsoft vs reMarkable Paper Pro (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "KINDLE",
+   "SCRIBE",
+   "COLORSOFT"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/amazon-kids-tablet-8-vs-11-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Amazon Kids Tablet 8 vs 11 (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "AMAZON",
+   "KIDS",
+   "TABLET"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/echo-show-5-vs-8-vs-11-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Echo Show 5 vs 8 vs 11 (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "ECHO",
+   "SHOW",
+   "5"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/fire-tv-cube-vs-fire-tv-stick-4k-max-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Fire TV Cube vs Fire TV Stick 4K Max (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "FIRE",
+   "TV",
+   "CUBE"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/jbl-go-4-vs-clip-5-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "JBL Go 4 vs JBL Clip 5 (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "JBL",
+   "GO",
+   "4"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/sennheiser-momentum-4-vs-sony-wh-1000xm5-uk.jpg",
+  "kicker": "COMPARED",
+  "title": "Sennheiser Momentum 4 vs Sony WH-1000XM5 (UK)",
+  "sub": "Which one to buy?",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "SENNHEISER",
+   "MOMENTUM",
+   "4"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/yankee-candle-gift-set-deals-uk.jpg",
   "kicker": "TODAY'S AMAZON PRICES",
-  "title": "Boxing Day Ninja deals UK 2026",
+  "title": "Yankee Candle gift sets UK",
   "sub": "Prices checked every morning",
   "foot": "Amazon prices checked daily",
   "imgs": [],
   "big": [
-   "BOXING",
-   "DAY",
-   "NINJA"
+   "YANKEE",
+   "CANDLE",
+   "GIFT"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/molton-brown-gift-set-deals-uk.jpg",
+  "kicker": "TODAY'S AMAZON PRICES",
+  "title": "Molton Brown gift sets UK",
+  "sub": "Prices checked every morning",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "MOLTON",
+   "BROWN",
+   "GIFT"
+  ],
+  "size": 96
+ },
+ {
+  "out": "static/pins/brio-train-set-deals-uk.jpg",
+  "kicker": "TODAY'S AMAZON PRICES",
+  "title": "BRIO train sets UK",
+  "sub": "Prices checked every morning",
+  "foot": "Amazon prices checked daily",
+  "imgs": [],
+  "big": [
+   "BRIO",
+   "TRAIN",
+   "SETS"
   ],
   "size": 96
  }

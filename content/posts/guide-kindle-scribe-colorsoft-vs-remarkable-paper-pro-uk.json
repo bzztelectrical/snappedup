@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "kindle-scribe-colorsoft-vs-remarkable-paper-pro-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Kindle Scribe Colorsoft vs reMarkable Paper Pro (UK): which colour paper tablet?",
+  "seoTitle": "Kindle Scribe Colorsoft vs reMarkable Paper Pro UK: Price {{p:B0FC1RMLVN}} vs {{p:B0DG9ZXWMK}} (Checked {{checked}})",
+  "description": "Kindle Scribe Colorsoft vs reMarkable Paper Pro in the UK: screen, books, notes and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): the Kindle Scribe Colorsoft is the better buy for most people: it's cheaper ({{p:B0FC1RMLVN}} for 32GB vs {{p:B0DG9ZXWMK}} for the reMarkable Paper Pro with Marker Plus) and it's also a full Kindle for books. Choose the reMarkable if you only want a distraction-free notebook and prefer its bigger 11.8\" screen and writing feel**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Kindle Scribe Colorsoft | reMarkable Paper Pro |\n|---|---|---|\n| Screen | 11\" colour paper-like | 11.8\" colour paper tablet |\n| Pen | Included | Marker Plus (in this bundle) |\n| Kindle books | Yes, the whole Kindle store | No built-in ebook store |\n| Storage | 32GB or 64GB | 64GB |\n| Amazon UK today | {{p:B0FC1RMLVN}} (32GB) | {{p:B0DG9ZXWMK}} |\n\n## Which to buy\n\n- **Best for most people:** Amazon Kindle Scribe Colorsoft 32GB ({{p:B0FC1RMLVN}}).\n- **More storage:** Amazon Kindle Scribe Colorsoft 64GB ({{p:B0FC1ZVDRM}}).\n- **Best pure notebook:** reMarkable Paper Pro with Marker Plus ({{p:B0DG9ZXWMK}}).\n- **Cheaper option:** Amazon Kindle Scribe (black and white) ({{p:B0FC1XB22K}}).\n\n### Is the Kindle Scribe Colorsoft better than the reMarkable Paper Pro?\n\nFor reading plus notes, yes: it has the Kindle store and costs less. For handwriting only, the reMarkable is the more focused notebook with a slightly bigger screen.\n\n### Can you read Kindle books on a reMarkable?\n\nNot from the Kindle store. You can load your own PDFs and ePubs without DRM, but there's no built-in bookshop.\n\n### Will they be cheaper in the Boxing Day sale?\n\nThe Kindle Scribe Colorsoft dropped from £629.99 to £439.99 (64GB) in our tracking between 7 and 19 December, so it's already well below its launch price. See [Boxing Day vs Black Friday prices](/guides/boxing-day-vs-black-friday-prices-uk/).\n\nSee also: [Kindle Scribe Colorsoft deals](/guides/kindle-scribe-colorsoft-deals-uk/), [reMarkable deals](/guides/remarkable-tablet-deals-uk/), [Kindle Scribe vs Scribe Colorsoft](/guides/kindle-scribe-vs-scribe-colorsoft-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Kindle Scribe Colorsoft 32GB",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0FC1RMLVN",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Reading and notes in one. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Scribe Colorsoft 64GB",
+      "retailer": "Amazon",
+      "price": 439.99,
+      "url": "https://www.amazon.co.uk/dp/B0FC1ZVDRM",
+      "verdict": "More storage",
+      "verdictLevel": "good",
+      "note": "For big PDF libraries. Amazon price refreshed every morning."
+    },
+    {
+      "name": "reMarkable Paper Pro with Marker Plus",
+      "retailer": "Amazon",
+      "price": 599,
+      "url": "https://www.amazon.co.uk/dp/B0DG9ZXWMK",
+      "verdict": "Best pure notebook",
+      "verdictLevel": "good",
+      "note": "Bigger screen, no ebook store. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kindle Scribe (black and white)",
+      "retailer": "Amazon",
+      "price": 314,
+      "url": "https://www.amazon.co.uk/dp/B0FC1XB22K",
+      "verdict": "Cheaper option",
+      "verdictLevel": "good",
+      "note": "No colour. Amazon price refreshed every morning."
+    }
+  ]
+}

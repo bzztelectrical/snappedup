@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "fire-tv-cube-vs-fire-tv-stick-4k-max-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Fire TV Cube vs Fire TV Stick 4K Max (UK): is the Cube worth double?",
+  "seoTitle": "Fire TV Cube vs Fire TV Stick 4K Max UK: {{p:B09BZVGR73}} vs {{p:B0CW4BT33G}} (Checked {{checked}})",
+  "description": "Fire TV Cube vs Fire TV Stick 4K Max in the UK: speed, hands-free Alexa, connections and today's Amazon prices.",
+  "intro": "**Short answer (checked {{checked}}): for most TVs the Fire TV Stick 4K Max ({{p:B0CW4BT33G}}) is all you need. The Fire TV Cube ({{p:B09BZVGR73}}) adds hands-free Alexa with a built-in speaker, an Ethernet port and HDMI input, and is a little faster; worth it if you want to control the TV by voice without the remote**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Fire TV Cube | Fire TV Stick 4K Max |\n|---|---|---|\n| 4K, Dolby Vision/Atmos | Yes | Yes |\n| Hands-free Alexa | Yes (built-in speaker) | No (voice remote) |\n| Ethernet port | Built in | Adapter needed |\n| Amazon UK today | {{p:B09BZVGR73}} | {{p:B0CW4BT33G}} |\n\n## Which to buy\n\n- **Best for most:** Amazon Fire TV Stick 4K Max ({{p:B0CW4BT33G}}).\n- **Hands-free:** Amazon Fire TV Cube ({{p:B09BZVGR73}}).\n- **Cheaper 4K:** Amazon Fire TV Stick 4K Plus ({{p:B0F7ZFCZNL}}).\n- **Cheapest 4K:** Amazon Fire TV Stick 4K Select ({{p:B0CN41YQKQ}}).\n\n### Is the Fire TV Cube better than the Fire TV Stick 4K Max?\n\nIt's faster and adds hands-free Alexa and Ethernet, but picture quality is the same, so the 4K Max is better value for most people.\n\n### Which Fire TV Stick should I buy?\n\nSee our [Fire TV Stick HD vs 4K vs 4K Max](/guides/fire-tv-stick-hd-vs-4k-vs-4k-max-uk/) comparison.\n\nSee also: [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/), [Fire TV Cube deals](/guides/fire-tv-cube-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Fire TV Stick 4K Max",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0CW4BT33G",
+      "verdict": "Best for most",
+      "verdictLevel": "great",
+      "note": "Fast, Wi-Fi 6E. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Cube",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "url": "https://www.amazon.co.uk/dp/B09BZVGR73",
+      "verdict": "Hands-free",
+      "verdictLevel": "good",
+      "note": "Ethernet and HDMI input. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Stick 4K Plus",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0F7ZFCZNL",
+      "verdict": "Cheaper 4K",
+      "verdictLevel": "good",
+      "note": "Dolby Vision. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Stick 4K Select",
+      "retailer": "Amazon",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
+      "verdict": "Cheapest 4K",
+      "verdictLevel": "good",
+      "note": "Basic 4K. Amazon price refreshed every morning."
+    }
+  ]
+}

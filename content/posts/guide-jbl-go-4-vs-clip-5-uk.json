@@ -1,0 +1,34 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "jbl-go-4-vs-clip-5-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "JBL Go 4 vs JBL Clip 5 (UK): which small speaker?",
+  "seoTitle": "JBL Go 4 vs Clip 5 UK: {{p:B0CX5BN16V}} vs {{p:B0CX94G62T}} (Checked {{checked}})",
+  "description": "JBL Go 4 vs JBL Clip 5 in the UK: size, carabiner, sound and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): the JBL Go 4 ({{p:B0CX5BN16V}}) is the cheaper pocket speaker; the JBL Clip 5 ({{p:B0CX94G62T}}) costs a little more but has a built-in carabiner to clip to a bag and sounds fuller. Both are waterproof and dustproof**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | JBL Go 4 | JBL Clip 5 |\n|---|---|---|\n| Design | Flat pocket speaker with loop | Integrated carabiner |\n| Amazon UK today | {{p:B0CX5BN16V}} | {{p:B0CX94G62T}} |\n\n## Which to buy\n\n- **Cheapest:** JBL GO 4 ({{p:B0CX5BN16V}}).\n- **Clip-on:** JBL Clip 5 ({{p:B0CX94G62T}}).\n\n### Is the JBL Clip 5 louder than the Go 4?\n\nIt's slightly bigger and generally sounds fuller; both are small speakers best for close listening.\n\n### Which is better for a child or a stocking filler?\n\nThe Go 4: cheaper and nearly indestructible.\n\nSee also: [JBL Go 4 deals](/guides/jbl-go-4-deals-uk/), [JBL speaker deals](/guides/jbl-speaker-deals-uk/), [Bluetooth speaker deals](/guides/bluetooth-speaker-deals-uk/).",
+  "deals": [
+    {
+      "name": "JBL GO 4",
+      "retailer": "Amazon",
+      "price": 31.99,
+      "url": "https://www.amazon.co.uk/dp/B0CX5BN16V",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Pocket-size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "JBL Clip 5",
+      "retailer": "Amazon",
+      "price": 42.99,
+      "url": "https://www.amazon.co.uk/dp/B0CX94G62T",
+      "verdict": "Clip-on",
+      "verdictLevel": "good",
+      "note": "Built-in carabiner. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "echo-show-5-vs-8-vs-11-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Echo Show 5 vs 8 vs 11 (UK): which Echo Show should you buy?",
+  "seoTitle": "Echo Show 5 vs 8 vs 11 UK: From {{p:B09B2R18PG}} (Checked {{checked}})",
+  "description": "Echo Show 5 vs Echo Show 8 vs Echo Show 11 in the UK: screen size, best room and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Show 5 ({{p:B09B2R18PG}}) is the bedside alarm clock, the Echo Show 8 ({{p:B0BLS36M5R}}) is the best all-rounder for a kitchen, and the Echo Show 11 ({{p:B0DTQM7MHB}}) is for watching video and video calls**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Echo Show 5 | Echo Show 8 | Echo Show 11 |\n|---|---|---|---|\n| Screen | 5.5\" compact | 8\" HD | 11\" Full HD |\n| Best for | Bedside | Kitchen | Video and calls |\n| Amazon UK today | {{p:B09B2R18PG}} | {{p:B0BLS36M5R}} | {{p:B0DTQM7MHB}} |\n\n## Which to buy\n\n- **Bedside:** Amazon Echo Show 5 (newest gen) ({{p:B09B2R18PG}}).\n- **Best all-rounder:** Echo Show 8 (3rd gen) ({{p:B0BLS36M5R}}).\n- **Best for video:** Amazon Echo Show 11 (newest gen) ({{p:B0DTQM7MHB}}).\n- **For children:** Amazon Echo Show 5 Kids ({{p:B09KJ4ZDD3}}).\n\n### Which Echo Show is best?\n\nThe Echo Show 8 for most homes; the 5 for a bedroom; the 11 if you'll watch a lot of video.\n\n### Is the Echo Show 11 worth it over the 8?\n\nOnly if you'll use the bigger Full HD screen for video or calls; otherwise the 8 does everything else for less.\n\nSee also: [Echo Show deals](/guides/echo-show-deals-uk/), [Which Echo Show to buy](/guides/which-echo-show-to-buy-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Echo Show 5 (newest gen)",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B09B2R18PG",
+      "verdict": "Bedside",
+      "verdictLevel": "good",
+      "note": "Alarm clock with a screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Echo Show 8 (3rd gen)",
+      "retailer": "Amazon",
+      "price": 126.71,
+      "url": "https://www.amazon.co.uk/dp/B0BLS36M5R",
+      "verdict": "Best all-rounder",
+      "verdictLevel": "great",
+      "note": "Kitchen favourite. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 11 (newest gen)",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQM7MHB",
+      "verdict": "Best for video",
+      "verdictLevel": "good",
+      "note": "Full HD 11\" screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Echo Show 5 Kids",
+      "retailer": "Amazon",
+      "price": 69.99,
+      "url": "https://www.amazon.co.uk/dp/B09KJ4ZDD3",
+      "verdict": "For children",
+      "verdictLevel": "good",
+      "note": "Kid-tuned Alexa. Amazon price refreshed every morning."
+    }
+  ]
+}

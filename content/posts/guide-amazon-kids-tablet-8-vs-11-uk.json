@@ -1,0 +1,44 @@
+{
+  "type": "guide",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "slug": "amazon-kids-tablet-8-vs-11-uk",
+  "tags": [
+    "tech",
+    "kids"
+  ],
+  "title": "Amazon Kids Tablet 8 vs 11 (UK): which should you buy?",
+  "seoTitle": "Amazon Kids Tablet 8 vs 11 UK: {{p:B0FLB5ZSS2}} vs {{p:B0F5FB22YS}} (Checked {{checked}})",
+  "description": "Amazon Kids Tablet 8 vs Kids Tablet 11 in the UK: screen, ages and today's Amazon prices side by side.",
+  "intro": "**Short answer (checked {{checked}}): for under-6s, the Kids Tablet 8 ({{p:B0FLB5ZSS2}}) is enough and more portable. For 6-12 year olds who'll watch and read a lot, the Kids Tablet 11 ({{p:B0F5FB22YS}}) has a much sharper 11\" 2.5K screen and is worth the extra**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Side by side\n\n|  | Kids Tablet 8 | Kids Tablet 11 |\n|---|---|---|\n| Screen | 8.7\" HD | 11\" 2.5K |\n| Ages (per Amazon) | 3+ and 6+ editions | 6+ |\n| Amazon UK today | {{p:B0FLB5ZSS2}} | {{p:B0F5FB22YS}} |\n\n## Which to buy\n\n- **Best for little ones:** Amazon Kids Tablet 8, Ages 3+ (PAW Patrol) ({{p:B0FLB5ZSS2}}).\n- **Older kids, smaller budget:** Amazon Kids Tablet 8, Ages 6+ ({{p:B0FL9S3163}}).\n- **Best screen:** Amazon Kids Tablet 11, Ages 6+ ({{p:B0F5FB22YS}}).\n\n### Which Amazon Kids tablet is best?\n\nThe Kids Tablet 11 for children 6 and up, the Kids Tablet 8 for younger children or if budget matters most.\n\n### Do Amazon Kids tablets include a case?\n\nYes, the Kids editions come with a kid-proof case and Amazon's worry-free guarantee; check the listing for the current terms.\n\nSee also: [Amazon Kids tablet deals](/guides/amazon-kids-tablet-deals-uk/), [Best tablet for kids](/guides/best-tablet-for-kids-uk/), [iPad for kids](/guides/ipad-for-kids-uk/).",
+  "deals": [
+    {
+      "name": "Amazon Kids Tablet 8, Ages 3+ (PAW Patrol)",
+      "retailer": "Amazon",
+      "price": 124.99,
+      "url": "https://www.amazon.co.uk/dp/B0FLB5ZSS2",
+      "verdict": "Best for little ones",
+      "verdictLevel": "good",
+      "note": "Kid-proof case included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kids Tablet 8, Ages 6+",
+      "retailer": "Amazon",
+      "price": 124.99,
+      "url": "https://www.amazon.co.uk/dp/B0FL9S3163",
+      "verdict": "Older kids, smaller budget",
+      "verdictLevel": "good",
+      "note": "Same screen, older-kid case. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kids Tablet 11, Ages 6+",
+      "retailer": "Amazon",
+      "price": 169.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5FB22YS",
+      "verdict": "Best screen",
+      "verdictLevel": "great",
+      "note": "11\" 2.5K display. Amazon price refreshed every morning."
+    }
+  ]
+}
