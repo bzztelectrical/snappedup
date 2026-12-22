@@ -474,3 +474,6 @@ body{padding-bottom:76px}
 
 /* 22 Dec deal-save chips */
 .deal-save{display:inline-block;margin:.25rem 0 .15rem;padding:.2rem .55rem;border-radius:999px;background:#eef6ee;color:#155f2b;font-size:.8rem;font-weight:700}.deal-save.hot{background:#fff1d6;color:#8a4b00}
+
+/* 22 Dec whole card tappable */
+article.deal{cursor:pointer}

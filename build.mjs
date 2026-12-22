@@ -443,6 +443,7 @@ ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK
   </form>
   <a class="xmas-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank"><span class="xd"></span> Free one-day delivery with a Prime trial →</a>
 </div></div>
+<script>document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;var c=t.closest('article.deal');if(!c||t.closest('a,button,input,label,summary,select'))return;var b=c.querySelector('a.btn');if(b)b.click();});</script>
 <script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
@@ -1164,7 +1165,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
     const f = path.join(OUT, "index.html");
     if (lows.length >= 3 && fs.existsSync(f)) {
       const rows = lows.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">Take me to the deal →</a></li>`).join("");
-      const html = `<section class="more lows"><div class="section-head"><h2>At their lowest price today</h2><a href="/prices/">Price tracker →</a></div><p class="lw-note">Lowest Amazon UK price we've tracked for these gifts, checked ${esc(fmtDate(lows[0].at))}. Struck-through price = highest we've seen recently, not a "was" price.</p><ol class="lows-list">${rows}</ol></section>`;
+      const html = `<section class="more lows"><div class="section-head"><h2>At their lowest price today</h2><a href="/lowest-prices-today/">See all lows →</a></div><p class="lw-note">Lowest Amazon UK price we've tracked for these gifts, checked ${esc(fmtDate(lows[0].at))}. Struck-through price = highest we've seen recently, not a "was" price.</p><ol class="lows-list">${rows}</ol></section>`;
       fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--lows-->", html));
       console.log(`homepage lows strip: ${lows.length}`);
     }
@@ -1179,9 +1180,28 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
 // 9 Dec: "Price history" link on every Amazon card that has a /price/ page (internal links into 1,000+ price pages).
 {
   const bySlug = new Map(PRICE_PAGES.map((pp) => [pp.asin.toUpperCase(), pp]));
+  // 22 Dec (owner: "do the 4 changes"): savings on buttons, price-drop and back-at-lowest boxes, all from our own daily checks.
+  const prevOf = (pp) => (pp.hist && pp.hist.length >= 2 ? pp.hist[pp.hist.length - 2][1] : null);
+  const saveOf = (pp) => { if (!pp) return 0; const pv = prevOf(pp); if (pv && pv - pp.p >= 3 && (pv - pp.p) / pv >= 0.03 && pv / pp.p <= 1.6) return pv - pp.p; if (pp.hi > pp.lo * 1.02 && pp.p <= pp.hi * 0.95 && pp.hi / pp.p <= 1.8 && pp.hi - pp.p >= 3) return pp.hi - pp.p; return 0; };
+  const money = (v) => (v >= 10 ? `£${Math.round(v)}` : gbp(v));
+  const fresh = (pp) => pp.at >= yesterdayUK;
+  const DROPS = PRICE_PAGES.filter((pp) => fresh(pp) && prevOf(pp) && prevOf(pp) - pp.p >= 1 && (prevOf(pp) - pp.p) / prevOf(pp) >= 0.03 && prevOf(pp) / pp.p <= 1.6).sort((x, y) => (prevOf(y) - y.p) / prevOf(y) - (prevOf(x) - x.p) / prevOf(x));
+  const LOWS = PRICE_PAGES.filter((pp) => fresh(pp) && pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6).sort((x, y) => (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi);
+  const row = (pp, was) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(was)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">Take me to the deal →</a></li>`;
+  const dropsBox = (brands) => { let list = DROPS.filter((pp) => brands.has(pp.brand)).slice(0, 5), title = "Price drops today"; if (list.length < 3) { list = DROPS.slice(0, 5); title = "Biggest price drops today"; } if (!list.length) return "";
+    return `<section class="more lows drops"><div class="section-head"><h2>${title}</h2><a href="/lowest-prices-today/">At their lowest →</a></div><p class="lw-note">Cheaper than at our previous daily check (struck-through price), checked ${esc(fmtDate(list[0].at))}.</p><ol class="lows-list">${list.map((pp) => row(pp, prevOf(pp))).join("")}</ol></section>`; };
+  const lowsBox = () => LOWS.length < 3 ? "" : `<section class="more lows"><div class="section-head"><h2>Back at their lowest price</h2><a href="/lowest-prices-today/">See all ${LOWS.length} →</a></div><p class="lw-note">The lowest Amazon UK price we've tracked, checked ${esc(fmtDate(LOWS[0].at))}. Struck-through price = highest we've seen recently.</p><ol class="lows-list">${LOWS.slice(0, 6).map((pp) => row(pp, pp.hi)).join("")}</ol></section>`;
+  if (LOWS.length >= 3) {
+    const body = `<article class="post"><h1>At their lowest price today</h1><p class="kicker">Checked every morning · <time datetime="${LOWS[0].at}">${fmtDate(LOWS[0].at)}</time></p><div class="prose lede"><p><strong>${LOWS.length} products are at the lowest Amazon UK price we've tracked today.</strong> We check the price of over 3,000 products every morning; these are the ones that have just hit their low, sorted by how far below their recent high they are. Prices move during the day, so tap through for the live price.</p></div><ol class="lows-list">${LOWS.slice(0, 120).map((pp) => row(pp, pp.hi)).join("")}</ol>${dropsBox(new Set())}<!--ad-->${howWeCheck}${disclosureNote}</article>`;
+    write(path.join("lowest-prices-today", "index.html"), layout({ title: "At their lowest price today", seoTitle: `Amazon UK Products at Their Lowest Price Today (${LOWS.length} Checked ${fmtDate(LOWS[0].at)})`.slice(0, 120), description: `${LOWS.length} Amazon UK products at the lowest price we've tracked, checked every morning: real lows from our own price history, not 'was' prices.`, pathname: "/lowest-prices-today/", body }));
+    console.log(`lowest-prices-today: ${LOWS.length}, drops today: ${DROPS.length}`);
+  }
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:") && !t.includes("<!--QPH:")) continue; const bset = new Map(); for (const m of t.matchAll(/<!--PH:([A-Z0-9]{10})-->/g)) { const pp = bySlug.get(m[1]); if (pp && pp.brandUrl) bset.set(pp.brand, pp.brandUrl); }
           const blinks = bset.size && !f.includes(path.join("brand", "")) ? `<p class="brand-links">Today's Amazon prices by brand: ${[...bset].slice(0, 8).map(([b, u]) => `<a href="${u}">${esc(b)}</a>`).join(" · ")}</p>` : "";
-          fs.writeFileSync(f, t.replace("</article>", blinks + "</article>").replace(/<!--QPSUM-->([\s\S]*?)<\/ol>/g, (_, inner) => { // 21 Dec: daily "deal check" on the top picks (owner: content ChatGPT reads must make people click through)
+          const isGuide = f.includes(path.sep + "guides" + path.sep), slugNow = path.basename(path.dirname(f));
+          let t2 = t.replace(/<article class="deal"([^>]*)>((?:(?!<\/article>)[\s\S])*?)Take me to the deal<span/g, (m, at, mid) => { const a = (mid.match(/<!--PH:([A-Z0-9]{10})-->/) || [])[1]; const v = saveOf(bySlug.get(a)); return v ? `<article class="deal"${at}>${mid}Take me to the deal · save ${money(v)}<span` : m; });
+          if (isGuide && t2.includes('<div class="amz-more">')) t2 = t2.replace('<div class="amz-more">', (/^(boxing-day|amazon-boxing-day|january-sales)/.test(slugNow) ? lowsBox() : "") + dropsBox(new Set(bset.keys())) + '<div class="amz-more">');
+          fs.writeFileSync(f, t2.replace("</article>", blinks + "</article>").replace(/<!--QPSUM-->([\s\S]*?)<\/ol>/g, (_, inner) => { // 21 Dec: daily "deal check" on the top picks (owner: content ChatGPT reads must make people click through)
             const ps = [...inner.matchAll(/<!--QPH:([A-Z0-9]{10})-->/g)].map((m) => bySlug.get(m[1])).filter((pp) => pp && pp.hist && pp.hist.length >= 3);
             if (!ps.length) return inner + "</ol>";
             const day = ps.map((pp) => pp.at).sort().pop(), moved = (pp) => pp.hi > pp.lo * 1.02, lows = ps.filter((pp) => moved(pp) && /Lowest|Below/.test(pp.verdict)).length, ups = ps.filter((pp) => pp.level === "wait").length;
@@ -1232,7 +1252,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
     const PROVEN = ["ipad-deals-uk", "apple-watch-deals-uk", "airpods-pro-deals-uk", "airpods-4-deals-uk", "pokemon-tcg-deals-uk", "ps5-black-friday-deals-2026", "oral-b-black-friday-deals-2026", "airtag-deals-uk", "meta-quest-3s-deals-uk", "fire-tv-stick-deals-uk", "instant-pot-deals-uk", "garmin-deals-uk", "robot-vacuum-deals-uk", "boxing-day-vs-black-friday-prices-uk", "amazon-boxing-day-sale-2026", "boxing-day-sales-2026-uk", "january-sales-2027-uk", "amazon-christmas-price-changes-2026-study"];
     const score = (q) => (PROVEN.includes(q.slug) ? 1e6 : 0) + Math.min((q.deals || []).length, 12) * 100 + Math.min(String(q.body || "").length, 6000) / 20 + (String(q.updated || q.date) >= "2026-12-15" ? 500 : 0);
     const top = posts.filter((q) => q.type === "guide" && (q.deals || []).length >= 3).sort((a, b) => score(b) - score(a)).slice(0, 250);
-    write("sitemap-top.xml", sm(top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)));
+    write("sitemap-top.xml", sm([`<url><loc>${site.url}/lowest-prices-today/</loc><lastmod>${todayUK}</lastmod></url>`, ...top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)]));
   }
   write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
