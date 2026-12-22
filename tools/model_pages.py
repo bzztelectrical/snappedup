@@ -13,6 +13,13 @@ for k, v in d.items():
     if not (a and v.get("p") and v.get("at", "")[:10] >= YDAY): continue
     if a not in BY or BY[a]["at"] < v["at"]: BY[a] = v  # newest reading wins, same as build.mjs
 BAD = re.compile(r"advent calendar 202[0-5]|renewed|refurb|\(Re\b|pre-owned|used -|import|compatible|replacement|\bfor (apple|dyson|samsung|ninja|shark|sony|ps5|xbox|nintendo|switch|kindle|garmin|iphone|ipad|airpods|lego)\b|case\b|cover\b|screen protector|strap|band\b|sticker|skin\b|holder|mount|stand\b|cable|adapter|filter|brush heads?|refill|spare", re.I)
+OVR = {  # 22 Dec: families where a BAD word is part of the product itself
+ "hot-water-bottle-deals-uk": re.compile(BAD.pattern.replace(r"cover\b|", ""), re.I),
+ "levoit-air-purifier-deals-uk": re.compile(BAD.pattern.replace(r"|filter|", "|"), re.I),
+ "huawei-watch-deals-uk": re.compile(BAD.pattern.replace(r"band\b|", "").replace(r"case\b|", ""), re.I),
+ "turtle-beach-deals-uk": re.compile(BAD.pattern.replace("|ps5|xbox|", "|"), re.I),
+ "xgimi-projector-deals-uk": re.compile(BAD.pattern.replace(r"stand\b|", ""), re.I),
+}
 # (slug, display name, include regex, extra exclude regex or None, see-also guide slugs)
 F = [
  ("iphone-17-deals-uk", "iPhone 17", r"^apple iphone 17", None, ["apple-deals-uk", "iphone-17-accessories-uk"]),
@@ -200,6 +207,26 @@ F = [
  ("lego-creator-deals-uk", "LEGO Creator", r"^lego creator", None, ["lego-black-friday-deals-2026", "lego-icons-deals-uk"]),
  ("fortnite-deals-uk", "Fortnite", r"fortnite", r"v-?bucks code generator", ["gaming-gifts-under-25-uk", "lego-black-friday-deals-2026"]),
  ("adidas-deals-uk", "adidas", r"^adidas", None, ["stocking-fillers-for-men", "gifts-for-teenage-boys-uk"]),
+ # 22 Dec evening: 19 more families (Armani dropped: US-size listings) (brands/lines/categories with >=3 fresh priced products and no page yet)
+ ("jellycat-deals-uk", "Jellycat", r"^jellycat", None, ["soft-toy-deals-uk", "gifts-for-1-year-olds-uk"]),
+ ("minecraft-deals-uk", "Minecraft", r"minecraft", r"^lego", ["lego-minecraft-deals-uk", "minecraft-gifts-uk"]),
+ ("bluey-deals-uk", "Bluey", r"\bbluey\b", None, ["bluey-toys-uk", "tonies-deals-uk"]),
+ ("peppa-pig-deals-uk", "Peppa Pig", r"^peppa pig", None, ["peppa-pig-toys-uk", "best-gifts-for-2-year-olds-2026"]),
+ ("harry-potter-deals-uk", "Harry Potter", r"harry potter", None, ["lego-harry-potter-deals-uk", "hogwarts-legacy-deals-uk"]),
+ ("turtle-beach-deals-uk", "Turtle Beach", r"^turtle beach", None, ["gaming-headset-deals-uk", "xbox-gifts-uk"]),
+ ("spidey-deals-uk", "Spidey and His Amazing Friends", r"spidey", None, ["disney-toys-deals-uk", "best-gifts-for-4-year-olds-2026"]),
+ ("kpop-demon-hunters-deals-uk", "KPop Demon Hunters", r"kpop demon hunters", None, ["kpop-demon-hunters-toys-uk", "funko-pop-deals-uk"]),
+ ("toy-story-deals-uk", "Toy Story", r"toy story", None, ["toy-story-5-toys-uk", "disney-toys-deals-uk"]),
+ ("drone-deals-uk", "Drone", r"\bdrone\b", None, ["dji-deals-uk", "dji-neo-deals-uk"]),
+ ("hot-water-bottle-deals-uk", "Hot water bottle", r"hot water bottle", r"chocolate", ["heated-throw-deals-uk", "electric-blanket-deals-uk"]),
+ ("electric-heater-deals-uk", "Electric heater", r"\bheater\b|oil filled radiator|oil free portable radiator", r"cheaters|foil|thermostat|dyson|purifier", ["cheapest-heater-to-run-uk", "dimplex-deals-uk"]),
+ ("kettle-deals-uk", "Kettle", r"\bkettle\b", r"kettlebell|kettle bell|barbecue|charcoal|cookbook", ["ninja-kettle-and-toaster-deals-uk", "smeg-deals-uk"]),
+ ("toaster-deals-uk", "Toaster", r"\btoaster\b", r"cookbook|oven", ["ninja-kettle-and-toaster-deals-uk", "smeg-deals-uk"]),
+ ("photo-printer-deals-uk", "Photo printer", r"photo printer", None, ["instax-mini-camera-deals-uk", "kodak-instant-camera-deals-uk"]),
+ ("backpack-deals-uk", "Backpack", r"\bbackpack\b", r"^lego", ["north-face-deals-uk", "gifts-for-teenage-boys-uk"]),
+ ("levoit-air-purifier-deals-uk", "Levoit air purifier", r"^levoit", None, ["air-purifier-deals-uk", "philips-air-purifier-deals-uk"]),
+ ("huawei-watch-deals-uk", "Huawei Watch and Band", r"^huawei (watch|band)", None, ["smartwatch-deals-uk", "fitness-tracker-deals-uk"]),
+ ("xgimi-projector-deals-uk", "XGIMI projector", r"^xgimi", None, ["mini-projector-deals-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
@@ -216,6 +243,15 @@ def short_name(t):
     n = n[:72].rstrip(" ,-(") if len(n) <= 72 else n[:72].rsplit(" ", 1)[0].rstrip(" ,-(")
     if re.search(r"nintendo switch 2", t, re.I) and "switch 2" not in n.lower(): n += " (Switch 2)"  # 19 Dec: tell Switch 1 and Switch 2 editions apart
     return n + (" (download code)" if re.search(r"download cod", t, re.I) and "download" not in n.lower() else "")
+# 22 Dec evening: generated pages are rewritten every run, so links added to them by hand vanish. Instead, link back from each
+# family page to the hand-built "-deals-uk" model pages that link to it (up to 6, newest first).
+BACK = {}
+for f in sorted(os.listdir("content/posts"), reverse=True):
+    if not (f.startswith("guide-") and f.endswith("-deals-uk.json")): continue
+    try: q = json.load(open(f"content/posts/{f}"))
+    except Exception: continue
+    if q.get("generated") == "model_pages": continue
+    for t in set(re.findall(r"/guides/([a-z0-9-]+)/", q.get("body", ""))): BACK.setdefault(t, []).append((q.get("date", ""), q["slug"]))
 made, skipped = [], []
 for slug, name, inc, exc, see in F:
     owned = False
@@ -223,7 +259,7 @@ for slug, name, inc, exc, see in F:
         try: owned = json.load(open(f"content/posts/guide-{slug}.json")).get("generated") == "model_pages"
         except Exception: pass
         if not owned: skipped.append((slug, "exists")); continue
-    rows = [v for v in BY.values() if re.search(inc, v["title"], re.I) and not BAD.search(v["title"]) and not (exc and re.search(exc, v["title"], re.I))]
+    rows = [v for v in BY.values() if re.search(inc, v["title"], re.I) and not OVR.get(slug, BAD).search(v["title"]) and not (exc and re.search(exc, v["title"], re.I))]
     if len(rows) >= 3:  # drop price outliers (accessory leaks or resellers): keep 0.2x..5x of the median
         med = statistics.median(r["p"] for r in rows); rows = [r for r in rows if med * 0.2 <= r["p"] <= med * 5]
     seen, uniq = set(), []
@@ -244,6 +280,7 @@ for slug, name, inc, exc, see in F:
             (f"When are {name} prices lowest?", f"Amazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal."),
             (f"Is it safe to buy {name} on Amazon?", "Buy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock."),
             ("How do you check these prices?", "We read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.")]
+    see = see + [x for _, x in sorted(BACK.get(slug, []), reverse=True) if x not in see][:6]
     body = f"## {name} prices on Amazon UK today\n\n{lines}\n\n" + "\n\n".join(f"### {q}\n\n{a}" for q, a in faqs) + \
            "\n\nSee also: " + ", ".join(f"[{s.replace('-uk','').replace('-',' ').replace(' 2026','')}](/guides/{s}/)" for s in see if s in existing) + ", [all product deals pages](/guides/product-deals-uk/)."
     first = json.load(open(f"content/posts/guide-{slug}.json")).get("date", TODAY) if owned else TODAY  # keep the original publish date
@@ -256,6 +293,8 @@ for slug, name, inc, exc, see in F:
 # Index page of every product deals page (generated + hand-written "-deals-uk")
 allp = sorted({f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-") and f.endswith("-deals-uk.json")})
 titles = {s: json.load(open(f"content/posts/guide-{s}.json"))["title"].split(":")[0].replace(" deals UK", "").replace(" Deals UK", "") for s in allp}
+for s_ in allp:  # 22 Dec: titles that start with a template token ({{until...}}) fall back to the slug
+    if "{{" in titles[s_] or not titles[s_].strip(): titles[s_] = s_.replace("-deals-uk", "").replace("-", " ").capitalize()
 idx = {"type": "guide", "generated": "model_pages", "date": TODAY, "updated": TODAY, "slug": "product-deals-uk", "tags": ["deals"],
        "title": "Product deals UK: today's Amazon prices, product by product",
        "seoTitle": "Product Deals UK: Today's Amazon Prices A–Z (Checked Daily)",
