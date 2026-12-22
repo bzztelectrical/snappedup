@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-17",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "slug": "garmin-forerunner-deals-uk",
   "tags": [
     "deals"
@@ -25,7 +25,7 @@
     {
       "name": "Garmin Forerunner 165",
       "retailer": "Amazon",
-      "price": 147,
+      "price": 147.98,
       "url": "https://www.amazon.co.uk/dp/B0CT3SGHXL",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -34,7 +34,7 @@
     {
       "name": "Garmin Forerunner 70",
       "retailer": "Amazon",
-      "price": 177.5,
+      "price": 177,
       "url": "https://www.amazon.co.uk/dp/B0H1FBRQD9",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -52,7 +52,7 @@
     {
       "name": "Garmin Forerunner 265S",
       "retailer": "Amazon",
-      "price": 269,
+      "price": 249.99,
       "url": "https://www.amazon.co.uk/dp/B0C2QG2D3Y",
       "verdict": "Top-priced pick",
       "verdictLevel": "good",

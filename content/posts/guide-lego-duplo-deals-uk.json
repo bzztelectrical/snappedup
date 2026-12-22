@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-17",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "slug": "lego-duplo-deals-uk",
   "tags": [
     "deals"
@@ -16,7 +16,7 @@
     {
       "name": "LEGO DUPLO Number Train",
       "retailer": "Amazon",
-      "price": 12.99,
+      "price": 13,
       "url": "https://www.amazon.co.uk/dp/B08W5FV9GN",
       "verdict": "Cheapest today",
       "verdictLevel": "great",
@@ -43,7 +43,7 @@
     {
       "name": "LEGO DUPLO Classic Deluxe Brick Box 10914",
       "retailer": "Amazon",
-      "price": 34.99,
+      "price": 31.98,
       "url": "https://www.amazon.co.uk/dp/B07WLMV14S",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
