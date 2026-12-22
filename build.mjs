@@ -347,6 +347,8 @@ const signupBox = (where) => site.email && site.email.kitFormId ? `<aside class=
   </form>
   <p class="signup-small">We'll send a confirmation email first. See our <a href="/privacy/">privacy policy</a>.</p>
 </aside>` : "";
+// 22 Dec SEO (Google: 178 pages "crawled - currently not indexed", 48 indexed): show who writes the guides and how prices are checked.
+const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h2><p>Every Amazon price on this page comes from Amazon UK's own product data, re-checked every morning (the date on each card shows when). We track over 3,000 products daily, so the deal check and "lowest we've tracked" figures come from our own price history, not a retailer's "was" price. We don't accept payment to include a product. Written and checked by <a href="/about/">Kyle, founder of Snapped Up</a>; see <a href="/guides/amazon-christmas-price-changes-2026-study/">our price-change study</a> for how often Amazon prices move.</p></aside>`;
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
 
 // 6 Dec (owner): "the content is the mechanism to get traffic… the objective is to get them into Amazon so we get the
@@ -771,7 +773,7 @@ function compareBox(p) {
 for (const p of posts) {
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/${SECTION[p.type] || "deals"}/">${p.type === "guide" ? "Buying guides" : p.type === "spotlight" ? "Spotlights" : "Daily deals"}</a></nav>
 <article class="post">
-  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? "Buying guide · Updated" : "Daily deals"} · <time datetime="${p.updated || p.date}">${fmtDate(p.updated || p.date)}</time></p>
+  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? "Buying guide · Updated" : "Daily deals"} · <time datetime="${p.updated || p.date}">${fmtDate(p.updated || p.date)}</time>${p.type === "guide" ? ` · By <a href="/about/">Kyle, founder of Snapped Up</a>` : ""}</p>
   <h1>${esc(p.title)}</h1>
   ${eventNotice(p)}
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
@@ -785,6 +787,7 @@ for (const p of posts) {
   ${p.type === "guide" ? signupBox("post") : ""}
   ${p.body ? `<div class="prose">${md(p.body)}</div>` : ""}
   ${p.__ads.bottom}
+  ${p.type === "guide" ? howWeCheck : ""}
   ${disclosureNote}
 </article>
 <section class="more">
@@ -803,7 +806,7 @@ for (const p of posts) {
     image: img, seoTitle: p.seoTitle || (p.type === "daily" ? `UK deals today, ${fmtDate(p.date)} | ${site.name}` : undefined),
     title: p.title, description: p.description, pathname: postUrl(p), body, type: "article",
     jsonld: { "@context": "https://schema.org", "@graph": [
-      { "@type": "Article", headline: p.title, datePublished: p.date, dateModified: [p.updated || p.date, p.pricesChecked || ""].sort().pop(), description: p.description, image: img || `${site.url}/og.png`, mainEntityOfPage: site.url + postUrl(p), author: { "@type": "Organization", name: site.name, url: site.url }, publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/og.png` } } },
+      { "@type": "Article", headline: p.title, datePublished: p.date, dateModified: [p.updated || p.date, p.pricesChecked || ""].sort().pop(), description: p.description, image: img || `${site.url}/og.png`, mainEntityOfPage: site.url + postUrl(p), author: p.type === "guide" ? { "@type": "Person", name: "Kyle", jobTitle: "Founder", url: `${site.url}/about/`, worksFor: { "@type": "Organization", name: site.name, url: site.url } } : { "@type": "Organization", name: site.name, url: site.url }, publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/og.png` } } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: site.url + "/" },
         { "@type": "ListItem", position: 2, name: LABEL[p.type] === "Buying guide" ? "Buying guides" : LABEL[p.type] === "Spotlight" ? "Spotlights" : "Daily deals", item: `${site.url}/${SECTION[p.type] || "deals"}/` },
@@ -1214,13 +1217,21 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
       items.map(({ q, img }) => `<item><title>${xmlEsc(String(q.title).replace(/\{\{[^}]*\}\}/g, "").trim())}</title><link>${site.url}/guides/${q.slug}/</link><guid>${site.url}/guides/${q.slug}/</guid><pubDate>${new Date((q.updated || q.date) + "T08:00:00Z").toUTCString()}</pubDate><description>${xmlEsc(String(q.description || "") + " (Snapped Up uses affiliate links; we may earn commission.)")}</description><enclosure url="${site.url}/${img}" type="${img.endsWith(".png") ? "image/png" : "image/jpeg"}" length="0"/></item>`).join("\n") + "\n</channel></rss>\n";
     write("pins.xml", rss);
   }
+  // 22 Dec SEO: Google crawls ~10-15 URLs a day and left 1,758 "discovered - not indexed". sitemap-top.xml lists only our
+  // strongest guides (freshest, most products, longest answers + proven landers) so Google spends its few crawls on them.
+  {
+    const PROVEN = ["ipad-deals-uk", "apple-watch-deals-uk", "airpods-pro-deals-uk", "airpods-4-deals-uk", "pokemon-tcg-deals-uk", "ps5-black-friday-deals-2026", "oral-b-black-friday-deals-2026", "airtag-deals-uk", "meta-quest-3s-deals-uk", "fire-tv-stick-deals-uk", "instant-pot-deals-uk", "garmin-deals-uk", "robot-vacuum-deals-uk", "boxing-day-vs-black-friday-prices-uk", "amazon-boxing-day-sale-2026", "boxing-day-sales-2026-uk", "january-sales-2027-uk", "amazon-christmas-price-changes-2026-study"];
+    const score = (q) => (PROVEN.includes(q.slug) ? 1e6 : 0) + Math.min((q.deals || []).length, 12) * 100 + Math.min(String(q.body || "").length, 6000) / 20 + (String(q.updated || q.date) >= "2026-12-15" ? 500 : 0);
+    const top = posts.filter((q) => q.type === "guide" && (q.deals || []).length >= 3).sort((a, b) => score(b) - score(a)).slice(0, 250);
+    write("sitemap-top.xml", sm(top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)));
+  }
   write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
 write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !p.archived && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
 if ((globalThis.PRICE_REDIRECTS || []).length) write("_redirects", globalThis.PRICE_REDIRECTS.slice(0, 1900).join("\n") + "\n");
-write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /api/\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
+write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /api/\nSitemap: ${site.url}/sitemap-top.xml\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).

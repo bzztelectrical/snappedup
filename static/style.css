@@ -468,3 +468,6 @@ body{padding-bottom:76px}
 
 /* 21 Dec deal check on top picks */
 .qp-check{margin:.1rem 0 .5rem;font-size:.85rem;line-height:1.35}.qp-chk{display:inline-block;margin-left:.35rem;padding:.05rem .4rem;border-radius:999px;font-size:.75rem;font-weight:600;text-decoration:none;white-space:nowrap}.qp-low{background:#e3f6e8;color:#11632b}.qp-up{background:#fdeceb;color:#9b1c13}.qp-ok{background:#eef0f3;color:#3d4450}
+
+/* 22 Dec how we check */
+.how-we-check{margin:1.5rem 0 .8rem;padding:.9rem 1rem;border:1px solid var(--line,#e3e5e8);border-radius:10px;font-size:.88rem;line-height:1.5}.how-we-check h2{font-size:1rem;margin:0 0 .35rem}
