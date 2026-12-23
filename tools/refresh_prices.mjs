@@ -31,30 +31,73 @@ let ok = 0, fail = 0;
 // every 100 answers, so a long run still commits what it fetched and the next run carries on where it stopped.
 const deadline = Date.now() + (Number(process.env.PRICE_BUDGET_MIN) || 60) * 60e3;
 const save = () => { fs.mkdirSync("data", { recursive: true }); fs.writeFileSync("data/amz-prices.json", JSON.stringify(out, null, 0)); };
+const today = () => new Date().toISOString().slice(0, 10);
 const last = (k) => { const h = out[k] && out[k].h; return h && h.length ? h[h.length - 1][0] : ""; };
-const order = [...keys].sort((a, b) => last(a).localeCompare(last(b)) || a.localeCompare(b));
-let n = 0, saved = 0;
-for (const k of order) {
-  if (Date.now() > deadline) { console.log("time budget reached after", n, "keys"); break; }
-  n++;
-  const i = k.indexOf("="), t = k.slice(0, i), v = k.slice(i + 1);
-  try {
-    const r = await fetch(`https://snappedupdeals.co.uk/api/amz?${t}=${encodeURIComponent(v)}`, { headers: { "User-Agent": "Mozilla/5.0 (SnappedUp price refresh)" }, signal: AbortSignal.timeout(20000) });
-    const j = await r.json();
-    if (j.ok && j.price != null) {
-      // 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
-      const day = new Date().toISOString().slice(0, 10);
-      const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
-      // 16 Dec: each day's price carries its product ID, so a search key whose top result changes never mixes two products.
-      h.push([day, j.price, j.asin || (t === "asin" ? v : "")]);
-      out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || (out[k] && out[k].asin) || undefined, h: h.slice(-30) };
-      ok++;
-    }
-    else { fail++; if (/paused|rate/.test(j.error || "")) { console.log("stopping:", j.error); break; } }
-  } catch (e) { fail++; }
-  if (ok - saved >= 100) { save(); saved = ok; }
-  await new Promise((r) => setTimeout(r, 1200));
+const UA = { headers: { "User-Agent": "Mozilla/5.0 (price refresh)" } };
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+// 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
+// 16 Dec: each day's price carries its product ID, so a search key whose top result changes never mixes two products.
+function record(k, j, asin, searched) {
+  const day = today();
+  const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
+  h.push([day, j.price, j.asin || asin]);
+  out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined, h: h.slice(-30) };
+  ok++;
 }
+// 23 Dec, step 1: every key whose product ID we know, ten IDs per Amazon call (was one call per key, which covered
+// under half the list per run). Oldest prices first.
+const known = new Map();
+for (const k of [...keys].sort((a, b) => last(a).localeCompare(last(b)) || a.localeCompare(b))) {
+  const a = k.startsWith("asin=") ? k.slice(5) : out[k] && out[k].asin;
+  if (a) known.set(a, [...(known.get(a) || []), k]);
+}
+const ids = [...known.keys()], noPrice = new Set();
+let calls = 0, stopped = false, badRow = 0;
+for (let i = 0; i < ids.length && Date.now() < deadline; i += 10) {
+  const part = ids.slice(i, i + 10);
+  let j = null;
+  for (let t = 0; t < 3; t++) {
+    try { j = await fetch(`https://snappedupdeals.co.uk/api/amz?asins=${part.join(",")}`, { ...UA, signal: AbortSignal.timeout(20000) }).then((r) => r.json()); } catch { j = null; }
+    if (j && j.ok) break;
+    await wait(/paused|429/.test((j && j.error) || "") ? 65000 : 5000);
+  }
+  calls++;
+  if (!j || !j.ok) { fail += part.length; console.log("batch failed:", (j && j.error) || "no answer"); if (++badRow >= 4) { stopped = true; break; } continue; }
+  badRow = 0;
+  for (const a of part) {
+    const r = (j.items || {})[a];
+    if (r && r.ok && r.price != null) for (const k of known.get(a)) record(k, r, a, false);
+    else { noPrice.add(a); fail++; }
+  }
+  if (calls % 25 === 0) save();
+  await wait(1200);
+}
+save();
+console.log(`batches ${calls}, products ${ids.length}, no price ${noPrice.size}, keys priced ${ok}`);
+// Step 2: searches, for keys with no product yet or whose product has no price; then re-check the search keys least
+// recently searched, so a better or newer listing is still picked up. Capped to stay inside Amazon's daily allowance.
+const MAX_SEARCH = Number(process.env.MAX_SEARCH) || 700;
+const need = (k) => !(out[k] && out[k].asin) || noPrice.has(out[k].asin);
+const tried = fs.existsSync("data/search-tried.json") ? JSON.parse(fs.readFileSync("data/search-tried.json", "utf8")) : {};
+const when = (k) => tried[k] || (out[k] && out[k].s) || "";
+const qs = [...keys].filter((k) => k.startsWith("q=") && when(k) !== today()).sort((a, b) => need(b) - need(a) || when(a).localeCompare(when(b)) || a.localeCompare(b));
+let n = 0;
+for (const k of qs) {
+  if (stopped || n >= MAX_SEARCH || Date.now() > deadline) break;
+  n++;
+  try {
+    const j = await fetch(`https://snappedupdeals.co.uk/api/amz?q=${encodeURIComponent(k.slice(2))}`, { ...UA, signal: AbortSignal.timeout(20000) }).then((r) => r.json());
+    if (/paused|rate/.test(j.error || "")) { console.log("stopping:", j.error); break; }
+    // A cached search answer can be up to a day old: never let it overwrite a price fetched later.
+    const newer = out[k] && out[k].at && j.at && out[k].at > j.at;
+    if (j.ok && j.price != null && !newer) { record(k, j, "", true); delete tried[k]; }
+    else { tried[k] = today(); if (!j.ok) fail++; }
+  } catch (e) { fail++; }
+  if (n % 100 === 0) save();
+  await wait(1200);
+}
+fs.writeFileSync("data/search-tried.json", JSON.stringify(Object.fromEntries(Object.entries(tried).filter(([k]) => keys.has(k)))));
+console.log(`searches ${n} of ${qs.length} due`);
 save();
 console.log(`keys ${keys.size}, ok ${ok}, failed ${fail}`);
 if (ok === 0) process.exit(1);
