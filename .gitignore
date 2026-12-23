@@ -11,3 +11,4 @@ tiktok/carousel/w1221/slides/
 tools/sweep/run.js
 tools/sweep/gaps.js
 tools/sweep/d_*.js
+tools/__pycache__/
