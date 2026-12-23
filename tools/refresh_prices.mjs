@@ -70,7 +70,7 @@ for (let i = 0; i < ids.length && Date.now() < deadline; i += 10) {
   for (const a of part) {
     const r = (j.items || {})[a];
     if (r && r.ok && r.price != null) for (const k of known.get(a)) record(k, r, a, false);
-    else { noPrice.add(a); fail++; }
+    else { noPrice.add(a); fail++; for (const k of known.get(a)) if (out[k] && out[k].asin === a) out[k].np = new Date().toISOString(); } // np = Amazon showed no price at this check; record() clears it
   }
   if (calls % 25 === 0) save();
   await wait(1200);

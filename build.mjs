@@ -1048,6 +1048,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     const prev = byAsin.get(asin);
     if (!prev || (v.at || "") > (prev.at || "")) byAsin.set(asin, { ...v, asin, h: (prev && prev.h) || [] });
     // 16 Dec: only days when this exact product was the one priced (rows are [day, price, asin]). Merging search-key history had put another product's price in "lowest we've tracked" on 384 of ~2,300 pages.
+    if (v.np && v.np > (byAsin.get(asin).np || "")) byAsin.get(asin).np = v.np;
     byAsin.get(asin).h = [...byAsin.get(asin).h, ...(v.h || []).filter((x) => x[2] === asin)];
   }
   const inGuides = new Map();
@@ -1064,7 +1065,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     const loDay = hist.find((x) => x[1] === lo)[0];
     const verdict = hist.length < 3 ? "Price tracking started" : v.p <= lo + 0.005 ? "Lowest price we've tracked" : v.p < hi * 0.92 ? "Below its recent high" : v.p >= hi - 0.005 && hi > lo * 1.05 ? "At its highest recent price" : "Typical price";
     const level = /Lowest|Below/.test(verdict) ? "great" : /highest/.test(verdict) ? "wait" : "good";
-    PRICE_PAGES.push({ asin: v.asin, name, title: v.title, p: v.p, at: (v.at || "").slice(0, 10), hist, lo, hi, loDay, verdict, level, slug: slugOf(v.title, v.asin), guides: inGuides.get(v.asin) || [] });
+    PRICE_PAGES.push({ asin: v.asin, name, title: v.title, p: v.p, at: (v.at || "").slice(0, 10), np: v.np && v.np > (v.at || "") ? v.np.slice(0, 10) : "", hist, lo, hi, loDay, verdict, level, slug: slugOf(v.title, v.asin), guides: inGuides.get(v.asin) || [] });
   }
   PRICE_PAGES.sort((a, b) => a.name.localeCompare(b.name));
   { const seen = new Map(); for (const pp of PRICE_PAGES) { const k = pp.name.toLowerCase(); seen.set(k, (seen.get(k) || 0) + 1); } for (const pp of PRICE_PAGES) if (seen.get(pp.name.toLowerCase()) > 1) pp.name = `${pp.name} (${pp.asin})`; }
@@ -1119,7 +1120,37 @@ ${disclosureNote}</article>${stickyAmazon({ deals: sorted.slice(0, 1).map((pp) =
     globalThis.BRAND_URLS.unshift("/brands/");
     console.log(`brand pages: ${BRANDS.size}`);
   }
+  // 23 Dec: product with no Amazon price at the latest check → say so, and offer the closest products that do have one.
+  const simStop = /^(the|and|for|with|new|newest|gen|inch|pack|set|uk|black|white|blue|pink|green|grey|silver|gold|edition|release|kids|men|women|mens|womens|gift|box)$/;
+  const simToks = (n) => [...new Set(String(n).toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !simStop.test(w)))];
+  const simIndex = PRICE_PAGES.filter((x) => !x.np).map((x) => ({ x, t: new Set(simToks(x.name)), b: simToks(x.name)[0] }));
+  const similar = (name, asin, price) => {
+    const t = simToks(name); if (t.length < 2) return [];
+    return simIndex.map((o) => ({ x: o.x, n: t.filter((w) => o.t.has(w)).length, b: o.b === t[0] }))
+      .filter((o) => o.b && o.n >= 2 && o.x.asin !== asin && o.x.p > price * 0.35 && o.x.p < price * 2.5)
+      .sort((a, b) => b.n - a.n || Math.abs(a.x.p - price) - Math.abs(b.x.p - price)).slice(0, 3).map((o) => o.x);
+  };
+  const similarHtml = (l) => l.length ? `<h2>Similar, with an Amazon price now</h2><div class="deals">${l.map((x) => dealCard({ name: x.name, retailer: "Amazon", price: x.p, url: `https://www.amazon.co.uk/dp/${x.asin}`, verdict: x.verdict, verdictLevel: x.level, checked: fmtDate(x.at) })).join("")}</div>` : "";
+  let noPricePages = 0;
   for (const pp of PRICE_PAGES) {
+    if (pp.np) {
+      noPricePages++;
+      const amz = `https://www.amazon.co.uk/dp/${pp.asin}`, sim = similar(pp.name, pp.asin, pp.p);
+      const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
+<p class="kicker">Amazon UK price · checked ${fmtDate(pp.np)}</p>
+<h1>${esc(pp.name)} price UK</h1>
+${buyBox(pp.name, pp.p, amz, `last price seen, ${fmtDate(pp.at)}`)}
+<div class="prose lede"><p><strong>Amazon UK showed no price for the ${esc(pp.name)} when we checked on ${fmtDate(pp.np)}, so it may be out of stock.</strong> The last price we saw was ${gbp(pp.p)} (${fmtDate(pp.at)}). Tap above to see if it's back.</p></div>
+${similarHtml(sim)}
+<!--ad-->
+<h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${pp.hist.slice(-14).reverse().map((x) => `<tr><td>${fmtDate(x[0])}</td><td>${gbp(x[1])}</td></tr>`).join("")}</tbody></table>
+${pp.brandUrl ? `<p><a href="${pp.brandUrl}">All ${esc(pp.brand)} prices today →</a></p>` : ""}
+${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
+${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
+${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, price: pp.p, verdictLevel: "good" }] })}`;
+      write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK`, seoTitle: `${pp.name} Price UK: Last Seen at ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: no Amazon UK price when checked on ${fmtDate(pp.np)}. Last seen at ${gbp(pp.p)} (${fmtDate(pp.at)}).${sim.length ? " Plus similar products with a price now." : ""}`, pathname: `/price/${pp.slug}/`, body }));
+      continue;
+    }
     const rel = pp.guides.flatMap((g) => (g.deals || []).map((d) => ((String(d.url).match(/\/dp\/([A-Z0-9]{10})/) || [])[1]))).filter((a) => a && a !== pp.asin);
     const relPages = [...new Set(rel)].map((a) => PRICE_PAGES.find((x) => x.asin === a)).filter(Boolean).slice(0, 6);
     const card = dealCard({ name: pp.name, retailer: "Amazon", price: pp.p, url: `https://www.amazon.co.uk/dp/${pp.asin}`, verdict: pp.verdict, verdictLevel: pp.level, note: `Amazon UK price on ${fmtDate(pp.at)}.`, checked: fmtDate(pp.at) });
@@ -1169,7 +1200,8 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
 <p class="kicker">Amazon UK price · last checked ${day ? fmtDate(day) : "recently"}</p>
 <h1>${esc(name)} price UK</h1>
 ${buyBox(name, r.last.p, amz, `last checked ${day ? fmtDate(day) : "recently"}, may have changed`)}
-<div class="prose lede"><p><strong>We last checked the ${esc(name)} at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}.</strong> We're no longer checking it every morning, so the price may have changed: tap below for today's Amazon price.</p></div>
+<div class="prose lede"><p><strong>We last checked the ${esc(name)} at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}.</strong> That's the last price we could confirm, so it may have changed or be out of stock: tap above for today's Amazon price.</p></div>
+${similarHtml(similar(name, asin, r.last.p))}
 <div class="deals" id="deals">${dealCard({ name, retailer: "Amazon", price: r.last.p, url: amz, verdict: "See today's price", verdictLevel: "good", note: `Last checked ${day ? fmtDate(day) : "recently"}; today's price may differ.`, checked: day ? fmtDate(day) : "" })}</div>
 <!--ad-->
 ${guides.length ? `<h2>In our guides</h2><ul>${guides.map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
@@ -1179,6 +1211,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
       write(path.join("price", target, "index.html"), (layout({ title: `${name} price UK`, seoTitle: `${name.slice(0, 60)} (${asin}) Price UK: Last Checked ${gbp(r.last.p)}`, description: `${name}: last checked at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}. See today's Amazon price.`, pathname: `/price/${target}/`, body })).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">'));
       stale++;
     }
+    console.log(`no Amazon price at latest check: ${noPricePages} pages`);
     globalThis.PRICE_REDIRECTS = redirects;
     console.log(`price URL keep-alive: ${stale} last-checked pages, ${redirects.length} redirects`);
   }

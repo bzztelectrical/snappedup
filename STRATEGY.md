@@ -334,6 +334,7 @@ Every update must:
 
 ### Acceleration moves (one per review; judge, then scale or stop)
 1. **23 Dec 17:00, visitors + clicks:** homepage "Today's Amazon UK prices on what people ask for most" table (18 products, guide link + Amazon button), Hot row on the same products, all-year title. Baseline: ~76 ChatGPT reads/day, 8 page views/day of "/". Judge 26 Dec: page views of "/" and landings on the 18 linked guides.
+2. **23 Dec 18:30, freshness + capacity:** price bot now asks Amazon for ten products per call (`/api/amz?asins=`): all ~3,200 known products in 10 min (was ~1,800 keys an hour, so under half were refreshed each run), four runs a day, plus every product that ever had a /price/ page (~1,180 had gone stale; 2 of ChatGPT's 15 most-read pages were among them). Products with no Amazon price now say so and show similar ones with a price. +130 year-round products tracked. Baseline: 622 ChatGPT-User reads/24h, 80 ChatGPT visits/24h (12.9%). Judge 26 and 30 Dec: reads, visits per read, landings on /price/.
 Next candidates: Bing/Copilot at scale; 27 Dec Boxing Day price study pitch (needs owner yes); higher-value products (£/click) on top landers' see-also; Prime/Audible/Music bounties where intent fits.
 
 ## OWNER PERMISSION (23 Dec 17:51: "You have my permission to do whatever it takes to hit that number, don't ask me just do… you don't need to wait for my approval")
