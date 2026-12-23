@@ -27,22 +27,22 @@
     {
       "name": "Amazon Fire TV Stick HD",
       "retailer": "Amazon",
-      "price": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+HD",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B0DJGCX6Q2",
       "verdict": "Price went up",
       "verdictLevel": "wait",
       "note": "Amazon price on 4 Dec: £59.99, up from £17.99 when we last checked, so wait for a drop unless you need it for Christmas. The cheapest way to put Prime Video on an older or bedroom TV. HD only, so pick a 4K stick for a big 4K set. £17.99 at Amazon (TechRadar, 24 November).",
-      "pricedOn": "2026-11-25"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Amazon Fire TV Stick 4K Select",
       "retailer": "Amazon",
-      "price": 64.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K+Select",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
       "verdict": "Price went up",
       "verdictLevel": "wait",
       "note": "Amazon price on 4 Dec: £64.99, up from £21.99 when we last checked, so wait for a drop unless you need it for Christmas. 4K and HDR for about £22. Fine for streaming apps on a 4K TV, though it's slower to navigate than the 4K and 4K Max. TechRadar, 24 November.",
-      "pricedOn": "2026-11-25"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Amazon Fire TV Stick 4K (2026)",
@@ -77,13 +77,13 @@
     {
       "name": "LG C6 65-inch OLED TV (OLED65C6)",
       "retailer": "Amazon",
-      "price": 1645,
+      "price": 1675,
       "was": 1899,
-      "url": "https://www.amazon.co.uk/s?k=LG+OLED65C6",
+      "url": "https://www.amazon.co.uk/dp/B0GT9SP9M3",
       "verdict": "Lowest price",
       "verdictLevel": "great",
       "note": "For Prime Video's 4K HDR films and live football, an OLED is the big upgrade. £1,645 at Amazon at 9am on 25 November (TechRadar). Check the code is OLED65C6.",
-      "pricedOn": "2026-11-25"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Sony HT-S2000 Dolby Atmos soundbar",

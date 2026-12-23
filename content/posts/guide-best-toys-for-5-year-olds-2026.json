@@ -10,7 +10,7 @@
     "gifts",
     "christmas"
   ],
-  "intro": "**The best toy for a 5-year-old this Christmas is the LEGO Gabby's Dollhouse set (10788) at {{d:5}} on Amazon, matching its lowest recorded price. Best cheap pick: the Playmobil Pirates Giant Shark at {{d:1}}. Best splurge: the Maxi Micro Deluxe LED scooter at {{d:8}}.**\n\nToy prices change fast this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
+  "intro": "**The best toy for a 5-year-old {{until:2026-12-25|this Christmas|right now}} is the LEGO Gabby's Dollhouse set (10788) at {{d:5}} on Amazon, matching its lowest recorded price. Best cheap pick: the Playmobil Pirates Giant Shark at {{d:1}}. Best splurge: the Maxi Micro Deluxe LED scooter at {{d:8}}.**\n\nToy prices change fast this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "Hedbanz Junior PAW Patrol picture guessing game",

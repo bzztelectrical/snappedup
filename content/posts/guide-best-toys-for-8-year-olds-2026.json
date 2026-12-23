@@ -10,7 +10,7 @@
     "gifts",
     "christmas"
   ],
-  "intro": "**The best toy for an 8-year-old this Christmas is the LEGO Harry Potter Knight Bus (76446) at {{d:4}} on Amazon, well under Hamleys' £44.99. Best cheap pick: Exploding Kittens at {{d:0}}. Best splurge: the Kindle Kids at £89.99, down from £159.99.**\n\nPrices are moving daily this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
+  "intro": "**The best toy for an 8-year-old {{until:2026-12-25|this Christmas|right now}} is the LEGO Harry Potter Knight Bus (76446) at {{d:4}} on Amazon, well under Hamleys' £44.99. Best cheap pick: Exploding Kittens at {{d:0}}. Best splurge: the Kindle Kids at £89.99, down from £159.99.**\n\nPrices are moving daily this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "Exploding Kittens (Original Edition) card game",

@@ -14,7 +14,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DKXXSTJ1",
       "verdict": "Gift of the year",
       "verdictLevel": "great",
-      "note": "Slushies, frappés and frozen cocktails at home. The Ninja everyone's asking for this Christmas. Amazon price checked 7 Dec 2026."
+      "note": "Slushies, frappés and frozen cocktails at home. The Ninja everyone's asking for {{until:2026-12-25|this Christmas|right now}}. Amazon price checked 7 Dec 2026."
     },
     {
       "name": "Ninja CREAMi ice cream maker (NC300UK)",

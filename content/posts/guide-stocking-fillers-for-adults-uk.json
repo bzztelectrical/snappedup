@@ -57,12 +57,12 @@
     {
       "name": "Amazon Fire TV Stick HD",
       "retailer": "Amazon",
-      "price": 59.99,
-      "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+HD",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B0DJGCX6Q2",
       "verdict": "Price went up",
       "verdictLevel": "wait",
       "note": "Amazon price on 4 Dec: £59.99, up from £17.99 when we last checked, so wait for a drop unless you need it for Christmas. Turns an older TV in a bedroom or kitchen into a smart one with iPlayer, ITVX, Netflix and Prime Video. HD only, so for a big 4K telly get the 4K version below (TechRadar, 21 November).",
-      "pricedOn": "2026-11-22"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Anker 60W USB-C to USB-C cable",

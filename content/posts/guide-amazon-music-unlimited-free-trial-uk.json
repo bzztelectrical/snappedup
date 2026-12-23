@@ -33,13 +33,14 @@
       "note": "Amazon price on 4 Dec: £139.98, up from £69.99 when we last checked, so wait for a drop unless you need it for Christmas. £69.99 at Amazon (TechRadar, 28 November). A small screen and speaker for a bedside or desk: ask Alexa for any song in the Unlimited catalogue and see the lyrics as it plays."
     },
     {
-      "name": "Amazon Echo Show 8",
+      "name": "Amazon Echo Show 8 (newest gen)",
       "retailer": "Amazon",
-      "price": 199.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Echo+Show+8",
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTQFN969",
       "verdict": "Price went up",
       "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £199.99, up from £99.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price and a record low at Amazon (TechRadar, 28 November). Our pick for a kitchen: fuller sound than the Show 5 and big enough to read album art and lyrics across the room."
+      "note": "Amazon price on 4 Dec: £199.99, up from £99.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price and a record low at Amazon (TechRadar, 28 November). Our pick for a kitchen: fuller sound than the Show 5 and big enough to read album art and lyrics across the room.",
+      "pricedOn": "2026-12-16"
     },
     {
       "name": "Amazon Echo Show 11",

@@ -1209,6 +1209,38 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
     write(path.join("lowest-prices-today", "index.html"), layout({ title: "At their lowest price today", seoTitle: `Amazon UK Products at Their Lowest Price Today (${LOWS.length} Checked ${fmtDate(LOWS[0].at)})`.slice(0, 120), description: `${LOWS.length} Amazon UK products at the lowest price we've tracked, checked every morning: real lows from our own price history, not 'was' prices.`, pathname: "/lowest-prices-today/", body }));
     console.log(`lowest-prices-today: ${LOWS.length}, drops today: ${DROPS.length}`);
   }
+  // Weekly run 23 Dec: Boxing Day price check, live 26 Dec - 10 Jan only (nothing changes before the 25 Dec reading).
+  // Today's Amazon price vs each product's OWN 1-24 December prices from our daily checks: real cuts vs "sale" prices that
+  // were lower in December. Unique, dated, quotable data (Perplexity/Copilot/journalists); every row links its price page.
+  if (todayUK >= "2026-12-26" && todayUK <= "2027-01-10") {
+    const med = (a) => { const v = [...a].sort((x, y) => x - y); return v[Math.floor(v.length / 2)]; };
+    const R = [];
+    for (const pp of PRICE_PAGES) {
+      if (!fresh(pp)) continue;
+      const dec = pp.hist.filter((x) => x[0] >= "2026-12-01" && x[0] <= "2026-12-24").map((x) => x[1]);
+      if (dec.length < 8) continue;
+      const dl = Math.min(...dec), dm = med(dec);
+      if (Math.max(...dec) > dl * 1.8 || pp.p > dl * 1.8 || pp.p < dl * 0.55) continue; // likely a listing swap, not a price move
+      const bf = pp.hist.filter((x) => x[0] >= "2026-11-19" && x[0] <= "2026-11-30").map((x) => x[1]);
+      R.push({ pp, dl, dm, bf: bf.length ? Math.min(...bf) : null });
+    }
+    if (R.length >= 50) {
+      const below = R.filter((r) => r.pp.p < r.dl * 0.97).sort((x, y) => x.pp.p / x.dl - y.pp.p / y.dl);
+      const same = R.filter((r) => r.pp.p >= r.dl * 0.97 && r.pp.p <= r.dl * 1.03);
+      const above = R.filter((r) => r.pp.p > r.dl * 1.03).sort((x, y) => y.pp.p / y.dl - x.pp.p / x.dl);
+      const bfR = R.filter((r) => r.bf), bfBeat = bfR.filter((r) => r.pp.p < r.bf - 0.005).length;
+      const pc = (n, d) => (d ? Math.round((100 * n) / d) : 0), day = fmtDate(todayUK);
+      const lede = `On ${day} we compared today's Amazon UK price of ${R.length} products with their own prices at our daily checks from 1 to 24 December 2026. ${pc(below.length, R.length)}% are at least 3% cheaper now than their lowest December price, ${pc(same.length, R.length)}% are within 3% of that low, and ${pc(above.length, R.length)}% cost more than it.${bfR.length >= 30 ? ` Of the ${bfR.length} we also tracked in Black Friday week (19-30 November), ${pc(bfBeat, bfR.length)}% are cheaper today than their Black Friday low.` : ""}`;
+      const faq = [["Are Amazon's Boxing Day deals real?", `Some are. ${lede.replace(/^On [^,]+, /, "On " + day + ", ")}`],
+        ["How do you know a Boxing Day price is genuine?", "Compare it with the product's own recent prices, not the 'was' price. Every product here links to its price page, which shows each daily check."],
+        ["How was this checked?", "Our tracker records the Amazon UK price of every product once each morning. A product is included if we priced it on at least 8 days between 1 and 24 December; big jumps that look like Amazon swapping the listing are left out."]];
+      const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
+      const body = `<article class="post"><h1>Boxing Day 2026 price check: which Amazon deals are real</h1><p class="kicker">Updated every morning · <time datetime="${todayUK}">${day}</time></p><div class="prose lede"><p><strong>${esc(lede)}</strong></p><p>Below: the biggest genuine cuts (struck-through price = the lowest we saw from 1 to 24 December), then the "sale" prices that were lower before Christmas. Prices move during the day, so tap through for the live price.</p></div>${below.length ? `<h2>Cheaper than their lowest December price</h2><ol class="lows-list">${below.slice(0, 60).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}${above.length ? `<h2>Dearer now than earlier in December</h2><p class="lw-note">Worth waiting for: these were cheaper before Christmas (struck-through price = December low).</p><ol class="lows-list">${above.slice(0, 20).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}<!--ad--><div class="prose"><h2>FAQs</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}<p>See also: <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales 2026</a> · <a href="/guides/january-sales-2027-uk/">January sales 2027</a> · <a href="/lowest-prices-today/">at their lowest price today</a> · <a href="/guides/amazon-christmas-price-changes-2026-study/">our Christmas price study</a>.</p></div>${howWeCheck}${disclosureNote}</article><script type="application/ld+json">${JSON.stringify(jsonld)}</script>`;
+      write(path.join("boxing-day-price-check-2026", "index.html"), layout({ title: "Boxing Day 2026 price check", seoTitle: `Boxing Day 2026 Price Check: ${pc(below.length, R.length)}% of ${R.length} Amazon Deals Beat December`, description: `Which Amazon UK Boxing Day deals are real? ${R.length} products checked against their own December prices, updated every morning.`, pathname: "/boxing-day-price-check-2026/", body }));
+      globalThis.BDPC = true;
+      console.log(`boxing-day-price-check: ${R.length} products, ${below.length} below Dec low, ${above.length} above`);
+    }
+  }
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html")) { const t = fs.readFileSync(f, "utf8"); if (!t.includes("<!--PH:") && !t.includes("<!--QPH:")) continue; const bset = new Map(); for (const m of t.matchAll(/<!--PH:([A-Z0-9]{10})-->/g)) { const pp = bySlug.get(m[1]); if (pp && pp.brandUrl) bset.set(pp.brand, pp.brandUrl); }
           const blinks = bset.size && !f.includes(path.join("brand", "")) ? `<p class="brand-links">Today's Amazon prices by brand: ${[...bset].slice(0, 8).map(([b, u]) => `<a href="${u}">${esc(b)}</a>`).join(" · ")}</p>` : "";
           const isGuide = f.includes(path.sep + "guides" + path.sep), slugNow = path.basename(path.dirname(f));
@@ -1224,8 +1256,8 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
             if (!msg) return `<p class="qp-check"><strong>Prices re-checked ${esc(fmtDate(day))}.</strong> They move during the day, so tap through for the live price.</p>` + inner + "</ol>";
             return `<p class="qp-check"><strong>Snapped Up deal check, ${esc(fmtDate(day))}:</strong> ${msg}. Prices move during the day, so tap through for the live price.</p>` + inner + "</ol>"; })
           .replace(/<!--QPH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || !pp.hist || pp.hist.length < 3) return "";
-            const mv = pp.hi > pp.lo * 1.02;
-            const lab = !mv ? ["ok", "Steady price"] : /Lowest/.test(pp.verdict) ? ["low", `✓ Lowest we've tracked (high ${gbp(pp.hi)})`] : /Below/.test(pp.verdict) ? ["low", `Below recent high of ${gbp(pp.hi)}`] : pp.level === "wait" ? ["up", `Above usual · low ${gbp(pp.lo)}`] : ["ok", `Usual price · low ${gbp(pp.lo)}`];
+            const mv = pp.hi > pp.lo * 1.02; // weekly run 23 Dec: a high over 1.6x today's price is likely another listing or a marketplace seller, so no £ figure (same cap as the card chips)
+            const lab = !mv ? ["ok", "Steady price"] : /Lowest/.test(pp.verdict) ? ["low", pp.hi > pp.p * 1.6 ? "✓ Lowest we've tracked" : `✓ Lowest we've tracked (high ${gbp(pp.hi)})`] : /Below/.test(pp.verdict) ? ["low", pp.hi > pp.p * 1.6 ? "Below its recent high" : `Below recent high of ${gbp(pp.hi)}`] : pp.level === "wait" ? ["up", `Above usual · low ${gbp(pp.lo)}`] : ["ok", `Usual price · low ${gbp(pp.lo)}`];
             if (lab[0] !== "low") return ""; // 23 Dec: only show the chip when it's good news ("Above usual"/"Steady price" next to the button put buyers off); full history stays on /price/ pages
             return ` <a class="qp-chk qp-${lab[0]}" href="/price/${pp.slug}/">${lab[1]}</a>`; })
           .replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || f.includes(path.join("price", pp.slug))) return "";
@@ -1268,7 +1300,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
     const PROVEN = ["ipad-deals-uk", "apple-watch-deals-uk", "airpods-pro-deals-uk", "airpods-4-deals-uk", "pokemon-tcg-deals-uk", "ps5-black-friday-deals-2026", "oral-b-black-friday-deals-2026", "airtag-deals-uk", "meta-quest-3s-deals-uk", "fire-tv-stick-deals-uk", "instant-pot-deals-uk", "garmin-deals-uk", "robot-vacuum-deals-uk", "boxing-day-vs-black-friday-prices-uk", "amazon-boxing-day-sale-2026", "boxing-day-sales-2026-uk", "january-sales-2027-uk", "amazon-christmas-price-changes-2026-study"];
     const score = (q) => (PROVEN.includes(q.slug) ? 1e6 : 0) + Math.min((q.deals || []).length, 12) * 100 + Math.min(String(q.body || "").length, 6000) / 20 + (String(q.updated || q.date) >= "2026-12-15" ? 500 : 0);
     const top = posts.filter((q) => q.type === "guide" && (q.deals || []).length >= 3).sort((a, b) => score(b) - score(a)).slice(0, 250);
-    write("sitemap-top.xml", sm([`<url><loc>${site.url}/lowest-prices-today/</loc><lastmod>${todayUK}</lastmod></url>`, ...top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)]));
+    write("sitemap-top.xml", sm([`<url><loc>${site.url}/lowest-prices-today/</loc><lastmod>${todayUK}</lastmod></url>`, ...(globalThis.BDPC ? [`<url><loc>${site.url}/boxing-day-price-check-2026/</loc><lastmod>${todayUK}</lastmod></url>`] : []), ...top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)]));
   }
   write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));

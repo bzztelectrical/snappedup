@@ -12,7 +12,7 @@
     "amazon-devices",
     "christmas"
   ],
-  "intro": "**Short answer (checked {{checked}}): the best smart home gift this Christmas is the Ring Battery Video Doorbell 2K with an Indoor Camera Plus at {{d:0}} on Amazon. The cheapest good gift is the Blink Outdoor 4 and Wired Doorbell bundle at {{d:1}}.** Amazon cut its own devices again on 11 December, so Ring, Blink and Fire TV are close to their Black Friday prices; Echo speakers are not in the sale.\n\n- **Best overall:** Ring Battery Video Doorbell 2K + Indoor Camera Plus, {{d:0}}\n- **Best cheap:** Blink Outdoor 4 + Wired Doorbell, {{d:1}}\n- **Stocking filler:** Fire TV Stick 4K Select, {{d:2}}\n- **No subscription:** Aqara G5 Pro, {{d:7}}\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
+  "intro": "**Short answer (checked {{checked}}): the best smart home gift {{until:2026-12-25|this Christmas|right now}} is the Ring Battery Video Doorbell 2K with an Indoor Camera Plus at {{d:0}} on Amazon. The cheapest good gift is the Blink Outdoor 4 and Wired Doorbell bundle at {{d:1}}.** Amazon cut its own devices again on 11 December, so Ring, Blink and Fire TV are close to their Black Friday prices; Echo speakers are not in the sale.\n\n- **Best overall:** Ring Battery Video Doorbell 2K + Indoor Camera Plus, {{d:0}}\n- **Best cheap:** Blink Outdoor 4 + Wired Doorbell, {{d:1}}\n- **Stocking filler:** Fire TV Stick 4K Select, {{d:2}}\n- **No subscription:** Aqara G5 Pro, {{d:7}}\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "Ring Battery Video Doorbell 2K + Indoor Camera Plus",
@@ -38,11 +38,11 @@
       "name": "Amazon Fire TV Stick 4K Select",
       "retailer": "Amazon",
       "price": 21.99,
-      "url": "https://www.amazon.co.uk/s?k=Fire+TV+Stick+4K+Select",
+      "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
       "verdict": "Big drop",
       "verdictLevel": "great",
       "note": "£21.99 at Amazon on 12 December, down from £64.99 until Thursday. Makes an older TV smart, with Alexa on the remote; more in our [Fire TV Stick deals](/guides/fire-tv-stick-deals-uk/).",
-      "pricedOn": "2026-12-12"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Ring Indoor Camera (2nd gen), 2-pack",

@@ -44,15 +44,15 @@
       "pricedOn": "2026-11-26"
     },
     {
-      "name": "Ring Battery Video Doorbell 2K + Ring Indoor Camera Plus",
+      "name": "Ring Battery Video Doorbell 2K + Indoor Camera Plus bundle",
       "retailer": "Amazon",
-      "price": 119.99,
+      "price": 44.99,
       "was": 129.98,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K+Indoor+Camera+Plus",
+      "url": "https://www.amazon.co.uk/dp/B0GTZJCSK5",
       "verdict": "Price went up",
       "verdictLevel": "wait",
       "note": "Amazon price on 4 Dec: £119.99, up from £44.99 when we last checked, so wait for a drop unless you need it for Christmas. £44.99 for both at Amazon (TechRadar UK, updated 26 November), up £5 from earlier in the week but still about two-thirds off.",
-      "pricedOn": "2026-11-26"
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Roborock Qrevo S Pro Robot Vacuum and Mop",
@@ -110,17 +110,6 @@
       "pricedOn": "2026-11-26"
     },
     {
-      "name": "Garmin fēnix 8 (47mm)",
-      "retailer": "Amazon",
-      "price": 479.99,
-      "was": 699.99,
-      "url": "https://www.amazon.co.uk/s?k=Garmin+fenix+8+47mm",
-      "verdict": "Big drop",
-      "verdictLevel": "good",
-      "note": "£479.99 at Amazon (T3, 26 November), £220 off. Garmin's flagship multisport watch with an AMOLED screen and up to 16 days of battery.",
-      "pricedOn": "2026-11-26"
-    },
-    {
       "name": "Asus ROG Xbox Ally Handheld",
       "retailer": "Amazon",
       "price": 469.8,
@@ -132,15 +121,15 @@
       "pricedOn": "2026-11-26"
     },
     {
-      "name": "Philips Baristina Espresso Machine + Milk Frother",
+      "name": "Philips Baristina Espresso Machine",
       "retailer": "Amazon",
-      "price": 299.99,
+      "price": 249.99,
       "was": 379.99,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Baristina+Milk+Frother",
+      "url": "https://www.amazon.co.uk/dp/B0GX6SV4Z7",
       "verdict": "Good price",
       "verdictLevel": "good",
       "note": "£80 off the bundle at Amazon (TechRadar UK, 26 November). A compact bean-to-cup that grinds and tamps for you.",
-      "pricedOn": "2026-11-26"
+      "pricedOn": "2026-12-22"
     },
     {
       "name": "Amazon Prime 30-day free trial (then £8.99 a month)",
@@ -149,7 +138,7 @@
       "url": "https://www.amazon.co.uk/amazonprime",
       "verdict": "Seasonal pick",
       "verdictLevel": "good",
-      "note": "Free for 30 days for eligible new members, then £8.99 a month unless you cancel. Starting it today covers the whole of Black Friday Week, Cyber Monday and Christmas delivery.",
+      "note": "Free for 30 days for eligible new members, then £8.99 a month unless you cancel. {{until:2026-12-25|Starting it today covers the whole of Black Friday Week, Cyber Monday and Christmas delivery.|}}",
       "pricedOn": "2026-11-26"
     }
   ],

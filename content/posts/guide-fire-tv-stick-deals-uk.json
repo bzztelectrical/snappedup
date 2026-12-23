@@ -21,7 +21,8 @@
       "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
       "verdict": "Best value",
       "verdictLevel": "great",
-      "note": "£21.99 on every check since 12 December: the lowest we've tracked. Amazon price refreshed every morning."
+      "note": "£21.99 on every check since 12 December: the lowest we've tracked. Amazon price refreshed every morning.",
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Amazon Fire TV Stick 4K Max (newest gen)",
@@ -39,7 +40,8 @@
       "url": "https://www.amazon.co.uk/dp/B0DJGCX6Q2",
       "verdict": "Cheapest",
       "verdictLevel": "good",
-      "note": "Fine for an older HD TV, but the 4K Select is only £2 more. Amazon price refreshed every morning."
+      "note": "Fine for an older HD TV, but the 4K Select is only £2 more. Amazon price refreshed every morning.",
+      "pricedOn": "2026-12-23"
     },
     {
       "name": "Amazon Fire TV Stick 4K Plus",

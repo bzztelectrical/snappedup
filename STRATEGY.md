@@ -51,6 +51,14 @@ Every morning, BEFORE shipping anything:
 4. **Volume vs quality**: thousands of similar generated pages help Bing/ChatGPT but can make Google judge the whole site low quality (115 pages "crawled, not indexed"). Every page must carry something unique (live price, our price history, a verdict, a clear answer).
 **Every daily review must show (owner 12 Dec):** a PATH TO £1,000 table row — today's visits, clicks/visit, £/click, £/day, vs the next milestone, the gap in each lever, and which lever today's work moves and by how much it should move it. If a lever has not moved in 3 days, the review must change the approach, not repeat it.
 
+## WEEKLY REVIEW 23 DEC: what the evidence changed
+1. **Clicks are the early warning, earnings lag.** 16-22 Dec earned £232.82 (best week yet) while Amazon clicks fell 41% (916 → 541) and daily clicks went 197 → 30. Report clicks first; don't call a week good on dispatch-lagged earnings.
+2. **Volume stopped working.** Guides went ~331 → 811 in a week while ChatGPT visits fell ~83% and Google indexed nothing new (48). Until the 25 Dec reading says otherwise: no new page batches; new pages only for an evidenced query or an upcoming date peak, each with live prices and links to its hub + siblings.
+3. **Date-peak pages early** (Copilot cites "when is" answers): christmas-returns-2026-uk, mothers-day-2027-uk, valentines-day-2027-uk live 23 Dec; Pancake Day (9 Feb) next week once pans are priced; Easter (28 Mar) by 1 Feb.
+4. **Unique data = authority.** /boxing-day-price-check-2026/ builds itself 26 Dec - 10 Jan from our own December prices. It is the URL for the 27 Dec journalist pitch (needs the owner's yes); repeat for the January sales if it gets read.
+5. **Date-gated copy, not hand edits:** use {{until:YYYY-MM-DD|now|after}} for anything that expires (done for 63 all-year pages' Christmas copy). Simulate with BUILD_DATE before every event change.
+6. **Price claims stay inside the 1.6x cap everywhere** (top-picks chips fixed 23 Dec). A "high" or "was" figure more than 1.6x today's price is another listing, never shown as a saving.
+
 ## WEEKLY REVIEW 16 DEC: what the evidence changed
 1. **Fix the click before buying more traffic.** The audit found the last step broken in ways no new page would fix: 431 search-link cards sent people to a results page, 39 guides (incl. Fire TV, AirTag and Apple Pencil landers) had no Amazon button above the fold, and the script on the page could swap sign-up buttons (Audible £20, Prime, KU) for unrelated products. Run `python3 tools/leak_audit.py` after every build; new leaks go to zero before new pages ship.
 2. **Realistic maths.** Last 7 days (9-15 Dec): £189, 916 clicks, £0.21 a click. At today's 0.39 clicks/visit, £1,000/week needs ~1,770 visits/day, not 1,200. 1,200 only works if clicks/visit reaches 0.60 and £/click £0.25.

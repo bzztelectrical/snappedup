@@ -10,7 +10,7 @@
     "gifts",
     "christmas"
   ],
-  "intro": "**The best toy for a 3-year-old this Christmas is the Magna-Tiles Clear Colors 100-piece set at {{d:8}} on Amazon, its lowest recorded price. Best cheap pick: the LEGO Duplo Number Train at {{d:0}}. Best splurge: the Toniebox 2 Bluey starter set at {{d:10}}.**\n\nToy prices move fast this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
+  "intro": "**The best toy for a 3-year-old {{until:2026-12-25|this Christmas|right now}} is the Magna-Tiles Clear Colors 100-piece set at {{d:8}} on Amazon, its lowest recorded price. Best cheap pick: the LEGO Duplo Number Train at {{d:0}}. Best splurge: the Toniebox 2 Bluey starter set at {{d:10}}.**\n\nToy prices move fast this week, so check the product page before you buy.\n\nAmazon prices are re-checked every morning (last check {{checked}}); any price we couldn't re-check is dated on its card.",
   "deals": [
     {
       "name": "LEGO Duplo Number Train – Learn to Count (10954)",
