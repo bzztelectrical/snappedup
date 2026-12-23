@@ -308,3 +308,9 @@ Build next (all-year gaps seen 23 Dec): exercise bike, tumble dryer, mattress, b
 - Perplexity: reads widely but sends ~5 visits/day. It likes dated facts, tables and sources → price tables and studies.
 - Gemini / AI Overviews: depend on Google's index (48 pages) → the Google work is the Gemini work.
 - Claude, Grok, Meta AI: small so far; watch the new /src/ lines before spending time.
+
+## TREND GRAPH IN EVERY UPDATE (owner 23 Dec 16:46: "do a clear trend graph showing the last 7 days and how it's trending today vs yesterday etc vs the last 7")
+1. Cloudflare exact single-day counts: `…/web-analytics/overview/page-views?excludeBots=Yes&path=%2Fsrc%2Fchatgpt%2F&time=<start>Z/<end>Z` (calendar day, midnight to midnight). Never use a 7-day range: it is a 10% sample. Each update needs only 3 loads: today so far, yesterday to the SAME time, and (first run of the day) yesterday in full.
+2. Save finished days in data/daily-trend.json (ChatGPT visits; Amazon clicks and earnings the morning after).
+3. Show with chart_display_v0: chart 1 = ChatGPT visits, bars, last 7 full days + "Today so far"; chart 2 = Amazon clicks, last 7 days with data (08:31 review only, or when new). Label today as part of a day.
+4. Under the chart, three comparisons: today so far vs yesterday at the same time; yesterday vs the day before; yesterday vs the 7-day average. Say up or down plainly. Never compare a part day with a full day without saying so.

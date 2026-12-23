@@ -1,0 +1,12 @@
+{
+ "_note": "One row per calendar day (UK time). chatgpt = /src/chatgpt/ page views, bots excluded, from Cloudflare single-day ranges (exact; ranges over ~3 days are 10% samples, don't use). amazon_clicks = Associates month-to-date differences, known the next morning. Null = not known yet.",
+ "days": [
+  {"d": "2026-12-16", "chatgpt": 369, "amazon_clicks": 166, "earnings": 66.63},
+  {"d": "2026-12-17", "chatgpt": 265, "amazon_clicks": 124, "earnings": 27.94},
+  {"d": "2026-12-18", "chatgpt": 122, "amazon_clicks": 63, "earnings": 46.08},
+  {"d": "2026-12-19", "chatgpt": 170, "amazon_clicks": 66, "earnings": 27.84},
+  {"d": "2026-12-20", "chatgpt": 47, "amazon_clicks": 48, "earnings": 30.29},
+  {"d": "2026-12-21", "chatgpt": 57, "amazon_clicks": 44, "earnings": 40.93},
+  {"d": "2026-12-22", "chatgpt": 48, "amazon_clicks": 30, "earnings": -6.89}
+ ]
+}
