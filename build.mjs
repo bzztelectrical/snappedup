@@ -500,7 +500,7 @@ if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').ma
 <script>
 (function(){try{if(sessionStorage.getItem('su_src'))return;var u=navigator.userAgent||'',q=new URLSearchParams(location.search),m=(q.get('utm_source')||q.get('ref')||'').toLowerCase(),r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}
 if(r.indexOf('snappedupdeals')>=0)return;var s=
-/chatgpt|openai/.test(m+r)?'chatgpt':/perplexity/.test(m+r)?'perplexity':/meta\\.ai/.test(m+r)?'meta-ai':/gemini/.test(m+r)?'gemini':/copilot|bing\\.com\\/chat/.test(m+r)?'copilot':
+/chatgpt|openai/.test(m+r)?'chatgpt':/perplexity/.test(m+r)?'perplexity':/meta\\.ai/.test(m+r)?'meta-ai':/gemini|bard\\.google/.test(m+r)?'gemini':/copilot|bing\\.com\\/chat/.test(m+r)?'copilot':/claude/.test(m+r)?'claude':/grok|(^|\\.)x\\.ai/.test(m+r)?'grok':/mistral/.test(m+r)?'mistral':/deepseek/.test(m+r)?'deepseek':/you\\.com|phind|poe\\.com|kagi/.test(m+r)?'other-ai':/duckduckgo|duck\\.ai/.test(m+r)?'duckduckgo':/brave/.test(m+r)?'brave':/ecosia/.test(m+r)?'ecosia':/yahoo/.test(m+r)?'yahoo':
 /Instagram/.test(u)||/instagram/.test(m+r)?'instagram':/FBAN|FBAV|FB_IAB/.test(u)||/facebook/.test(m+r)?'facebook':/musical_ly|Bytedance|TikTok/i.test(u)||/tiktok/.test(m+r)?'tiktok':
 /Snapchat/.test(u)?'snapchat':/Pinterest/i.test(u)||/pinterest|pin\\.it/.test(m+r)?'pinterest':/WhatsApp/i.test(u)||/whatsapp/.test(m+r)?'whatsapp':/GSA\\//.test(u)?'google-app':
 /google\\./.test(r)?'google':/bing\\./.test(r)?'bing':/mail|kit\\.com|convertkit/.test(m+r)?'email':/amazon\\./.test(r)?'amazon':/reddit/.test(r)?'reddit':/t\\.co|twitter|x\\.com/.test(r)?'x-twitter':
@@ -1274,13 +1274,20 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
-write("llms.txt", `# ${site.name}\n\n> ${site.description} UK prices from Amazon, checked daily.\n\n## Christmas gift guides\n${posts.filter((p) => p.type === "guide" && /gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n\n## Product deal and price guides\n${posts.filter((p) => p.type === "guide" && !p.archived && !/gift|stocking|santa|toys|hamper|jumper/.test(p.slug)).map((p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`).join("\n")}\n`);
+{ // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.
+  const g = posts.filter((p) => p.type === "guide" && !p.archived), li = (p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`;
+  const pick = (re, not) => g.filter((p) => re.test(p.slug) && !(not && not.test(p.slug)));
+  const SEAS = /christmas|santa|stocking|advent|gift|hamper|last-minute/;
+  const best = pick(/^best-/, SEAS), when = pick(/^when-|sales-20|boxing-day-vs|redeem/), vs = pick(/-vs-/, SEAS), used = new Set([...best, ...when, ...vs]);
+  const deals = g.filter((p) => !used.has(p) && !SEAS.test(p.slug)), gifts = g.filter((p) => !used.has(p) && SEAS.test(p.slug));
+  write("llms.txt", `# ${site.name}\n\n> UK shopping guides and an Amazon UK price tracker. Around ${Math.floor(PRICE_PAGES.length / 100) * 100} products re-checked every morning, with today's price, the lowest price we've tracked and a buy-now verdict.\n\nPrices are in GBP and dated on each page. Links to Amazon are affiliate links (disclosed). Please link to the page you used so readers can check today's price.\n\n## Live price data\n- [Amazon UK price tracker](${site.url}/prices/): every product we check, with today's price\n- [Lowest prices today](${site.url}/lowest-prices-today/): products at the lowest price we've tracked\n- [Amazon price drops today](${site.url}/amazon-price-drops-today/): products cheaper than yesterday\n- [Prices by brand](${site.url}/brands/)\n\n## Best buys\n${best.map(li).join("\n")}\n\n## Sale dates and price studies\n${when.map(li).join("\n")}\n\n## Comparisons\n${vs.map(li).join("\n")}\n\n## Product deals and prices\n${deals.map(li).join("\n")}\n\n## Gift guides\n${gifts.map(li).join("\n")}\n`);
+}
 if ((globalThis.PRICE_REDIRECTS || []).length) write("_redirects", globalThis.PRICE_REDIRECTS.slice(0, 1900).join("\n") + "\n");
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /api/\nSitemap: ${site.url}/sitemap-top.xml\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).
-for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop"])
+for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "claude", "grok", "mistral", "deepseek", "other-ai", "duckduckgo", "brave", "ecosia", "yahoo", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop"])
   write(`src/${s}/index.html`, `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>src ${s}</title></head><body>${s}</body></html>`);
 write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>

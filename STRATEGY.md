@@ -292,3 +292,11 @@ Evidence 23 Dec (ChatGPT-User, 7 days): 1,153 different pages read; of the 990 l
 4. PUSH: Bing submit, up to 3 GSC, links from 2+ related pages, pin.
 5. LEARN: 3 and 7 days later check which new pages ChatGPT reads and which get visits; do more of what lands, stop what doesn't.
 Build next (all-year gaps seen 23 Dec): exercise bike, tumble dryer, mattress, bedding/duvet, food processor, soup maker, smart bulbs, smart thermostat, toothbrush heads, security camera without subscription, projector for home, laptop for students, tablet, monitor for work, desk lamp, knife set, dumbbells, running shoes, creatine, sunscreen, moisturiser (no health claims).
+
+## OTHER AIs (owner 23 Dec 09:09: "don't forget to also focus on the other ais sending people too") — every check
+- Report ChatGPT, Perplexity, Copilot, Gemini, Claude, Grok, Meta AI separately. /src/ now also tracks claude, grok, mistral, deepseek, other-ai, duckduckgo, brave, ecosia, yahoo (before 23 Dec 09:30 these were lumped in other-site).
+- Access: none of the listed AI crawlers is blocked in Cloudflare; robots.txt allows all. 7 days to 23 Dec: PerplexityBot 4.83k, Meta 2.29k, Amazonbot 2.12k, Applebot 2.01k, ClaudeBot 1.82k, GPTBot 841.
+- Copilot (runs on Bing): 190 citations in 3 months, rising again since ~20 Dec. Cited for "when is/when does <sale>" questions and AirPods deals → answer date questions early and exactly; check Bing → AI Performance (grounding queries + pages) once a day and build from it.
+- Perplexity: reads widely but sends ~5 visits/day. It likes dated facts, tables and sources → price tables and studies.
+- Gemini / AI Overviews: depend on Google's index (48 pages) → the Google work is the Gemini work.
+- Claude, Grok, Meta AI: small so far; watch the new /src/ lines before spending time.
