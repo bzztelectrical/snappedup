@@ -18,17 +18,16 @@ seeds = [q for c in CATS[slot::4] for q in (f"best {c} uk", f"{c} deals", f"chea
 json.dump({"slot": slot, "seeds": len(seeds)}, sys.stdout); print()
 run = "window.__sug={};window.__sd=0;const ALL=" + json.dumps(seeds) + ";window.__n=ALL.length;(async()=>{for(const q of ALL){try{const r=await fetch('/complete/search?client=firefox&hl=en-GB&gl=uk&q='+encodeURIComponent(q));window.__sug[q]=JSON.parse(new TextDecoder('latin1').decode(await r.arrayBuffer()))[1]}catch(e){window.__sug[q]='ERR'}window.__sd++;await new Promise(r=>setTimeout(r,120))}})();'started '+ALL.length"
 slugs = [f[6:-5] for f in os.listdir(os.path.join(R, "content/posts")) if f.startswith("guide-")]
-SEAS = r"christmas|gifts-for|gift-|stocking|santa|advent|last-minute|year-old|for-\d|boxing-day-.*-deals"
+SEAS = r"christmas|gifts-for|gift-|stocking|santa|advent|last-minute|year-old|for-[0-9]|boxing-day-.*-deals"
 sl = sorted({re.sub(r"(-black-friday)?(-deals)?(-uk|-2026|-2027)*$", "", x) for x in slugs if not re.search(SEAS, x)})
 rep = "const SL='" + "|".join(sl) + "'.split('|').map(s=>new Set(s.split('-').concat(s.split('-').map(w=>w.replace(/s$/,'')))));" + r"""
 const STOP=new Set('uk deals deal best cheap cheapest good sale sales 2026 2027 the a an for and of in on to with price prices discount offers offer buy amazon co today black friday home use you your top rated new brand brands small large vs or is it which what worth'.split(' '));
-const BAD=/canada|australia|nz|near me|reddit|usa|us|ireland|india|dubai|africa|pakistan|philippines|malaysia|singapore|walmart|target|costco|argos|currys|john lewis|asda|aldi|lidl|tesco|ikea|dunelm|b&q|screwfix|wickes|halfords|ebay|temu|meaning|history|lyrics|recipe|football|film|movie|login|jobs?|hours|opening|tickets?|news|not working|how to|reset|manual|which\?|quotes|images|wishes|parade|fireworks/;
+const BAD=/canada|australia|\bnz\b|near me|reddit|usa|\bus\b|ireland|india|dubai|africa|pakistan|philippines|malaysia|singapore|walmart|target|costco|argos|currys|john lewis|asda|aldi|lidl|tesco|ikea|dunelm|b&q|screwfix|wickes|halfords|ebay|temu|meaning|history|lyrics|recipe|football|\bfilm|movie|login|jobs?\b|hours|opening|tickets?|news|not working|how to|reset|manual|which\?|quotes|images|wishes|parade|fireworks/;
 const sc={},sd={};for(const [q,l] of Object.entries(window.__sug)){if(!Array.isArray(l))continue;l.forEach((s,i)=>{s=s.toLowerCase().trim();if(BAD.test(s)||s.split(' ').length<2)return;sc[s]=(sc[s]||0)+10-i;sd[s]=q})}
 const cov=s=>{const t=(s.match(/[a-z0-9]+/g)||[]).filter(w=>!STOP.has(w)&&w.length>1);if(!t.length)return true;return SL.some(st=>t.every(w=>st.has(w)||st.has(w.replace(/s$/,''))))};
 const all=Object.keys(sc),g=Object.entries(sc).filter(([s])=>!cov(s)).sort((a,b)=>b[1]-a[1]);const by={};g.forEach(([s,v])=>{const k=sd[s].replace(/^best | uk$| deals$|^cheap | vs$/g,'');by[k]=by[k]||[0,[]];by[k][0]+=v;by[k][1].push(s)});
 const __t='COVERAGE '+Math.round(100*(all.length-g.length)/Math.max(1,all.length))+'% ('+(all.length-g.length)+' of '+all.length+' searches have an exact page)\n'+Object.entries(by).sort((a,b)=>b[1][0]-a[1][0]).slice(0,60).map(([k,v])=>v[0]+' '+k+': '+v[1].slice(0,7).join('; ')).join('\n');
 const pre=document.createElement('article');pre.style.whiteSpace='pre';pre.textContent=__t;document.body.textContent='';document.body.appendChild(pre);__t.slice(0,90)"""
-rep = rep.replace("\\n", "\n")
 os.makedirs(os.path.join(R, "tools/sweep"), exist_ok=True)
 open(os.path.join(R, "tools/sweep/d_run.js"), "w").write(run); open(os.path.join(R, "tools/sweep/d_report.js"), "w").write(rep)
 print(len(run), len(rep))
