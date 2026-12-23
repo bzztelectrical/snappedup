@@ -314,3 +314,23 @@ Build next (all-year gaps seen 23 Dec): exercise bike, tumble dryer, mattress, b
 2. Save finished days in data/daily-trend.json (ChatGPT visits; Amazon clicks and earnings the morning after).
 3. Show with chart_display_v0: chart 1 = ChatGPT visits, bars, last 7 full days + "Today so far"; chart 2 = Amazon clicks, last 7 days with data (08:31 review only, or when new). Label today as part of a day.
 4. Under the chart, three comparisons: today so far vs yesterday at the same time; yesterday vs the day before; yesterday vs the 7-day average. Say up or down plainly. Never compare a part day with a full day without saying so.
+
+## PATH TO £1,000 A WEEK (owner 23 Dec 16:52: "each review need to think about the acceleration at fast pace to £1000 a week") — in EVERY review and pulse
+Maths (23 Dec): £1,000/week = £143/day. Earnings per Amazon click: £0.43 over 16-22 Dec, £0.27 for December so far, so about £0.33 for planning → ~430 clicks/day by end Feb. On 22 Dec we had ~30. That is about +34% every week for nine weeks.
+| By | Amazon clicks/day (7-day average) | About a week |
+|---|---|---|
+| 30 Dec | 40 | ~£90 |
+| 6 Jan | 54 | ~£125 |
+| 13 Jan | 73 | ~£170 |
+| 20 Jan | 98 | ~£225 |
+| 27 Jan | 132 | ~£305 |
+| 3 Feb | 177 | ~£410 |
+| 10 Feb | 238 | ~£550 |
+| 17 Feb | 320 | ~£740 |
+| 24 Feb | 430 | ~£995 |
+Every update must:
+1. Say ON or OFF the path (latest clicks/day vs the row for this week) and the gap as a number. The morning review uses clicks; daytime pulses use ChatGPT visits x 0.5 clicks per visit as an estimate, labelled as one.
+2. Name the ONE thing holding growth back most right now: people arriving, clicks per visitor, or pounds per click.
+3. Ship ONE acceleration move aimed at that, bigger than routine pages, and say how it will be judged. When a move works, scale it the same day; when it fails after 3-7 days, stop it. Check that the last move was judged.
+4. Off the path two reviews running → change the approach, not just the volume. Re-base the per-click figure weekly.
+5. No forecasts dressed up as facts, and no shortcuts that risk the Amazon account or search standing (spam pages, fake urgency, redirects).
