@@ -1,0 +1,35 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "clickeez-deals-uk",
+  "tags": [
+    "toys",
+    "kids"
+  ],
+  "title": "Clickeez UK: today's prices and which pack to buy",
+  "seoTitle": "Clickeez UK: From {{p:B0GGRDKHFN}} (Prices Checked {{checked}})",
+  "description": "The best clickeez to buy in the UK, with today's Amazon prices from {{p:B0GGRDKHFN}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Clickeez Series 3 Keyboard Mega Pack, with a case and 12 characters, is {{p:B0GGRHLWQZ}} on Amazon UK. The smaller Series 3 multipack with 5 characters is {{p:B0GGRDKHFN}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best present:** Clickeez Series 3 Keyboard Mega Pack ({{p:B0GGRHLWQZ}}).\n- **Cheapest:** Clickeez Series 3 Multipack ({{p:B0GGRDKHFN}}).\n\n### What are Clickeez?\n\nCollectible keycap characters that click like a keyboard key. The Mega Pack has a case you can clip them into.\n\n### Which pack should I buy first?\n\nThe Mega Pack if it's a main present, because it has the case. The multipack is a good stocking filler or top-up.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Squishmallows deals](/guides/squishmallows-deals-uk/), [Trending toys](/guides/trending-toys-christmas-2026-uk/).",
+  "deals": [
+    {
+      "name": "Clickeez Series 3 Keyboard Mega Pack",
+      "retailer": "Amazon",
+      "price": 30,
+      "url": "https://www.amazon.co.uk/dp/B0GGRHLWQZ",
+      "verdict": "Best present",
+      "verdictLevel": "great",
+      "note": "Case and 12 characters. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Clickeez Series 3 Multipack",
+      "retailer": "Amazon",
+      "price": 10,
+      "url": "https://www.amazon.co.uk/dp/B0GGRDKHFN",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "5 collectible keycap characters. Amazon price refreshed every morning."
+    }
+  ]
+}

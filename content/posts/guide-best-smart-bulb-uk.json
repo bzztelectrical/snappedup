@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-smart-bulb-uk",
+  "tags": [
+    "tech",
+    "home"
+  ],
+  "title": "Best Smart Bulbs UK: which to buy and today's prices",
+  "seoTitle": "Best Smart Bulbs UK: Top Picks from {{p:B08Z4HXHR7}} (Prices Checked {{checked}})",
+  "description": "The best smart Bulbs to buy in the UK, with today's Amazon prices from {{p:B08Z4HXHR7}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Tapo L530B 2-pack ({{p:B08Z4HXHR7}}) is the best value: colour bulbs that need no hub. If you want whole-home lighting, the Philips Hue white starter kit is {{p:B07SV87NPM}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value:** Tapo L530B B22 (2 pack) ({{p:B08Z4HXHR7}}).\n- **Cheapest way into Hue:** Philips Hue White E27 Starter Kit ({{p:B07SV87NPM}}).\n- **Hue with bridge:** Philips Hue Essential Kit B22 ({{p:B0FJY1PGK7}}).\n- **More rooms:** Philips Hue Bridge + 4 Essential E27 ({{p:B0FJXZJ9N7}}).\n\n### Do smart bulbs need a hub?\n\nTapo bulbs don't: they use Wi-Fi. Philips Hue works best with its bridge, especially with lots of bulbs.\n\n### B22 or E27?\n\nB22 is the bayonet push-and-twist fitting common in the UK. E27 is the screw fitting. Check your lamp before you buy.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best smart plug](/guides/best-smart-plug-uk/), [Philips Hue deals](/guides/philips-hue-deals-uk/), [Tapo deals](/guides/tapo-deals-uk/).",
+  "deals": [
+    {
+      "name": "Tapo L530B B22 (2 pack)",
+      "retailer": "Amazon",
+      "price": 19.57,
+      "url": "https://www.amazon.co.uk/dp/B08Z4HXHR7",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "Colour, 806 lumens, bayonet. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Hue White E27 Starter Kit",
+      "retailer": "Amazon",
+      "price": 54.89,
+      "url": "https://www.amazon.co.uk/dp/B07SV87NPM",
+      "verdict": "Cheapest way into Hue",
+      "verdictLevel": "good",
+      "note": "Twin pack, screw fitting. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Hue Essential Kit B22",
+      "retailer": "Amazon",
+      "price": 69.99,
+      "url": "https://www.amazon.co.uk/dp/B0FJY1PGK7",
+      "verdict": "Hue with bridge",
+      "verdictLevel": "good",
+      "note": "Bridge and 2 colour bulbs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Hue Bridge + 4 Essential E27",
+      "retailer": "Amazon",
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0FJXZJ9N7",
+      "verdict": "More rooms",
+      "verdictLevel": "good",
+      "note": "Bridge and 4 bulbs. Amazon price refreshed every morning."
+    }
+  ]
+}

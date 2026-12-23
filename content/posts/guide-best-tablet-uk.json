@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-tablet-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Tablets UK: which to buy and today's prices",
+  "seoTitle": "Best Tablets UK: Top Picks from {{p:B0CVDW6RLG}} (Prices Checked {{checked}})",
+  "description": "The best tablets to buy in the UK, with today's Amazon prices from {{p:B0CVDW6RLG}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): for most people it's the iPad 11-inch ({{p:B0DZ77X9FQ}}). For streaming and reading, the Fire HD 10 ({{p:B0CXL5RV2F}}) is far cheaper, and the 11-inch Lenovo Idea Tab ({{p:B0FQV6TCLP}}) is the best Android middle ground**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Apple iPad 11-inch (A16, 128GB) ({{p:B0DZ77X9FQ}}).\n- **Best Android value:** Lenovo Idea Tab 11-inch ({{p:B0FQV6TCLP}}).\n- **Best for streaming:** Amazon Fire HD 10 ({{p:B0CXL5RV2F}}).\n- **Cheapest:** Amazon Fire HD 8 ({{p:B0CVDW6RLG}}).\n- **Biggest Amazon screen:** Amazon Alexa Tablet 11 ({{p:B0F5FDF1D8}}).\n\n### Fire tablet or iPad?\n\nA Fire tablet is great for video, books and children, but it uses Amazon's app store. An iPad is faster and has far more apps.\n\n### How much storage do I need?\n\n64GB is fine for streaming; choose 128GB or more for games and downloads.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [iPad deals](/guides/ipad-deals-uk/), [Best tablet for kids](/guides/best-tablet-for-kids-uk/), [iPad vs Samsung Galaxy Tab](/guides/ipad-vs-samsung-galaxy-tab-uk/).",
+  "deals": [
+    {
+      "name": "Apple iPad 11-inch (A16, 128GB)",
+      "retailer": "Amazon",
+      "price": 429,
+      "url": "https://www.amazon.co.uk/dp/B0DZ77X9FQ",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "128GB. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Lenovo Idea Tab 11-inch",
+      "retailer": "Amazon",
+      "price": 219.99,
+      "url": "https://www.amazon.co.uk/dp/B0FQV6TCLP",
+      "verdict": "Best Android value",
+      "verdictLevel": "great",
+      "note": "2.5K screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire HD 10",
+      "retailer": "Amazon",
+      "price": 131.99,
+      "url": "https://www.amazon.co.uk/dp/B0CXL5RV2F",
+      "verdict": "Best for streaming",
+      "verdictLevel": "good",
+      "note": "10.1-inch Full HD. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire HD 8",
+      "retailer": "Amazon",
+      "price": 57.19,
+      "url": "https://www.amazon.co.uk/dp/B0CVDW6RLG",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "64GB, 8-inch. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Alexa Tablet 11",
+      "retailer": "Amazon",
+      "price": 194.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5FDF1D8",
+      "verdict": "Biggest Amazon screen",
+      "verdictLevel": "good",
+      "note": "8GB, 128GB, 2.5K. Amazon price refreshed every morning."
+    }
+  ]
+}
