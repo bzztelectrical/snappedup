@@ -51,6 +51,9 @@ for (const k of [...keys].sort((a, b) => last(a).localeCompare(last(b)) || a.loc
   const a = k.startsWith("asin=") ? k.slice(5) : out[k] && out[k].asin;
   if (a) known.set(a, [...(known.get(a) || []), k]);
 }
+// 23 Dec: also every product that has ever had a /price/ page (data/price-registry.json). ChatGPT still opens those pages,
+// and ~1,180 had fallen off the list and showed old prices.
+try { for (const a of Object.keys(JSON.parse(fs.readFileSync("data/price-registry.json", "utf8")))) if (/^[A-Z0-9]{10}$/.test(a) && !known.has(a)) known.set(a, ["asin=" + a]); } catch {}
 const ids = [...known.keys()], noPrice = new Set();
 let calls = 0, stopped = false, badRow = 0;
 for (let i = 0; i < ids.length && Date.now() < deadline; i += 10) {
