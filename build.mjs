@@ -645,6 +645,16 @@ for (const p of posts) {
   }
 }
 
+// 23 Dec (acceleration move 1): the homepage is ChatGPT's most-read page (~76 reads a day) but had no product answers in it.
+// A dated price table of what people ask for most, all year. Order = ChatGPT-User reads + landings; edit as demand moves.
+const TOP_ASKED = [
+  ["Apple AirPods 5", "B0HJB781TY", "airpods-5-deals-uk"], ["Apple AirPods Pro 3", "B0FQF32239", "airpods-pro-deals-uk"], ["Amazon Kindle Scribe (32GB)", "B0FC1XB22K", "kindle-scribe-deals-uk"],
+  ["Apple iPad 11-inch (A16, 128GB)", "B0DZ77X9FQ", "ipad-deals-uk"], ["Nintendo Switch 2 console", "B0HPFMF49X", "nintendo-switch-2-console-deals-uk"], ["Pokémon 30th Celebration Elite Trainer Box", "B0H8SV3WJ8", "pokemon-elite-trainer-box-deals-uk"],
+  ["Apple Watch Series 11 (42mm)", "B0FQFNPWC8", "apple-watch-series-11-deals-uk"], ["Meta Quest 3S (128GB)", "B09MJRCXHN", "meta-quest-3s-deals-uk"], ["Amazon Fire TV Stick 4K Max", "B0CW4BT33G", "fire-tv-stick-deals-uk"],
+  ["Amazon Kindle Paperwhite (16GB)", "B0CFPWLGF2", "kindle-paperwhite-deals-uk"], ["Apple AirTag (2nd generation)", "B0GJTCB2QM", "airtag-deals-uk"], ["Instant Pot Duo 5.7L", "B00OP26T4K", "instant-pot-deals-uk"],
+  ["Tineco Floor One S5", "B09WYMYKRZ", "tineco-deals-uk"], ["Fitbit Charge 6", "B0CHN2F11G", "fitbit-charge-6-deals-uk"], ["Oral-B iO2 toothbrush", "B0F24ZVQSL", "oral-b-black-friday-deals-2026"],
+  ["Ninja Creami Deluxe", "B0CRTL6WQ6", "ninja-creami-deals-uk"], ["Tapo smart plugs (4-pack)", "B0B82ZQZS8", "best-smart-plug-uk"], ["Anker Zolo power bank (20,000mAh)", "B0CZ9LH53B", "power-bank-deals-uk"]];
+const askedRank = (d) => { const i = TOP_ASKED.findIndex(([, a]) => String(d.url || "").includes("/dp/" + a)); return i < 0 ? 99 : i; };
 // ---------- sitewide Amazon ticker ----------
 // Banner text/link: first topBanners entry whose "until" (UK date) hasn't passed.
 // Ticker items: Amazon picks from posts updated today or yesterday only (never stale prices).
@@ -673,7 +683,7 @@ topBanner = (() => {
     if ((p.updated || p.date) < yesterdayUK && !(p.tickerUntil && p.tickerUntil >= todayUK)) continue;
     let fromThis = 0;
     for (const d of p.deals || []) {
-      if (fromThis >= 3) break; // variety: max 3 ticker items per page
+      if (fromThis >= 3 && askedRank(d) === 99) continue; // variety: max 3 ticker items per page
       const pinned = !!(p.tickerUntil && p.tickerUntil >= todayUK); // partner promo we promised to feature
       if (d.ticker === false || d.soldOut || /^Price from/.test(d.liveNote || "")) continue;
       if (d.retailer !== "Amazon" || !(/amazon\.co\.uk/.test(d.url) || (pinned && /pboost\.me/.test(d.url)))) continue;
@@ -688,7 +698,7 @@ topBanner = (() => {
   }
   // Rank by our own verdict, not by "was" prices (many are inflated RRPs we tell readers to ignore).
   const rank = { great: 0, good: 1 };
-  items.sort((x, y) => (y.pinned ? 1 : 0) - (x.pinned ? 1 : 0) || (rank[x.verdictLevel] ?? 2) - (rank[y.verdictLevel] ?? 2));
+  items.sort((x, y) => (y.pinned ? 1 : 0) - (x.pinned ? 1 : 0) || askedRank(x) - askedRank(y) || (rank[x.verdictLevel] ?? 2) - (rank[y.verdictLevel] ?? 2));
   // Partner (PartnerBoost/Edifier) items go LAST (user, 24 Nov): in 7 days they took 117 clicks with 0 orders
   // while Amazon clicks fell ~13/day. Amazon picks (incl. the pinned Audible bounty) lead the ticker.
   const isPartner = (d) => /pboost\.me/.test(d.url);
@@ -836,16 +846,21 @@ write("index.html", layout({
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
   body: `${XMAS ? `<section class="hero xmas">
   <p class="hero-chips"><span class="chip chip-red" id="xmas-count">Christmas is coming</span><span class="chip">${todayUK <= "2026-12-18" ? "Last 2nd class post: Fri 18 Dec" : todayUK <= "2026-12-21" ? "Last 1st class post: Mon 21 Dec" : "Too late to post? Gifts by email"}</span></p>
-  <h1>Christmas deals, <span class="hl">actually checked.</span></h1>
-  <p>Gift ideas for everyone on your list, with real prices we check every day. No fake "was" prices, no filler.</p>
+  <h1>UK deals, <span class="hl">actually checked.</span></h1>
+  <p>Real Amazon prices, checked every day. No fake "was" prices.</p>
   <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent=d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
 </section>` : `<section class="hero xmas">
   <p class="hero-chips"><span class="chip chip-red">Boxing Day &amp; January sales</span><span class="chip">Prices checked every morning</span></p>
   <h1>Sale prices, <span class="hl">actually checked.</span></h1>
   <p>We've tracked Amazon UK prices since early December, so we can tell you which sale prices are real.</p>
 </section>`}
+<!--TOPTABLE-->
 ${(() => {
   const seen = new Set(), hot = [];
+  for (const [, a] of TOP_ASKED) { // most-asked products first, not whatever was updated last
+    const d = posts.filter((q) => !q.archived).flatMap((q) => q.deals || []).find((d) => amzAttr(d) && JSON.stringify(d).includes("/dp/" + a) && !d.soldOut && ["great", "good"].includes(d.verdictLevel));
+    if (d && hot.length < 10) { hot.push(d); seen.add(d.name.toLowerCase().split(" ").slice(0, 3).join(" ")); }
+  }
   for (const p of [...posts].filter((q) => (q.updated || q.date) >= yesterdayUK).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)))
     for (const d of p.deals || []) {
       if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
@@ -1306,6 +1321,11 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
+{ // fill the homepage table once today's prices are loaded
+  const f = path.join(OUT, "index.html"), rows = TOP_ASKED.map(([n, a, g]) => { const pp = PRICE_PAGES.find((x) => x.asin === a); return pp && pp.at >= yesterdayUK ? [n, a, g, pp] : null; }).filter(Boolean);
+  const latest = rows.map((x) => x[3].at).sort().pop();
+  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? "" : `<section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal →</a></li>`).join("")}</ol></section>`));
+}
 write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.
   const g = posts.filter((p) => p.type === "guide" && !p.archived), li = (p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`;

@@ -225,7 +225,7 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 
 ## THE DAILY MIRROR (owner, 4 Dec 2026, standing order: read this first, every run)
 "Each day you need to remember the strategy, be super critical and push for the goal… every day should be a hard look in the mirror and make it happen."
-1. **Goal:** at least £1,000/week by end Feb 2027 (= ~2,000 visits/day at ~7p/visit, or more per visit). Say each day how far off we are, in £/week and visits/day.
+1. **Goal:** at least £1,000/week by 1 Feb 2027 (= ~2,000 visits/day at ~7p/visit, or more per visit). Say each day how far off we are, in £/week and visits/day.
 2. **Mirror:** name what went backwards or didn't move, the real cause, and what we stop doing. No soft language, no "promising" without a number.
 3. **Make it happen:** ship at least one change aimed at the weakest number the same day, and say how it will be judged.
 4. **Strategy:** STRATEGY.md → GOOGLE PLAN (long-tail exact-question pages, near-page-1 pushes, fresh prices) plus /src/ source tracking; double down on any source that grows.
@@ -237,7 +237,7 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 1. **AMAZON FIRST.** Every product link goes to Amazon UK with tag snappedup-21 wherever Amazon sells it. The Amazon cookie earns on *anything* the visitor buys in the next 24 hours, not just the product clicked, so a brand programme's higher % on one item is usually worth less. PartnerBoost/brand links (pboost.me) are NOT used for products Amazon sells; all were switched back to Amazon on 2 Dec. Joined PartnerBoost programmes (Wavytalk, RayNeo) stay joined but unused unless the owner says otherwise. Other retailers only when Amazon doesn't sell the item or is clearly worse value (then Awin partners).
 2. **CONTINUAL PROGRESSION.** Reviews measure progress on rolling totals, not single days: each morning compare the last 7 days (visits, Amazon clicks, ordered items) with the 7 days before. The plan for each day must be the next step up from what worked (more of the pages/topics that grew), not a change of direction. Amazon earnings are paid on dispatch and lag orders by days, so judge demand on clicks + ordered items; report earnings alongside, never as the only number.
 3. Don't propose switching programmes, cutting Amazon links or "rethinking" what's working as a response to one weak day.
-Goal: £1,000/week by end of Feb 2027. Maths: ~£0.24 per Amazon click → ~590 clicks/day → ~1,500 real visits/day at our 30–45% click rate. Now: ~140–270 visits, 40–100 clicks. ~10x gap. Conversion is fine; TRAFFIC is the problem.
+Goal: £1,000/week by 1 Feb 2027. Maths: ~£0.24 per Amazon click → ~590 clicks/day → ~1,500 real visits/day at our 30–45% click rate. Now: ~140–270 visits, 40–100 clicks. ~10x gap. Conversion is fine; TRAFFIC is the problem.
 
 ## Principle: be critical every day
 Every morning: what went backwards, why (evidence), what we ship today to fix it. Every Wednesday: cut what isn't working, double down on what is. Never "it's normal". Never ship anything thin.
@@ -315,22 +315,23 @@ Build next (all-year gaps seen 23 Dec): exercise bike, tumble dryer, mattress, b
 3. Show with chart_display_v0: chart 1 = ChatGPT visits, bars, last 7 full days + "Today so far"; chart 2 = Amazon clicks, last 7 days with data (08:31 review only, or when new). Label today as part of a day.
 4. Under the chart, three comparisons: today so far vs yesterday at the same time; yesterday vs the day before; yesterday vs the 7-day average. Say up or down plainly. Never compare a part day with a full day without saying so.
 
-## PATH TO £1,000 A WEEK (owner 23 Dec 16:52: "each review need to think about the acceleration at fast pace to £1000 a week") — in EVERY review and pulse
-Maths (23 Dec): £1,000/week = £143/day. Earnings per Amazon click: £0.43 over 16-22 Dec, £0.27 for December so far, so about £0.33 for planning → ~430 clicks/day by end Feb. On 22 Dec we had ~30. That is about +34% every week for nine weeks.
+## PATH TO £1,000 A WEEK BY 1 FEBRUARY (owner 23 Dec 16:53: "We need to hit it by feb 1, make it happen"; replaces the end-Feb date everywhere) — in EVERY review and pulse
+Maths (23 Dec): £1,000/week = £143/day. About £0.33 per Amazon click for planning (£0.43 over 16-22 Dec, £0.27 for December) → ~430 clicks/day. On 22 Dec we had ~30. That is about +59% every week for 40 days. More visitors alone is unlikely to do it: work all three levers (visitors, clicks per visitor, pounds per click).
 | By | Amazon clicks/day (7-day average) | About a week |
 |---|---|---|
-| 30 Dec | 40 | ~£90 |
-| 6 Jan | 54 | ~£125 |
-| 13 Jan | 73 | ~£170 |
-| 20 Jan | 98 | ~£225 |
-| 27 Jan | 132 | ~£305 |
-| 3 Feb | 177 | ~£410 |
-| 10 Feb | 238 | ~£550 |
-| 17 Feb | 320 | ~£740 |
-| 24 Feb | 430 | ~£995 |
+| 30 Dec | 48 | ~£110 |
+| 6 Jan | 76 | ~£175 |
+| 13 Jan | 121 | ~£280 |
+| 20 Jan | 193 | ~£445 |
+| 27 Jan | 308 | ~£710 |
+| 1 Feb | 430 | ~£995 |
 Every update must:
 1. Say ON or OFF the path (latest clicks/day vs the row for this week) and the gap as a number. The morning review uses clicks; daytime pulses use ChatGPT visits x 0.5 clicks per visit as an estimate, labelled as one.
 2. Name the ONE thing holding growth back most right now: people arriving, clicks per visitor, or pounds per click.
 3. Ship ONE acceleration move aimed at that, bigger than routine pages, and say how it will be judged. When a move works, scale it the same day; when it fails after 3-7 days, stop it. Check that the last move was judged.
 4. Off the path two reviews running → change the approach, not just the volume. Re-base the per-click figure weekly.
 5. No forecasts dressed up as facts, and no shortcuts that risk the Amazon account or search standing (spam pages, fake urgency, redirects).
+
+### Acceleration moves (one per review; judge, then scale or stop)
+1. **23 Dec 17:00, visitors + clicks:** homepage "Today's Amazon UK prices on what people ask for most" table (18 products, guide link + Amazon button), Hot row on the same products, all-year title. Baseline: ~76 ChatGPT reads/day, 8 page views/day of "/". Judge 26 Dec: page views of "/" and landings on the 18 linked guides.
+Next candidates: Bing/Copilot at scale; 27 Dec Boxing Day price study pitch (needs owner yes); higher-value products (£/click) on top landers' see-also; Prime/Audible/Music bounties where intent fits.
