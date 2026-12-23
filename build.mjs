@@ -224,7 +224,7 @@ function quickPicks(list = []) {
   const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
   const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare price</a>` : ""; };
   const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--QPH:${m[1]}-->` : ""; })()}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
-  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><!--QPSUM--><ol>${pick.map(row).join("")}</ol><p class="qp-note">Prices as checked on the date above; Amazon changes them daily (59% of popular gifts changed price in 13 days in our <a href="/guides/amazon-christmas-price-changes-2026-study/">tracking study</a>), so tap <strong>See deal</strong> for today\'s price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
+  return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><!--QPSUM--><ol>${pick.map(row).join("")}</ol><p class="qp-note">Amazon changes prices daily, so tap <strong>See deal</strong> for the live price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
 }
 
 // Bounty ads (owner 2 Dec: "show adverts … that link to the amazon bounties, so we can get revenue from that too").
@@ -1216,6 +1216,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
           .replace(/<!--QPH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || !pp.hist || pp.hist.length < 3) return "";
             const mv = pp.hi > pp.lo * 1.02;
             const lab = !mv ? ["ok", "Steady price"] : /Lowest/.test(pp.verdict) ? ["low", `✓ Lowest we've tracked (high ${gbp(pp.hi)})`] : /Below/.test(pp.verdict) ? ["low", `Below recent high of ${gbp(pp.hi)}`] : pp.level === "wait" ? ["up", `Above usual · low ${gbp(pp.lo)}`] : ["ok", `Usual price · low ${gbp(pp.lo)}`];
+            if (lab[0] !== "low") return ""; // 23 Dec: only show the chip when it's good news ("Above usual"/"Steady price" next to the button put buyers off); full history stays on /price/ pages
             return ` <a class="qp-chk qp-${lab[0]}" href="/price/${pp.slug}/">${lab[1]}</a>`; })
           .replace(/<!--PH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || f.includes(path.join("price", pp.slug))) return "";
             // 22 Dec (owner: "make it more tempting… lure people into clicking"): a true, dated reason to tap, from our own price history.

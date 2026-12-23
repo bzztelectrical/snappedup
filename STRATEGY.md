@@ -267,3 +267,11 @@ Every morning: what went backwards, why (evidence), what we ship today to fix it
 ## US / CANADA (parked 22 Dec 2026, owner: "park that for now")
 - Real US visitors are small (~50 US page views/day in Web Analytics vs 180-210 UK; Cloudflare's 24.8k "US requests" are AI/search crawlers in US data centres). UK account shows US/Canada only because of Amazon's Dec 2026 global Storefront change; consolidated earnings 100% UK; no US/CA store IDs linked.
 - To earn: owner signs up for Amazon.com and Amazon.ca Associates (separate accounts + tax info), links them at affiliate-program.amazon.co.uk/home/account/storeLink, then OneLink (Tools → OneLink → default tracking ID per store). Revisit when real US page views exceed ~100/day or US-specific pages are planned.
+
+## WINNER FREEZE (23 Dec 2026, owner: "stop guessing, get more traffic") — overrides any instruction to refresh/rewrite landers
+- Evidence: ChatGPT-User reads are at a 30-day high (~400/day) but /src/chatgpt/ visits fell 348 (17 Dec) → 44 (22 Dec). The loss is click-through, not discovery. It began 17-18 Dec, when landers were rewritten and guides went 331 → 711. Cause NOT proven: Christmas demand fell at the same time.
+- Do NOT rewrite title, intro or layout of a top-20 landing page. Prices only. Titles on landers must carry a real price token.
+- Change ONE thing at a time site-wide, and log it with the time, so an effect can be read. No other template changes until the 25 Dec reading.
+- No new batches of near-duplicate product-family/model pages until ChatGPT visits recover. New pages only for a specific demand (Boxing Day, January sales, new-device).
+- 23 Dec change: 8 priced titles restored (title test of 21 Dec ended), "Above usual"/"Steady price" chips removed from top picks. Also live the same morning: last-minute strip.
+- Judge on 24 and 25 Dec: /src/chatgpt/ visits and visits ÷ ChatGPT-User reads (baseline 44 / 396 = 11%).
