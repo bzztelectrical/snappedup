@@ -272,9 +272,22 @@ Every morning: what went backwards, why (evidence), what we ship today to fix it
 - Evidence: ChatGPT-User reads are at a 30-day high (~400/day) but /src/chatgpt/ visits fell 348 (17 Dec) → 44 (22 Dec). The loss is click-through, not discovery. It began 17-18 Dec, when landers were rewritten and guides went 331 → 711. Cause NOT proven: Christmas demand fell at the same time.
 - Do NOT rewrite title, intro or layout of a top-20 landing page. Prices only. Titles on landers must carry a real price token.
 - Change ONE thing at a time site-wide, and log it with the time, so an effect can be read. No other template changes until the 25 Dec reading.
-- No new batches of near-duplicate product-family/model pages until ChatGPT visits recover. New pages only for a specific demand (Boxing Day, January sales, new-device).
+- No new batches of near-duplicate product-family/model pages until ChatGPT visits recover. New pages must answer a specific, evidenced demand from the DEMAND LOOP below, all-year or seasonal.
 - 23 Dec change: 8 priced titles restored (title test of 21 Dec ended), "Above usual"/"Steady price" chips removed from top picks. Also live the same morning: last-minute strip.
 - Judge on 24 and 25 Dec: /src/chatgpt/ visits and visits ÷ ChatGPT-User reads (baseline 44 / 396 = 11%).
 
 ### Priority order (owner, 23 Dec 07:33)
 Every piece of work must raise one of two numbers: (1) people arriving, (2) share of them clicking to Amazon (24h cookie: anything they buy pays). Report both daily. The first thing on a phone screen of any page must be a product, its price and a working Amazon button; adverts never sit above it. No forced redirects, pop-ups or hidden clicks (breaks Associates rules).
+
+## DEMAND LOOP (23 Dec, owner 07:53/07:56: "this shouldn't just be seasonal", "be adaptive… what are people searching at each one of the daily checks and are we hitting that search criteria") — runs in EVERY check, 08:31 / 12:31 / 16:31 / 21:31
+Evidence 23 Dec (ChatGPT-User, 7 days): 1,153 different pages read; of the 990 listed, only ~11% of reads were Christmas/gift/Boxing Day/Black Friday pages; ~50% were /price/ product pages, 25% guides, 19% the homepage. Everyday products lead (Kindle Scribe, Fire TV 4K Max, Tineco, Instant Pot, AirPods, Paco Rabanne).
+1. ASK (what do people want now?)
+   a. ChatGPT / Perplexity: Cloudflare AI Crawl Control → Metrics, `?crawler=ChatGPT-User` (then PerplexityBot), last 24h/7d → Most crawled paths; also the 4xx tab = pages they wanted that we don't have. New risers = demand.
+   b. Bing: Webmaster Keyword Research (type a category, Enter; UK impressions + Related/Question/Newly discovered). ~8 categories per check, rotating through the CATS list in tools/demand_check.py. AI Performance grounding queries once a day.
+   c. Google: Search Console queries; Google Trends UK. NO bulk autocomplete: on 23 Dec Google returned 403 "Sorry" after ~800 automated lookups. Do not run search_sweep.py / demand_check.py run scripts, and don't work around the block.
+   d. Coming up: 6 weeks ahead (now: Boxing Day, January sales, New Year fitness/organising, GTA 6, Valentine's, Mother's Day).
+2. SCORE: for each check list the top 20 demands and mark HIT (we have a page with a live price and button), WEAK (page exists, not matching the question) or MISS. Hit rate goes in the PULSE row.
+3. BUILD: MISS → page or tracked product in the same check (tools/new_pages_1223.py best() pattern, live prices via /api/amz from our own site). WEAK → fix that page unless it is a frozen top-20 lander. Mix target: about 70% all-year, 30% seasonal/upcoming.
+4. PUSH: Bing submit, up to 3 GSC, links from 2+ related pages, pin.
+5. LEARN: 3 and 7 days later check which new pages ChatGPT reads and which get visits; do more of what lands, stop what doesn't.
+Build next (all-year gaps seen 23 Dec): exercise bike, tumble dryer, mattress, bedding/duvet, food processor, soup maker, smart bulbs, smart thermostat, toothbrush heads, security camera without subscription, projector for home, laptop for students, tablet, monitor for work, desk lamp, knife set, dumbbells, running shoes, creatine, sunscreen, moisturiser (no health claims).

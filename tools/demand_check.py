@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""DEMAND CHECK (23 Dec 2026, owner: "be adaptive… what are people searching at each one of the daily checks and are we
+"""PAUSED 23 Dec: Google blocked bulk autocomplete (403). Use CATS below as the rotation list for Bing Keyword Research; see STRATEGY.md DEMAND LOOP.
+DEMAND CHECK (23 Dec 2026, owner: "be adaptive… what are people searching at each one of the daily checks and are we
 hitting that search criteria… both seasonal and anything prospective"). Run in EVERY check (08:31, 12:31, 16:31, 21:31).
   python3 tools/demand_check.py <slot 0-3>
 Writes tools/sweep/d_run.js and d_report.js. Each slot covers a different quarter of ~190 all-year categories, plus
