@@ -349,6 +349,8 @@ const signupBox = (where) => site.email && site.email.kitFormId ? `<aside class=
 </aside>` : "";
 // 22 Dec SEO (Google: 178 pages "crawled - currently not indexed", 48 indexed): show who writes the guides and how prices are checked.
 const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h2><p>Every Amazon price on this page comes from Amazon UK's own product data, re-checked every morning (the date on each card shows when). We track over 3,000 products daily, so the deal check and "lowest we've tracked" figures come from our own price history, not a retailer's "was" price. We don't accept payment to include a product. Written and checked by <a href="/about/">Kyle, founder of Snapped Up</a>; see <a href="/guides/amazon-christmas-price-changes-2026-study/">our price-change study</a> for how often Amazon prices move.</p></aside>`;
+// 23 Dec (owner: "all time low… fix this now"): buying intent shifts from physical gifts to delivery-by-Christmas and instant gifts.
+const lastMinuteStrip = `<aside class="lastmin"><strong>Need it for Christmas?</strong> Prime members can often still get one-day delivery: check the delivery date on Amazon before you order. <span class="lm-links">Too late for delivery? <a href="/guides/digital-christmas-gifts-uk/">Digital gifts that arrive instantly →</a> · <a href="/guides/gift-cards-christmas-uk/">Gift cards →</a> · <a class="lm-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank">Prime free trial for faster delivery →</a></span></aside>`;
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
 
 // 6 Dec (owner): "the content is the mechanism to get traffic… the objective is to get them into Amazon so we get the
@@ -781,6 +783,7 @@ for (const p of posts) {
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${compareBox(p)}
+  ${p.type === "guide" && todayUK >= "2026-12-22" && todayUK <= "2026-12-25" ? lastMinuteStrip : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
