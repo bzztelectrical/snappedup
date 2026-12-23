@@ -275,3 +275,6 @@ Every morning: what went backwards, why (evidence), what we ship today to fix it
 - No new batches of near-duplicate product-family/model pages until ChatGPT visits recover. New pages only for a specific demand (Boxing Day, January sales, new-device).
 - 23 Dec change: 8 priced titles restored (title test of 21 Dec ended), "Above usual"/"Steady price" chips removed from top picks. Also live the same morning: last-minute strip.
 - Judge on 24 and 25 Dec: /src/chatgpt/ visits and visits ÷ ChatGPT-User reads (baseline 44 / 396 = 11%).
+
+### Priority order (owner, 23 Dec 07:33)
+Every piece of work must raise one of two numbers: (1) people arriving, (2) share of them clicking to Amazon (24h cookie: anything they buy pays). Report both daily. The first thing on a phone screen of any page must be a product, its price and a working Amazon button; adverts never sit above it. No forced redirects, pop-ups or hidden clicks (breaks Associates rules).

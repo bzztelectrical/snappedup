@@ -360,6 +360,9 @@ const amzSearch = (q) => affiliate(`https://www.amazon.co.uk/s?k=${encodeURIComp
 function topAmazonPick(list = []) {
   return list.filter((d) => /amazon\.co\.uk/.test(d.url || "") && !d.soldOut && d.verdictLevel !== "wait" && typeof d.price === "number")[0];
 }
+// 23 Dec: price/brand/tracker pages opened with a Prime/Music advert on phones and the product button was a full screen down.
+// Buy box straight under the H1; the advert goes after the product.
+const buyBox = (name, price, url, note) => `<aside class="buy-box"><p class="bb-price"><strong>${gbp(price)}</strong> <span>at Amazon · ${esc(note)}</span></p><a class="bb-btn" href="${esc(affiliate(url))}" rel="sponsored nofollow noopener" target="_blank" aria-label="Take me to the deal: ${esc(name)} at Amazon">Take me to the deal →</a></aside>`;
 function stickyAmazon(p) {
   const t = p && topAmazonPick(p.deals);
   const href = t ? affiliate(t.url) : AMZ_DEALS;
@@ -841,6 +844,15 @@ write("index.html", layout({
   <h1>Sale prices, <span class="hl">actually checked.</span></h1>
   <p>We've tracked Amazon UK prices since early December, so we can tell you which sale prices are real.</p>
 </section>`}
+${(() => {
+  const seen = new Set(), hot = [];
+  for (const p of [...posts].filter((q) => (q.updated || q.date) >= yesterdayUK).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)))
+    for (const d of p.deals || []) {
+      if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
+      const k = d.name.toLowerCase().split(" ").slice(0, 3).join(" "); if (seen.has(k)) continue; seen.add(k); hot.push(d);
+    }
+  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
+})()}
 <section class="cats" aria-label="Shop by person or budget">
 ${(XMAS ? [
   ["🎁", "For her", "/guides/christmas-gifts-for-her-under-50/", "c1"],
@@ -870,15 +882,6 @@ ${(XMAS ? [
   ["🍳", "Air fryers", "/guides/air-fryer-deals-uk/", "c12"],
 ]).filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
 </section>
-${(() => {
-  const seen = new Set(), hot = [];
-  for (const p of [...posts].filter((q) => (q.updated || q.date) >= yesterdayUK).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)))
-    for (const d of p.deals || []) {
-      if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
-      const k = d.name.toLowerCase().split(" ").slice(0, 3).join(" "); if (seen.has(k)) continue; seen.add(k); hot.push(d);
-    }
-  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
-})()}
 <!--ad-->
 ${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
   <span class="spot-label">This week's spotlight</span>
@@ -1086,6 +1089,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
 <p class="kicker">Amazon UK prices · checked ${fmtDate(day)}</p><h1>${esc(b)} deals UK today</h1>
 <div class="prose lede">${lede}</div>
 <div class="prose"><table class="price-hist brand-table"><thead><tr><th>Product</th><th>Today</th><th>Lowest tracked</th><th>Verdict</th><th></th></tr></thead><tbody>${rows}</tbody></table>
+<!--ad-->
 <h2>${esc(b)} deals: quick answers</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</div>
 ${amazonMore({ slug: "x", amazonQuery: b })}
 ${disclosureNote}</article>${stickyAmazon({ deals: sorted.slice(0, 1).map((pp) => ({ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" })) })}`;
@@ -1115,8 +1119,10 @@ ${disclosureNote}</article>${stickyAmazon({ deals: sorted.slice(0, 1).map((pp) =
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
 <p class="kicker">Amazon UK price · checked ${fmtDate(pp.at)}</p>
 <h1>${esc(pp.name)} price UK today</h1>
+${buyBox(pp.name, pp.p, `https://www.amazon.co.uk/dp/${pp.asin}`, pp.level === "great" && pp.hi > pp.lo * 1.03 && pp.hist.length >= 3 ? `lowest we've tracked` : `checked ${fmtDate(pp.at)}`)}
 <div class="prose lede"><p><strong>The ${esc(pp.name)} is ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}).</strong> ${pp.hist.length >= 3 ? `The lowest price we've seen in the last ${pp.hist.length} checks is ${gbp(pp.lo)} (${fmtDate(pp.loDay)}) and the highest ${gbp(pp.hi)}. Verdict: <strong>${esc(pp.verdict.toLowerCase())}</strong>.` : `We check this price every morning; the history below builds up day by day.`}</p></div>
 <div class="deals" id="deals">${card}</div>
+<!--ad-->
 <h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${histRows}</tbody></table>
 <h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks, and in the Boxing Day sale." : "It's at a normal price. If it's a Christmas present, buy in time for delivery; otherwise the Boxing Day sale may be cheaper."}</p>
 ${pfaqHtml}
@@ -1147,8 +1153,10 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
       const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
 <p class="kicker">Amazon UK price · last checked ${day ? fmtDate(day) : "recently"}</p>
 <h1>${esc(name)} price UK</h1>
+${buyBox(name, r.last.p, amz, `last checked ${day ? fmtDate(day) : "recently"}, may have changed`)}
 <div class="prose lede"><p><strong>We last checked the ${esc(name)} at ${gbp(r.last.p)} on Amazon UK${day ? ` (${fmtDate(day)})` : ""}.</strong> We're no longer checking it every morning, so the price may have changed: tap below for today's Amazon price.</p></div>
 <div class="deals" id="deals">${dealCard({ name, retailer: "Amazon", price: r.last.p, url: amz, verdict: "See today's price", verdictLevel: "good", note: `Last checked ${day ? fmtDate(day) : "recently"}; today's price may differ.`, checked: day ? fmtDate(day) : "" })}</div>
+<!--ad-->
 ${guides.length ? `<h2>In our guides</h2><ul>${guides.map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
 <p><a href="/prices/">All Amazon prices we check every morning →</a></p>
 ${amazonMore({ slug: "x", amazonQuery: name.split(" ").slice(0, 4).join(" ") })}
@@ -1175,6 +1183,8 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
   }
   if (PRICE_PAGES.length) {
     const body = `<section class="page-head"><h1>Amazon UK price tracker</h1><p><a href="/brands/">Browse by brand →</a></p><p>${PRICE_PAGES.length} products we check on Amazon UK every morning, with today's price, the lowest we've seen and whether to buy now.</p></section>
+${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6 && pp.at >= yesterdayUK).sort((x, y) => (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi).slice(0, 12); return l.length < 3 ? "" : `<section class="more lows"><div class="section-head"><h2>At their lowest price now</h2><a href="/lowest-prices-today/">See all →</a></div><p class="lw-note">Struck-through price = highest we've seen recently.</p><ol class="lows-list">${l.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></li>`).join("")}</ol></section>`; })()}
+<!--ad-->
 <div class="prose"><ul class="price-index">${PRICE_PAGES.map((pp) => `<li><a href="/price/${pp.slug}/">${esc(pp.name)}</a> <span>${gbp(pp.p)}${pp.level === "great" ? " · low" : ""}</span></li>`).join("")}</ul></div>${stickyAmazon(null)}`;
     write(path.join("prices", "index.html"), layout({ title: "Amazon UK price tracker", seoTitle: `Amazon UK Price Tracker: ${PRICE_PAGES.length} Products Checked Every Morning`, description: `Today's Amazon UK price for ${PRICE_PAGES.length} popular products, with price history and buy-now verdicts.`, pathname: "/prices/", body }));
   }
