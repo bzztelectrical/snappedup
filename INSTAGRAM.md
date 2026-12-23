@@ -85,3 +85,4 @@ Use a VISIBLE tab (a background tab reports 0x0 and scrambles typed captions). C
 ## Bio link live (22 Dec 2026)
 Owner added https://snappedupdeals.co.uk to the @snappedupdeals bio on 22 Dec. Captions now say "Tap the link in our bio for…" (w1221 captions 22-27 Dec updated). Every caption still carries the commission line. Optional later: change the bio link to https://snappedupdeals.co.uk/ig so Cloudflare can count Instagram visits separately.
 | 22 Dec 2026 19:05 | Reel | 22-tue-1930-eve (Christmas Eve box, link in bio) | shared ✓ |
+| 23 Dec 2026 19:24 | Reel | 23-wed-1930-digital (no prices, link in bio) | shared ✓ |
