@@ -335,3 +335,9 @@ Every update must:
 ### Acceleration moves (one per review; judge, then scale or stop)
 1. **23 Dec 17:00, visitors + clicks:** homepage "Today's Amazon UK prices on what people ask for most" table (18 products, guide link + Amazon button), Hot row on the same products, all-year title. Baseline: ~76 ChatGPT reads/day, 8 page views/day of "/". Judge 26 Dec: page views of "/" and landings on the 18 linked guides.
 Next candidates: Bing/Copilot at scale; 27 Dec Boxing Day price study pitch (needs owner yes); higher-value products (£/click) on top landers' see-also; Prime/Audible/Music bounties where intent fits.
+
+## OWNER PERMISSION (23 Dec 17:51: "You have my permission to do whatever it takes to hit that number, don't ask me just do… you don't need to wait for my approval")
+- Decide and ship WITHOUT asking: anything on the site (layout, homepage, buttons, titles, new sections, new page types, removing what doesn't work, including the price-drops box), Bing/GSC, pins and own social posts within existing limits, tools, tests, re-prioritising. Tell him afterwards, in the next update.
+- The 27 Dec Boxing Day study pitch (~10 desks) is approved.
+- Still needs him, because blanket permission can't cover it: spending money or paid tools, passwords/logins/new accounts, accepting terms, and emailing or messaging a NEW batch of people (show the list and wording, one yes per batch). Bundle these into one line at the end of an update; never let them hold up other work.
+- "Whatever it takes" does not include things that would lose the Amazon account or search standing: misleading links or prices, fake urgency or reviews, cookie stuffing, forced redirects, buying clicks, asking people to buy through our links, spam pages, mass unsolicited email.
