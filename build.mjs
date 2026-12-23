@@ -1306,6 +1306,7 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
+write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.
   const g = posts.filter((p) => p.type === "guide" && !p.archived), li = (p) => `- [${p.title}](${site.url}${postUrl(p)}): ${p.description || ""}`;
   const pick = (re, not) => g.filter((p) => re.test(p.slug) && !(not && not.test(p.slug)));

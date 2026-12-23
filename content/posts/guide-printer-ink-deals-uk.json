@@ -1,0 +1,71 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "printer-ink-deals-uk",
+  "tags": [
+    "tech",
+    "home"
+  ],
+  "title": "Printer ink UK: today's cheapest prices for HP, Canon and Epson",
+  "seoTitle": "Printer Ink UK: From {{p:B08T1HR5CS}} (Prices Checked {{checked}})",
+  "description": "The best printer ink to buy in the UK, with today's Amazon prices from {{p:B08T1HR5CS}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): genuine HP 305 two-packs are {{p:B08T1HR5CS}}, a Canon PG-545XL black is {{p:B00ET01FR4}} and an Epson 603 four-colour multipack {{p:B07VVSTH27}}. Match the number on your old cartridge exactly: HP 304 and 305 look alike but don't swap**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **For newer HP DeskJets:** HP 305 2-pack (black and colour) ({{p:B08T1HR5CS}}).\n- **All four colours:** Epson 603 multipack ({{p:B07VVSTH27}}).\n- **High yield:** Canon PG-545XL black ({{p:B00ET01FR4}}).\n- **For EcoTank printers:** Epson EcoTank 102 bottles ({{p:B08BXSR45Z}}).\n- **For older HP DeskJets:** HP 304XL black ({{p:B01KM5ZHD2}}).\n- **For HP OfficeJet:** HP 903XL black ({{p:B0GV5CJPJN}}).\n\n### Which ink does my printer take?\n\nThe number is on the old cartridge, inside the lid, or in your printer's settings. Letters such as XL just mean it holds more ink.\n\n### Are XL cartridges better value?\n\nUsually, because they cost less per page. If you rarely print, a standard one is less likely to dry out.\n\n### Is compatible ink OK?\n\nIt can be much cheaper, but quality varies and some HP printers are set up to reject non-HP chips. Check your model first.\n\n### How can I stop buying so much ink?\n\nSwitch to a tank printer. See our [best printers for home](/guides/best-printer-for-home-uk/).\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best printer for home](/guides/best-printer-for-home-uk/), [Photo printer deals](/guides/photo-printer-deals-uk/).",
+  "deals": [
+    {
+      "name": "HP 305 2-pack (black and colour)",
+      "retailer": "Amazon",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B08T1HR5CS",
+      "verdict": "For newer HP DeskJets",
+      "verdictLevel": "great",
+      "note": "Original HP. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Epson 603 multipack",
+      "retailer": "Amazon",
+      "price": 28.74,
+      "url": "https://www.amazon.co.uk/dp/B07VVSTH27",
+      "verdict": "All four colours",
+      "verdictLevel": "great",
+      "note": "Genuine Epson. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Canon PG-545XL black",
+      "retailer": "Amazon",
+      "price": 22.09,
+      "url": "https://www.amazon.co.uk/dp/B00ET01FR4",
+      "verdict": "High yield",
+      "verdictLevel": "good",
+      "note": "Genuine Canon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Epson EcoTank 102 bottles",
+      "retailer": "Amazon",
+      "price": 33.1,
+      "url": "https://www.amazon.co.uk/dp/B08BXSR45Z",
+      "verdict": "For EcoTank printers",
+      "verdictLevel": "great",
+      "note": "All four colours. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP 304XL black",
+      "retailer": "Amazon",
+      "price": 41.99,
+      "url": "https://www.amazon.co.uk/dp/B01KM5ZHD2",
+      "verdict": "For older HP DeskJets",
+      "verdictLevel": "good",
+      "note": "High yield, original HP. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP 903XL black",
+      "retailer": "Amazon",
+      "price": 48.5,
+      "url": "https://www.amazon.co.uk/dp/B0GV5CJPJN",
+      "verdict": "For HP OfficeJet",
+      "verdictLevel": "good",
+      "note": "High yield, original HP. Amazon price refreshed every morning."
+    }
+  ]
+}

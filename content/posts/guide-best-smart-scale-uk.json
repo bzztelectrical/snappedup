@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-smart-scale-uk",
+  "tags": [
+    "fitness"
+  ],
+  "title": "Best Bathroom Scales UK: which to buy and today's prices",
+  "seoTitle": "Best Bathroom Scales UK: Top Picks from {{p:B00KG58C7M}} (Prices Checked {{checked}})",
+  "description": "The best bathroom scales to buy in the UK, with today's Amazon prices from {{p:B00KG58C7M}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Renpho Elis 1 ({{p:B01N1UX8RW}}) is the best value smart scale, and the Salter 9049 ({{p:B00KG58C7M}}) is a simple digital one with no app. The Withings Body Smart ({{p:B0GKBJ6F7S}}) connects over Wi-Fi**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value:** Renpho Elis 1 ({{p:B01N1UX8RW}}).\n- **Simplest:** Salter 9049 Max ({{p:B00KG58C7M}}).\n- **Bigger screen:** Eufy Smart Scale C20 ({{p:B0D2XRMJBV}}).\n- **Best app:** Withings Body Smart ({{p:B0GKBJ6F7S}}).\n\n### Are smart scales accurate?\n\nWeight readings are usually close. Body fat and other figures are estimates, so treat them as a rough guide.\n\n### Do they work with Apple Health?\n\nMost do through their own app. Check the listing for yours.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Fitness tracker deals](/guides/fitness-tracker-deals-uk/), [Best walking pad](/guides/best-walking-pad-uk/).",
+  "deals": [
+    {
+      "name": "Renpho Elis 1",
+      "retailer": "Amazon",
+      "price": 23.8,
+      "url": "https://www.amazon.co.uk/dp/B01N1UX8RW",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "App with 13 measurements. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Salter 9049 Max",
+      "retailer": "Amazon",
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B00KG58C7M",
+      "verdict": "Simplest",
+      "verdictLevel": "great",
+      "note": "Digital, no app needed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Eufy Smart Scale C20",
+      "retailer": "Amazon",
+      "price": 32.99,
+      "url": "https://www.amazon.co.uk/dp/B0D2XRMJBV",
+      "verdict": "Bigger screen",
+      "verdictLevel": "good",
+      "note": "Large display. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Withings Body Smart",
+      "retailer": "Amazon",
+      "price": 89.95,
+      "url": "https://www.amazon.co.uk/dp/B0GKBJ6F7S",
+      "verdict": "Best app",
+      "verdictLevel": "good",
+      "note": "Wi-Fi and Bluetooth. Amazon price refreshed every morning."
+    }
+  ]
+}
