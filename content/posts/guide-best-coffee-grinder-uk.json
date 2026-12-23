@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-coffee-grinder-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Coffee Grinders UK: which to buy and today's prices",
+  "seoTitle": "Best Coffee Grinders UK: Top Picks from {{p:B00004SPEU}} (Prices Checked {{checked}})",
+  "description": "The best coffee Grinders to buy in the UK, with today's Amazon prices from {{p:B00004SPEU}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the De'Longhi KG79 ({{p:B002OHDBQC}}) is the best cheap burr grinder here for filter and cafetière. For espresso, step up to the Baratza Encore ESP ({{p:B0CV14GW7G}}) or Sage Smart Grinder Pro ({{p:B00P81AQUU}})**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value burr grinder:** De'Longhi KG79 ({{p:B002OHDBQC}}).\n- **Best for espresso:** Baratza Encore ESP ({{p:B0CV14GW7G}}).\n- **Upgrade:** Sage Smart Grinder Pro ({{p:B00P81AQUU}}).\n- **Best hand grinder:** Timemore Chestnut C2S ({{p:B0DXF7DXBK}}).\n- **Cheapest:** Krups Coffee and Spice Mill ({{p:B00004SPEU}}).\n\n### Burr or blade grinder?\n\nBurr. It grinds evenly, so coffee tastes better; blade grinders are cheaper and fine for spices.\n\n### Do I need a grinder for espresso?\n\nYes if you use fresh beans: espresso needs a fine, even grind that you can adjust.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Sage Bambino vs De'Longhi Dedica](/guides/sage-bambino-vs-delonghi-dedica-uk/), [Boxing Day coffee machine deals](/guides/boxing-day-coffee-machine-deals-uk/).",
+  "deals": [
+    {
+      "name": "De'Longhi KG79",
+      "retailer": "Amazon",
+      "price": 52.93,
+      "url": "https://www.amazon.co.uk/dp/B002OHDBQC",
+      "verdict": "Best value burr grinder",
+      "verdictLevel": "great",
+      "note": "16 grind settings. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Baratza Encore ESP",
+      "retailer": "Amazon",
+      "price": 155,
+      "url": "https://www.amazon.co.uk/dp/B0CV14GW7G",
+      "verdict": "Best for espresso",
+      "verdictLevel": "good",
+      "note": "Electric burr grinder. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sage Smart Grinder Pro",
+      "retailer": "Amazon",
+      "price": 189.95,
+      "url": "https://www.amazon.co.uk/dp/B00P81AQUU",
+      "verdict": "Upgrade",
+      "verdictLevel": "good",
+      "note": "Conical burrs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Timemore Chestnut C2S",
+      "retailer": "Amazon",
+      "price": 75.58,
+      "url": "https://www.amazon.co.uk/dp/B0DXF7DXBK",
+      "verdict": "Best hand grinder",
+      "verdictLevel": "good",
+      "note": "25g, steel conical burrs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Krups Coffee and Spice Mill",
+      "retailer": "Amazon",
+      "price": 28.68,
+      "url": "https://www.amazon.co.uk/dp/B00004SPEU",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "Blade grinder, 75g. Amazon price refreshed every morning."
+    }
+  ]
+}

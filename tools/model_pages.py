@@ -305,3 +305,7 @@ idx = {"type": "guide", "generated": "model_pages", "date": TODAY, "updated": TO
 json.dump(idx, open("content/posts/guide-product-deals-uk.json", "w"), indent=2, ensure_ascii=False)
 print("MADE", len(made)); [print(" ", m) for m in made]
 print("SKIPPED", len(skipped)); print(" ", skipped)
+
+# 23 Dec: this script rewrites the A-Z index and family pages, so put the evergreen "best X" links back.
+import runpy
+runpy.run_path("tools/link_new_1223.py")
