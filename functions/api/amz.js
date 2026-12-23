@@ -101,6 +101,29 @@ export async function onRequestGet({ request, env, waitUntil }) {
   const json = (obj, ttl) => new Response(JSON.stringify(obj), {
     headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": `public, max-age=${ttl}`, "X-Robots-Tag": "noindex" },
   });
+  // 23 Dec: ?asins=A,B,C (max 10) = one Amazon call for ten products, used by the price bot so every product can be
+  // refreshed daily within Amazon's rate limit. Cached for 1 hour only.
+  const list = [...new Set((u.searchParams.get("asins") || "").toUpperCase().split(",").map((x) => x.trim()).filter((x) => /^[A-Z0-9]{10}$/.test(x)))].sort().slice(0, 10);
+  if (list.length) {
+    if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
+    if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 60);
+    const bkey = new Request("https://cache.snappedup/amz?asins=" + list.join(","));
+    const bhit = await caches.default.match(bkey);
+    if (bhit) return bhit;
+    try {
+      const j = await callApi(env, "getItems", { itemIds: list, itemIdType: "ASIN" });
+      const items = {};
+      for (const it of j?.itemsResult?.items || []) items[it.asin] = shape(it);
+      const res = json({ ok: true, items }, 3600);
+      waitUntil(caches.default.put(bkey, res.clone()));
+      return res;
+    } catch (e) {
+      const msg = String(e.message || e).slice(0, 120);
+      if (/ 429 /.test(msg)) { pausedUntil = Date.now() + 60_000; pausedReason = "rate limit"; }
+      else if (/ 403 /.test(msg)) { pausedUntil = Date.now() + 60 * 60_000; pausedReason = "not eligible"; }
+      return json({ ok: false, error: msg }, 0);
+    }
+  }
   if (!/^[A-Z0-9]{10}$/.test(asin) && q.length < 3) return json({ ok: false, error: "bad request" }, 3600);
   if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
 
