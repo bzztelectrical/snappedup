@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-smart-thermostat-uk",
+  "tags": [
+    "home",
+    "tech"
+  ],
+  "title": "Best Smart Thermostats UK: which to buy and today's prices",
+  "seoTitle": "Best Smart Thermostats UK: Top Picks from {{p:B08LP1LS5T}} (Prices Checked {{checked}})",
+  "description": "The best smart thermostats to buy in the UK, with today's Amazon prices from {{p:B08LP1LS5T}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the tado° Smart Thermostat V3+ starter kit is the cheapest way in at {{p:B08LP1LS5T}}. Hive's combi-boiler kit is {{p:B0DCGMD9KX}}, and tado°'s newer Thermostat X kit {{p:B0H338XJB9}}. Add tado° radiator thermostats ({{p:B098B2XP8C}} for three) to heat room by room**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest:** tado° Smart Thermostat V3+ Starter Kit ({{p:B08LP1LS5T}}).\n- **Easiest for combi boilers:** Hive Smart Thermostat (combi boiler) ({{p:B0DCGMD9KX}}).\n- **Newest tado°:** tado° Smart Thermostat X Starter Kit (2nd gen) ({{p:B0H338XJB9}}).\n- **Room-by-room add-on:** tado° Smart Radiator Thermostat 3-Pack ({{p:B098B2XP8C}}).\n- **Learns your routine:** Google Nest Learning Thermostat (3rd gen) ({{p:B016PW3JSG}}).\n\n### Do smart thermostats save money?\n\nThey can, by heating only when you're home and letting you turn the heating down from your phone. How much depends on your home and habits, so treat any saving figure as a guide, not a promise.\n\n### Will it work with my boiler?\n\nMost work with combi and system boilers. Check the brand's compatibility checker before buying, especially for heat pumps or older boilers.\n\n### Do I need an engineer to fit one?\n\nWireless kits like tado° and Hive are designed for DIY, but anything that means wiring into the boiler is a job for a qualified installer.\n\n### Is there a subscription?\n\nThe thermostats work without one. tado° sells an optional paid Auto-Assist plan for features like geofencing automation.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the brand is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Google Nest deals](/guides/google-nest-deals-uk/), [Best smart plug](/guides/best-smart-plug-uk/), [Best smart bulb](/guides/best-smart-bulb-uk/).",
+  "deals": [
+    {
+      "name": "tado° Smart Thermostat V3+ Starter Kit",
+      "retailer": "Amazon",
+      "price": 74.99,
+      "url": "https://www.amazon.co.uk/dp/B08LP1LS5T",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Wireless, with programmer for hot water. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Hive Smart Thermostat (combi boiler)",
+      "retailer": "Amazon",
+      "price": 149,
+      "url": "https://www.amazon.co.uk/dp/B0DCGMD9KX",
+      "verdict": "Easiest for combi boilers",
+      "verdictLevel": "great",
+      "note": "Includes Hive hub. Amazon price refreshed every morning."
+    },
+    {
+      "name": "tado° Smart Thermostat X Starter Kit (2nd gen)",
+      "retailer": "Amazon",
+      "price": 169.47,
+      "url": "https://www.amazon.co.uk/dp/B0H338XJB9",
+      "verdict": "Newest tado°",
+      "verdictLevel": "good",
+      "note": "Wireless, with programmer. Amazon price refreshed every morning."
+    },
+    {
+      "name": "tado° Smart Radiator Thermostat 3-Pack",
+      "retailer": "Amazon",
+      "price": 164.64,
+      "url": "https://www.amazon.co.uk/dp/B098B2XP8C",
+      "verdict": "Room-by-room add-on",
+      "verdictLevel": "good",
+      "note": "Needs a tado° starter kit. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Google Nest Learning Thermostat (3rd gen)",
+      "retailer": "Amazon",
+      "price": 264.99,
+      "url": "https://www.amazon.co.uk/dp/B016PW3JSG",
+      "verdict": "Learns your routine",
+      "verdictLevel": "good",
+      "note": "Stainless steel. An older generation, so check it suits your boiler. Amazon price refreshed every morning."
+    }
+  ]
+}

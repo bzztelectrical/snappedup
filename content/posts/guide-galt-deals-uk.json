@@ -2,24 +2,33 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-21",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "slug": "galt-deals-uk",
   "tags": [
     "deals"
   ],
   "title": "Galt deals UK: today's cheapest prices",
-  "seoTitle": "Galt Deals UK: Cheapest Price Today {{p:B06XRGR78J}}",
-  "description": "Galt deals in the UK: today's Amazon prices for 3 products, cheapest first, checked every morning.",
-  "intro": "**Short answer (checked {{checked}}): the cheapest Galt product on Amazon UK today is the GALT Slime Lab Kids Science Kit with 7 Fun Experiments at {{p:B06XRGR78J}}. We compare 3 products below, from {{p:B06XRGR78J}} to {{p:B06XDD3K8Z}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
-  "body": "## Galt prices on Amazon UK today\n\n- **GALT Slime Lab Kids Science Kit with 7 Fun Experiments:** {{p:B06XRGR78J}} on Amazon. Our daily checks: {{range:B06XRGR78J}}.\n- **Galt Toys Nail Designer Kit:** {{p:B00IRFM4V8}} on Amazon. Our daily checks: {{range:B00IRFM4V8}}.\n- **GALT Science Lab Kids Science Kit with 20 Fun:** {{p:B06XDD3K8Z}} on Amazon. Our daily checks: {{range:B06XDD3K8Z}}.\n\n### What's the cheapest Galt in the UK today?\n\nOn Amazon UK it's the GALT Slime Lab Kids Science Kit with 7 Fun Experiments at {{p:B06XRGR78J}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Galt prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Galt on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [stocking fillers for kids](/guides/stocking-fillers-for-kids/), [all product deals pages](/guides/product-deals-uk/).",
+  "seoTitle": "Galt Deals UK: Cheapest Price Today {{p:B0BT1ZNPLG}}",
+  "description": "Galt deals in the UK: today's Amazon prices for 4 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest Galt product on Amazon UK today is the Galt Suncatcher Keyrings at {{p:B0BT1ZNPLG}}. We compare 4 products below, from {{p:B0BT1ZNPLG}} to {{p:B06XDD3K8Z}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Galt prices on Amazon UK today\n\n- **Galt Suncatcher Keyrings:** {{p:B0BT1ZNPLG}} on Amazon. Our daily checks: {{range:B0BT1ZNPLG}}.\n- **GALT Slime Lab Kids Science Kit with 7 Fun Experiments:** {{p:B06XRGR78J}} on Amazon. Our daily checks: {{range:B06XRGR78J}}.\n- **Galt Toys Nail Designer Kit:** {{p:B00IRFM4V8}} on Amazon. Our daily checks: {{range:B00IRFM4V8}}.\n- **GALT Science Lab Kids Science Kit with 20 Fun:** {{p:B06XDD3K8Z}} on Amazon. Our daily checks: {{range:B06XDD3K8Z}}.\n\n### What's the cheapest Galt in the UK today?\n\nOn Amazon UK it's the Galt Suncatcher Keyrings at {{p:B0BT1ZNPLG}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Galt prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Galt on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [stocking fillers for kids](/guides/stocking-fillers-for-kids/), [all product deals pages](/guides/product-deals-uk/).",
   "deals": [
+    {
+      "name": "Galt Suncatcher Keyrings",
+      "retailer": "Amazon",
+      "price": 7,
+      "url": "https://www.amazon.co.uk/dp/B0BT1ZNPLG",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
     {
       "name": "GALT Slime Lab Kids Science Kit with 7 Fun Experiments",
       "retailer": "Amazon",
       "price": 13.6,
       "url": "https://www.amazon.co.uk/dp/B06XRGR78J",
-      "verdict": "Cheapest today",
-      "verdictLevel": "great",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
       "note": "Amazon price refreshed every morning."
     },
     {
