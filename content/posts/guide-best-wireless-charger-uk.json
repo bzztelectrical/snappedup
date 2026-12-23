@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-wireless-charger-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Wireless Chargers UK: which to buy and today's prices",
+  "seoTitle": "Best Wireless Chargers UK: Top Picks from {{p:B0FGPKC21W}} (Prices Checked {{checked}})",
+  "description": "The best wireless chargers to buy in the UK, with today's Amazon prices from {{p:B0FGPKC21W}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): for one iPhone, Apple's 1m MagSafe charger is {{p:B0DGHXKNVD}}. To charge a phone, watch and earbuds together, the Anker MagGo 3-in-1 is {{p:B0DGXKXKLC}} and the faster 25W Belkin UltraCharge {{p:B0FKHGFLMG}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for one iPhone:** Apple MagSafe Charger (1m) ({{p:B0DGHXKNVD}}).\n- **Best 3-in-1 value:** Anker MagGo 3-in-1 ({{p:B0DGXKXKLC}}).\n- **Best for Pixel:** Google Pixelsnap Charger with Stand ({{p:B0FGPKC21W}}).\n- **Fastest 3-in-1:** Belkin UltraCharge 3-in-1 ({{p:B0FKHGFLMG}}).\n- **Folds for travel:** Belkin BoostCharge 3-in-1 ({{p:B0F8NSVFSN}}).\n\n### What is Qi2?\n\nThe newer wireless charging standard. It uses magnets to line your phone up, so it charges faster and doesn't slip.\n\n### Do wireless chargers come with a plug?\n\nOften not. Check the listing; many need a USB-C plug of 20W or more.\n\n### Does wireless charging work through a case?\n\nYes through most thin cases. For magnets to hold properly you need a MagSafe or Qi2 case.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Anker charger deals](/guides/anker-charger-deals-uk/), [Power bank deals](/guides/power-bank-deals-uk/), [iPhone 17 accessories](/guides/iphone-17-accessories-uk/).",
+  "deals": [
+    {
+      "name": "Apple MagSafe Charger (1m)",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0DGHXKNVD",
+      "verdict": "Best for one iPhone",
+      "verdictLevel": "great",
+      "note": "Snaps on magnetically. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Anker MagGo 3-in-1",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0DGXKXKLC",
+      "verdict": "Best 3-in-1 value",
+      "verdictLevel": "great",
+      "note": "Qi2 15W, stand. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Google Pixelsnap Charger with Stand",
+      "retailer": "Amazon",
+      "price": 32.49,
+      "url": "https://www.amazon.co.uk/dp/B0FGPKC21W",
+      "verdict": "Best for Pixel",
+      "verdictLevel": "good",
+      "note": "25W Qi2. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Belkin UltraCharge 3-in-1",
+      "retailer": "Amazon",
+      "price": 79.99,
+      "url": "https://www.amazon.co.uk/dp/B0FKHGFLMG",
+      "verdict": "Fastest 3-in-1",
+      "verdictLevel": "good",
+      "note": "25W Qi2, foldable. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Belkin BoostCharge 3-in-1",
+      "retailer": "Amazon",
+      "price": 71.59,
+      "url": "https://www.amazon.co.uk/dp/B0F8NSVFSN",
+      "verdict": "Folds for travel",
+      "verdictLevel": "good",
+      "note": "15W Qi2. Amazon price refreshed every morning."
+    }
+  ]
+}
