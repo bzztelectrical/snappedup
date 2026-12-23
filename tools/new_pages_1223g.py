@@ -1,63 +1,95 @@
-# 23 Dec evening run (20:13, no browser). WINNER FREEZE: no lander rewrites, no near-duplicate family batches.
-# New pages answer the DEMAND LOOP "Build next" all-year gaps (smart thermostat, knife set, home projector, New Year fitness)
-# plus Pancake Day 2027 (Tue 9 Feb) from the weekly review. Prices: data/amz-prices.json dated 22-23 Dec only.
-# Rejected: ZWILLING "Henckels International" knife block (US-market line), unbranded crepe pan, soup makers / work monitors / light bars (under 3 priced products: tracked instead).
+# 23 Dec 21:31 pulse. Bing UK searches (3 months): gaming chair 9.3K, soup maker 5.5K, bread maker 2.9K, gaming keyboard 2.3K, digital photo frame 2.3K,
+# head torch 2.2K, blood pressure monitor 1.3K. Prices from /api/amz 23 Dec ~22:00. Skipped: HyperX Alloy Origins (US layout).
 exec(open("tools/_hdr1218b.py").read())
-import os
-def price(a):
-    v = BY[a]; assert v["at"][:10] >= "2026-12-22", (a, v["at"]); assert not re.search(r"renewed|refurb|\(Re", v["title"], re.I), a
-    return v["p"]
+import os, sys
+NEW=[]
+NEWP = {
+"B0CWP2M13R":(129.99,"GTPLAYER Fabric Gaming Chair with Footrest, Ergonomic Computer Desk Chair","31I09Hh4hML"),
+"B0BN4LHDYR":(159.99,"Corsair TC100 RELAXED Gaming Chair - Fabric","31t83LPj-xL"),
+"B0F6N1SKYB":(95.99,"SONGMICS Gaming Chair, Ergonomic Office Chair with Footrest","41ZhLsvdhJL"),
+"B0HJ8MCRMY":(119.99,"X-Rocker Veleno RGB Audio Pedestal Gaming Chair for Kids","31VtB2sWggL"),
+"B0FZVDRNK2":(389.99,"Razer Iskur V2 NewGen - Ergonomic Gaming Chair","310pyB-85WL"),
+"B01EMA3V4A":(299.99,"noblechairs EPIC Gaming Chair - Black and Red","31ktFJDGmhL"),
+"B00QVKMPVA":(89.99,"Tefal Easy Soup and Smoothie Maker, 1.2L, 1000W, 5 Programs","315CzaDFnJL"),
+"B077QG7L67":(39.95,"Tower Soup & Smoothie Maker, 1.6 Litre, Stainless Steel, T12031","31dvTmQhcpL"),
+"B0D6WCRZGB":(49.99,"Salter Kuro Soup Maker, Digital 1.6L, 5 Programmes, 900W, Black","31j+m5ygTdL"),
+"B07CZN8Q3Q":(95.98,"Morphy Richards 501014 Saute and Soup Maker, Brushed Stainless Steel","41qE2Fqr0TL"),
+"B0HJ8Q15R4":(109,"Morphy Richards Fastbake Breadmaker Pro, 14 Automatic Programmes","31Yxhee6X1L"),
+"B07YL823KG":(68.99,"Tower 2lb Digital Bread Maker with 12 Automatic Programs","31ZAF4yEBHL"),
+"B07HGBSCX7":(119.99,"Cooks Professional Digital Bread Maker with Fruit & Seed Dispenser","41v0z7tfVfL"),
+"B09X5YJ4V6":(35.99,"Razer Ornata V3 X - Low Profile Gaming Keyboard - QWERTY UK Layout","41NwucAEGFL"),
+"B0DG365663":(139,"SteelSeries Apex Pro TKL Gen 3 Gaming Keyboard","41uzJ0XQkXL"),
+"B0DWTRDJG7":(178,"Aura Aspen 12\" Digital Photo Frame | Wi-Fi","41XCTTxnsiL"),
+"B0CMY1CT2J":(199.99,"Nixplay Digital Touch Screen Picture Frame - 15.6 inch","413ilQnYrEL"),
+"B0DDKDKBT3":(159.99,"pexar by Lexar WiFi Digital Picture Frame 11 inch","418gzhasL6L"),
+"B09X95XB8N":(78.98,"Petzl Actik Core, Rechargeable Front Lamp","31M83+eH-QL"),
+"B013P5S1KC":(11.49,"Energizer Head Torch, 5 Modes, IPX4, 85m Beam","517CMTWkjGL"),
+"B0DB2P84D2":(29.05,"Silva Head Torch Rechargeable USB-C - Smini Fly - 250 Lumen","313lV8Wo+oL"),
+"B00KJ8FB1Q":(43.99,"Omron M2 Basic Upper Arm Blood Pressure Monitor","31ydwK8k7PL"),
+"B0D8BFWHXZ":(99.99,"OMRON X7 Smart AFib Blood Pressure Monitor","41O1Toe0lzL"),
+"B0D98N1KX2":(20.97,"Braun ExactFit 2 Upper arm Blood Pressure Monitor","41pmdh6IyKL"),
+}
+if "inject" in sys.argv:  # run after the price bot has finished, so the two don't edit data/amz-prices.json at once
+    raw=open("data/amz-prices.json").read(); pr=json.loads(raw); lines=raw.split("\n",2); ind=(len(lines[1])-len(lines[1].lstrip())) if len(lines)>1 and lines[1].strip() else None; n=0
+    for a,(p,t,im) in NEWP.items():
+        if "asin="+a in pr: continue
+        pr["asin="+a]={"p":p,"at":"2026-12-23T22:00:00.000Z","title":t,"img":f"https://m.media-amazon.com/images/I/{im}._SL500_.jpg","asin":a,"h":[["2026-12-23",p,a]]}; n+=1
+    open("data/amz-prices.json","w").write(json.dumps(pr,ensure_ascii=False,indent=ind,separators=None if ind else (",",":"))+("\n" if raw.endswith("\n") else "")); print("injected",n); sys.exit()
+for a,(p,t,im) in NEWP.items(): BY[a]={"p":p,"at":"2026-12-23T22:00","title":t,"asin":a}
 T={a:(v["p"],v["title"]) for a,v in BY.items() if v.get("p")}
 def best(slug, thing, short, picks, faqs, see, tags=("home",)):
-    cheap = min(picks, key=lambda x: T[x[1]][0])[1]
+    lead, cheap = picks[0][1], min(picks, key=lambda x: T[x[1]][0])[1]
     seo = f"Best {thing} UK: Top Picks from {P(cheap)} (Prices Checked {{{{checked}}}})"
-    faqs = faqs + [("How did you choose these?", "By today's Amazon UK price, the features on each listing and how well known the brand is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.")]
-    page(slug, f"Best {thing} UK: which to buy and today's prices", seo, f"The best {thing.lower()} to buy in the UK, with today's Amazon prices from {P(cheap)}: our top pick, the cheapest worth having and the upgrade.", short, picks, faqs, see, tags)
+    faqs = faqs + [("How did you choose these?", "By today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.")]
+    page(slug, f"Best {thing} UK: which to buy and today's prices", seo, f"The best {' '.join(w if w in ('WiFi','SD','SSDs') else w[0].lower()+w[1:] for w in thing.split())} to buy in the UK, with today's Amazon prices from {P(cheap)}: our top pick, the cheapest worth having and the upgrade.", short, picks, faqs, see, tags)
 g="great"; o="good"
-best("best-smart-thermostat-uk","Smart Thermostats",f"the tado° Smart Thermostat V3+ starter kit is the cheapest way in at {P('B08LP1LS5T')}. Hive's combi-boiler kit is {P('B0DCGMD9KX')}, and tado°'s newer Thermostat X kit {P('B0H338XJB9')}. Add tado° radiator thermostats ({P('B098B2XP8C')} for three) to heat room by room",
-[("tado° Smart Thermostat V3+ Starter Kit","B08LP1LS5T","Cheapest",g,"Wireless, with programmer for hot water."),("Hive Smart Thermostat (combi boiler)","B0DCGMD9KX","Easiest for combi boilers",g,"Includes Hive hub."),("tado° Smart Thermostat X Starter Kit (2nd gen)","B0H338XJB9","Newest tado°",o,"Wireless, with programmer."),("tado° Smart Radiator Thermostat 3-Pack","B098B2XP8C","Room-by-room add-on",o,"Needs a tado° starter kit."),("Google Nest Learning Thermostat (3rd gen)","B016PW3JSG","Learns your routine",o,"Stainless steel. An older generation, so check it suits your boiler.")],
-[("Do smart thermostats save money?","They can, by heating only when you're home and letting you turn the heating down from your phone. How much depends on your home and habits, so treat any saving figure as a guide, not a promise."),("Will it work with my boiler?","Most work with combi and system boilers. Check the brand's compatibility checker before buying, especially for heat pumps or older boilers."),("Do I need an engineer to fit one?","Wireless kits like tado° and Hive are designed for DIY, but anything that means wiring into the boiler is a job for a qualified installer."),("Is there a subscription?","The thermostats work without one. tado° sells an optional paid Auto-Assist plan for features like geofencing automation.")],
-[("Google Nest deals","google-nest-deals-uk"),("Best smart plug","best-smart-plug-uk"),("Best smart bulb","best-smart-bulb-uk")],("home","tech"))
-best("best-knife-set-uk","Knife Sets",f"the Ninja Foodi StaySharp 6-piece block ({P('B09WYZ4CNS')}) is our pick: the block sharpens the knives for you. On a budget, the micocali 6-piece set is {P('B0FS1DYYPN')}; for a bigger kitchen, the 14-piece StaySharp is {P('B0DB6CNH2M')}",
-[("Ninja Foodi StaySharp 6-Piece Knife Block","B09WYZ4CNS","Best overall",g,"Built-in sharpener in the block."),("micocali 6-Piece Knife Set with Block","B0FS1DYYPN","Cheapest",o,"Stainless steel."),("D.Perlla 7-Piece Knife Set","B0DM7XZ9BL","Mid-price",o,"Self-sharpening wooden block."),("Ninja Foodi StaySharp 14-Piece Knife Block","B0DB6CNH2M","Biggest set",g,"Built-in sharpener, steak knives included."),("Global 7-Piece Knife Block (40th Anniversary)","B0DHS1FYB4","Premium",o,"Japanese steel, limited edition.")],
-[("How many knives do I actually need?","Most cooking needs three: a chef's knife, a small paring knife and a serrated bread knife. A 6-piece block covers those plus a couple of extras."),("Are self-sharpening blocks any good?","They keep a usable edge with no effort, which beats a blunt knife. Keen cooks still use a whetstone now and then."),("Can knives go in the dishwasher?","Hand-washing keeps the edge and handles in better shape, even when a listing says dishwasher safe.")],
-[("Best food processor","best-food-processor-uk"),("KitchenAid Artisan stand mixer deals","kitchenaid-artisan-stand-mixer-deals-uk"),("Ninja blender deals","ninja-blender-deals-uk")])
-best("best-pancake-pan-uk","Pancake and Crêpe Pans",f"Pancake Day 2027 is Tuesday 9 February. The Judge 22cm crêpe pan is {P('B081HYPMB4')}, the Tefal Unlimited 25cm pancake pan {P('B08KS8W1Q1')}, and if you make a lot, the Russell Hobbs electric crêpe maker is {P('B083V9G85D')}",
-[("Judge Non-Stick Crêpe Pan 22cm","B081HYPMB4","Cheapest",g,"Induction ready, oven safe."),("Tefal Unlimited Black Pancake Pan 25cm","B08KS8W1Q1","Best overall",g,"Induction."),("Tefal Ever Black Crêpe Pan 25cm","B0GL8BGBD9","Tefal alternative",o,"All hobs including induction."),("Russell Hobbs Electric Crêpe & Pancake Maker","B083V9G85D","Best for big batches",o,"30cm hotplate, 1200W."),("Le Creuset Toughened Non-Stick Crêpe Pan 24cm","B08248TMG8","Premium",o,"Toughened non-stick.")],
-[("When is Pancake Day 2027?","Tuesday 9 February 2027. Shrove Tuesday is always 47 days before Easter Sunday, which falls on 28 March in 2027."),("Do I need a special pan for pancakes?","No, any good non-stick frying pan works. A crêpe pan's low sides just make flipping and spreading thin batter easier."),("What size pancake pan should I buy?","22-25cm suits most hobs and makes pancakes about the size of a plate. Bigger electric makers are better for crêpes and feeding a crowd.")],
-[("Best food processor","best-food-processor-uk"),("Valentine's Day 2027","valentines-day-2027-uk"),("KitchenAid Artisan stand mixer deals","kitchenaid-artisan-stand-mixer-deals-uk")])
-best("best-protein-powder-uk","Protein Powder and Creatine",f"Myprotein Impact Whey (30 servings) is {P('B0GRHP47MF')} and Optimum Nutrition Gold Standard 900g {P('B000GISTZ4')}; the 2.27kg tub ({P('B000QSTBNS')}) costs less per scoop. For creatine, Bulk's 500g unflavoured tub is {P('B00SP2ZKW8')}",
-[("Myprotein Impact Whey, 30 servings","B0GRHP47MF","Best value whey",g,"Vanilla."),("Optimum Nutrition Gold Standard Whey 900g","B000GISTZ4","Best-known brand",g,"Vanilla ice cream."),("Optimum Nutrition Gold Standard Whey 2.27kg","B000QSTBNS","Biggest tub",o,"Cheaper per serving than the 900g."),("Bulk Creatine Monohydrate 500g","B00SP2ZKW8","Cheapest creatine",g,"Unflavoured, 100 servings."),("Optimum Nutrition Micronised Creatine 317g","B00T7L20AQ","Creatine alternative",o,"Unflavoured.")],
-[("How do I compare protein powder prices?","Divide the price by the number of servings on the listing. Bigger tubs are usually cheaper per scoop, as long as you'll finish them before the best-before date."),("Is creatine the same as protein?","No. Creatine is a separate supplement taken in small daily amounts; protein powder is food. Check the label for the serving size and speak to a GP or pharmacist if you have a health condition or take medicines."),("When is protein powder cheapest on Amazon?","Prices move often, with cuts around January, Prime Day and Black Friday. Each card's price is re-checked every morning.")],
-[("Home gym equipment deals","home-gym-equipment-deals-uk"),("Best adjustable dumbbells","best-adjustable-dumbbells-uk"),("Fitness tracker deals","fitness-tracker-deals-uk")],("fitness",))
-best("best-resistance-bands-uk","Resistance Bands",f"for a full home workout set, the HYBRID 12-piece kit is {P('B0B8W298MP')} and the stackable set with handles {P('B0DDK8TJWL')}. Just want mini loops? The Gritin 5-pack is {P('B07L9WLKZQ')}",
-[("HYBRID Resistance Bands Set (12 pcs)","B0B8W298MP","Best overall",g,"Heavy duty, handles and door anchor."),("Gritin Resistance Bands (5)","B07L9WLKZQ","Best mini loops",g,"5 resistance levels."),("Ram 5-Pack Resistance Bands","B0D4R3YMK8","Cheapest",o,"Mini loop bands."),("Giiyr Pull-up Bands (4 levels)","B0DSLHJ9JV","Best for pull-ups",o,"Long power bands."),("Stackable Resistance Bands with Handles","B0DDK8TJWL","Most resistance",o,"Stacks up to 150lbs.")],
-[("Are resistance bands as good as weights?","For toning, mobility and building strength at home, they're a cheap and space-saving start. For heavy lifting you'll eventually want dumbbells."),("Which bands should a beginner buy?","A set with several levels, so you can start light and move up. Mini loops suit legs and glutes; long bands with handles suit upper-body moves."),("Do they snap?","Cheap latex can wear out. Check for nicks before each use and don't stretch a band further than the listing says.")],
-[("Home gym equipment deals","home-gym-equipment-deals-uk"),("Best adjustable dumbbells","best-adjustable-dumbbells-uk"),("Best walking pad","best-walking-pad-uk")],("fitness",))
-best("best-home-projector-uk","Home Projectors",f"the Samsung Freestyle 2nd Gen ({P('B0CKZ8P81S')}) is the easy all-rounder. For a proper home cinema, the JMGO N1S Ultimate 4K laser is {P('B0H3T8JNP2')} and the XGIMI Horizon 20 {P('B0FMY4D3LH')}",
-[("Samsung The Freestyle 2nd Gen","B0CKZ8P81S","Best all-rounder",g,"Full HD, smart TV apps built in."),("NEBULA Anker Mars 3 Air","B0CKHL1VMM","Best portable",o,"1080p, 400 ANSI lumens, Google TV."),("XGIMI Halo+ GTV","B0D7M5MT4H","Brighter portable",o,"1080p, Google TV with Netflix."),("Epson EF-22B","B0DHY9H8NG","Best laser for a small room",o,"Full HD laser, Google TV."),("JMGO N1S Ultimate","B0H3T8JNP2","Best 4K for the money",g,"Triple laser, 3300 ISO lumens."),("XGIMI Horizon 20","B0FMY4D3LH","Premium 4K",o,"RGB triple laser, 3200 ISO lumens.")],
-[("Is a projector better than a TV?","For a big picture in a dark room, yes, and it's cheaper per inch. In a bright room a TV still looks better."),("How bright does a home projector need to be?","Around 400 ANSI lumens is fine in a dark room. For a living room with some light, look for 1,500 lumens or more (ISO and ANSI figures are roughly comparable)."),("Do I need a screen?","A smooth white wall works. A screen gives a sharper, brighter picture.")],
-[("Mini projector deals","mini-projector-deals-uk"),("XGIMI projector deals","xgimi-projector-deals-uk"),("65-inch TV deals","65-inch-tv-deals-uk")],("tech",))
-best("best-stand-mixer-uk","Stand Mixers",f"the Kenwood kMix (5L) is the cheaper pick at {P('B0002DE740')}, the Kenwood Chef {P('B071L62RL5')}. The KitchenAid Artisan 5KSM125 is {P('B07D47V2KM')}, and the 5KSM175 with two bowls {P('B085ZFKPQQ')}",
-[("Kenwood kMix","B0002DE740","Cheapest",g,"5L stainless steel bowl."),("Kenwood Chef","B071L62RL5","Best value workhorse",g,"1000W, 4.6L bowl."),("Kenwood Titanium Chef Baker","B095XBBMQL","Best for bread",o,"1200W, 5L bowl."),("KitchenAid Artisan 5KSM125 (4.8L)","B07D47V2KM","Best looking",g,"Tilt head, Empire Red."),("KitchenAid Artisan 5KSM175","B085ZFKPQQ","Two bowls",o,"4.7L and 3L bowls.")],
-[("Kenwood or KitchenAid?","Kenwood gives more power and a bigger bowl for the money. KitchenAid is the design classic with a huge range of attachments."),("What size bowl do I need?","4.5-5L handles a family cake or one loaf. Bake big batches or bread often? Go for 5L or more."),("When are stand mixers cheapest?","KitchenAid and Kenwood usually drop in the Boxing Day and January sales, Prime Day and Black Friday. Each card's price is re-checked every morning.")],
-[("KitchenAid Artisan stand mixer deals","kitchenaid-artisan-stand-mixer-deals-uk"),("Best food processor","best-food-processor-uk"),("Best pancake pans","best-pancake-pan-uk")])
+
+best("best-gaming-chair-uk","Gaming Chairs",f"the Corsair TC100 Relaxed ({P('B0BN4LHDYR')}) is our pick: a big-name fabric chair with a lumbar pillow. The Songmics with a footrest is the cheapest here at {P('B0F6N1SKYB')}, and the Razer Iskur V2 NewGen ({P('B0FZVDRNK2')}) is the upgrade",
+[("Corsair TC100 Relaxed (fabric)","B0BN4LHDYR","Best overall",g,"Lumbar pillow and memory foam neck pillow."),("Songmics with footrest","B0F6N1SKYB","Cheapest",g,"Spring seat cushion."),("GTPLAYER fabric chair with footrest","B0CWP2M13R","Best with a footrest",o,"Pocket spring cushion."),("X-Rocker Veleno","B0HJ8MCRMY","Best for kids",o,"Pedestal chair with RGB lights and audio."),("noblechairs EPIC","B01EMA3V4A","Best for a firm seat",o,"Adjustable."),("Razer Iskur V2 NewGen","B0FZVDRNK2","Premium",g,"Breathable EPU leather.")],
+[("Is a gaming chair or an office chair better?","For long days at a desk, a mesh office chair is often cooler and easier to adjust. A gaming chair suits you if you like to recline. See [the best office chairs](/guides/best-office-chair-uk/)."),("Fabric or faux leather?","Fabric stays cooler. Faux leather wipes clean, but cheaper versions can crack over time."),("What should I check before buying?","The height and weight limits on the listing, the seat width, and whether the armrests adjust to your desk.")],
+[("Best office chair","best-office-chair-uk"),("Gaming monitor deals","gaming-monitor-deals-uk"),("Gaming headset deals","gaming-headset-deals-uk")],("tech","home"))
+best("best-soup-maker-uk","Soup Makers",f"the Morphy Richards Classic 1.6L ({P('B00844D5FG')}) is our pick for most kitchens. The Tower is the cheapest at {P('B077QG7L67')}, and the Ninja HB150UK ({P('B07YF8YP5G')}) is also a full blender",
+[("Morphy Richards Classic 1.6L","B00844D5FG","Best overall",g,"Several settings, LED panel."),("Tower T12031 1.6L","B077QG7L67","Cheapest",g,"Soup and smoothies."),("Salter Kuro 1.6L","B0D6WCRZGB","Best value digital",g,"Smooth or chunky presets."),("Tefal Easy Soup 1.2L","B00QVKMPVA","Best for one or two",o,"1.2L, 5 programmes."),("Morphy Richards Saute 501014","B07CZN8Q3Q","Best for frying first",o,"Browns onions in the same jug."),("Ninja HB150UK 1.7L","B07YF8YP5G","Best 2-in-1",o,"Hot and cold blender, glass jug.")],
+[("Is a soup maker worth it?","If you make soup most weeks, yes: chop, add stock, press a button. If you only make it now and then, a pan and a hand blender do the same job."),("How many people does 1.6 litres serve?","About four bowls."),("Can you put raw meat in a soup maker?","Most makers' instructions say to add meat that's already cooked. Check the manual for your model.")],
+[("Ninja blender deals","ninja-blender-deals-uk"),("Best slow cooker","best-slow-cooker-uk"),("Best food processor","best-food-processor-uk")])
+best("best-bread-maker-uk","Bread Makers",f"the Panasonic SD-YR2550 ({P('B093T7F1YP')}) is the one to get if you'll bake every week: 31 programmes and a nut and raisin dispenser. The Tower 2lb is the cheapest here at {P('B07YL823KG')}",
+[("Panasonic SD-YR2550","B093T7F1YP","Best overall",g,"31 programmes, bread up to 1.1kg."),("Tower 2lb digital","B07YL823KG","Cheapest",g,"12 programmes, 13-hour delay timer."),("Morphy Richards Fastbake Pro","B0HJ8Q15R4","Mid-price",o,"14 programmes, gluten-free setting."),("Cooks Professional","B07HGBSCX7","Cheapest with a dispenser",o,"19 programmes, fruit and seed dispenser.")],
+[("Is a bread maker cheaper than buying bread?","It depends how often you bake. The machine only pays for itself if you use it most weeks, so buy one for fresh bread first and savings second."),("Can they make gluten-free bread?","The Morphy Richards and Cooks Professional here list a gluten-free programme. Use a recipe written for it."),("Can I wake up to fresh bread?","Yes, with a delay timer. Don't use the delay with fresh milk or eggs.")],
+[("Best stand mixer","best-stand-mixer-uk"),("Best food processor","best-food-processor-uk"),("Toaster deals","toaster-deals-uk")])
+best("best-gaming-keyboard-uk","Gaming Keyboards",f"the SteelSeries Apex 3 ({P('B0831T7JNK')}) is our pick for most people because it's quiet. The TECKNET is the cheapest at {P('B0C39ZT2QF')}, and the SteelSeries Apex Pro TKL Gen 3 ({P('B0DG365663')}) is the one for competitive games",
+[("SteelSeries Apex 3","B0831T7JNK","Best overall",g,"Silent keys."),("TECKNET RGB (UK layout)","B0C39ZT2QF","Cheapest",g,"15-zone lighting."),("Logitech G213 Prodigy (UK)","B01L6L451Q","Best cheap big name",g,"QWERTY UK layout."),("Razer Ornata V3 X (UK)","B09X5YJ4V6","Best low-profile",o,"Silent membrane switches."),("Razer BlackWidow V4 X","B0C6MJGRSP","Best clicky mechanical",o,"Green switches."),("SteelSeries Apex Pro TKL Gen 3","B0DG365663","Best for competitive games",g,"Magnetic switches, compact.")],
+[("Mechanical or membrane?","Mechanical keys feel crisper and can last longer, but they're louder and cost more. Membrane keyboards are quieter and fine for most games."),("How do I make sure I get a UK layout?","Look for QWERTY UK or UK layout on the listing. A UK keyboard has a tall Enter key and the pound sign on 3."),("What does TKL mean?","Tenkeyless: no number pad, which leaves more room for your mouse.")],
+[("Logitech G gaming deals","logitech-g-gaming-deals-uk"),("Best wireless mouse","best-wireless-mouse-uk"),("Best gaming chair","best-gaming-chair-uk")],("tech",))
+best("best-digital-photo-frame-uk","Digital Photo Frames",f"the Aura Carver 10-inch ({P('B09X1XN3FZ')}) is our pick: unlimited photos sent from anyone's phone and no subscription. The Frameo 10.1-inch does the basics for {P('B0CVXKL4Z6')}",
+[("Aura Carver 10-inch","B09X1XN3FZ","Best overall",g,"Unlimited photo and video sharing, no subscription."),("Frameo 10.1-inch","B0CVXKL4Z6","Cheapest",g,"Touch screen, 32GB."),("Pexar by Lexar 11-inch","B0DDKDKBT3","Sharpest here",o,"2K screen."),("Aura Aspen 12-inch","B0DWTRDJG7","Best bigger frame",o,"Paper mat, no subscription."),("Nixplay 15.6-inch","B0CMY1CT2J","Largest",o,"Touch screen.")],
+[("Do digital photo frames need WiFi?","WiFi frames need it to receive new photos from family. Photos already on the frame keep showing without it."),("Is there a monthly fee?","Not for the Aura frames, which list no subscription. Some brands sell an optional paid plan, so check the listing."),("Are they a good present for grandparents?","Yes, because you can set it up first and send photos from your phone, so there's nothing for them to learn.")],
+[("Gifts for grandparents","christmas-gifts-for-grandparents-uk"),("Amazon Echo deals","amazon-echo-deals-uk")],("tech","home"))
+best("best-head-torch-uk","Head Torches",f"the Silva Smini Fly ({P('B0DB2P84D2')}) is our pick for running: 38g, 250 lumens and USB-C charging. The Energizer is the cheapest at {P('B013P5S1KC')}, and the Ledlenser H7R Core ({P('B08F2LB5LS')}) is far brighter",
+[("Silva Smini Fly","B0DB2P84D2","Best for running",g,"38g, 250 lumens, USB-C."),("Energizer 5-mode","B013P5S1KC","Cheapest",g,"Red night light, IPX4, 85m beam."),("Blukar rechargeable (2-pack)","B0D3VDXB19","Cheapest pair",o,"Two torches, 8 modes."),("Ledlenser H8R","B06XPXYN14","Best for work",o,"600 lumens, 150m beam."),("Ledlenser H7R Core","B08F2LB5LS","Brightest here",g,"1,000 lumens, 250m beam, IP68."),("Petzl Actik Core","B09X95XB8N","Best for hiking",o,"Rechargeable.")],
+[("How many lumens do I need?","About 100 to 300 is plenty for dog walks, camping and lit streets. For unlit trails, look for 400 or more."),("Why do head torches have a red light?","It protects your night vision and doesn't dazzle other people."),("Rechargeable or batteries?","Rechargeable is cheaper if you use it every week. Batteries suit an emergency torch that sits in a drawer.")],
+[("Fitness tracker deals","fitness-tracker-deals-uk"),("Best open-ear headphones","best-open-ear-headphones-uk")],("fitness","home"))
+best("best-blood-pressure-monitor-uk","Blood Pressure Monitors",f"the Omron M3 Comfort ({P('B0B4VS7P24')}) is our pick, and the Braun ExactFit 2 is the cheapest at {P('B0D98N1KX2')}. Both go on the upper arm",
+[("Omron M3 Comfort","B0B4VS7P24","Best overall",g,"Upper arm."),("Braun ExactFit 2","B0D98N1KX2","Cheapest",g,"Listed as clinically validated, colour-coded result."),("Beurer BM 27","B01B4PKQL2","Best value",o,"Checks the cuff fits."),("Omron M2 Basic","B00KJ8FB1Q","Simplest Omron",o,"Upper arm."),("Omron X7 Smart AFib","B0D8BFWHXZ","Best with an app",o,"Listed as screening for AFib with each reading.")],
+[("Upper arm or wrist?","Upper arm. It's the type usually recommended for home use because wrist readings change with how you hold your arm."),("How do I know a monitor is accurate?","Look for one that's been clinically validated. The British and Irish Hypertension Society publishes a list of validated monitors, so check the exact model there."),("What size cuff do I need?","Measure round your upper arm and match it to the range on the listing. The wrong size gives a wrong reading."),("What if my reading is high?","One high reading doesn't always mean high blood pressure. Speak to your GP or a pharmacist, and call 999 for chest pain, trouble breathing or signs of a stroke.")],
+[("Best bathroom scales","best-smart-scale-uk"),("Fitness tracker deals","fitness-tracker-deals-uk")],("home",))
 for s in NEW:
     f=f"content/posts/guide-{s}.json"; q=json.load(open(f)); q["date"]=q["updated"]="2026-12-23"
+    if not s.startswith("best-"):
+        n={"printer-ink-deals-uk":"Printer ink UK: today's cheapest prices for HP, Canon and Epson","household-essentials-deals-uk":"Household essentials UK: today's Amazon prices"}[s]
+        q["title"]=n; q["seoTitle"]=q["seoTitle"].replace("Best ","",1).replace("Top Picks from","From")
     for m in set(re.findall(r"/guides/([a-z0-9-]+)/",q["body"])):
         if not os.path.exists(f"content/posts/guide-{m}.json"): print("DEAD",s,m)
     json.dump(q,open(f,"w"),indent=2,ensure_ascii=False)
+# links: reverse of each page's own see-also list
 n=0
 for s in NEW:
     q=json.load(open(f"content/posts/guide-{s}.json")); t=q["title"].split(":")[0]
     for h in list(dict.fromkeys(re.findall(r"/guides/([a-z0-9-]+)/",q["body"].split("See also:")[-1])))+["product-deals-uk"]:
         f=f"content/posts/guide-{h}.json"
-        if not os.path.exists(f) or h in NEW: continue
+        if not os.path.exists(f): continue
         raw=open(f).read(); p=json.loads(raw); b=p.get("body","")
-        if f"/guides/{s}/" in b or p.get("generated")=="model_pages": continue
-        if h=="product-deals-uk":
-            if "## Everyday best buys\n\n" not in b: continue
-            b=b.replace("## Everyday best buys\n\n",f"## Everyday best buys\n\n- [{t}](/guides/{s}/)\n",1)
+        if f"/guides/{s}/" in b: continue
+        if h=="product-deals-uk": b=b.replace("## Everyday best buys\n\n",f"## Everyday best buys\n\n- [{t}](/guides/{s}/)\n",1)
         else:
             m=list(re.finditer(r"See also: (.*)$",b,re.M))
             if m: x=m[-1]; b=b[:x.start(1)]+x.group(1).rstrip().rstrip(".")+f", [{t}](/guides/{s}/)."+b[x.end(1):]

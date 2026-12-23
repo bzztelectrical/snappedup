@@ -928,3 +928,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/philips-airfryer-deals-uk/
   - plus the 6 pages from tools/new_pages_1223f.py (16:45 pulse, quota was used up)
 - **GOOGLE INDEXING for the morning run (5):** best-smart-thermostat-uk, best-pancake-pan-uk, best-protein-powder-uk, best-home-projector-uk, best-stand-mixer-uk.
+
+## 23 Dec 21:31 pulse
+- Price bot rebuilt (10 products per call; every price page refreshed), no-price pages show in-stock alternatives, +130 products.
+- 7 guides from tools/new_pages_1223g.py, chosen by UK Bing volume (biggest gaps found so far). BING TO SEND after ~01:00: these 7 + 1223f pages + 3 left from 1223e + homepage.
+- Lesson: size categories in Bing first and build the biggest gaps first; gaming chair (9.3K) and soup maker (5.5K) were missed while smaller ones were built.

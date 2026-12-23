@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-gaming-keyboard-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Gaming Keyboards UK: which to buy and today's prices",
+  "seoTitle": "Best Gaming Keyboards UK: Top Picks from {{p:B0C39ZT2QF}} (Prices Checked {{checked}})",
+  "description": "The best gaming keyboards to buy in the UK, with today's Amazon prices from {{p:B0C39ZT2QF}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the SteelSeries Apex 3 ({{p:B0831T7JNK}}) is our pick for most people because it's quiet. The TECKNET is the cheapest at {{p:B0C39ZT2QF}}, and the SteelSeries Apex Pro TKL Gen 3 ({{p:B0DG365663}}) is the one for competitive games**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** SteelSeries Apex 3 ({{p:B0831T7JNK}}).\n- **Cheapest:** TECKNET RGB (UK layout) ({{p:B0C39ZT2QF}}).\n- **Best cheap big name:** Logitech G213 Prodigy (UK) ({{p:B01L6L451Q}}).\n- **Best low-profile:** Razer Ornata V3 X (UK) ({{p:B09X5YJ4V6}}).\n- **Best clicky mechanical:** Razer BlackWidow V4 X ({{p:B0C6MJGRSP}}).\n- **Best for competitive games:** SteelSeries Apex Pro TKL Gen 3 ({{p:B0DG365663}}).\n\n### Mechanical or membrane?\n\nMechanical keys feel crisper and can last longer, but they're louder and cost more. Membrane keyboards are quieter and fine for most games.\n\n### How do I make sure I get a UK layout?\n\nLook for QWERTY UK or UK layout on the listing. A UK keyboard has a tall Enter key and the pound sign on 3.\n\n### What does TKL mean?\n\nTenkeyless: no number pad, which leaves more room for your mouse.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Logitech G gaming deals](/guides/logitech-g-gaming-deals-uk/), [Best wireless mouse](/guides/best-wireless-mouse-uk/), [Best gaming chair](/guides/best-gaming-chair-uk/).",
+  "deals": [
+    {
+      "name": "SteelSeries Apex 3",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0831T7JNK",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Silent keys. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TECKNET RGB (UK layout)",
+      "retailer": "Amazon",
+      "price": 23.99,
+      "url": "https://www.amazon.co.uk/dp/B0C39ZT2QF",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "15-zone lighting. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Logitech G213 Prodigy (UK)",
+      "retailer": "Amazon",
+      "price": 27.41,
+      "url": "https://www.amazon.co.uk/dp/B01L6L451Q",
+      "verdict": "Best cheap big name",
+      "verdictLevel": "great",
+      "note": "QWERTY UK layout. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Razer Ornata V3 X (UK)",
+      "retailer": "Amazon",
+      "price": 35.99,
+      "url": "https://www.amazon.co.uk/dp/B09X5YJ4V6",
+      "verdict": "Best low-profile",
+      "verdictLevel": "good",
+      "note": "Silent membrane switches. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Razer BlackWidow V4 X",
+      "retailer": "Amazon",
+      "price": 74.99,
+      "url": "https://www.amazon.co.uk/dp/B0C6MJGRSP",
+      "verdict": "Best clicky mechanical",
+      "verdictLevel": "good",
+      "note": "Green switches. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SteelSeries Apex Pro TKL Gen 3",
+      "retailer": "Amazon",
+      "price": 139,
+      "url": "https://www.amazon.co.uk/dp/B0DG365663",
+      "verdict": "Best for competitive games",
+      "verdictLevel": "great",
+      "note": "Magnetic switches, compact. Amazon price refreshed every morning."
+    }
+  ]
+}
