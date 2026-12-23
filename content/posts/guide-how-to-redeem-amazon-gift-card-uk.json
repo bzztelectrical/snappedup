@@ -1,0 +1,79 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "how-to-redeem-amazon-gift-card-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "How to redeem an Amazon gift card in the UK (and what to spend it on)",
+  "seoTitle": "How to Redeem an Amazon Gift Card UK: 3 Steps + What to Buy First",
+  "description": "How to redeem an Amazon.co.uk gift card, check your balance and how long it lasts, whether One4all or Love2shop work on Amazon, and good things to buy with it today.",
+  "intro": "**Short answer (checked {{checked}}): go to amazon.co.uk/gc/redeem, sign in, type the claim code and choose Apply to your balance. The money stays on your account and comes off your next eligible order. Good first buys today: an Apple AirTag ({{p:B0GJTCB2QM}}), a Fire TV Stick 4K Select ({{p:B0CN41YQKQ}}) or a Tapo smart plug 4-pack ({{p:B0B82ZQZS8}})**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Under £25:** Apple AirTag (2nd generation) ({{p:B0GJTCB2QM}}).\n- **Useful every day:** Tapo P110 smart plugs (4-pack) ({{p:B0B82ZQZS8}}).\n- **For the TV:** Amazon Fire TV Stick 4K Select ({{p:B0CN41YQKQ}}).\n- **Better sleep:** Loop Quiet 2 ear plugs ({{p:B0D3V6TR98}}).\n- **Around £50:** Frameo WiFi digital photo frame ({{p:B0CVXKL4Z6}}).\n- **A treat:** Soundcore Space One headphones ({{p:B0C6KFZC9Z}}).\n- **Over £100:** Aura Carver digital photo frame ({{p:B09X1XN3FZ}}).\n\n### Where do I enter an Amazon gift card code?\n\nOn amazon.co.uk/gc/redeem, or in the Amazon app under Your Account, then Gift cards. An emailed gift card also has a link you can tap.\n\n### How long does an Amazon.co.uk gift card last?\n\n10 years from the date it was issued.\n\n### Do I have to spend it all at once?\n\nNo. Whatever is left stays on your account for next time.\n\n### Can I use a One4all gift card on Amazon?\n\nDon't count on it. A One4all card isn't an Amazon gift card, so its code won't work on the redeem page. Check One4all's own list of where you can spend it.\n\n### Can I use Love2shop on Amazon?\n\nA Love2shop card isn't an Amazon gift card either, so you can't redeem it as one. Check Love2shop's site for current options.\n\n### Why isn't my gift card code working?\n\nCheck you're on amazon.co.uk rather than amazon.com, and that you haven't mixed up letters and numbers such as O and 0. If it still fails, contact Amazon. Never give a gift card code to anyone who phones or messages you: that's a common scam.\n\nSee also: [What to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [What to buy with £25](/guides/what-to-buy-with-25-amazon-gift-card-uk/), [What to buy with £50](/guides/what-to-buy-with-50-amazon-gift-card-uk/), [What to buy with £100](/guides/what-to-buy-with-100-amazon-gift-card-uk/), [Boxing Day sales](/guides/boxing-day-sales-2026-uk/).",
+  "deals": [
+    {
+      "name": "Apple AirTag (2nd generation)",
+      "retailer": "Amazon",
+      "price": 20.5,
+      "url": "https://www.amazon.co.uk/dp/B0GJTCB2QM",
+      "verdict": "Under £25",
+      "verdictLevel": "great",
+      "note": "Finds keys, bags and luggage with an iPhone. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tapo P110 smart plugs (4-pack)",
+      "retailer": "Amazon",
+      "price": 26.98,
+      "url": "https://www.amazon.co.uk/dp/B0B82ZQZS8",
+      "verdict": "Useful every day",
+      "verdictLevel": "great",
+      "note": "Energy monitoring. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Fire TV Stick 4K Select",
+      "retailer": "Amazon",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B0CN41YQKQ",
+      "verdict": "For the TV",
+      "verdictLevel": "great",
+      "note": "4K streaming. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Loop Quiet 2 ear plugs",
+      "retailer": "Amazon",
+      "price": 19.95,
+      "url": "https://www.amazon.co.uk/dp/B0D3V6TR98",
+      "verdict": "Better sleep",
+      "verdictLevel": "good",
+      "note": "Reusable. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Frameo WiFi digital photo frame",
+      "retailer": "Amazon",
+      "price": 49.98,
+      "url": "https://www.amazon.co.uk/dp/B0CVXKL4Z6",
+      "verdict": "Around £50",
+      "verdictLevel": "good",
+      "note": "10.1-inch touch screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Soundcore Space One headphones",
+      "retailer": "Amazon",
+      "price": 59.99,
+      "url": "https://www.amazon.co.uk/dp/B0C6KFZC9Z",
+      "verdict": "A treat",
+      "verdictLevel": "good",
+      "note": "Adaptive noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Aura Carver digital photo frame",
+      "retailer": "Amazon",
+      "price": 124,
+      "url": "https://www.amazon.co.uk/dp/B09X1XN3FZ",
+      "verdict": "Over £100",
+      "verdictLevel": "good",
+      "note": "10-inch, unlimited photo storage. Amazon price refreshed every morning."
+    }
+  ]
+}

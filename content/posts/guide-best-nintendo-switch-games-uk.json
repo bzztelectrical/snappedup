@@ -1,0 +1,88 @@
+{
+  "type": "guide",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "slug": "best-nintendo-switch-games-uk",
+  "tags": [
+    "gaming"
+  ],
+  "title": "Best Nintendo Switch games UK: which to buy and today's prices",
+  "seoTitle": "Best Nintendo Switch Games UK: Mario, Zelda & More from {{p:B07DG77KPX}} (Checked {{checked}})",
+  "description": "The best Nintendo Switch games to buy in the UK, with today's Amazon prices: Mario Kart 8 Deluxe, Super Mario Bros. Wonder, Zelda, Animal Crossing, Minecraft and more.",
+  "intro": "**Short answer (checked {{checked}}): start with Mario Kart 8 Deluxe ({{p:B01N1037CV}}): it's the easiest game for a whole family to play together. For one player, get Zelda: Tears of the Kingdom ({{p:B07SNRGQC4}}) or Super Mario Bros. Wonder ({{p:B0C8VMMX8X}}). Minecraft is the cheapest here at {{p:B07DG77KPX}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for families:** Mario Kart 8 Deluxe ({{p:B01N1037CV}}).\n- **Best Mario platformer:** Super Mario Bros. Wonder ({{p:B0C8VMMX8X}}).\n- **Best adventure:** Zelda: Tears of the Kingdom ({{p:B07SNRGQC4}}).\n- **Most relaxing:** Animal Crossing: New Horizons ({{p:B07SMRM43T}}).\n- **Cheapest:** Minecraft ({{p:B07DG77KPX}}).\n- **Best 3D Mario:** Super Mario Odyssey ({{p:B01MUA0D2A}}).\n- **For Pokémon fans:** Pokémon Scarlet ({{p:B0B2TSN2M1}}).\n- **For Harry Potter fans:** Hogwarts Legacy (code in a box) ({{p:B0HCN7M8T6}}).\n\n### Do Nintendo Switch games work on the Switch 2?\n\nMost do. Nintendo lists the few exceptions on its website. Switch 2 games don't work on the original Switch.\n\n### What's the best Switch game for young children?\n\nMario Kart 8 Deluxe has steering and acceleration help that you can turn on, and Super Mario Bros. Wonder has easier characters.\n\n### Cartridge or download?\n\nA cartridge can be lent, sold or given away. A download is always on the console but can't be resold.\n\nSee also: [Nintendo Switch 2 games](/guides/nintendo-switch-2-games-deals-uk/), [Super Mario games](/guides/super-mario-switch-games-deals-uk/), [Zelda games](/guides/zelda-games-deals-uk/), [Mario Kart World vs Mario Kart 8 Deluxe](/guides/mario-kart-world-vs-mario-kart-8-deluxe-uk/), [Best micro SD card](/guides/best-micro-sd-card-uk/).",
+  "deals": [
+    {
+      "name": "Mario Kart 8 Deluxe",
+      "retailer": "Amazon",
+      "price": 47.25,
+      "url": "https://www.amazon.co.uk/dp/B01N1037CV",
+      "verdict": "Best for families",
+      "verdictLevel": "great",
+      "note": "Local multiplayer. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Super Mario Bros. Wonder",
+      "retailer": "Amazon",
+      "price": 36.99,
+      "url": "https://www.amazon.co.uk/dp/B0C8VMMX8X",
+      "verdict": "Best Mario platformer",
+      "verdictLevel": "great",
+      "note": "Up to 4 players. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Zelda: Tears of the Kingdom",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B07SNRGQC4",
+      "verdict": "Best adventure",
+      "verdictLevel": "great",
+      "note": "Huge open world. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Animal Crossing: New Horizons",
+      "retailer": "Amazon",
+      "price": 36.99,
+      "url": "https://www.amazon.co.uk/dp/B07SMRM43T",
+      "verdict": "Most relaxing",
+      "verdictLevel": "good",
+      "note": "Build your own island. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Minecraft",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B07DG77KPX",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Creative and survival. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "retailer": "Amazon",
+      "price": 37.99,
+      "url": "https://www.amazon.co.uk/dp/B01MUA0D2A",
+      "verdict": "Best 3D Mario",
+      "verdictLevel": "good",
+      "note": "Great first big game. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pokémon Scarlet",
+      "retailer": "Amazon",
+      "price": 54.7,
+      "url": "https://www.amazon.co.uk/dp/B0B2TSN2M1",
+      "verdict": "For Pokémon fans",
+      "verdictLevel": "good",
+      "note": "Open-world Pokémon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Hogwarts Legacy (code in a box)",
+      "retailer": "Amazon",
+      "price": 21.76,
+      "url": "https://www.amazon.co.uk/dp/B0HCN7M8T6",
+      "verdict": "For Harry Potter fans",
+      "verdictLevel": "good",
+      "note": "Download code, not a cartridge. Amazon price refreshed every morning."
+    }
+  ]
+}
