@@ -8,6 +8,11 @@ export async function onRequest(context) {
     url.hostname = "snappedupdeals.co.uk";
     return Response.redirect(url.toString(), 301);
   }
+  // 24 Dec 2026: crawlers that run our scripts called /api/ 408 times in a day (robots.txt already disallows it) and used up the
+  // Amazon allowance that real visitors and the price bot need. The prices are in the page HTML, so they lose nothing.
+  if (url.pathname.startsWith("/api/") && /bot\b|crawler|spider|meta-external|facebookexternal|baidu|epochal|bytespider|gptbot|chatgpt-user|perplexity|claude|ccbot/i.test(context.request.headers.get("user-agent") || "")) {
+    return new Response("Not for crawlers: prices are in the page HTML.", { status: 403, headers: { "X-Robots-Tag": "noindex" } });
+  }
   const res = await context.next();
   if (res.status !== 404 || !url.pathname.startsWith("/price/")) return res;
   try {

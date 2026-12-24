@@ -1,0 +1,79 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-microphone-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Microphones UK: which to buy and today's prices",
+  "seoTitle": "Best Microphones UK: Top Picks from {{p:B06XQ39XCY}} (Prices Checked {{checked}})",
+  "description": "The best microphones to buy in the UK, with today's Amazon prices from {{p:B06XQ39XCY}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Logitech G Blue Yeti ({{p:B00N1YPXW2}}) is our pick for most people: plug it in by USB and record. The FIFINE K669B is the cheapest here at {{p:B06XQ39XCY}}, and the DJI Mic Mini ({{p:B0DDL8WGH5}}) is the wireless one for filming**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Logitech G Blue Yeti ({{p:B00N1YPXW2}}).\n- **Cheapest:** FIFINE K669B ({{p:B06XQ39XCY}}).\n- **Best for small desks:** HyperX SoloCast ({{p:B08KFL3SFV}}).\n- **Best for streaming:** HyperX QuadCast 2 ({{p:B0D9MCK4R8}}).\n- **Best for voice work:** RODE NT-USB Mini ({{p:B084P1CXFD}}).\n- **Best wireless:** DJI Mic Mini (2 transmitters) ({{p:B0DDL8WGH5}}).\n- **Best for podcasts:** Shure MV7+ ({{p:B0CTJ7PVN1}}).\n\n### USB or XLR?\n\nUSB for nearly everyone: it plugs straight into a computer. XLR needs an audio interface, so it only makes sense if you're building a studio.\n\n### Condenser or dynamic?\n\nA condenser picks up more detail and more of the room. A dynamic mic ignores background noise better, which helps in an untreated or noisy room.\n\n### What's the biggest improvement I can make?\n\nGet closer: about 10 to 20cm from your mouth makes more difference than spending more.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best webcam](/guides/best-webcam-uk/), [Gaming headset deals](/guides/gaming-headset-deals-uk/), [Best desk lamp](/guides/best-desk-lamp-uk/).",
+  "deals": [
+    {
+      "name": "Logitech G Blue Yeti",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B00N1YPXW2",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "USB, for recording, streaming and calls. Amazon price refreshed every morning."
+    },
+    {
+      "name": "FIFINE K669B",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B06XQ39XCY",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "USB condenser, metal body. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HyperX SoloCast",
+      "retailer": "Amazon",
+      "price": 48.99,
+      "url": "https://www.amazon.co.uk/dp/B08KFL3SFV",
+      "verdict": "Best for small desks",
+      "verdictLevel": "great",
+      "note": "USB, tap to mute. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HyperX QuadCast 2",
+      "retailer": "Amazon",
+      "price": 78.58,
+      "url": "https://www.amazon.co.uk/dp/B0D9MCK4R8",
+      "verdict": "Best for streaming",
+      "verdictLevel": "good",
+      "note": "On-board controls, LED lighting. Amazon price refreshed every morning."
+    },
+    {
+      "name": "RODE NT-USB Mini",
+      "retailer": "Amazon",
+      "price": 85.98,
+      "url": "https://www.amazon.co.uk/dp/B084P1CXFD",
+      "verdict": "Best for voice work",
+      "verdictLevel": "good",
+      "note": "Compact USB condenser. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Mic Mini (2 transmitters)",
+      "retailer": "Amazon",
+      "price": 82,
+      "url": "https://www.amazon.co.uk/dp/B0DDL8WGH5",
+      "verdict": "Best wireless",
+      "verdictLevel": "great",
+      "note": "For phones and cameras, with charging case. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shure MV7+",
+      "retailer": "Amazon",
+      "price": 249,
+      "url": "https://www.amazon.co.uk/dp/B0CTJ7PVN1",
+      "verdict": "Best for podcasts",
+      "verdictLevel": "good",
+      "note": "Dynamic, USB-C and XLR. Amazon price refreshed every morning."
+    }
+  ]
+}
