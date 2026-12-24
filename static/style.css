@@ -489,3 +489,21 @@ article.deal{cursor:pointer}
 
 @media(max-width:640px){.hero.xmas{padding:14px 0 0}.hero.xmas h1{font-size:1.75rem;margin:8px 0 4px}.hero.xmas p{font-size:1rem}.top-asked{margin-top:.6rem}.top-asked h2{font-size:1.25rem}.top-asked .lows-list li{flex-wrap:nowrap}.top-asked .lw-name{flex:1 1 auto}.top-asked .lw-price{white-space:nowrap;text-align:right}.top-asked .lw-price em{display:block}}
 @media(max-width:640px){.hero.xmas .hero-chips{display:none}.top-asked .section-head{display:block;margin:0}.top-asked .section-head a{display:none}.top-asked .lw-note{margin:.2rem 0 .5rem}}
+
+/* 24 Dec: price checker */
+.pc-form { scroll-margin-top: 90px; display: flex; gap: 8px; margin: 14px 0; flex-wrap: wrap; }
+.pc-form input { flex: 1 1 240px; min-width: 0; font: inherit; font-size: 16px; padding: 13px 14px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; color: var(--ink); }
+.pc-form button { font: inherit; font-weight: 800; padding: 13px 18px; border: 0; border-radius: 12px; background: #ffd814; color: #17140f; cursor: pointer; }
+.pc-form input:focus-visible, .pc-form button:focus-visible, .pc-pick button:focus-visible { outline: 3px solid var(--pine); outline-offset: 2px; }
+.pc-home { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.pc-home label { display: block; font-weight: 800; margin-bottom: 8px; }
+.pc-home div { display: flex; gap: 8px; flex-wrap: wrap; }
+.pc-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin: 12px 0; }
+.pc-card h2 { margin: 0 0 8px; font-size: 1.15rem; }
+.pc-card .bb-btn { display: block; text-align: center; margin: 8px 0 12px; }
+.pc-v { font-weight: 800; margin: 0 0 6px; padding: 8px 12px; border-radius: 10px; background: #f3eee6; }
+.pc-good { background: var(--good-soft); color: #145c39; } .pc-wait-v, .pc-v.pc-wait { background: var(--tag-soft); color: #8f1620; }
+.pc-p { font-size: 1.5rem; font-weight: 800; margin: 6px 0; } .pc-n, .pc-eg span, .pc-pick span { color: var(--muted); font-size: .92rem; }
+.pc-pick, .pc-eg { list-style: none; padding: 0; } .pc-pick li, .pc-eg li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.pc-pick button { font: inherit; text-align: left; background: none; border: 0; padding: 6px 0; color: var(--ink); text-decoration: underline; cursor: pointer; }
+.pc-out > .bb-btn { display: inline-block; margin-top: 10px; }

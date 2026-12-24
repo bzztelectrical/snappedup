@@ -1,0 +1,88 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-hoover-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Hoovers UK: which to buy and today's prices",
+  "seoTitle": "Best Hoovers UK: Top Picks from {{p:B0DVGSKZVR}} (Prices Checked {{checked}})",
+  "description": "The best hoovers to buy in the UK, with today's Amazon prices from {{p:B0DVGSKZVR}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Shark PowerPro cordless ({{p:B0DSR14R6J}}) is our pick for most homes, because its brush resists tangled hair. The Vax Blade 4 is the cheapest cordless here at {{p:B0DVGSKZVR}}, and the Dyson V8 Cyclone is {{p:B0FT37QR5C}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Shark PowerPro cordless IZ380UK ({{p:B0DSR14R6J}}).\n- **Cheapest cordless:** Vax Blade 4 Classic Plus ({{p:B0DVGSKZVR}}).\n- **Best for big homes:** Henry Pet XL ({{p:B0CXTKPKWY}}).\n- **Best bagged cordless:** Henry Quick ({{p:B0BX9X5XRX}}).\n- **Best upright for pets:** Shark Stratos corded upright ({{p:B0B3JR3JKK}}).\n- **Best for carpets:** Dyson Ball Animal Origin ({{p:B0HDSQYQCL}}).\n- **Best cheap Dyson:** Dyson V8 Cyclone ({{p:B0FT37QR5C}}).\n- **Premium:** Dyson V15 Detect Absolute ({{p:B0CJRWZPP5}}).\n\n### Corded or cordless?\n\nCordless is easier for quick cleans and stairs. Corded has steady power and suits big homes with a lot of carpet.\n\n### How long do cordless batteries last?\n\nThe time on the box is on the lowest setting. On full power expect about 5 to 15 minutes, so check if a spare battery is sold.\n\n### Bagged or bagless?\n\nBagged is cleaner to empty, which helps with allergies. Bagless costs less to run, but you need to wash the filters.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Robot vacuum deals](/guides/robot-vacuum-deals-uk/), [Shark cordless vacuum deals](/guides/shark-cordless-vacuum-deals-uk/), [Best carpet cleaner](/guides/best-carpet-cleaner-uk/).",
+  "deals": [
+    {
+      "name": "Shark PowerPro cordless IZ380UK",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0DSR14R6J",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Floor detection, anti hair wrap. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Vax Blade 4 Classic Plus",
+      "retailer": "Amazon",
+      "price": 118,
+      "url": "https://www.amazon.co.uk/dp/B0DVGSKZVR",
+      "verdict": "Cheapest cordless",
+      "verdictLevel": "great",
+      "note": "45 minutes. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Henry Pet XL",
+      "retailer": "Amazon",
+      "price": 159,
+      "url": "https://www.amazon.co.uk/dp/B0CXTKPKWY",
+      "verdict": "Best for big homes",
+      "verdictLevel": "great",
+      "note": "Cylinder, 15 litres. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Henry Quick",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0BX9X5XRX",
+      "verdict": "Best bagged cordless",
+      "verdictLevel": "good",
+      "note": "No dust cloud when you empty it. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark Stratos corded upright",
+      "retailer": "Amazon",
+      "price": 179.95,
+      "url": "https://www.amazon.co.uk/dp/B0B3JR3JKK",
+      "verdict": "Best upright for pets",
+      "verdictLevel": "good",
+      "note": "No battery to run out. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson Ball Animal Origin",
+      "retailer": "Amazon",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B0HDSQYQCL",
+      "verdict": "Best for carpets",
+      "verdictLevel": "good",
+      "note": "Corded upright. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V8 Cyclone",
+      "retailer": "Amazon",
+      "price": 209,
+      "url": "https://www.amazon.co.uk/dp/B0FT37QR5C",
+      "verdict": "Best cheap Dyson",
+      "verdictLevel": "great",
+      "note": "Up to 60 minutes. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V15 Detect Absolute",
+      "retailer": "Amazon",
+      "price": 599.99,
+      "url": "https://www.amazon.co.uk/dp/B0CJRWZPP5",
+      "verdict": "Premium",
+      "verdictLevel": "good",
+      "note": "Shows you the dust. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-phone-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best SIM-Free Phones UK: which to buy and today's prices",
+  "seoTitle": "Best SIM-Free Phones UK: Top Picks from {{p:B0D26JC9X1}} (Prices Checked {{checked}})",
+  "description": "The best sIM-Free phones to buy in the UK, with today's Amazon prices from {{p:B0D26JC9X1}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Google Pixel 9a ({{p:B0FXP86B4J}}) is our pick for most people. The Samsung Galaxy A17 5G is {{p:B0FJ8PB39S}}, and the cheapest new iPhone here is the iPhone 17e at {{p:B0GQV7WMPX}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Google Pixel 9a ({{p:B0FXP86B4J}}).\n- **Best simple phone:** Nokia 3210 4G ({{p:B0D26JC9X1}}).\n- **Cheapest smartphone:** Motorola moto g06 ({{p:B0FW7SJ84M}}).\n- **Best cheap Samsung:** Samsung Galaxy A17 5G ({{p:B0FJ8PB39S}}).\n- **Best mid-price:** Google Pixel 10 ({{p:B0FHJNDQBR}}).\n- **Best mid-price Samsung:** Samsung Galaxy S25 FE ({{p:B0FJSNZ54K}}).\n- **Cheapest new iPhone here:** Apple iPhone 17e 256GB ({{p:B0GQV7WMPX}}).\n- **Slimmest iPhone:** Apple iPhone Air 256GB ({{p:B0FQFZLX6D}}).\n\n### Is SIM-free cheaper than a contract?\n\nOften, over two years: buy the phone and add a cheap SIM-only plan. Add up the full cost of the contract before you compare.\n\n### Will a SIM-free phone work on any UK network?\n\nUK SIM-free models work on EE, O2, Vodafone and Three. On Amazon, check the listing says UK version, because some sellers list imported models.\n\n### How long will it last?\n\nLook at how many years of updates are left. Pixels and recent Galaxy phones get some of the longest support.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best tablet](/guides/best-tablet-uk/), [Power bank deals](/guides/power-bank-deals-uk/), [Best wireless charger](/guides/best-wireless-charger-uk/).",
+  "deals": [
+    {
+      "name": "Google Pixel 9a",
+      "retailer": "Amazon",
+      "price": 280,
+      "url": "https://www.amazon.co.uk/dp/B0FXP86B4J",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Great camera for the price. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nokia 3210 4G",
+      "retailer": "Amazon",
+      "price": 55.89,
+      "url": "https://www.amazon.co.uk/dp/B0D26JC9X1",
+      "verdict": "Best simple phone",
+      "verdictLevel": "great",
+      "note": "Buttons, no apps to distract you. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Motorola moto g06",
+      "retailer": "Amazon",
+      "price": 129.99,
+      "url": "https://www.amazon.co.uk/dp/B0FW7SJ84M",
+      "verdict": "Cheapest smartphone",
+      "verdictLevel": "great",
+      "note": "6.88-inch screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Galaxy A17 5G",
+      "retailer": "Amazon",
+      "price": 195,
+      "url": "https://www.amazon.co.uk/dp/B0FJ8PB39S",
+      "verdict": "Best cheap Samsung",
+      "verdictLevel": "good",
+      "note": "5G, large screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Google Pixel 10",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0FHJNDQBR",
+      "verdict": "Best mid-price",
+      "verdictLevel": "great",
+      "note": "Three rear cameras. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Galaxy S25 FE",
+      "retailer": "Amazon",
+      "price": 490,
+      "url": "https://www.amazon.co.uk/dp/B0FJSNZ54K",
+      "verdict": "Best mid-price Samsung",
+      "verdictLevel": "good",
+      "note": "6.7-inch screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPhone 17e 256GB",
+      "retailer": "Amazon",
+      "price": 699,
+      "url": "https://www.amazon.co.uk/dp/B0GQV7WMPX",
+      "verdict": "Cheapest new iPhone here",
+      "verdictLevel": "good",
+      "note": "6.1-inch, A19 chip. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple iPhone Air 256GB",
+      "retailer": "Amazon",
+      "price": 809,
+      "url": "https://www.amazon.co.uk/dp/B0FQFZLX6D",
+      "verdict": "Slimmest iPhone",
+      "verdictLevel": "good",
+      "note": "6.5-inch screen. Amazon price refreshed every morning."
+    }
+  ]
+}
