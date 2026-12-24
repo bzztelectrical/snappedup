@@ -940,3 +940,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Main constraint:** Google (37 impressions a week) and Bing barely rank us: authority, i.e. links. The 27 Dec study pitch is the main lever; IndexNow already works.
 - Bing: 41 sent (59 left today; not sent from this list: printer-ink, sewing machine and dog bed, already sent 23 Dec). GSC: creatine, lego-sets, gaming-laptop, record-player.
 - tools/new_pages_1223g.py was used by two sessions on 23 Dec: the evening run's version is kept as tools/new_pages_1223eve.py. Name scripts with the time.
+
+## 24 Dec 12:31 pulse
+- 10 guides (tools/new_pages_1224_1231.py), ~84K UK Bing searches per 3 months: microphone 18K, vitamin D 13.1K, Xbox controller 12.6K, magnesium 8.7K, sofa bed 8.1K, collagen 7.4K, bedding 3.9K, walking boots 2.9K, moisturiser 2.6K, cat tree 1.7K. Bing sent; GSC: Xbox controller, microphone.
+- Left for later: sunglasses 4.1K, bbq 3.3K (spring), bookcase 1.6K, floor lamp 1.5K, bedside table 1.4K, bean bag 1.3K. Still to size: hoover, coffee machine, air bed, treadmill, trampoline, hot tub.
+- **/api/ closed to crawlers** (functions/_middleware.js): 408 crawler calls in 24h were using the Amazon allowance. Check /api/amz in AI Crawl Control tomorrow (should be 403s only).
+- Scheduled price run (12:24) worked end to end with the new save step.
+- **Watch:** click-through is sliding as reads rise: 13.1% (23 Dec 16:35) → 11.7 → 11.3 → 10.8%. More pages raise reads, not clicks. NEXT acceleration move should be about giving ChatGPT a reason to send people (something it can't answer itself), not more pages.
