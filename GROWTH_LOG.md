@@ -952,3 +952,23 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Price checker** /amazon-price-checker/ (build.mjs, before llms.txt; data in /price-check.json). Tested on a phone-size screen: full links, product codes, names, short links, unknown products, out of stock. First live check told a visitor to wait on the Blue Yeti (£64.99, has been £51.99).
 - 4 guides (tools/new_pages_1224_1631.py). Not covered yet: wardrobe 4.5K, TV unit 1.6K, hot tub 1.5K. "Phone" and "headphones" are broad words, so expect a small share.
 - Tool searches are modest (keepa 3.2K, camelcamelcamel 2.2K, amazon price tracker 345): the checker is for click-through, not search traffic.
+
+## 24 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing AI Performance numbers, no autocomplete and no live /api/amz checks. Every price is from data/amz-prices.json dated 24 Dec (asserted by the script).
+- **WINNER FREEZE respected** (overrides routine steps 1 new-family batch, 3 model pages, 4 lander rewrites): landers got prices only. New pages are all-year/January topics where products were already priced but unused (1,292 priced products sat on no page; tonight's pages use 37 of them).
+- **Families:** model_pages.py refreshed ~185 family pages; one pending family reached 3 priced products: shark-robot-vacuum-deals-uk (Navigator £249.99, Matrix Plus £309.99, PowerDetect £469.99; checked, no accessories/refurbished). No new families added (freeze). link_model_pages.py: 1 link.
+- **New pages (7, tools/new_pages_1224e.py):** best-usb-c-hub-uk (UGREEN 5-in-1 £9.49 → Satechi Mac mini hub £88.06), best-monitor-light-bar-uk (Quntis £39.99, Xiaomi £52.50, BenQ Halo 2 £149), best-foam-roller-uk (Amazon Basics £10.96, TriggerPoint GRID £31.49, Wolady vibrating £25.99), best-flask-uk (Thermos 1.2L/1L/food flask £19.99, Stanley £43.88), best-roller-skates-uk (Vleox kids £29.74 → Chicago £85.14), best-home-storage-uk (January clear-out: KLASS boxes £26.99, vacuum bags £8.07, shoe rack, rail, Sistema), best-winter-jacket-uk (Columbia £49.80 → Rab £189; note that Amazon prices vary by size). 37 links from related pages + product-deals-uk. Rejected: Joie R44 car seat (older standard, needs fit checks), North Face Denali (fleece), ice skates, Hydro Flask (bottle).
+- **Tracking:** +44 queries for the Bing-sized gaps that had no priced products: wardrobe 4.5K, sunglasses 4.1K, BBQ 3.3K, bookcase 1.6K, TV unit 1.6K, floor lamp 1.5K, hot tub 1.5K, bedside table 1.4K, bean bag 1.3K, electric scooter 5.1K, air bed, trampoline; plus weight bench, LatteGo, Shark robot vacuum, i-Size car seats, sofa bed, gaming chair. 2,004 queries + 705 ASINs. New keys are searched first, so the 03:23/05:45 runs price them: **06:30 review: build those pages first** (e-scooter page must say private e-scooters aren't legal on UK public roads).
+- **Build:** 875 posts, check "No errors".
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per real UK visit; these 7 pages by ChatGPT-User reads in 7 days (AI Crawl Control) and any landing visits by 31 Dec.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: a nightly "unused priced products" report (the 1,292 above) clustered by topic, so every run ships pages from products we already pay to price instead of guessing; (2) Google + AI: a "January clear-out" hub (storage, vacuum bags, selling/returning tips, Amazon returns deadline for Christmas gifts: 31 Jan) for the 26 Dec - 31 Jan window; (3) Everywhere else: a New Year pin batch from tonight's pages (foam roller, flask, storage, winter jacket) scheduled 27 Dec - 3 Jan.
+- **BING LIST for the morning run:**
+  - https://snappedupdeals.co.uk/guides/best-usb-c-hub-uk/
+  - https://snappedupdeals.co.uk/guides/best-monitor-light-bar-uk/
+  - https://snappedupdeals.co.uk/guides/best-foam-roller-uk/
+  - https://snappedupdeals.co.uk/guides/best-flask-uk/
+  - https://snappedupdeals.co.uk/guides/best-roller-skates-uk/
+  - https://snappedupdeals.co.uk/guides/best-home-storage-uk/
+  - https://snappedupdeals.co.uk/guides/best-winter-jacket-uk/
+  - https://snappedupdeals.co.uk/guides/shark-robot-vacuum-deals-uk/
+- **GOOGLE INDEXING for the morning run (5):** best-usb-c-hub-uk, best-home-storage-uk, best-winter-jacket-uk, best-flask-uk, best-foam-roller-uk.
