@@ -6,6 +6,10 @@ on:
     - cron: "17 11 * * *"
     - cron: "23 16 * * *"
   workflow_dispatch:
+    inputs:
+      max_search:
+        description: "Searches after the main refresh (1 = quick run, prices only)"
+        default: "700"
 permissions:
   contents: write
 jobs:
@@ -18,6 +22,8 @@ jobs:
         with:
           node-version: 20
       - name: Fetch today's Amazon prices
+        env:
+          MAX_SEARCH: ${{ inputs.max_search || '700' }}
         run: node tools/refresh_prices.mjs
       - name: Keep every published price URL alive (registry)
         run: python3 tools/price_registry.py
@@ -28,4 +34,9 @@ jobs:
           git config user.name "Snapped Up prices bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/search-tried.json data/amz-prices.json data/price-registry.json
-          git diff --cached --quiet || (git commit -m "Daily Amazon prices $(date -u +%F)" && git pull --rebase origin main && git push)
+          git diff --cached --quiet || (git commit -m "Daily Amazon prices $(date -u +%F)" || true)
+          # 24 Dec: a leftover file from the build stopped the rebase and threw away a whole morning's prices.
+          git status --short | head
+          git reset -q --hard HEAD
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
