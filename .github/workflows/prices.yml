@@ -1,6 +1,7 @@
 name: Daily Amazon prices
 on:
   schedule:
+    - cron: "23 3 * * *"
     - cron: "11 5 * * *"
     - cron: "47 6 * * *"
     - cron: "17 11 * * *"

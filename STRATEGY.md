@@ -342,3 +342,10 @@ Next candidates: Bing/Copilot at scale; 27 Dec Boxing Day price study pitch (nee
 - The 27 Dec Boxing Day study pitch (~10 desks) is approved.
 - Still needs him, because blanket permission can't cover it: spending money or paid tools, passwords/logins/new accounts, accepting terms, and emailing or messaging a NEW batch of people (show the list and wording, one yes per batch). Bundle these into one line at the end of an update; never let them hold up other work.
 - "Whatever it takes" does not include things that would lose the Amazon account or search standing: misleading links or prices, fake urgency or reviews, cookie stuffing, forced redirects, buying clicks, asking people to buy through our links, spam pages, mass unsolicited email.
+
+## MORNING TIMETABLE (owner 24 Dec 09:35: "make it run at 06:30 also, I think we're missing the morning rush by not being ready")
+- 05:45 quick price run dispatched and checked (GitHub's own 03:23/05:11 crons often start hours late: never rely on them).
+- 06:30 FULL review. SHIP FIRST: prices confirmed, new pages built, deployed and sent to Bing by about 07:00. Google requests, scorecards and logs come after.
+- 08:31 SHORT check, no repeat of the review: yesterday's Amazon figures, chart, anything broken, new press replies.
+- 12:31, 16:31, 21:31 pulses unchanged.
+- Test it: share of the day's ChatGPT visits and Amazon clicks before 09:00, before and after 25 Dec (23 Dec: 13 of 92 visits came before 07:30).
