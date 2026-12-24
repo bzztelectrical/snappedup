@@ -947,3 +947,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **/api/ closed to crawlers** (functions/_middleware.js): 408 crawler calls in 24h were using the Amazon allowance. Check /api/amz in AI Crawl Control tomorrow (should be 403s only).
 - Scheduled price run (12:24) worked end to end with the new save step.
 - **Watch:** click-through is sliding as reads rise: 13.1% (23 Dec 16:35) → 11.7 → 11.3 → 10.8%. More pages raise reads, not clicks. NEXT acceleration move should be about giving ChatGPT a reason to send people (something it can't answer itself), not more pages.
+
+## 24 Dec 16:31 pulse
+- **Price checker** /amazon-price-checker/ (build.mjs, before llms.txt; data in /price-check.json). Tested on a phone-size screen: full links, product codes, names, short links, unknown products, out of stock. First live check told a visitor to wait on the Blue Yeti (£64.99, has been £51.99).
+- 4 guides (tools/new_pages_1224_1631.py). Not covered yet: wardrobe 4.5K, TV unit 1.6K, hot tub 1.5K. "Phone" and "headphones" are broad words, so expect a small share.
+- Tool searches are modest (keepa 3.2K, camelcamelcamel 2.2K, amazon price tracker 345): the checker is for click-through, not search traffic.
