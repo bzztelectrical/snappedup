@@ -1,0 +1,53 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-record-player-uk",
+  "tags": [
+    "tech",
+    "home"
+  ],
+  "title": "Best Record Players UK: which to buy and today's prices",
+  "seoTitle": "Best Record Players UK: Top Picks from {{p:B09JKPJ7NT}} (Prices Checked {{checked}})",
+  "description": "The best record players to buy in the UK, with today's Amazon prices from {{p:B09JKPJ7NT}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Audio-Technica AT-LP60X bundled with Edifier speakers ({{p:B07B652V54}}) is our pick because it's ready to play out of the box. The Crosley Cruiser Plus is the cheapest at {{p:B09JKPJ7NT}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Audio-Technica AT-LP60X + Edifier R1280T speakers ({{p:B07B652V54}}).\n- **Cheapest:** Crosley Cruiser Plus ({{p:B09JKPJ7NT}}).\n- **Best for a hi-fi you own:** Denon DP-29F ({{p:B0000BZHGV}}).\n- **Best with Bluetooth speakers:** Sony PS-LX5BT ({{p:B0GF9FHN2L}}).\n\n### Do I need speakers?\n\nYes, unless they're built in. The Crosley has its own; the others need powered speakers, a hi-fi, or Bluetooth speakers if the turntable supports them.\n\n### Do cheap record players damage records?\n\nAny player with a worn or badly set needle can. A better cartridge tracks more gently, so spend more if you have records you care about.\n\n### What does fully automatic mean?\n\nPress a button and the arm lowers itself, then lifts and returns at the end.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Edifier speaker deals](/guides/edifier-speaker-deals-uk/), [Sonos deals](/guides/sonos-deals-uk/), [Gifts for music lovers](/guides/gifts-for-music-lovers-uk/).",
+  "deals": [
+    {
+      "name": "Audio-Technica AT-LP60X + Edifier R1280T speakers",
+      "retailer": "Amazon",
+      "price": 229.99,
+      "url": "https://www.amazon.co.uk/dp/B07B652V54",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Turntable and powered speakers together. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Crosley Cruiser Plus",
+      "retailer": "Amazon",
+      "price": 89.99,
+      "url": "https://www.amazon.co.uk/dp/B09JKPJ7NT",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Suitcase style, Bluetooth. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Denon DP-29F",
+      "retailer": "Amazon",
+      "price": 231.01,
+      "url": "https://www.amazon.co.uk/dp/B0000BZHGV",
+      "verdict": "Best for a hi-fi you own",
+      "verdictLevel": "good",
+      "note": "Analogue turntable. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony PS-LX5BT",
+      "retailer": "Amazon",
+      "price": 273,
+      "url": "https://www.amazon.co.uk/dp/B0GF9FHN2L",
+      "verdict": "Best with Bluetooth speakers",
+      "verdictLevel": "great",
+      "note": "Fully automatic, wireless. Amazon price refreshed every morning."
+    }
+  ]
+}
