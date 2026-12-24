@@ -933,3 +933,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Price bot rebuilt (10 products per call; every price page refreshed), no-price pages show in-stock alternatives, +130 products.
 - 7 guides from tools/new_pages_1223g.py, chosen by UK Bing volume (biggest gaps found so far). BING TO SEND after ~01:00: these 7 + 1223f pages + 3 left from 1223e + homepage.
 - Lesson: size categories in Bing first and build the biggest gaps first; gaming chair (9.3K) and soup maker (5.5K) were missed while smaller ones were built.
+
+## 24 Dec 08:31 review
+- **Price bot failure fixed:** the 07:29 run fetched everything, then lost it because build.mjs leaves data/stale-cards.json changed and the rebase refused. Workflow now resets leftovers and retries the push; `-f inputs[max_search]=1` = quick run (13 min, prices only). 4,920 keys priced 24 Dec.
+- **Acceleration move 3: volume-first catalogue.** 13 guides (tools/new_pages_1224.py) covering ~59K UK Bing searches per 3 months. NEXT by volume: sofa bed 8.1K, electric scooter 5.1K (UK law: private e-scooters aren't legal on public roads, say so), cat tree 1.7K; then keep sizing CATS. PS5 controller 12K is covered by dualsense-controller-deals-uk but nothing says "PS5 controller" in the slug: judge its Bing impressions. Judge 27 and 31 Dec.
+- **Main constraint:** Google (37 impressions a week) and Bing barely rank us: authority, i.e. links. The 27 Dec study pitch is the main lever; IndexNow already works.
+- Bing: 41 sent (59 left today; not sent from this list: printer-ink, sewing machine and dog bed, already sent 23 Dec). GSC: creatine, lego-sets, gaming-laptop, record-player.
+- tools/new_pages_1223g.py was used by two sessions on 23 Dec: the evening run's version is kept as tools/new_pages_1223eve.py. Name scripts with the time.
