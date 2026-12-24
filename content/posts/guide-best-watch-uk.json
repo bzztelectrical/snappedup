@@ -1,0 +1,79 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-watch-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Watches UK: which to buy and today's prices",
+  "seoTitle": "Best Watches UK: Top Picks from {{p:B00FLMCJMY}} (Prices Checked {{checked}})",
+  "description": "The best watches to buy in the UK, with today's Amazon prices from {{p:B00FLMCJMY}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Casio F-91W ({{p:B00FLMCJMY}}) is still our favourite cheap watch. For something smarter, the Sekonda Jenson is {{p:B00P9F9890}}, and the Citizen Eco-Drive ({{p:B01MZAQ5OQ}}) runs on light, so it never needs a battery change**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best cheap watch:** Casio F-91W ({{p:B00FLMCJMY}}).\n- **Best cheap women's watch:** Sekonda Elizabeth (women's) ({{p:B00F1D88FA}}).\n- **Best dressy watch for the money:** Sekonda Jenson (men's) ({{p:B00P9F9890}}).\n- **Best casual:** Timex Weekender ({{p:B0070Y60K8}}).\n- **Toughest:** Casio G-Shock Classic Octagon ({{p:B07WDD3YW9}}).\n- **Best with no battery to change:** Citizen Eco-Drive CA0641 ({{p:B01MZAQ5OQ}}).\n- **Best automatic:** Seiko 5 SNXS79 ({{p:B004YDLF3A}}).\n\n### Quartz or automatic?\n\nQuartz runs on a battery, keeps better time and costs less. An automatic winds itself from your movement, and people love it for the craft.\n\n### Can I swim with it?\n\nAs a rule, 30m means splashes only, 50m is fine for swimming and 100m for snorkelling.\n\n### Do you mean a smartwatch?\n\nFor fitness and phone alerts, see [smartwatch deals](/guides/smartwatch-deals-uk/).\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Smartwatch deals](/guides/smartwatch-deals-uk/), [Garmin Forerunner deals](/guides/garmin-forerunner-deals-uk/).",
+  "deals": [
+    {
+      "name": "Casio F-91W",
+      "retailer": "Amazon",
+      "price": 16.99,
+      "url": "https://www.amazon.co.uk/dp/B00FLMCJMY",
+      "verdict": "Best cheap watch",
+      "verdictLevel": "great",
+      "note": "Digital, with light and alarm. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sekonda Elizabeth (women's)",
+      "retailer": "Amazon",
+      "price": 23,
+      "url": "https://www.amazon.co.uk/dp/B00F1D88FA",
+      "verdict": "Best cheap women's watch",
+      "verdictLevel": "great",
+      "note": "33mm, rose gold. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sekonda Jenson (men's)",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B00P9F9890",
+      "verdict": "Best dressy watch for the money",
+      "verdictLevel": "great",
+      "note": "44mm steel bracelet, 50m water resistance. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Timex Weekender",
+      "retailer": "Amazon",
+      "price": 54.99,
+      "url": "https://www.amazon.co.uk/dp/B0070Y60K8",
+      "verdict": "Best casual",
+      "verdictLevel": "good",
+      "note": "Nylon strap you can swap. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Casio G-Shock Classic Octagon",
+      "retailer": "Amazon",
+      "price": 80,
+      "url": "https://www.amazon.co.uk/dp/B07WDD3YW9",
+      "verdict": "Toughest",
+      "verdictLevel": "great",
+      "note": "Chronograph. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Citizen Eco-Drive CA0641",
+      "retailer": "Amazon",
+      "price": 120.65,
+      "url": "https://www.amazon.co.uk/dp/B01MZAQ5OQ",
+      "verdict": "Best with no battery to change",
+      "verdictLevel": "good",
+      "note": "Chronograph, light powered. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Seiko 5 SNXS79",
+      "retailer": "Amazon",
+      "price": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B004YDLF3A",
+      "verdict": "Best automatic",
+      "verdictLevel": "good",
+      "note": "Winds itself as you move. Amazon price refreshed every morning."
+    }
+  ]
+}

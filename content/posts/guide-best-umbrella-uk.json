@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "slug": "best-umbrella-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Umbrellas UK: which to buy and today's prices",
+  "seoTitle": "Best Umbrellas UK: Top Picks from {{p:B071CWYNNW}} (Prices Checked {{checked}})",
+  "description": "The best umbrellas to buy in the UK, with today's Amazon prices from {{p:B071CWYNNW}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Repel windproof travel umbrella ({{p:B0160HYB8S}}) is our pick: it opens and folds at the press of a button. The totes clear canopy is the cheapest here at {{p:B071CWYNNW}}, and the Senz Large ({{p:B08NP8WMTH}}) is built for storms**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Repel windproof travel umbrella ({{p:B0160HYB8S}}).\n- **Cheapest:** totes clear canopy automatic ({{p:B071CWYNNW}}).\n- **Best for two people:** ACEIken 62-inch golf umbrella ({{p:B075MDJ87H}}).\n- **Best classic:** Fulton Huntsman ({{p:B002PHM74S}}).\n- **Best in strong wind:** Senz Large storm umbrella ({{p:B08NP8WMTH}}).\n\n### What makes an umbrella windproof?\n\nA vented double canopy lets gusts through, and flexible ribs bend instead of snapping. No umbrella is safe in a gale, so put it away.\n\n### How do I make one last?\n\nLet it dry open before you fold it away, so the ribs don't rust and the canopy doesn't go mouldy.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best winter jacket](/guides/best-winter-jacket-uk/), [Best walking boots](/guides/best-walking-boots-uk/), [Best flask](/guides/best-flask-uk/).",
+  "deals": [
+    {
+      "name": "Repel windproof travel umbrella",
+      "retailer": "Amazon",
+      "price": 22.95,
+      "url": "https://www.amazon.co.uk/dp/B0160HYB8S",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Folds small, opens and closes automatically. Amazon price refreshed every morning."
+    },
+    {
+      "name": "totes clear canopy automatic",
+      "retailer": "Amazon",
+      "price": 17.73,
+      "url": "https://www.amazon.co.uk/dp/B071CWYNNW",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "You can see where you're going. Amazon price refreshed every morning."
+    },
+    {
+      "name": "ACEIken 62-inch golf umbrella",
+      "retailer": "Amazon",
+      "price": 22.49,
+      "url": "https://www.amazon.co.uk/dp/B075MDJ87H",
+      "verdict": "Best for two people",
+      "verdictLevel": "good",
+      "note": "Vented double canopy. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fulton Huntsman",
+      "retailer": "Amazon",
+      "price": 25.28,
+      "url": "https://www.amazon.co.uk/dp/B002PHM74S",
+      "verdict": "Best classic",
+      "verdictLevel": "good",
+      "note": "Full-length walking style. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Senz Large storm umbrella",
+      "retailer": "Amazon",
+      "price": 58.6,
+      "url": "https://www.amazon.co.uk/dp/B08NP8WMTH",
+      "verdict": "Best in strong wind",
+      "verdictLevel": "great",
+      "note": "Shaped to stay the right way out. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -972,3 +972,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/best-winter-jacket-uk/
   - https://snappedupdeals.co.uk/guides/shark-robot-vacuum-deals-uk/
 - **GOOGLE INDEXING for the morning run (5):** best-usb-c-hub-uk, best-home-storage-uk, best-winter-jacket-uk, best-flask-uk, best-foam-roller-uk.
+
+## 24 Dec 21:31 pulse
+- 7 guides (tools/new_pages_1224_2131.py), ~114K UK Bing searches per 3 months, broad words so expect a small share.
+- **ClaudeBot crawled 2,470 pages** (none before): watch /src/claude/ from here.
+- Click-through 13.1% (23 Dec 16:35) → 8.7%. Christmas Eve may be part of it; don't judge until 27 Dec.
+- BING + GSC: sent tonight if noted below.
+- NEXT categories: graphics card 6.5K, jeans 5.8K, omega 3 5.2K, lamp 4.8K, electric bike 3.2K, wellies 2.8K, then big appliances (washing machine 6.4K, dishwasher 6.4K, fridge freezer 4.6K) only if Amazon sells good ones itself.
