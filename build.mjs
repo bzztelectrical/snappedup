@@ -608,7 +608,15 @@ for (const p of posts) {
   const qHist = new Map(); for (const [k, v] of Object.entries(live)) if (k.startsWith("q=")) for (const x of v.h || []) if (x[2]) { if (!qHist.has(x[2])) qHist.set(x[2], []); qHist.get(x[2]).push(x); }
   // 8 Dec: live price tokens in page text. {{p:ASIN}} → today's Amazon price for that product (else the card's price);
   // {{checked}} → the weekday + date prices were last checked. Lets intros/titles stay in step with the cards.
+  // 25 Dec: a refurbished listing's price always says so in the text and titles, not only on the card.
+  const REN = /\brenewed\b|refurb/i, renewedNow = (u) => { const L = live[`asin=${u}`]; return !!(L && REN.test(L.title || "")); };
+  const sayRenewed = (text, cards) => text.replace(/\{\{(p:([A-Z0-9]{10})|d:(\d+))\}\}/g, (m, _t, a, i, at) => {
+    if (a ? !renewedNow(a) : !(cards[+i] && cards[+i].renewedCard)) return m;
+    const pre = text.slice(0, at).split(/\. |\n|\}\}/).pop(), post = text.slice(at + m.length).split(/[.,;)\n]|\{\{/)[0];
+    return REN.test(pre + " " + post) ? m : `${m} refurbished`;
+  });
   for (const p of posts) {
+    for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = sayRenewed(p[f], p.deals || []);
     const cardPrice = (a) => { const d = (p.deals || []).find((x) => String(x.url || "").includes(`/dp/${a}`)); return d && typeof d.price === "number" ? d.price : null; };
     const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}`; };
     // 16 Dec: {{range:ASIN}} → what this exact product has cost on our daily checks ("£189–£229 since 7 December").

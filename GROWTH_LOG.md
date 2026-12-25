@@ -995,3 +995,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - FIXED: tools/refresh_prices.mjs cut titles at 80 characters, so "(Renewed)" was lost and refurbished listings weren't labelled (Mac mini M4 on two guides). It now keeps the marker; the build labels them. After the next price run, check which cards turned "Renewed only" and fix those guides' wording or swap the product.
 - RULE: no figures worked out by hand from a price (such as £ per kilo) in guides: they don't update.
 - NEXT: sofa 11.3K, cat food 9K, bike 8.2K, pyjamas 6.3K, wallet 5.9K, chest of drawers 5.6K, batteries 5.3K, electric scooter 5.1K, lamp 4.8K, wardrobe 4.5K, toilet roll 4.2K, dining table 3.9K, skateboard 3.9K, necklace 3.8K.
+
+## 25 Dec 16:31 pulse
+- Renewed fix worked: 28 cards on 21 guides were refurbished listings with no label (MacBook Air M4, Apple Watch 11, Pixel 9a...). build.mjs sayRenewed() now writes "£X refurbished" beside those prices in text and titles by itself.
+- Swapped to new models: best-phone-uk Pixel 9a → Pixel 10a; best-vr-headset-uk 256GB → new listing. NOTE: click-through on MacBook/Watch pages may dip because titles now say refurbished; that is correct, don't undo it.
+- Built: best-sofa-uk, best-cat-food-uk, best-pyjamas-uk, best-wallet-uk, best-chest-of-drawers-uk, best-batteries-uk. Judge 31 Dec.
+- Skipped: bikes (no known brand), electric bikes (throttle model; UK rules).
+- NEXT: electric scooter 5.1K (legal note), lamp 4.8K, wardrobe 4.5K, toilet roll 4.2K, dining table 3.9K, skateboard 3.9K, necklace 3.8K, hoodie 3.1K, foundation 3.1K, deodorant 3.1K; size more first.

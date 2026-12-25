@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-cat-food-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Cat Food UK: which to buy and today's prices",
+  "seoTitle": "Best Cat Food UK: Top Picks from {{p:B07H5V7MP4}} (Prices Checked {{checked}})",
+  "description": "The best cat food to buy in the UK, with today's Amazon prices from {{p:B07H5V7MP4}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): Purina ONE chicken ({{p:B0DYDVGJBP}} for 7.5kg) is our pick for dry food. For wet food, 40 Whiskas pouches are {{p:B0BQ3Q43CD}} and 40 Felix pouches are {{p:B0DPJC2Y3S}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best dry food:** Purina ONE adult chicken, 7.5kg ({{p:B0DYDVGJBP}}).\n- **Best value wet food:** Whiskas poultry in jelly, 40 pouches ({{p:B0BQ3Q43CD}}).\n- **Best for fussy cats:** Felix As Good As It Looks, 40 pouches ({{p:B0DPJC2Y3S}}).\n- **Best for older cats:** IAMS Senior chicken, 3kg ({{p:B07H5V7MP4}}).\n- **Best for indoor cats that beg:** Royal Canin Indoor Appetite Control, 2kg ({{p:B00GWF7CKS}}).\n- **Best treat:** Lily's Kitchen chicken, 2kg ({{p:B0763DZ8SJ}}).\n\n### Is wet or dry food better for cats?\n\nBoth are fine if the pack says 'complete'. Wet food helps cats that don't drink much. Dry is cheaper and can be left out.\n\n### How much should I feed my cat?\n\nFollow the guide on the pack for your cat's weight, and cut back if you feed both wet and dry. Your vet can check if your cat is a healthy weight.\n\n### How do I switch foods?\n\nMix in a bit more of the new one each day over about a week.\n\n### Can cats eat dog food?\n\nNot as their normal diet. Cats need taurine and more protein than dog food gives them.\n\n### My cat has stopped eating. What should I do?\n\nCall your vet if your cat hasn't eaten for a day. It can become serious quickly.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best dog food](/guides/best-dog-food-uk/), [Best dog bed](/guides/best-dog-bed-uk/).",
+  "deals": [
+    {
+      "name": "Purina ONE adult chicken, 7.5kg",
+      "retailer": "Amazon",
+      "price": 23.99,
+      "url": "https://www.amazon.co.uk/dp/B0DYDVGJBP",
+      "verdict": "Best dry food",
+      "verdictLevel": "great",
+      "note": "Big bag, lasts one cat for months. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Whiskas poultry in jelly, 40 pouches",
+      "retailer": "Amazon",
+      "price": 11.85,
+      "url": "https://www.amazon.co.uk/dp/B0BQ3Q43CD",
+      "verdict": "Best value wet food",
+      "verdictLevel": "great",
+      "note": "85g pouches. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Felix As Good As It Looks, 40 pouches",
+      "retailer": "Amazon",
+      "price": 12.5,
+      "url": "https://www.amazon.co.uk/dp/B0DPJC2Y3S",
+      "verdict": "Best for fussy cats",
+      "verdictLevel": "great",
+      "note": "Fish flavours, 85g pouches. Amazon price refreshed every morning."
+    },
+    {
+      "name": "IAMS Senior chicken, 3kg",
+      "retailer": "Amazon",
+      "price": 11.69,
+      "url": "https://www.amazon.co.uk/dp/B07H5V7MP4",
+      "verdict": "Best for older cats",
+      "verdictLevel": "good",
+      "note": "Dry. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Royal Canin Indoor Appetite Control, 2kg",
+      "retailer": "Amazon",
+      "price": 31,
+      "url": "https://www.amazon.co.uk/dp/B00GWF7CKS",
+      "verdict": "Best for indoor cats that beg",
+      "verdictLevel": "good",
+      "note": "Dry. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Lily's Kitchen chicken, 2kg",
+      "retailer": "Amazon",
+      "price": 18.29,
+      "url": "https://www.amazon.co.uk/dp/B0763DZ8SJ",
+      "verdict": "Best treat",
+      "verdictLevel": "good",
+      "note": "Dry, grain free. Amazon price refreshed every morning."
+    }
+  ]
+}

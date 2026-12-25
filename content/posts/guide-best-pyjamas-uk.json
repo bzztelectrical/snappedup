@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-pyjamas-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Pyjamas UK: which to buy and today's prices",
+  "seoTitle": "Best Pyjamas UK: Top Picks from {{p:B0FDB9D197}} (Prices Checked {{checked}})",
+  "description": "The best pyjamas to buy in the UK, with today's Amazon prices from {{p:B0FDB9D197}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): for men, the CityComfort fleece set ({{p:B07NVQVD2T}}) is our pick, and for women the Amazon Essentials cotton-blend set ({{p:B08XQXJPST}}). The cheapest here is a men's cotton set at {{p:B0FDB9D197}}. Prices change with size and colour**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for men:** CityComfort fleece set (men's) ({{p:B07NVQVD2T}}).\n- **Best for women:** Amazon Essentials cotton modal set (women's) ({{p:B08XQXJPST}}).\n- **Cheapest:** Jahetuul cotton set (men's) ({{p:B0FDB9D197}}).\n- **Warmest:** Daisy Dreamer hooded fleece (women's) ({{p:B07HQT5K5B}}).\n- **Best satin:** SWOMOG satin set (women's) ({{p:B07WGQCC4C}}).\n\n### Which fabric is best?\n\nCotton breathes and washes well all year. Fleece is warmest but can make you sweat. Satin feels cool and smooth.\n\n### What size should I buy?\n\nYour normal size, or one up if you like them loose. Cotton can shrink a little, so wash it at 30 degrees.\n\n### Is satin the same as silk?\n\nNo. Satin at this price is polyester. It's shiny and easy to wash, but it doesn't breathe like silk.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best slippers](/guides/best-slippers-uk/), [Best socks](/guides/best-socks-uk/), [Best bedding](/guides/best-bedding-uk/).",
+  "deals": [
+    {
+      "name": "CityComfort fleece set (men's)",
+      "retailer": "Amazon",
+      "price": 17.09,
+      "url": "https://www.amazon.co.uk/dp/B07NVQVD2T",
+      "verdict": "Best for men",
+      "verdictLevel": "great",
+      "note": "Warm and soft. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Essentials cotton modal set (women's)",
+      "retailer": "Amazon",
+      "price": 18.6,
+      "url": "https://www.amazon.co.uk/dp/B08XQXJPST",
+      "verdict": "Best for women",
+      "verdictLevel": "great",
+      "note": "Button-up top, long trousers. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Jahetuul cotton set (men's)",
+      "retailer": "Amazon",
+      "price": 13.33,
+      "url": "https://www.amazon.co.uk/dp/B0FDB9D197",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Long sleeves, checked bottoms with pockets. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Daisy Dreamer hooded fleece (women's)",
+      "retailer": "Amazon",
+      "price": 19.95,
+      "url": "https://www.amazon.co.uk/dp/B07HQT5K5B",
+      "verdict": "Warmest",
+      "verdictLevel": "good",
+      "note": "Fluffy. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SWOMOG satin set (women's)",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B07WGQCC4C",
+      "verdict": "Best satin",
+      "verdictLevel": "good",
+      "note": "Silky feel at a low price. Amazon price refreshed every morning."
+    }
+  ]
+}
