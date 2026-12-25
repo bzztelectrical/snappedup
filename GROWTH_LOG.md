@@ -979,3 +979,13 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Click-through 13.1% (23 Dec 16:35) → 8.7%. Christmas Eve may be part of it; don't judge until 27 Dec.
 - BING: all 15 sent 21:48 (these 7 + the evening run's 8, so the morning run does NOT need its Bing list). After filling the box wait 3s before Submit, and check the list changed. GSC: daily limit reached on 24 Dec; 25 Dec, in this order: best-keyboard-uk, best-tv-uk, best-shampoo-uk, best-monitor-uk, best-usb-c-hub-uk.
 - NEXT categories: graphics card 6.5K, jeans 5.8K, omega 3 5.2K, lamp 4.8K, electric bike 3.2K, wellies 2.8K, then big appliances (washing machine 6.4K, dishwasher 6.4K, fridge freezer 4.6K) only if Amazon sells good ones itself.
+
+## 25 Dec 06:30 review
+- 9 guides live 06:39 and at Bing 06:42 (tools/new_pages_1225_0630.py). Mattress (128.9K) and camera (69.9K) are the biggest gaps found so far AND higher-priced products.
+- **Acceleration move 5: gift card strip** on every guide 25 Dec to 6 Jan (redeem, what to buy with £25/£50/£100, price checker), replacing "Need it for Christmas?", which was still set to show on Christmas Day. Menu: Christmas gifts → Boxing Day (to 2 Jan) → January sales (to 31 Jan) → Lowest prices.
+- 23 Dec fixes, second reading: ChatGPT reads held (755 to 790 a day) but visits fell 92 → 69 and click-through 13.1% → 8.2%. No evidence those fixes raised click-through. Christmas Eve is mixed in, so the fair test is 27 to 30 Dec.
+- 0 orders on 24 Dec from 42 clicks: clicks counted, so tracking works. Watch 26 and 27 Dec; if orders stay near zero on 40+ clicks, check which pages the clicks come from.
+- GSC daily limit is a rolling 24h: free again around 17:00 on 25 Dec. Order: best-mattress-uk, best-camera-uk, best-keyboard-uk, best-tv-uk, best-shampoo-uk.
+- Bing: click Submit with JS (button text exactly "Submit"), coordinates miss.
+- 26 Dec preview OK: /boxing-day-price-check-2026/ builds (1,779 products; 40% cost more than their lowest December price on today's prices).
+- NEXT: pyjamas 6.3K, electric scooter 5.1K, lamp 4.8K, wardrobe 4.5K, electric bike 3.2K, hoodie 3.1K, foundation 3.1K, deodorant 3.1K, wellies 2.8K, power tools 2.8K, mascara 2.7K.
