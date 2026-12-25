@@ -1,0 +1,88 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-camera-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Cameras UK: which to buy and today's prices",
+  "seoTitle": "Best Cameras UK: Top Picks from {{p:B0BV6JGPTG}} (Prices Checked {{checked}})",
+  "description": "The best cameras to buy in the UK, with today's Amazon prices from {{p:B0BV6JGPTG}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Canon EOS R50 with a lens ({{p:B0BWS15F7Y}}) is our pick if you want to learn photography. For holidays, the Kodak PIXPRO FZ55 is a simple compact at {{p:B09ZRN1N3Z}}, and the DJI Osmo Pocket 3 ({{p:B0CG19QXWD}}) is the best for video**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Canon EOS R50 + 18-45mm lens ({{p:B0BWS15F7Y}}).\n- **Best cheap compact:** Kodak PIXPRO FZ55 ({{p:B09ZRN1N3Z}}).\n- **Best cheap mirrorless:** Canon EOS R100 ({{p:B0C65KGFTM}}).\n- **Best for travel:** Panasonic Lumix TZ99 ({{p:B0DQYCXLT9}}).\n- **Best for vlogging:** Sony ZV-1F ({{p:B0BHTWW59W}}).\n- **Best for video:** DJI Osmo Pocket 3 ({{p:B0CG19QXWD}}).\n- **Best for action:** GoPro HERO13 Black ({{p:B0DCQVQDQ7}}).\n- **Best instant camera:** instax mini 12 ({{p:B0BV6JGPTG}}).\n\n### Is a camera better than my phone?\n\nFor zoom, low light and blurred backgrounds, yes. For everyday snaps a good phone is hard to beat, so buy a camera for something your phone can't do.\n\n### What does mirrorless mean?\n\nIt's the modern version of a DSLR: smaller and lighter, and you can still change the lens.\n\n### Does more megapixels mean better photos?\n\nNot really. Around 16 to 24 megapixels is plenty for prints and social media. The lens and sensor matter more.\n\n### What else will I need?\n\nA fast SD card, a spare battery and a small bag.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Instant camera deals](/guides/instant-camera-deals-uk/), [Drone deals](/guides/drone-deals-uk/), [Best micro SD card](/guides/best-micro-sd-card-uk/).",
+  "deals": [
+    {
+      "name": "Canon EOS R50 + 18-45mm lens",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0BWS15F7Y",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Small mirrorless camera, easy to learn on. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kodak PIXPRO FZ55",
+      "retailer": "Amazon",
+      "price": 122.7,
+      "url": "https://www.amazon.co.uk/dp/B09ZRN1N3Z",
+      "verdict": "Best cheap compact",
+      "verdictLevel": "great",
+      "note": "16MP, 5x zoom, fits a pocket. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Canon EOS R100",
+      "retailer": "Amazon",
+      "price": 459,
+      "url": "https://www.amazon.co.uk/dp/B0C65KGFTM",
+      "verdict": "Best cheap mirrorless",
+      "verdictLevel": "good",
+      "note": "24.1MP. Check which lens is included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Panasonic Lumix TZ99",
+      "retailer": "Amazon",
+      "price": 419,
+      "url": "https://www.amazon.co.uk/dp/B0DQYCXLT9",
+      "verdict": "Best for travel",
+      "verdictLevel": "good",
+      "note": "30x zoom, tilting screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony ZV-1F",
+      "retailer": "Amazon",
+      "price": 449,
+      "url": "https://www.amazon.co.uk/dp/B0BHTWW59W",
+      "verdict": "Best for vlogging",
+      "verdictLevel": "good",
+      "note": "4K, screen turns to face you. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Osmo Pocket 3",
+      "retailer": "Amazon",
+      "price": 298,
+      "url": "https://www.amazon.co.uk/dp/B0CG19QXWD",
+      "verdict": "Best for video",
+      "verdictLevel": "great",
+      "note": "Built-in stabiliser, 4K. Amazon price refreshed every morning."
+    },
+    {
+      "name": "GoPro HERO13 Black",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0DCQVQDQ7",
+      "verdict": "Best for action",
+      "verdictLevel": "good",
+      "note": "Waterproof, 5.3K. Amazon price refreshed every morning."
+    },
+    {
+      "name": "instax mini 12",
+      "retailer": "Amazon",
+      "price": 69.97,
+      "url": "https://www.amazon.co.uk/dp/B0BV6JGPTG",
+      "verdict": "Best instant camera",
+      "verdictLevel": "great",
+      "note": "Prints in seconds. Film is extra. Amazon price refreshed every morning."
+    }
+  ]
+}

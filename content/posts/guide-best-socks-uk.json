@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-socks-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Socks UK: which to buy and today's prices",
+  "seoTitle": "Best Socks UK: Top Picks from {{p:B00OCU022K}} (Prices Checked {{checked}})",
+  "description": "The best socks to buy in the UK, with today's Amazon prices from {{p:B00OCU022K}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the adidas cushioned crew six-pack ({{p:B0F5B93B2K}}) is our pick for every day. For cold feet, Heat Holders thermal socks are {{p:B09R4DBZHK}} and rated 2.3 tog**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** adidas cushioned crew, 6 pairs ({{p:B0F5B93B2K}}).\n- **Cheapest:** PUMA Sport, 3 pairs ({{p:B00OCU022K}}).\n- **Warmest:** Heat Holders thermal ({{p:B09R4DBZHK}}).\n- **Best for a loose top:** PHORPI bamboo soft top (men's), 4 pairs ({{p:B08X6Q3RR7}}).\n\n### What does the tog rating on socks mean?\n\nIt's a measure of warmth, like a duvet. A normal cotton sock is well under 1 tog, so 2.3 is very warm.\n\n### Are bamboo socks better?\n\nThey're soft and handle sweat well. They can wear through faster than a cotton mix.\n\n### How do I stop my feet getting cold?\n\nWear one thick, loose pair rather than two tight ones. See your GP if your toes change colour or go numb.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best slippers](/guides/best-slippers-uk/), [Best walking boots](/guides/best-walking-boots-uk/), [Best trainers](/guides/best-trainers-uk/).",
+  "deals": [
+    {
+      "name": "adidas cushioned crew, 6 pairs",
+      "retailer": "Amazon",
+      "price": 12.49,
+      "url": "https://www.amazon.co.uk/dp/B0F5B93B2K",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Thick sole. Amazon price refreshed every morning."
+    },
+    {
+      "name": "PUMA Sport, 3 pairs",
+      "retailer": "Amazon",
+      "price": 9.89,
+      "url": "https://www.amazon.co.uk/dp/B00OCU022K",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "White. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Heat Holders thermal",
+      "retailer": "Amazon",
+      "price": 9.98,
+      "url": "https://www.amazon.co.uk/dp/B09R4DBZHK",
+      "verdict": "Warmest",
+      "verdictLevel": "great",
+      "note": "2.3 tog. Amazon price refreshed every morning."
+    },
+    {
+      "name": "PHORPI bamboo soft top (men's), 4 pairs",
+      "retailer": "Amazon",
+      "price": 17.9,
+      "url": "https://www.amazon.co.uk/dp/B08X6Q3RR7",
+      "verdict": "Best for a loose top",
+      "verdictLevel": "good",
+      "note": "Doesn't dig in. Amazon price refreshed every morning."
+    }
+  ]
+}
