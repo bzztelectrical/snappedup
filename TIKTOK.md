@@ -158,3 +158,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 22 Dec 2026 19:10 | Video | 22-tue-1930-eve, Your brand disclosure | posted ✓ |
 | 23 Dec 2026 19:24 | Video | 23-wed-1930-digital, Your brand disclosure | posted (under review); 22 Dec Christmas Eve box: 663 views, 21 Dec gamers: 696 |
 | 24 Dec 2026 19:34 | Video | 24-thu-1930-tonight, Your brand disclosure | posted (under review); 23 Dec digital gifts: 465 views, 1 comment |
+| 25 Dec 2026 21:05 | Video | 25-fri-1930-kindle, Your brand disclosure | posted (under review); 24 Dec tonight: 498 views |
