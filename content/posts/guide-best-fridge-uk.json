@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-fridge-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Fridges and Fridge Freezers UK: which to buy and today's prices",
+  "seoTitle": "Best Fridges and Fridge Freezers UK: Top Picks from {{p:B0D8BKXCCG}} (Prices Checked {{checked}})",
+  "description": "The best fridges and fridge freezers to buy in the UK, with today's Amazon prices from {{p:B0D8BKXCCG}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Beko 50/50 frost-free fridge freezer ({{p:B0HGY97B9C}}) is our pick for most homes. If you only need a fridge, the COMFEE' under-counter is {{p:B0GXW1BQX5}}. The smallest here is the AstroAI mini at {{p:B0D8BKXCCG}}, which is for drinks and skincare, not food**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Beko 50/50 fridge freezer ({{p:B0HGY97B9C}}).\n- **Best cheap fridge:** COMFEE' under-counter, 93L ({{p:B0GXW1BQX5}}).\n- **Best under-counter with no ice box:** Russell Hobbs larder fridge, 127L ({{p:B0CZPC15HS}}).\n- **Best for families:** Hisense 60/40 with water dispenser, 304L ({{p:B0CLRWXRF4}}).\n- **Best big one:** Samsung Series 7 French style ({{p:B0D2RMX466}}).\n- **Cheapest:** AstroAI mini, 4L ({{p:B0D8BKXCCG}}).\n\n### What size fridge do I need?\n\nAllow about 100 to 150 litres of fridge space for one or two people, and 200 or more for a family of four.\n\n### What does frost free mean?\n\nAir moves round the freezer to stop ice building up, so you don't have to defrost it.\n\n### What temperature should it be?\n\n5C or below for the fridge and minus 18C for the freezer, according to the Food Standards Agency.\n\n### Can I plug it in straight away?\n\nStand it upright for a few hours first if it was carried on its side. The manual gives the exact time.\n\n### Do they deliver and fit it?\n\nCheck the listing for delivery to your room, fitting and taking your old one away. These cost extra or aren't offered on some listings.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best washing machine](/guides/best-washing-machine-uk/), [Best dishwasher](/guides/best-dishwasher-uk/).",
+  "deals": [
+    {
+      "name": "Beko 50/50 fridge freezer",
+      "retailer": "Amazon",
+      "price": 299,
+      "url": "https://www.amazon.co.uk/dp/B0HGY97B9C",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Frost free, so no defrosting. Amazon price refreshed every morning."
+    },
+    {
+      "name": "COMFEE' under-counter, 93L",
+      "retailer": "Amazon",
+      "price": 139.99,
+      "url": "https://www.amazon.co.uk/dp/B0GXW1BQX5",
+      "verdict": "Best cheap fridge",
+      "verdictLevel": "great",
+      "note": "Small ice box. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Russell Hobbs larder fridge, 127L",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0CZPC15HS",
+      "verdict": "Best under-counter with no ice box",
+      "verdictLevel": "great",
+      "note": "Black, the door opens either way. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Hisense 60/40 with water dispenser, 304L",
+      "retailer": "Amazon",
+      "price": 386,
+      "url": "https://www.amazon.co.uk/dp/B0CLRWXRF4",
+      "verdict": "Best for families",
+      "verdictLevel": "good",
+      "note": "186cm tall, no plumbing. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Series 7 French style",
+      "retailer": "Amazon",
+      "price": 849,
+      "url": "https://www.amazon.co.uk/dp/B0D2RMX466",
+      "verdict": "Best big one",
+      "verdictLevel": "good",
+      "note": "Ice dispenser. Amazon price refreshed every morning."
+    },
+    {
+      "name": "AstroAI mini, 4L",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B0D8BKXCCG",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "Holds six cans. Not cold enough to be trusted with food. Amazon price refreshed every morning."
+    }
+  ]
+}

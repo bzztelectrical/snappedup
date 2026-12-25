@@ -1023,3 +1023,10 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/best-air-bed-uk/
   - https://snappedupdeals.co.uk/guides/best-trampoline-uk/
 - **GOOGLE INDEXING:** queue after the 16:31 list (digital piano, desktop PC, dog food, sofa, guitar); then best-wardrobe-uk, best-sunglasses-uk, best-bbq-uk.
+
+## 25 Dec 21:31 pulse
+- ChatGPT visits doubled on the same time yesterday (108 vs 54) and click-through rose to 10.0%. /guides/amazon-boxing-day-sale-2026/ was in the top paths (9). Check on 26 Dec at 06:30 which landing pages the evening visits went to, and whether Amazon clicks rose with them.
+- Boxing Day preview OK (homepage title, deals strip, menu, /boxing-day-price-check-2026/: 1,770 products, 1% beat their December low, 41% cost more). These are 25 Dec prices; the 27 Dec pitch still needs the re-run on 26-27 Dec prices.
+- Built: best-curtains-uk, best-washing-machine-uk, best-dishwasher-uk, best-fridge-uk, best-greenhouse-uk, best-toilet-roll-uk. Judge 31 Dec.
+- The evening cloud run had already built wardrobe, floor lamp, sunglasses, BBQ, bean bag, air bed, trampoline.
+- NEXT: size more first; electric scooter 5.1K (legal note), garden furniture 4.7K, dining table 3.9K, skateboard 3.9K, necklace 3.8K, shed 3.8K, shelves 3.2K, hoodie, foundation, deodorant 3.1K, freezer 3K.
