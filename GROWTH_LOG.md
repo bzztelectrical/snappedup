@@ -1002,3 +1002,5 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Built: best-sofa-uk, best-cat-food-uk, best-pyjamas-uk, best-wallet-uk, best-chest-of-drawers-uk, best-batteries-uk. Judge 31 Dec.
 - Skipped: bikes (no known brand), electric bikes (throttle model; UK rules).
 - NEXT: electric scooter 5.1K (legal note), lamp 4.8K, wardrobe 4.5K, toilet roll 4.2K, dining table 3.9K, skateboard 3.9K, necklace 3.8K, hoodie 3.1K, foundation 3.1K, deodorant 3.1K; size more first.
+- Google indexing requested 17:01-17:07 on 25 Dec: mattress, camera, keyboard, tv, shampoo (limit free again about 17:10 on 26 Dec). Next: best-digital-piano-uk, best-desktop-pc-uk, best-dog-food-uk, best-sofa-uk, best-guitar-uk.
+- Sized 16:45: perfume 16.6K (covered), curtains 11.3K, blinds 8.4K, aftershave 7.8K (covered), washing machine 6.4K, dishwasher 6.4K, fridge 5.6K, greenhouse 4.9K, garden furniture 4.7K, rug 3.9K, shed 3.8K, shelves 3.2K, freezer 3K, scales 2.5K, tent 2.1K. Ignore radio 214.8K, clock 67.6K, mirror 65.1K (stations, online clocks, the newspaper).
