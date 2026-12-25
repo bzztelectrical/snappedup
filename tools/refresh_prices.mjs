@@ -37,11 +37,16 @@ const UA = { headers: { "User-Agent": "Mozilla/5.0 (price refresh)" } };
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 // 6 Dec: keep a 30-day price history per product so the site can publish genuine daily price drops.
 // 16 Dec: each day's price carries its product ID, so a search key whose top result changes never mixes two products.
+// 25 Dec: cutting titles at 80 characters hid "(Renewed)" at the end, so refurbished listings were not labelled on the site.
+function shortTitle(t) {
+  t = String(t || ""); const s = t.slice(0, 80), R = /\brenewed\b|refurb/i;
+  return R.test(t) && !R.test(s) ? t.slice(0, 69) + " (Renewed)" : s;
+}
 function record(k, j, asin, searched) {
   const day = today();
   const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
   h.push([day, j.price, j.asin || asin]);
-  out[k] = { p: j.price, at: j.at, title: String(j.title || "").slice(0, 80), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined, h: h.slice(-30) };
+  out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined, h: h.slice(-30) };
   ok++;
 }
 // 23 Dec, step 1: every key whose product ID we know, ten IDs per Amazon call (was one call per key, which covered

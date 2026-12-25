@@ -989,3 +989,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Bing: click Submit with JS (button text exactly "Submit"), coordinates miss.
 - 26 Dec preview OK: /boxing-day-price-check-2026/ builds (1,779 products; 40% cost more than their lowest December price on today's prices).
 - NEXT: pyjamas 6.3K, electric scooter 5.1K, lamp 4.8K, wardrobe 4.5K, electric bike 3.2K, hoodie 3.1K, foundation 3.1K, deodorant 3.1K, wellies 2.8K, power tools 2.8K, mascara 2.7K.
+
+## 25 Dec 12:31 pulse
+- Built: best-digital-piano-uk, best-desktop-pc-uk, best-dog-food-uk, best-guitar-uk, best-desk-uk, best-bed-frame-uk. Judge 31 Dec.
+- FIXED: tools/refresh_prices.mjs cut titles at 80 characters, so "(Renewed)" was lost and refurbished listings weren't labelled (Mac mini M4 on two guides). It now keeps the marker; the build labels them. After the next price run, check which cards turned "Renewed only" and fix those guides' wording or swap the product.
+- RULE: no figures worked out by hand from a price (such as £ per kilo) in guides: they don't update.
+- NEXT: sofa 11.3K, cat food 9K, bike 8.2K, pyjamas 6.3K, wallet 5.9K, chest of drawers 5.6K, batteries 5.3K, electric scooter 5.1K, lamp 4.8K, wardrobe 4.5K, toilet roll 4.2K, dining table 3.9K, skateboard 3.9K, necklace 3.8K.

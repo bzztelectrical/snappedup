@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-desktop-pc-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Desktop PCs UK: which to buy and today's prices",
+  "seoTitle": "Best Desktop PCs UK: Top Picks from {{p:B0FWKGHJC8}} (Prices Checked {{checked}})",
+  "description": "The best desktop PCs to buy in the UK, with today's Amazon prices from {{p:B0FWKGHJC8}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the HP OmniDesk Slim ({{p:B0FC2VFWD7}}) is our pick for home and office work. The Beelink Mini S13 is the cheapest here at {{p:B0FWKGHJC8}} and small enough to sit behind a screen. For games, the WIWB with an RTX 3050 is {{p:B0HFNR5N4D}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** HP OmniDesk Slim ({{p:B0FC2VFWD7}}).\n- **Cheapest:** Beelink Mini S13 ({{p:B0FWKGHJC8}}).\n- **Best mini PC:** GEEKOM A5 ({{p:B0GCCZQBMS}}).\n- **Best for Apple users:** Apple Mac mini M6 ({{p:B0HGGLYV4H}}).\n- **Best all-in-one:** HP OmniStudio 24-inch ({{p:B0GBXNL17S}}).\n- **Best cheap gaming PC:** WIWB gaming PC ({{p:B0HFNR5N4D}}).\n\n### How much memory do I need?\n\n8GB is fine for browsing, email and Office. Go for 16GB if you keep lots of tabs open, edit photos or play games.\n\n### Is a mini PC good enough?\n\nFor everyday work, yes. They're quiet, use little power and take up almost no space. They're not made for new games.\n\n### Should I buy a cheap refurbished PC?\n\nCheck the processor first. Microsoft only supports Windows 11 on Intel's 8th generation chips and newer, or AMD Ryzen 2000 and newer, with a few exceptions. Older ones are often sold with it installed anyway, and may miss updates.\n\n### Does it come with a screen?\n\nOnly an all-in-one does. Check if a keyboard and mouse are in the box too.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best monitor](/guides/best-monitor-uk/), [Best keyboard](/guides/best-keyboard-uk/), [Mac mini deals](/guides/mac-mini-deals-uk/), [Best graphics card](/guides/best-graphics-card-uk/).",
+  "deals": [
+    {
+      "name": "HP OmniDesk Slim",
+      "retailer": "Amazon",
+      "price": 489.15,
+      "url": "https://www.amazon.co.uk/dp/B0FC2VFWD7",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Core i5-14400, 8GB memory, 512GB storage. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Beelink Mini S13",
+      "retailer": "Amazon",
+      "price": 279,
+      "url": "https://www.amazon.co.uk/dp/B0FWKGHJC8",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Intel N150, 16GB memory. For web, email and Office. Amazon price refreshed every morning."
+    },
+    {
+      "name": "GEEKOM A5",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0GCCZQBMS",
+      "verdict": "Best mini PC",
+      "verdictLevel": "great",
+      "note": "Ryzen 7 7730U, 16GB memory, 256GB storage. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Mac mini M6",
+      "retailer": "Amazon",
+      "price": 999,
+      "url": "https://www.amazon.co.uk/dp/B0HGGLYV4H",
+      "verdict": "Best for Apple users",
+      "verdictLevel": "good",
+      "note": "16GB memory, 512GB storage. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP OmniStudio 24-inch",
+      "retailer": "Amazon",
+      "price": 629.99,
+      "url": "https://www.amazon.co.uk/dp/B0GBXNL17S",
+      "verdict": "Best all-in-one",
+      "verdictLevel": "good",
+      "note": "The screen is built in. Amazon price refreshed every morning."
+    },
+    {
+      "name": "WIWB gaming PC",
+      "retailer": "Amazon",
+      "price": 729.99,
+      "url": "https://www.amazon.co.uk/dp/B0HFNR5N4D",
+      "verdict": "Best cheap gaming PC",
+      "verdictLevel": "good",
+      "note": "Ryzen 5 5500, RTX 3050, 16GB memory. A small brand, so check the warranty. Amazon price refreshed every morning."
+    }
+  ]
+}
