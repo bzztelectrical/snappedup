@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "slug": "backpack-deals-uk",
   "tags": [
     "deals"
@@ -61,7 +61,7 @@
     {
       "name": "Osprey Daylite Lifestyle Backpack",
       "retailer": "Amazon",
-      "price": 49.49,
+      "price": 49,
       "url": "https://www.amazon.co.uk/dp/B08LP148YT",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -79,7 +79,7 @@
     {
       "name": "Fjallraven Kanken Everyday Travel Backpack Daypack",
       "retailer": "Amazon",
-      "price": 68.49,
+      "price": 63.99,
       "url": "https://www.amazon.co.uk/dp/B07VFCWZ8W",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",

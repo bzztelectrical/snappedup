@@ -1004,3 +1004,22 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - NEXT: electric scooter 5.1K (legal note), lamp 4.8K, wardrobe 4.5K, toilet roll 4.2K, dining table 3.9K, skateboard 3.9K, necklace 3.8K, hoodie 3.1K, foundation 3.1K, deodorant 3.1K; size more first.
 - Google indexing requested 17:01-17:07 on 25 Dec: mattress, camera, keyboard, tv, shampoo (limit free again about 17:10 on 26 Dec). Next: best-digital-piano-uk, best-desktop-pc-uk, best-dog-food-uk, best-sofa-uk, best-guitar-uk.
 - Sized 16:45: perfume 16.6K (covered), curtains 11.3K, blinds 8.4K, aftershave 7.8K (covered), washing machine 6.4K, dishwasher 6.4K, fridge 5.6K, greenhouse 4.9K, garden furniture 4.7K, rug 3.9K, shed 3.8K, shelves 3.2K, freezer 3K, scales 2.5K, tent 2.1K. Ignore radio 214.8K, clock 67.6K, mirror 65.1K (stations, online clocks, the newspaper).
+
+## 25 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing numbers, no autocomplete, no live /api/amz. Every price is from data/amz-prices.json dated 24-25 Dec (asserted in the script).
+- **WINNER FREEZE respected** (overrides routine steps 1 new-family batch, 3 model pages, 4 lander rewrites): landers prices only. model_pages.py refreshed ~185 family pages; no pending family reached 3 priced products tonight (iPhone 17, iMac, Dyson purifier still at 1). No new families added.
+- **New pages (7, tools/new_pages_1225e.py), from last night's tracked gaps that the morning price run has now priced:** best-sunglasses-uk (Ray-Ban Justin £97, Oakley Frogskins £94.87, LINVO £14.99, FANTESI 2-pack £9.99), best-wardrobe-uk (Vida Designs Denver £134.95, fabric £30.99, Blisswood sliding mirror £295.79), best-bbq-uk (Weber Original Kettle Premium £239, Compact £139.88, CosmoGrill gas £299.99, Ninja Woodfire £300 / Pro XL £382.99), best-floor-lamp-uk (arc with remote £47.49, LED £25.99, Govee RGBIC £53.98), best-bean-bag-uk (Bean Bag Bazaar £44.99, icon Kingston £49.99), best-air-bed-uk (iDOO built-in pump £59.99, Intex £33, OlarHike £56.99), best-trampoline-uk (Bestway Xtreme Air £129.99 → indoor WonderJump £49.99; says sizes change price). 24 links from related pages + product-deals-uk. BBQ charcoal/tools left off so the title's "from" price is a real BBQ.
+- **Rejected/left for more products:** hot tub, bookcase, TV unit, bedside table, weight bench (2 fresh products each); adult e-scooters (private ones aren't legal on UK public roads; value brands only).
+- **Tracking:** +47 queries (2,051 queries + 705 ASINs, ~2,756 keys): more for hot tub/bookcase/TV unit/bedside/weight bench, plus lamp, toilet roll, dining table, skateboard, necklace, hoodie, foundation, deodorant, curtains, blinds, greenhouse, garden furniture, rug, shed, shelves, scales, tent, wellies, mascara, power tools. **26 Dec 06:30: build those pages first.**
+- **Build:** 910 posts, check "No errors".
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per visit; these 7 by ChatGPT-User reads in 7 days and landing visits by 1 Jan.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: "is now a good time to buy <X>?" line on seasonal-product guides (BBQ, trampoline, sunglasses, hot tub are cheapest out of season) — a question ChatGPT can't answer without today's price, so a reason to click; (2) Google + AI: a "spring garden prep" hub (BBQ, trampoline, garden furniture, shed, greenhouse) published by mid-Jan, 6-8 weeks ahead of the March search rise; (3) Everywhere else: a Pinterest board for home/bedroom pages (wardrobe, floor lamp, bean bag, chest of drawers, sofa) — Pinterest's strongest category.
+- **BING LIST for the morning run:**
+  - https://snappedupdeals.co.uk/guides/best-sunglasses-uk/
+  - https://snappedupdeals.co.uk/guides/best-wardrobe-uk/
+  - https://snappedupdeals.co.uk/guides/best-bbq-uk/
+  - https://snappedupdeals.co.uk/guides/best-floor-lamp-uk/
+  - https://snappedupdeals.co.uk/guides/best-bean-bag-uk/
+  - https://snappedupdeals.co.uk/guides/best-air-bed-uk/
+  - https://snappedupdeals.co.uk/guides/best-trampoline-uk/
+- **GOOGLE INDEXING:** queue after the 16:31 list (digital piano, desktop PC, dog food, sofa, guitar); then best-wardrobe-uk, best-sunglasses-uk, best-bbq-uk.

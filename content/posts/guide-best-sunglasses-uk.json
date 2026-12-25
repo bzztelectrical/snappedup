@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-sunglasses-uk",
+  "tags": [
+    "fashion"
+  ],
+  "title": "Best Sunglasses UK: which to buy and today's prices",
+  "seoTitle": "Best Sunglasses UK: Top Picks from {{p:B09VPCWQK2}} (Prices Checked {{checked}})",
+  "description": "The best sunglasses to buy in the UK, with today's Amazon prices from {{p:B09VPCWQK2}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): Ray-Ban Justin ({{p:B00ESVZSFO}}) is our pick if you want a brand that lasts. For a cheap pair, LINVO polarised are {{p:B09ZQK2QQS}} and FANTESI cat-eye are {{p:B09VPCWQK2}} for two pairs. Check the label says UV400 or 100% UV protection**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Ray-Ban Justin, black ({{p:B00ESVZSFO}}).\n- **Best cheap polarised:** LINVO polarised retro ({{p:B09ZQK2QQS}}).\n- **Cheapest:** FANTESI cat-eye, 2 pairs ({{p:B09VPCWQK2}}).\n- **Best for sport and driving:** Oakley Frogskins, Prizm Sapphire ({{p:B078WFQBPJ}}).\n\n### Do cheap sunglasses protect your eyes?\n\nThey can. What matters is the UV label: look for UV400, 100% UV protection or the UKCA/CE mark with a filter category. Dark lenses without UV protection are worse than none, because your pupils open wider.\n\n### What does polarised mean?\n\nPolarised lenses cut glare from water, wet roads and car bonnets. They're great for driving and fishing, but can make some phone and car screens hard to read.\n\n### Can I drive in any sunglasses?\n\nFilter categories 0 to 3 are fine for daytime driving. Category 4 lenses are too dark to drive in, and no tinted lenses should be worn at night.\n\n### What size should I buy?\n\nThe first number in the size (such as 54) is the lens width in mm. 50-54mm suits most faces; go bigger for a wider face.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best watch](/guides/best-watch-uk/), [Best wallet](/guides/best-wallet-uk/).",
+  "deals": [
+    {
+      "name": "Ray-Ban Justin, black",
+      "retailer": "Amazon",
+      "price": 97,
+      "url": "https://www.amazon.co.uk/dp/B00ESVZSFO",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Rectangular frame, green lenses, 54mm. Amazon price refreshed every morning."
+    },
+    {
+      "name": "LINVO polarised retro",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B09ZQK2QQS",
+      "verdict": "Best cheap polarised",
+      "verdictLevel": "great",
+      "note": "Unisex, UV400. Amazon price refreshed every morning."
+    },
+    {
+      "name": "FANTESI cat-eye, 2 pairs",
+      "retailer": "Amazon",
+      "price": 9.99,
+      "url": "https://www.amazon.co.uk/dp/B09VPCWQK2",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Women's, polarised, UV400. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Oakley Frogskins, Prizm Sapphire",
+      "retailer": "Amazon",
+      "price": 94.87,
+      "url": "https://www.amazon.co.uk/dp/B078WFQBPJ",
+      "verdict": "Best for sport and driving",
+      "verdictLevel": "good",
+      "note": "Clear frame, 55mm. Amazon price refreshed every morning."
+    }
+  ]
+}

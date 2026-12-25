@@ -1,0 +1,62 @@
+{
+  "type": "guide",
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "slug": "best-bbq-uk",
+  "tags": [
+    "home",
+    "garden"
+  ],
+  "title": "Best BBQs UK: which to buy and today's prices",
+  "seoTitle": "Best BBQs UK: Top Picks from {{p:B0FTZKKJDQ}} (Prices Checked {{checked}})",
+  "description": "The best bBQs to buy in the UK, with today's Amazon prices from {{p:B0FTZKKJDQ}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Weber Original Kettle Premium 57cm ({{p:B0FTZLKL53}}) is our pick for charcoal. The Weber Compact Kettle is the cheapest real Weber here at {{p:B0FTZKKJDQ}}. For gas, the CosmoGrill 6+1 burner is {{p:B07TN7QXR8}}, and the Ninja Woodfire electric grill and smoker is {{p:B0BS753P4H}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Weber Original Kettle Premium, 57cm ({{p:B0FTZLKL53}}).\n- **Best value:** Weber Compact Kettle, 57cm ({{p:B0FTZKKJDQ}}).\n- **Best gas BBQ:** CosmoGrill Pro Deluxe 6+1 gas ({{p:B07TN7QXR8}}).\n- **Best for balconies:** Ninja Woodfire OG701UK ({{p:B0BS753P4H}}).\n- **Bigger Ninja:** Ninja Woodfire Pro XL OG850UK ({{p:B0CJCL25XY}}).\n\n### Charcoal, gas or electric?\n\nCharcoal gives the most flavour and is cheapest to buy. Gas lights in seconds and is easy to control. Electric, like the Ninja Woodfire, suits balconies where flames aren't allowed.\n\n### Is now a good time to buy a BBQ?\n\nWinter prices are often lower than in May and June, when demand peaks. We check these every morning, so you can see if today's price is low.\n\n### How do I cook safely on a BBQ?\n\nCook chicken, sausages and burgers until steaming hot all the way through with no pink inside. Never bring a lit or cooling BBQ indoors or into a tent: it gives off carbon monoxide.\n\n### Is the gas bottle included?\n\nUsually not. Most UK gas BBQs use propane or patio gas; check which regulator yours needs.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Ninja Woodfire deals](/guides/ninja-woodfire-deals-uk/), [Gifts for gardeners](/guides/gifts-for-gardeners-uk/).",
+  "deals": [
+    {
+      "name": "Weber Original Kettle Premium, 57cm",
+      "retailer": "Amazon",
+      "price": 239,
+      "url": "https://www.amazon.co.uk/dp/B0FTZLKL53",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Charcoal, ash catcher, wheels. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Weber Compact Kettle, 57cm",
+      "retailer": "Amazon",
+      "price": 139.88,
+      "url": "https://www.amazon.co.uk/dp/B0FTZKKJDQ",
+      "verdict": "Best value",
+      "verdictLevel": "great",
+      "note": "Charcoal. Amazon price refreshed every morning."
+    },
+    {
+      "name": "CosmoGrill Pro Deluxe 6+1 gas",
+      "retailer": "Amazon",
+      "price": 299.99,
+      "url": "https://www.amazon.co.uk/dp/B07TN7QXR8",
+      "verdict": "Best gas BBQ",
+      "verdictLevel": "good",
+      "note": "Six burners plus a side burner, cover included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Woodfire OG701UK",
+      "retailer": "Amazon",
+      "price": 300,
+      "url": "https://www.amazon.co.uk/dp/B0BS753P4H",
+      "verdict": "Best for balconies",
+      "verdictLevel": "great",
+      "note": "Electric grill and smoker using wood pellets for flavour. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Woodfire Pro XL OG850UK",
+      "retailer": "Amazon",
+      "price": 382.99,
+      "url": "https://www.amazon.co.uk/dp/B0CJCL25XY",
+      "verdict": "Bigger Ninja",
+      "verdictLevel": "good",
+      "note": "Built-in thermometer. Amazon price refreshed every morning."
+    }
+  ]
+}
