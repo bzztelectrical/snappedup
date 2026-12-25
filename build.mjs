@@ -435,6 +435,7 @@ ${topBanner}
     <nav>
       <a href="/deals/">Daily deals</a>
 ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK)).map((h) => `      <a href="/${h.slug}/">${esc(h.navLabel || h.title)}</a>`).join("\n")}
+${todayUK >= "2026-12-25" && todayUK <= "2027-01-31" ? (todayUK <= "2027-01-02" ? `      <a href="/guides/amazon-boxing-day-sale-2026/">Boxing Day</a>` : `      <a href="/guides/january-sales-2027-uk/">January sales</a>`) : ""}
       <a href="/guides/">Guides</a>
       <a href="/amazon-price-checker/">Price checker</a>
       <a href="/prices/">Price tracker</a>
