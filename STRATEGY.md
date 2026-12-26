@@ -1,5 +1,12 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## CLOUDFLARE LIMITS (26 Dec 2026)
+
+- Owner moved to Workers Paid on 26 Dec: 10M requests a month included (was 100,000 a day; we had 95,827 in 24h). Mostly crawlers, not people.
+- `static/_routes.json` lets icons, images and the stylesheet skip the middleware, so they don't use the allowance. Don't add pages or /api/ to its exclude list.
+- **Pages builds are a separate limit: 500 a month on Free, and the docs don't say Workers Paid raises it.** December had 376 commits by 26 Dec. Start the message of any commit that only changes notes (.md files) with `[CF-Pages-Skip]`, and push site changes in one go per run.
+- Meta's crawlers read /guides/christmas-returns-2026-uk/ about 13,000 times in 24h on 26 Dec. Not people. Keep that page right and watch /src/meta-ai/.
+
 ## NOT ONLY CHATGPT (owner, 26 Dec 13:25: "Remember not to only focus on ChatGPT we need all other Ais and Google to be improving too")
 PRIORITY (owner, 26 Dec 13:38: "obviously ChatGPT is the priority but we shouldn't neglect the others"): 1) ChatGPT first: protect and grow it, fix its landing pages before anything else. 2) Bing + Copilot, then Perplexity, Claude and DuckDuckGo. 3) Google: links and crawl focus, a slow build. Never skip 2 and 3; never let them delay a ChatGPT fix.
 EVERY pulse and review does and reports all three lines, with a number each: ChatGPT | Bing + Copilot + Perplexity + Claude + DuckDuckGo | Google. At least one action per check must be for a non-ChatGPT source.
