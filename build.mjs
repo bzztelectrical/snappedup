@@ -600,6 +600,8 @@ for (const p of posts) {
       n++;
     }
   }
+  // 26 Dec: Currys, Argos, Boots and Very were rewritten for January but kept their 16 Dec 'archived' flag, so they stayed noindex. A page updated after it was archived is live again.
+  for (const p of posts) if (typeof p.archived === "string" && (p.updated || "") > p.archived) { console.log("un-archived (updated since):", p.slug); delete p.archived; }
   // Leak fix 16 Dec: a price we could not re-check is dated on the card, not left looking current (older than 5 days).
   const old5 = new Date(Date.now() - 5 * 864e5).toISOString().slice(0, 10);
   for (const p of posts) if (p.type === "guide") for (const d of p.deals || []) {

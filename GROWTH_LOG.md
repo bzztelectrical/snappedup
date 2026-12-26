@@ -1080,3 +1080,13 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/best-skateboard-uk/
   - https://snappedupdeals.co.uk/guides/best-bathroom-scales-uk/
 - **GOOGLE INDEXING:** after the 16:31 list (january-sales-2027-uk, john-lewis-january-sale-2027-uk, currys, apple-watch-ultra-4, best-sofa); then best-tv-unit-uk, best-weight-bench-uk.
+
+## 26 Dec 21:31 pulse
+- **371 ChatGPT visits by 21:30** (369 on 16 Dec, the previous best since source tracking began). Part of it is Boxing Day demand: judge on 27-29 Dec.
+- **FOUND: Currys, Argos, Boots and Very were noindex.** They were archived on 16 Dec and rewritten for January on 26 Dec, but the "archived" flag stayed, so Bing/Google/Copilot were told to drop them (Google refused the Currys request, which is how it showed up). Flag removed; build now un-archives any page updated after its archive date. Bing's biggest query is "currys black friday deals 2026" (39 impressions). CHECK 27 Dec: Bing URL inspection for the four.
+- **FIXED stale landers:** meta-quest-3s said "£286.99, the lowest we've tracked, fair time to buy" while Amazon was £319 (now says it was cheaper before Christmas); playstation-portal (7 Dec text), dyson-airwrap (Christmas Eve text), air-fryer-deals and ninja air fryers (6 Dec text), treadmill-deals (3 Nov prices), boxing-day-vacuum and Very (Shark Stratos went back to £389).
+- **January wording:** tools/january_wording_1226.py: "Will it be cheaper on Boxing Day?" → January sales on ~150 guides, price pages no longer say "wait for the Boxing Day sale", Christmas-present advice removed from product guides. black-friday-2026-live-deals-uk is now "Best deals UK today" (14 products at their lowest December price).
+- **BUILT:** new-year-fitness-deals-uk, best-yoga-mat-uk. Judge 2 Jan.
+- **Bing 31 sent (then the 4 un-hidden pages); Google 4:** january-sales, john-lewis, apple-watch-ultra-4, new-year-fitness (+ Currys retry). Next for Google: best-sofa-uk, best-tv-unit-uk, best-weight-bench-uk, black-friday-2026-live-deals-uk, argos-black-friday-2026.
+- **STILL STALE, for 06:30:** guides with "checked Sunday 6 December"-style dates in the intro; shark-black-friday (upright price), hard-coded £ figures in dyson-black-friday and lego intros; "See also" lists still full of Boxing Day links (fine until 1 Jan).
+- Cloudflare's dashboard was timing out 21:32-21:47; reload after a few minutes, it isn't a sign-out.
