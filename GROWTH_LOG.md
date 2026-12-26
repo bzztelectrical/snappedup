@@ -1040,3 +1040,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - ACCELERATION MOVE 5: event pages carry genuine-cut cards (today's price below the lowest 1-24 Dec price). Judge 28 Dec by Amazon clicks per ChatGPT visit (0.74 on 25 Dec) and page views of the Boxing Day guides.
 - PITCH (27 Dec): the 40-product Black Friday comparison is down to 28 products with a price dated today, too thin to headline. Use the price check instead: 1,753 products, 2% at least 3% cheaper than their December low, 41% dearer. Re-run on 27 Dec prices first.
 - ChatGPT-User had 7 failed reads in 24h: find the paths at 12:31.
+
+## 26 Dec 12:31 pulse
+- 197 ChatGPT visits by 12:30 (23 on each of the last two days). Landers are Apple (Watch, iPad, AirPods), laptops, Quest 3S: product deal pages again.
+- The 7 failed "ChatGPT" reads were a scanner asking for /.env, /.aws/credentials and similar under ChatGPT's name; all got 404. Nothing exposed, nothing to fix.
+- FIXED: top picks box and card lists now put prices checked today or yesterday first; the "Prices re-checked" line no longer shows over an old price.
+- UPDATED: ps5-stock-uk (ChatGPT's 5th most-read page, 3 days old), apple-watch-deals-uk, apple-watch-series-11, boxing-day-apple (Ultra 4 genuine cut added), boxing-day-sales title now leads with "Best Boxing Day Sales" (Google Trends 20K+, +1,000%).
+- BUILT: apple-watch-ultra-4-deals-uk, boxing-day-garmin, -phone, -samsung, -gaming, -hair. Judge 28 Dec (page views and Amazon clicks per visit).
+- ChatGPT also reads: homepage (most), pokemon-tcg, clickeez keyboard price page, ipad-deals, pokemon ETB, boxing-day-sales, fitbit, brand/ring. Check Inspire 3 / Versa 4 prices on fitbit-deals (22 and 8 Dec).

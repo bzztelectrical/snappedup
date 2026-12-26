@@ -1,0 +1,80 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "boxing-day-gaming-deals-uk",
+  "tags": [
+    "deals",
+    "boxing-day"
+  ],
+  "title": "Boxing Day gaming deals UK 2026: controllers, headsets and games",
+  "seoTitle": "Boxing Day Gaming Deals UK 2026: PS5, Xbox & Switch 2 (Checked {{checked}})",
+  "description": "Boxing Day gaming deals on Amazon UK: today's PS5, Xbox and Nintendo Switch 2 prices, checked against the rest of December.",
+  "intro": "**Short answer (checked {{checked}}): the best gaming deals we've found are the DualSense Edge at {{p:B0HL8TWPPR}}, the Switch 2 Pro Controller at {{p:B0F3JR79YY}} and the Xbox Wireless Controller at {{p:B0F2NC69KK}}. A Nintendo Switch 2 console is {{p:B0HPFMF49X}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best PS5 deal:** PlayStation DualSense Edge controller ({{p:B0HL8TWPPR}}).\n- **Best Switch 2 deal:** Nintendo Switch 2 Pro Controller ({{p:B0F3JR79YY}}).\n- **Best Xbox deal:** Xbox Wireless Controller, Carbon Black ({{p:B0F2NC69KK}}).\n- **Best headset deal:** SteelSeries Arctis Nova 7 Wireless Gen 2 ({{p:B0FS7JXWJG}}).\n- **Best family game:** Super Mario Party Jamboree, Switch 2 Edition ({{p:B0F3NKCYC4}}).\n- **The console:** Nintendo Switch 2 console ({{p:B0HPFMF49X}}).\n- **For VR:** Meta Quest 3S 128GB ({{p:B09MJRCXHN}}).\n\n### How do you know these are real deals?\n\nWe record Amazon's price for each product every day and compare today's with the rest of December. We ignore the 'was' price. You can look up any other product in our [price checker](/amazon-price-checker/).\n\n### Is the PS5 in stock?\n\nIt keeps selling out within minutes. See our [PS5 stock page](/guides/ps5-stock-uk/) for the latest.\n\n### Do Switch 1 games work on Switch 2?\n\nMost do. Nintendo's website lists the few with problems.\n\nSee also: [Amazon Boxing Day deals](/guides/amazon-boxing-day-sale-2026/), [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/).",
+  "deals": [
+    {
+      "name": "PlayStation DualSense Edge controller",
+      "retailer": "Amazon",
+      "price": 169.99,
+      "url": "https://www.amazon.co.uk/dp/B0HL8TWPPR",
+      "verdict": "Best PS5 deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £199.99. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nintendo Switch 2 Pro Controller",
+      "retailer": "Amazon",
+      "price": 54.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3JR79YY",
+      "verdict": "Best Switch 2 deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £63. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Xbox Wireless Controller, Carbon Black",
+      "retailer": "Amazon",
+      "price": 44.97,
+      "url": "https://www.amazon.co.uk/dp/B0F2NC69KK",
+      "verdict": "Best Xbox deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £49.99. Also works on PC and phones. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SteelSeries Arctis Nova 7 Wireless Gen 2",
+      "retailer": "Amazon",
+      "price": 109.98,
+      "url": "https://www.amazon.co.uk/dp/B0FS7JXWJG",
+      "verdict": "Best headset deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £129. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Super Mario Party Jamboree, Switch 2 Edition",
+      "retailer": "Amazon",
+      "price": 49.95,
+      "url": "https://www.amazon.co.uk/dp/B0F3NKCYC4",
+      "verdict": "Best family game",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £54.99. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nintendo Switch 2 console",
+      "retailer": "Amazon",
+      "price": 389.99,
+      "url": "https://www.amazon.co.uk/dp/B0HPFMF49X",
+      "verdict": "The console",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Meta Quest 3S 128GB",
+      "retailer": "Amazon",
+      "price": 319,
+      "url": "https://www.amazon.co.uk/dp/B09MJRCXHN",
+      "verdict": "For VR",
+      "verdictLevel": "good",
+      "note": "Our December checks: £286.99 to £319. It was cheaper earlier in December, so wait if you can. Amazon price refreshed every morning."
+    }
+  ]
+}
