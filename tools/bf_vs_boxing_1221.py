@@ -23,7 +23,7 @@ for day, h in sorted(commits.items()):
 rows = []
 for a, b in bf.items():
     v = BY.get(a)
-    if not v or v["at"][:10] < "2026-12-20" or re.search(r"renewed|refurb|\bcase\b|cover", v["title"], re.I): continue
+    if not v or v["at"][:10] < "2026-12-26" or re.search(r"renewed|refurb|\bcase\b|cover", v["title"], re.I): continue
     if not 0.5 < v["p"] / b < 2: continue
     rows.append((a, re.split(r"\s[|–-]\s|, (?=[A-Z0-9])", v["title"])[0][:60], b, v["p"]))
 rows.sort(key=lambda r: r[3] / r[2])
@@ -33,13 +33,13 @@ avg_up = round(100 * sum(r[3] / r[2] - 1 for r in dr) / len(dr)) if dr else 0
 print(n, len(ch), same, len(dr), avg_up)
 tbl = "| Product | Black Friday week | Today (checked {{checked}}) | Change |\n|---|---|---|---|\n" + "\n".join(
     f"| [{nm}](https://www.amazon.co.uk/dp/{a}) | £{b:,.2f} | {P(a)} | {'−' if p < b - 0.005 else '+' if p > b + 0.005 else ''}{'same' if abs(p - b) <= 0.005 else f'£{abs(p - b):,.2f}'} |" for a, nm, b, p in rows)
-short = (f"not so far. Of {n} Amazon UK products we listed during Black Friday week, {len(ch)} ({pct(len(ch))}%) are cheaper today, {same} ({pct(same)}%) are the same price and "
-         f"{len(dr)} ({pct(len(dr))}%) cost more, on average {avg_up}% more. If something on your list is back at or below its Black Friday price, that's a real deal; otherwise Boxing Day (26 Dec) is when to check again")
+short = (f"usually not. Of {n} Amazon UK products we listed during Black Friday week, {len(ch)} ({pct(len(ch))}%) are cheaper today, {same} ({pct(same)}%) are the same price and "
+         f"{len(dr)} ({pct(len(dr))}%) cost more, on average {avg_up}% more. If something on your list is back at or below its Black Friday price, that's a real deal")
 picks = [(nm, a, "Cheaper than Black Friday" if p < b - 0.005 else "Same as Black Friday", "great" if p < b - 0.005 else "good", f"We listed it at £{b:,.2f} in Black Friday week.") for a, nm, b, p in rows if p <= b + 0.005][:8]
-faqs = [("Is Boxing Day cheaper than Black Friday?", f"Usually not for the same product. In our data {pct(len(dr))}% of products cost more on 21 December than in Black Friday week and only {pct(len(ch))}% were cheaper. Boxing Day sales tend to repeat Black Friday prices on some items (often Amazon's own devices and big brands) rather than beat them. We'll update this page with Boxing Day prices on 26-27 December."),
+faqs = [("Is Boxing Day cheaper than Black Friday?", f"Usually not for the same product. In our data {pct(len(dr))}% of products cost more on 26 December than in Black Friday week and only {pct(len(ch))}% were cheaper. Boxing Day sales tend to repeat Black Friday prices on some items (often Amazon's own devices and big brands) rather than beat them."),
         ("Is the Amazon Boxing Day sale better than Black Friday?", "Amazon's Boxing Day sale is smaller than its Black Friday event: fewer Lightning-style deals and more clearance of Christmas stock. The best approach is to compare today's price with the Black Friday price, which is what the table on this page does."),
         ("Are the January sales better than Black Friday?", "For tech and toys, rarely: January sales mostly clear Christmas stock and winter clothing. Toys that went up before Christmas (LEGO, Yoto, Magna-Tiles in our data) often drop back in January."),
-        ("When does the Amazon Boxing Day sale start?", "Amazon UK's Boxing Day deals usually go live on 26 December, sometimes from Christmas Day evening. See our [Amazon Boxing Day sale 2026](/guides/amazon-boxing-day-sale-2026/) guide."),
+        ("When does the Amazon Boxing Day sale start?", "Prices on some products had dropped by the morning of 26 December. See the real cuts in our [Amazon Boxing Day sale 2026](/guides/amazon-boxing-day-sale-2026/) guide."),
         ("How did you work this out?", f"We took the Amazon UK price we listed for each product in our guides during Black Friday week (26 November to 1 December 2026; the lowest if it changed that week) and compared it with the price from our daily Amazon check today. {n} products had both; phone and earbud cases were left out. More in our [price change study](/guides/amazon-christmas-price-changes-2026-study/).")]
 page("boxing-day-vs-black-friday-prices-uk", "Boxing Day vs Black Friday 2026: is Boxing Day cheaper? (Amazon UK price data)",
      "Boxing Day vs Black Friday 2026 UK: Is It Cheaper? Our Amazon Price Data (Checked {{checked}})",
@@ -49,6 +49,6 @@ page("boxing-day-vs-black-friday-prices-uk", "Boxing Day vs Black Friday 2026: i
      ("deals", "boxing-day"))
 p = json.load(open("content/posts/guide-boxing-day-vs-black-friday-prices-uk.json"))
 p["body"] = f"## Black Friday price vs today: all {n} products\n\n{tbl}\n\n" + p["body"]
-p["date"] = p["updated"] = "2026-12-21"
+p["date"] = "2026-12-21"; p["updated"] = "2026-12-26"
 json.dump(p, open("content/posts/guide-boxing-day-vs-black-friday-prices-uk.json", "w"), indent=2, ensure_ascii=False)
 print(NEW)

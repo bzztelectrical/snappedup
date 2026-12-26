@@ -352,6 +352,8 @@ const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h
 // 23 Dec (owner: "all time low… fix this now"): buying intent shifts from physical gifts to delivery-by-Christmas and instant gifts.
 const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="lastmin"><strong>Need it for Christmas?</strong> Prime members can often still get one-day delivery: check the delivery date on Amazon before you order. <span class="lm-links">Too late for delivery? <a href="/guides/digital-christmas-gifts-uk/">Digital gifts that arrive instantly →</a> · <a href="/guides/gift-cards-christmas-uk/">Gift cards →</a> · <a class="lm-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank">Prime free trial for faster delivery →</a></span></aside>`;
 // 25 Dec: from Christmas morning people have gift cards to spend, so the strip helps with that instead (to 6 January).
+// 26 Dec: nothing linked to the Boxing Day price check page.
+const BDPC_STRIP = `<aside class="lastmin"><strong>Is that deal real?</strong> <a href="/boxing-day-price-check-2026/">We compared today's Amazon prices with December's →</a></aside>`;
 const giftCardStrip = `<aside class="lastmin"><strong>Got an Amazon gift card for Christmas?</strong> <a href="/guides/how-to-redeem-amazon-gift-card-uk/">Add it to your account →</a> <span class="lm-links">What to buy with <a href="/guides/what-to-buy-with-25-amazon-gift-card-uk/">£25 →</a> · <a href="/guides/what-to-buy-with-50-amazon-gift-card-uk/">£50 →</a> · <a href="/guides/what-to-buy-with-100-amazon-gift-card-uk/">£100 →</a> · <a href="/amazon-price-checker/">Is it a good price? Check first →</a></span></aside>`;
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
 
@@ -465,7 +467,7 @@ ${NO_SIGNUP.includes(pathname) ? "" : signupBox("foot")}
   <div class="wrap">
     <p class="foot-brand">Snapped Up</p>
     <p>${esc(site.tagline)}</p>
-    <p class="foot-links foot-popular">Popular: ${XMAS ? "" : `<a href="/guides/what-to-buy-with-amazon-gift-card-uk/">Spend an Amazon gift card</a> · <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales</a> · <a href="/guides/january-sales-2027-uk/">January sales</a> · <a href="/guides/cheapest-way-to-keep-warm-uk/">Keep warm for less</a> · `}<a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a> · <a href="/brands/">Deals by brand</a> · <a href="/guides/product-deals-uk/">Product deals A–Z</a></p>
+    <p class="foot-links foot-popular">Popular: ${XMAS ? "" : `<a href="/guides/what-to-buy-with-amazon-gift-card-uk/">Spend an Amazon gift card</a> · <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales</a> · ${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" ? `<a href="/boxing-day-price-check-2026/">Boxing Day price check</a> · ` : ""} <a href="/guides/january-sales-2027-uk/">January sales</a> · <a href="/guides/cheapest-way-to-keep-warm-uk/">Keep warm for less</a> · `}<a href="/guides/christmas-gifts-by-age-uk/">Gifts by age</a> · <a href="/guides/last-minute-christmas-gifts-uk/">Last-minute gifts</a> · <a href="/guides/christmas-gifts-for-women-2026/">For her</a> · <a href="/guides/christmas-gifts-for-men-2026/">For him</a> · <a href="/guides/secret-santa-gifts-under-10/">Secret Santa</a> · <a href="/guides/stocking-fillers-for-kids/">Stocking fillers</a> · <a href="/amazon-price-drops-today/">Price drops</a> · <a href="/prices/">Price tracker</a> · <a href="/brands/">Deals by brand</a> · <a href="/guides/product-deals-uk/">Product deals A–Z</a></p>
     <p class="foot-links"><a href="/disclosure/">Affiliate disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
     <p class="small">As an Amazon Associate, Snapped Up earns from qualifying purchases. Prices and availability change quickly, so always check the retailer's page before you buy.</p>
   </div>
@@ -807,7 +809,7 @@ for (const p of posts) {
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${compareBox(p)}
-  ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}
+  ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}

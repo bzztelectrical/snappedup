@@ -1,124 +1,126 @@
 {
   "type": "guide",
   "date": "2026-11-28",
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "slug": "amazon-boxing-day-sale-2026",
-  "title": "Amazon Boxing Day sale 2026: dates, what to expect and prices to beat",
-  "seoTitle": "Amazon Boxing Day Sale 2026 UK: Start Date, Prime & Prices to Watch",
-  "description": "When does the Amazon Boxing Day sale 2026 start? Most likely the morning of Saturday 26 December. Do you need Prime, what was discounted last year, and Amazon's prices today to compare against.",
+  "title": "Amazon Boxing Day sale 2026: the real deals today",
+  "seoTitle": "Amazon Boxing Day Sale 2026 UK: Real Deals Today (Checked {{checked}})",
+  "description": "Amazon Boxing Day deals that are really cheaper: today's UK prices below the lowest we saw in December, checked every morning, and what to skip.",
   "tags": [
     "boxing-day",
     "sales",
     "amazon"
   ],
-  "intro": "**Amazon's Boxing Day sale 2026 is most likely to start on the morning of Saturday 26 December, as it did last year, and run into the New Year.** Amazon hasn't announced its plans yet; it usually confirms December events only a few days ahead, and we'll update this page when it does.\n\nLast year most Boxing Day prices matched Black Friday rather than beat it. The cards below are Amazon's prices today ({{checked}}), re-checked every morning, so on 26 December you can see at a glance whether the 'deal' is really lower: the LEGO Classic Brick Box is {{d:0}}, the Fire TV Stick 4K {{d:1}} and AirPods Pro 3 {{d:9}} today. For other shops, see our [Boxing Day sales 2026 guide](/guides/boxing-day-sales-2026-uk/).",
+  "intro": "**Short answer (checked {{checked}}): some Boxing Day prices on Amazon UK are real cuts, but most aren't. The best we've found: the DREAME L50 Ultra AE robot vacuum at {{p:B0GT1X2B1P}}, the Samsung 50-inch QN80H TV at {{p:B0GYZPLTHG}} and the Remington ONE hair dryer at {{p:B0CM6D3BCZ}}. Each was below the lowest price we saw from 1 to 24 December.**\n\nOn the morning of 26 December we compared 1,753 Amazon products with their own December prices. Only 2% were clearly cheaper, and 41% cost more than their December low. See every one in our [Boxing Day price check](/boxing-day-price-check-2026/).",
   "deals": [
     {
-      "name": "LEGO Classic Large Creative Brick Box",
+      "name": "DREAME L50 Ultra AE robot vacuum and mop",
       "retailer": "Amazon",
-      "price": 32.99,
-      "was": 44.99,
-      "url": "https://www.amazon.co.uk/s?k=LEGO+Classic+Large+Creative+Brick+Box",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £32.99, up from £28.99 when we last checked, so wait for a drop unless you need it for Christmas. £28.99 at Amazon (TechRadar UK Amazon live blog, 27 November). Lego is usually cheaper now than after Christmas, when the popular sets are picked over."
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0GT1X2B1P",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £549. Amazon price refreshed every morning."
     },
     {
-      "name": "Amazon Fire TV Stick 4K",
+      "name": "Samsung 50-inch QN80H Neo QLED TV",
       "retailer": "Amazon",
-      "price": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Amazon+Fire+TV+Stick+4K",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £31.99 when we last checked, so wait for a drop unless you need it for Christmas. £31.99 at Amazon (TechRadar UK Amazon live blog, 27 November). Fire TV sticks were cut again last Boxing Day, so this is one where Boxing Day may match Black Friday."
+      "price": 639,
+      "url": "https://www.amazon.co.uk/dp/B0GYZPLTHG",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £649. Amazon price refreshed every morning."
     },
     {
-      "name": "Ring Battery Video Doorbell 2K",
+      "name": "Sage Barista Touch Impress coffee machine",
       "retailer": "Amazon",
-      "price": 79.99,
-      "url": "https://www.amazon.co.uk/s?k=Ring+Battery+Video+Doorbell+2K",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £79.99, up from £39.99 when we last checked, so wait for a drop unless you need it for Christmas. Half price at £39.99 (TechRadar UK live blog, 27 November). Last year one Boxing Day preview had a Ring doorbell dearer than earlier in December, so don't wait for this one."
+      "price": 784.99,
+      "url": "https://www.amazon.co.uk/dp/B0DZ2YSZ7M",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £991.67. Amazon price refreshed every morning."
     },
     {
-      "name": "KitchenAid Mini Food Chopper (3.5 cup)",
+      "name": "Remington ONE Dry and Style hair dryer",
       "retailer": "Amazon",
-      "price": 61.95,
-      "was": 89,
-      "url": "https://www.amazon.co.uk/s?k=KitchenAid+Mini+Food+Chopper",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £61.95, up from £49.00 when we last checked, so wait for a drop unless you need it for Christmas. £49 at Amazon (TechRadar UK live blog, 27 November), matching its lowest price."
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0CM6D3BCZ",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £66. Amazon price refreshed every morning."
     },
     {
-      "name": "Apple AirTag (2nd generation), 4-pack",
+      "name": "Samsung Galaxy Buds4 Pro",
       "retailer": "Amazon",
-      "price": 74.0,
-      "was": 99,
-      "url": "https://www.amazon.co.uk/s?k=Apple+AirTag+2nd+generation+4+pack",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £74.00, up from £71.78 when we last checked, so wait for a drop unless you need it for Christmas. £71.78 for four at Amazon (T3, 28 November), under £18 each. Handy for suitcases if you travel over Christmas."
+      "price": 136,
+      "url": "https://www.amazon.co.uk/dp/B0G58R6868",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £139. Amazon price refreshed every morning."
     },
     {
-      "name": "Ninja Crispi Portable Glass Air Fryer",
+      "name": "dreame H14 wet and dry vacuum",
       "retailer": "Amazon",
-      "price": 99,
-      "was": 149.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Crispi",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£99 at Amazon (TechRadar, 27 November). Last Boxing Day the Ninja Double Stack XL was simply back at its Black Friday price."
+      "price": 455.18,
+      "url": "https://www.amazon.co.uk/dp/B0D3RM9PGF",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £541.89. Amazon price refreshed every morning."
     },
     {
-      "name": "Ninja Foodi Dual Zone 7.6L Air Fryer (AF300UK)",
+      "name": "Nextbase 322GW front and rear dash cam",
       "retailer": "Amazon",
-      "price": 194.89,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+AF300UK",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £194.89, up from £120.00 when we last checked, so wait for a drop unless you need it for Christmas. About £120 at Amazon, the cheapest Black Friday price Which? could find (28 November). This is the price to beat on Boxing Day."
+      "price": 160.65,
+      "url": "https://www.amazon.co.uk/dp/B07ZJHK5BM",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £189. Amazon price refreshed every morning."
     },
     {
-      "name": "ghd Helios Hair Dryer",
+      "name": "Optimum Nutrition Gold Standard whey, 900g",
       "retailer": "Amazon",
-      "price": 125,
-      "was": 189,
-      "url": "https://www.amazon.co.uk/s?k=ghd+Helios+hair+dryer",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£125 at Amazon, £64 off (Woman & Home, updated 28 November). Beauty was one of the big Boxing Day categories last year, but this is already a strong price."
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B000GISTZ4",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £45.12. Amazon price refreshed every morning."
     },
     {
-      "name": "Amazon Kindle Colorsoft",
+      "name": "Xbox Wireless Headset",
       "retailer": "Amazon",
-      "price": 259.99,
-      "url": "https://www.amazon.co.uk/s?k=Kindle+Colorsoft",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £259.99, up from £144.99 when we last checked, so wait for a drop unless you need it for Christmas. £144.99 at Amazon (TechRadar UK Amazon live blog, 27 November), £115 off. Kindles were in last year's Boxing Day sale too, but this is a big cut on the colour model."
+      "price": 94.99,
+      "url": "https://www.amazon.co.uk/dp/B0DGQWNTJT",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £99. Amazon price refreshed every morning."
     },
     {
-      "name": "Apple AirPods Pro 3",
+      "name": "nutribullet 600 Series",
       "retailer": "Amazon",
-      "price": 189.0,
-      "was": 219,
-      "url": "https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+3",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £189.00, up from £155.98 when we last checked, so wait for a drop unless you need it for Christmas. A record-low £155.98 at Amazon (TechRadar UK and T3, 27 November). Last year's AirPods Pro 2 were still at their Black Friday price going into Boxing Day, so there's little to gain by waiting."
+      "price": 54,
+      "url": "https://www.amazon.co.uk/dp/B01N27W15O",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £54.99. Amazon price refreshed every morning."
     },
     {
-      "name": "Dyson V8 Cordless Vacuum",
+      "name": "Le Creuset 20cm round casserole",
       "retailer": "Amazon",
-      "price": 289.14,
-      "was": 329.99,
-      "url": "https://www.amazon.co.uk/s?k=Dyson+V8",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £289.14, up from £199.99 when we last checked, so wait for a drop unless you need it for Christmas. £199.99 at Amazon (TechRadar Dyson deals, 28 November). Vacuums from Dyson, Shark and Vax were discounted last Boxing Day, so this is the figure to compare against."
+      "price": 160.3,
+      "url": "https://www.amazon.co.uk/dp/B00YUYWGL8",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £179.68. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Monopoly with storage tray",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B0DMW6778N",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £15.99. Amazon price refreshed every morning."
     }
   ],
-  "body": "## When is the Amazon Boxing Day sale 2026?\n\nBoxing Day 2026 is on **Saturday 26 December**, and the bank holiday moves to Monday 28 December. Last year Amazon UK's Boxing Day deals were live on the morning of 26 December 2025 (TechRadar, 26 December 2025). Amazon didn't give an official end date: some deals ended that day, and many ran into the New Year.\n\nWe'll update this page as soon as Amazon announces anything. Amazon usually confirms its December events only a few days ahead.\n\n## Do you need Prime for Amazon's Boxing Day sale?\n\nMostly no. Last year's Boxing Day deals were generally open to everyone, though some deals may be Prime-only. Prime does get you free delivery, which matters on low-priced items. If you don't have it, a [Prime free trial](https://www.amazon.co.uk/amazonprime) is free for 30 days and can be cancelled before it renews. Our [Prime free trial guide](/guides/amazon-prime-free-trial-black-friday-2026/) explains how to time it.\n\n## What was in Amazon's Boxing Day sale last year?\n\nIn 2025 TechRadar's Amazon UK Boxing Day roundup covered kitchen appliances (Shark, Ninja, Philips), beauty and electric toothbrushes (Gillette, Oral-B), vacuums (Dyson, Shark, Vax), TVs, laptops, Kindles and tablets, headphones, smart home (Ring, Blink, Echo), Fire TV sticks, toys, games and fashion. Expect a similar mix this year, plus Amazon's own devices.\n\n## Is Boxing Day cheaper than Black Friday on Amazon?\n\nUsually not by much. Last year:\n\n- Some prices simply **returned to Black Friday levels**. The Ninja Double Stack XL was back to its Black Friday price, and AirPods Pro 2 were still at their Black Friday price.\n- A few items hit **record lows**, mostly Amazon devices and older models being cleared.\n- Some were **dearer than earlier in December**. One Boxing Day preview listed a Ring doorbell at £49.99 that had been £39.99 earlier that month.\n\nThe pattern: popular gifts (AirPods, Lego, Ring, Kindles) rarely get cheaper after Christmas, because demand has already peaked and stock is lower. Clearance lines, fashion, last year's TVs and laptops, and Christmas leftovers are where Boxing Day tends to win. Our own data says the same so far: of 33 Amazon products we listed in Black Friday week, 58% cost more on 21 December and only 24% were cheaper ([full table](/guides/boxing-day-vs-black-friday-prices-uk/)).\n\n## Buy now or wait for Boxing Day?\n\n- **Buy now** if it's a Christmas present, if it's at or near the prices above, or if it's one of this year's most popular gifts. Waiting risks it selling out or the price going back up in December.\n- **Wait** for clothes, shoes, homeware and big-ticket items like TVs and laptops that aren't needed before Christmas. These often see deeper cuts in the Boxing Day and January sales.\n\nA useful habit: note today's price from the cards on this page, then check again on 26 December. If Boxing Day turns out lower, check the returns window on your order: Amazon usually extends returns for items bought in the run-up to Christmas, but confirm the date on your order page.\n\n## Got Christmas money for books?\n\n{{until:2026-12-17|If you want Audible, Amazon's current offer (£0.99 a month for three months for eligible members) ends on 17 December, before Boxing Day.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) has the details. Kindle readers can also try [Kindle Unlimited](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) free.\n\n## FAQs\n\n### Will Amazon have a Boxing Day sale in 2026?\n\nAlmost certainly: Amazon UK has run Boxing Day deals every year, starting on the morning of 26 December and running into early January. It hadn't announced 2026 details by 21 December; this page updates when it does.\n\n### Does Amazon do Boxing Day sales?\n\nYes. Amazon UK's Boxing Day deals are open to everyone (Prime isn't needed for most of them) and usually include its own devices (Echo, Kindle, Fire TV) plus big brands. Many prices match Black Friday rather than beat it, so compare with the price on each card above.\n\n### When does the Amazon Boxing Day sale start in 2026?\n\nAmazon hasn't confirmed it. Last year the deals were live on Boxing Day morning (26 December), so expect the same on Saturday 26 December 2026.\n\n### How long does the Amazon Boxing Day sale last?\n\nThere's no fixed end date. In 2025 some deals lasted a single day, while others carried on into January alongside the New Year sales.\n\n### Is the Amazon Boxing Day sale better than Black Friday?\n\nRarely for popular gifts. Most prices last year matched Black Friday rather than beat it. Boxing Day is better for clearance stock, fashion and older tech.\n\n### Do I need Prime for Amazon Boxing Day deals?\n\nNot for most of them, but Prime gives free delivery and occasionally early or exclusive deals. A 30-day free trial covers the sale.\n\n\nSee also: [January sales 2027](/guides/january-sales-2027-uk/), [Amazon price drops today](/amazon-price-drops-today/), [last-minute Christmas gifts](/guides/last-minute-christmas-gifts-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [£25 Amazon gift card ideas](/guides/what-to-buy-with-25-amazon-gift-card-uk/), [£50 Amazon gift card ideas](/guides/what-to-buy-with-50-amazon-gift-card-uk/), [£100 Amazon gift card ideas](/guides/what-to-buy-with-100-amazon-gift-card-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Boxing Day Ninja deals](/guides/boxing-day-ninja-deals-uk/).\n\nNew: [what to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/), [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Boxing Day headphones prices to beat](/guides/boxing-day-headphones-deals-uk/).\n\nSee also: [When is the next Amazon sale in the UK?](/guides/when-is-the-next-amazon-sale-uk/), [When is Prime Day 2027?](/guides/when-is-prime-day-2027-uk/)."
+  "body": "## Which Amazon Boxing Day deals are real?\n\nThe cards above are products that cost less on 26 December than at any of our daily checks from 1 to 24 December. Prices can change through the day, so check the price on Amazon before you buy.\n\nLooking at something else? Paste the Amazon link into our [price checker](/amazon-price-checker/) to see how today's price compares.\n\n## Do you need Prime?\n\nMostly no. Prime gives you free fast delivery, and a few deals may be Prime-only. A [Prime free trial](https://www.amazon.co.uk/amazonprime) lasts 30 days if you're eligible, and you can cancel before it renews.\n\n## Is Boxing Day cheaper than Black Friday on Amazon?\n\nUsually not by much. Last year:\n\n- Some prices simply **returned to Black Friday levels**. The Ninja Double Stack XL was back to its Black Friday price, and AirPods Pro 2 were still at their Black Friday price.\n- A few items hit **record lows**, mostly Amazon devices and older models being cleared.\n- Some were **dearer than earlier in December**. One Boxing Day preview listed a Ring doorbell at £49.99 that had been £39.99 earlier that month.\n\nThe pattern: popular gifts (AirPods, Lego, Ring, Kindles) rarely get cheaper after Christmas, because demand has already peaked and stock is lower. Clearance lines, fashion, last year's TVs and laptops, and Christmas leftovers are where Boxing Day tends to win. Our own data says the same: see the [full table](/guides/boxing-day-vs-black-friday-prices-uk/).\n\n## Buy now or wait for January?\n\n- **Buy now** if today's price is below its December low and you want it anyway. Sale stock can run out.\n- **Wait** if it cost less earlier in December. There's a fair chance it will come back down.\n- **Bought it before Christmas and it's cheaper now?** Check the return date on your Amazon order page. Many Christmas orders have a longer returns window.\n\n## Got Christmas money for books?\n\n{{until:2026-12-17|If you want Audible, Amazon's current offer (£0.99 a month for three months for eligible members) ends on 17 December, before Boxing Day.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) has the details. Kindle readers can also try [Kindle Unlimited](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) free.\n\n## FAQs\n\n### Is there an Amazon Boxing Day sale in 2026?\n\nPrices on some products did drop by the morning of 26 December, as the cards above show. Amazon's own [deals page](https://www.amazon.co.uk/deals) lists its current offers.\n\n### How long do Amazon's Boxing Day deals last?\n\nThere's no fixed end date we can point to. Last year some deals lasted a single day and others carried on into January.\n\n### Is Boxing Day better than Black Friday on Amazon?\n\nRarely for popular gifts. See our [Black Friday vs Boxing Day table](/guides/boxing-day-vs-black-friday-prices-uk/), which compares the same products.\n\n### How do I know if a deal is real?\n\nCompare the price with what the same product cost over the last few weeks, not with the 'was' price. That's what our [Boxing Day price check](/boxing-day-price-check-2026/) does.\n\nSee also: [Boxing Day price check](/boxing-day-price-check-2026/), [January sales 2027](/guides/january-sales-2027-uk/), [Amazon price drops today](/amazon-price-drops-today/), [last-minute Christmas gifts](/guides/last-minute-christmas-gifts-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [£25 Amazon gift card ideas](/guides/what-to-buy-with-25-amazon-gift-card-uk/), [£50 Amazon gift card ideas](/guides/what-to-buy-with-50-amazon-gift-card-uk/), [£100 Amazon gift card ideas](/guides/what-to-buy-with-100-amazon-gift-card-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Boxing Day Ninja deals](/guides/boxing-day-ninja-deals-uk/).\n\nNew: [what to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/), [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Boxing Day headphones prices to beat](/guides/boxing-day-headphones-deals-uk/).\n\nSee also: [When is the next Amazon sale in the UK?](/guides/when-is-the-next-amazon-sale-uk/), [When is Prime Day 2027?](/guides/when-is-prime-day-2027-uk/)."
 }
