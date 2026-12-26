@@ -1,6 +1,7 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
 ## NOT ONLY CHATGPT (owner, 26 Dec 13:25: "Remember not to only focus on ChatGPT we need all other Ais and Google to be improving too")
+PRIORITY (owner, 26 Dec 13:38: "obviously ChatGPT is the priority but we shouldn't neglect the others"): 1) ChatGPT first: protect and grow it, fix its landing pages before anything else. 2) Bing + Copilot, then Perplexity, Claude and DuckDuckGo. 3) Google: links and crawl focus, a slow build. Never skip 2 and 3; never let them delay a ChatGPT fix.
 EVERY pulse and review does and reports all three lines, with a number each: ChatGPT | Bing + Copilot + Perplexity + Claude + DuckDuckGo | Google. At least one action per check must be for a non-ChatGPT source.
 BASELINE 26 Dec 13:40 (judge 2 Jan and 9 Jan):
 - **Bing:** 206 impressions and 4 clicks 18-24 Dec (near zero 1-17 Dec), positions mostly 1-10. Bing Webmaster > Search Performance > 7 D > Pages.
