@@ -1060,3 +1060,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Bing + Copilot: boots and very rolled forward to January sale at the same slugs; when-is-the-next-amazon-sale now answers "Spring Deal Days, March 2027"; NEW john-lewis-january-sale-2027-uk. All linked from january-sales (22 Copilot citations).
 - NEW: boxing-day-beauty-deals-uk, boxing-day-kitchen-deals-uk (every card at its lowest December price). Judge 28 Dec.
 - NEXT: Next and M&S sale pages (Google Trends 20-50K), but Amazon has little to match; low earnings, so only if there's time.
+- GOOGLE at 21:31 on 26 Dec (limit free from 17:10): request january-sales-2027-uk, john-lewis-january-sale-2027-uk, currys-black-friday-2026, apple-watch-ultra-4-deals-uk, best-sofa-uk, one per browser batch.
