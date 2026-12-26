@@ -1030,3 +1030,13 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Built: best-curtains-uk, best-washing-machine-uk, best-dishwasher-uk, best-fridge-uk, best-greenhouse-uk, best-toilet-roll-uk. Judge 31 Dec.
 - The evening cloud run had already built wardrobe, floor lamp, sunglasses, BBQ, bean bag, air bed, trampoline.
 - NEXT: size more first; electric scooter 5.1K (legal note), garden furniture 4.7K, dining table 3.9K, skateboard 3.9K, necklace 3.8K, shed 3.8K, shelves 3.2K, hoodie, foundation, deodorant 3.1K, freezer 3K.
+
+## 26 Dec 06:30 review (browser stalled 06:36-07:39)
+- 25 Dec: 135 ChatGPT visits, 100 Amazon clicks (best since 18 Dec), £5.00, 3 ordered. 26 Dec morning rush: 56 visits by 07:45.
+- FOUND AND FIXED: (a) /boxing-day-price-check-2026/ had no links to it at all; now linked from every page's footer, Boxing Day and January sale guides. (b) The main Boxing Day guides still said the sale was "most likely to start" and the product ones said wait: rewritten, cards now lead with genuine cuts. (c) apple-watch-deals-uk, our top landing page, led with a 20 Dec price under "checked today": fixed, and build.mjs now adds "(price from <date>)" to any price in text or titles that wasn't re-checked today or yesterday (179 pages).
+- LESSON: before every event day, preview the TEXT of the top 30 landing pages, not only the homepage. Next: 1 Jan (January sales, Ofgem cap), 14 Feb.
+- JUDGE homepage (acceleration 1): "/" was 8 page views/24h before and 8 at 21:31 on 25 Dec (all countries): no lift. ChatGPT reads of it not separated today. Leave it; don't spend more time there.
+- JUDGE price freshness / 22-24 Dec guides / price checker: not separable from Boxing Day demand yet. Top UK pages are Apple Watch, Boxing Day Apple and laptops: product deal pages, not the new "best X" guides. Price checker 12 views on 25 Dec incl. our tests; not in the top paths today.
+- ACCELERATION MOVE 5: event pages carry genuine-cut cards (today's price below the lowest 1-24 Dec price). Judge 28 Dec by Amazon clicks per ChatGPT visit (0.74 on 25 Dec) and page views of the Boxing Day guides.
+- PITCH (27 Dec): the 40-product Black Friday comparison is down to 28 products with a price dated today, too thin to headline. Use the price check instead: 1,753 products, 2% at least 3% cheaper than their December low, 41% dearer. Re-run on 27 Dec prices first.
+- ChatGPT-User had 7 failed reads in 24h: find the paths at 12:31.

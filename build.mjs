@@ -612,6 +612,8 @@ for (const p of posts) {
   // {{checked}} → the weekday + date prices were last checked. Lets intros/titles stay in step with the cards.
   // 25 Dec: a refurbished listing's price always says so in the text and titles, not only on the card.
   const REN = /\brenewed\b|refurb/i, renewedNow = (u) => { const L = live[`asin=${u}`]; return !!(L && REN.test(L.title || "")); };
+  // 26 Dec: a price in the text that we could not re-check today or yesterday carries its own date (the Apple Watch page led with a 20 Dec price under "checked today").
+  const yday = new Date(Date.parse(todayUK) - 864e5).toISOString().slice(0, 10), staleTok = new Set();
   const sayRenewed = (text, cards) => text.replace(/\{\{(p:([A-Z0-9]{10})|d:(\d+))\}\}/g, (m, _t, a, i, at) => {
     if (a ? !renewedNow(a) : !(cards[+i] && cards[+i].renewedCard)) return m;
     const pre = text.slice(0, at).split(/\. |\n|\}\}/).pop(), post = text.slice(at + m.length).split(/[.,;)\n]|\{\{/)[0];
@@ -620,7 +622,7 @@ for (const p of posts) {
   for (const p of posts) {
     for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = sayRenewed(p[f], p.deals || []);
     const cardPrice = (a) => { const d = (p.deals || []).find((x) => String(x.url || "").includes(`/dp/${a}`)); return d && typeof d.price === "number" ? d.price : null; };
-    const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}`; };
+    const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); const old = L && L.at && L.at.slice(0, 10) < yday && v != null; if (old) staleTok.add(`${p.slug}|${a}|${L.at.slice(0, 10)}`); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}${old ? ` (price from ${new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" })})` : ""}`; };
     // 16 Dec: {{range:ASIN}} → what this exact product has cost on our daily checks ("£189–£229 since 7 December").
     const rng = (a) => { const m = new Map(); for (const k of [`asin=${a}`]) for (const x of live[k]?.h || []) m.set(x[0], x[1]); for (const x of qHist.get(a) || []) if (!m.has(x[0])) m.set(x[0], x[1]);
       if (m.size < 3) return "new to our tracker"; const v = [...m.values()], lo = Math.min(...v), hi = Math.max(...v), f = (n) => "£" + n.toFixed(2).replace(/\.00$/, ""), since = new Date([...m.keys()].sort()[0] + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
