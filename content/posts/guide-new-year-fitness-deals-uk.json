@@ -1,0 +1,80 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "new-year-fitness-deals-uk",
+  "tags": [
+    "deals",
+    "fitness"
+  ],
+  "title": "New Year fitness deals UK 2027: home gym kit and watches",
+  "seoTitle": "New Year Fitness Deals UK 2027: Home Gym & Watches (Checked {{checked}})",
+  "description": "New Year fitness deals on Amazon UK: today's prices for walking pads, exercise bikes, dumbbells, protein and fitness watches.",
+  "intro": "**Short answer (checked {{checked}}): the best fitness deal we've found is the Garmin Venu 3 watch at {{p:B0CDC6H66Y}}. For a home gym, a walking pad starts at {{p:B0DN5LCDCM}}, a folding exercise bike is {{p:B0H28QGKZ7}} and a 20kg dumbbell and barbell set is {{p:B0FRN736GB}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best deal:** Garmin Venu 3, 45mm ({{p:B0CDC6H66Y}}).\n- **Best way to start:** Straame 20kg dumbbell and barbell set ({{p:B0FRN736GB}}).\n- **Best for walking at home:** Citysports walking pad, 6% incline ({{p:B0DN5LCDCM}}).\n- **Best for small rooms:** 5-in-1 folding exercise bike ({{p:B0H28QGKZ7}}).\n- **Best bike for regular use:** Merach magnetic exercise bike ({{p:B0D9XM6ZV7}}).\n- **Best protein deal:** Optimum Nutrition Gold Standard whey, 900g ({{p:B000GISTZ4}}).\n- **Cheapest yoga mat:** KAYMAN yoga mat, 8mm ({{p:B0BRQQVRJW}}).\n\n### How do you know these are real deals?\n\nWe record Amazon's price for each product every day and compare today's with the rest of December. We ignore the 'was' price. You can look up any other product in our [price checker](/amazon-price-checker/).\n\n### What should I buy first for a home gym?\n\nA mat and a set of adjustable dumbbells. They cover most exercises, cost little and store in a cupboard. Buy a machine only once you know you'll use it.\n\n### Is a walking pad worth it?\n\nIf you work at a desk or can't get out much, yes. It's for walking, not running, and most fit under a sofa. Check the maximum user weight first.\n\n### When is fitness equipment cheapest?\n\nBig sales such as Black Friday and the January sales. Compare today's price with its price history, because demand is high in the New Year and some prices go up.\n\nSee also: [Best walking pads](/guides/best-walking-pad-uk/), [Best exercise bikes](/guides/best-exercise-bike-uk/), [Best adjustable dumbbells](/guides/best-adjustable-dumbbells-uk/), [Best weight bench](/guides/best-weight-bench-uk/), [Garmin deals](/guides/garmin-deals-uk/), [January sales 2027](/guides/january-sales-2027-uk/).",
+  "deals": [
+    {
+      "name": "Garmin Venu 3, 45mm",
+      "retailer": "Amazon",
+      "price": 219.95,
+      "url": "https://www.amazon.co.uk/dp/B0CDC6H66Y",
+      "verdict": "Best deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £265. Heart rate, sleep and workouts, with an AMOLED screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Straame 20kg dumbbell and barbell set",
+      "retailer": "Amazon",
+      "price": 24.99,
+      "url": "https://www.amazon.co.uk/dp/B0FRN736GB",
+      "verdict": "Best way to start",
+      "verdictLevel": "good",
+      "note": "Dumbbells that join up to make a barbell. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Citysports walking pad, 6% incline",
+      "retailer": "Amazon",
+      "price": 94.99,
+      "url": "https://www.amazon.co.uk/dp/B0DN5LCDCM",
+      "verdict": "Best for walking at home",
+      "verdictLevel": "good",
+      "note": " Amazon price refreshed every morning."
+    },
+    {
+      "name": "5-in-1 folding exercise bike",
+      "retailer": "Amazon",
+      "price": 109.99,
+      "url": "https://www.amazon.co.uk/dp/B0H28QGKZ7",
+      "verdict": "Best for small rooms",
+      "verdictLevel": "good",
+      "note": "Folds away after use. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Merach magnetic exercise bike",
+      "retailer": "Amazon",
+      "price": 189.98,
+      "url": "https://www.amazon.co.uk/dp/B0D9XM6ZV7",
+      "verdict": "Best bike for regular use",
+      "verdictLevel": "good",
+      "note": " Amazon price refreshed every morning."
+    },
+    {
+      "name": "Optimum Nutrition Gold Standard whey, 900g",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B000GISTZ4",
+      "verdict": "Best protein deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £47.06. Amazon price refreshed every morning."
+    },
+    {
+      "name": "KAYMAN yoga mat, 8mm",
+      "retailer": "Amazon",
+      "price": 8.99,
+      "url": "https://www.amazon.co.uk/dp/B0BRQQVRJW",
+      "verdict": "Cheapest yoga mat",
+      "verdictLevel": "good",
+      "note": " Amazon price refreshed every morning."
+    }
+  ]
+}

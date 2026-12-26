@@ -606,6 +606,7 @@ for (const p of posts) {
     const w = d.pricedOn || p.updated || p.date;
     if (/\bBF\b|Black Friday|Cyber/i.test(d.verdict || "")) d.verdict = d.verdictLevel === "wait" ? "Wait if you can" : "Good price";
     if (d.checked && d.note) d.note = d.note.replace(/^Amazon price on \d+ \w+: £[\d.,]+, (up|down) from £[\d.,]+ when we last checked(, so wait for a drop unless you need it for Christmas)?\.\s*/, "").replace(/\s*Amazon price checked \d+ \w+( 2026)?\.$/, "");
+    if (d.note && d.verdict === "Price went up") d.note = d.note.replace(/The lowest price at our December checks[^.]*(\.\d+)?\.\s*/, ""); // 26 Dec: 'lowest price' stayed on the card after the price rose
     if (!d.checked && !d.liveNote && !d.until && !d.noDate && !d.soldOut && typeof d.price === "number" && w < old5) d.liveNote = `Price from ${new Date(w + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: check today's price before you buy.`;
   }
   if (n) console.log(`daily prices: ${n} cards updated; ${toProduct} search cards now go to the product page; ${renewed} marked Renewed; ${frozen} live matches rejected`);
@@ -1178,7 +1179,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, p
     const pfaq = [];
     if (pp.hist.length >= 3) pfaq.push([`What is the lowest price for the ${pp.name} on Amazon UK?`, `The lowest Amazon UK price we've tracked is ${gbp(pp.lo)} (${pp.loDay === pp.at ? "earlier the same day" : fmtDate(pp.loDay)}), over our last ${pp.hist.length} daily checks. Today (${fmtDate(pp.at)}) it is ${gbp(pp.p)}${pp.p <= pp.lo + 0.005 ? ", which matches that low" : `, ${gbp(pp.p - pp.lo)} above that low`}.`]);
     if (wk) pfaq.push([`Is the ${pp.name} cheaper than last week?`, Math.abs(pp.p - wk[1]) < 0.01 ? `No change: it was ${gbp(wk[1])} on ${fmtDate(wk[0])} and is ${gbp(pp.p)} today (${fmtDate(pp.at)}).` : pp.p < wk[1] ? `Yes: ${gbp(pp.p)} today (${fmtDate(pp.at)}) against ${gbp(wk[1])} on ${fmtDate(wk[0])}, ${gbp(wk[1] - pp.p)} cheaper.` : `No: ${gbp(pp.p)} today (${fmtDate(pp.at)}) against ${gbp(wk[1])} on ${fmtDate(wk[0])}, ${gbp(pp.p - wk[1])} dearer.`]);
-    pfaq.push([`Should I buy the ${pp.name} now or wait for the Boxing Day sale?`, pp.level === "great" ? `Buy now if you want it: today's ${gbp(pp.p)} is at or near the lowest we've tracked.` : pp.level === "wait" ? `Wait if you can: ${gbp(pp.p)} is at the top of its recent range (low ${gbp(pp.lo)}), and Amazon prices often drop again in the Boxing Day sale.` : `It's at a normal price (${gbp(pp.p)}; low ${gbp(pp.lo)}). Buy now if it's a Christmas present; otherwise the Boxing Day sale may be cheaper.`]);
+    pfaq.push([`Should I buy the ${pp.name} now or wait?`, pp.level === "great" ? `Buy now if you want it: today's ${gbp(pp.p)} is at or near the lowest we've tracked.` : pp.level === "wait" ? `Wait if you can: ${gbp(pp.p)} is at the top of its recent range (low ${gbp(pp.lo)}), and Amazon prices often dip again within a few weeks.` : `It's at a normal price (${gbp(pp.p)}; low ${gbp(pp.lo)}). If you're not in a hurry, wait for it to get closer to that low.`]);
     const pfaqHtml = `<h2>${esc(pp.name)} price: quick answers</h2>${pfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}`;
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a></nav>
 <p class="kicker">Amazon UK price · checked ${fmtDate(pp.at)}</p>
@@ -1188,7 +1189,7 @@ ${buyBox(pp.name, pp.p, `https://www.amazon.co.uk/dp/${pp.asin}`, pp.level === "
 <div class="deals" id="deals">${card}</div>
 <!--ad-->
 <h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${histRows}</tbody></table>
-<h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks, and in the Boxing Day sale." : "It's at a normal price. If it's a Christmas present, buy in time for delivery; otherwise the Boxing Day sale may be cheaper."}</p>
+<h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks." : "It's at a normal price. If you're not in a hurry, wait for it to get closer to its low."}</p>
 ${pfaqHtml}
 ${pp.brandUrl ? `<p><a href="${pp.brandUrl}">All ${esc(pp.brand)} prices today →</a></p>` : ""}
 ${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
@@ -1298,7 +1299,7 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
       const bfR = R.filter((r) => r.bf), bfBeat = bfR.filter((r) => r.pp.p < r.bf - 0.005).length;
       const pc = (n, d) => (d ? Math.round((100 * n) / d) : 0), day = fmtDate(todayUK);
       const lede = `On ${day} we compared today's Amazon UK price of ${R.length} products with their own prices at our daily checks from 1 to 24 December 2026. ${pc(below.length, R.length)}% are at least 3% cheaper now than their lowest December price, ${pc(same.length, R.length)}% are within 3% of that low, and ${pc(above.length, R.length)}% cost more than it.${bfR.length >= 30 ? ` Of the ${bfR.length} we also tracked in Black Friday week (19-30 November), ${pc(bfBeat, bfR.length)}% are cheaper today than their Black Friday low.` : ""}`;
-      const faq = [["Are Amazon's Boxing Day deals real?", `Some are. ${lede.replace(/^On [^,]+, /, "On " + day + ", ")}`],
+      const faq = [["Are Amazon's Boxing Day deals real?", `Some are. ${lede}`],
         ["How do you know a Boxing Day price is genuine?", "Compare it with the product's own recent prices, not the 'was' price. Every product here links to its price page, which shows each daily check."],
         ["How was this checked?", "Our tracker records the Amazon UK price of every product once each morning. A product is included if we priced it on at least 8 days between 1 and 24 December; big jumps that look like Amazon swapping the listing are left out."]];
       const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
