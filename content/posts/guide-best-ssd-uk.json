@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "best-ssd-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best SSDs UK: which to buy and today's prices",
+  "seoTitle": "Best SSDs UK: Top Picks from {{p:B0DBR9RZLV}} (Prices Checked {{checked}})",
+  "description": "The best SSDs to buy in the UK, with today's Amazon prices from {{p:B0DBR9RZLV}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Samsung 990 1TB ({{p:B0H3C6XHGK}}) is our pick for most newer PCs and laptops. For an older computer, the Crucial BX500 1TB is {{p:B0CCN9NHTC}}. The cheapest here is the Kingston NV3 500GB at {{p:B0DBR9RZLV}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Samsung 990 1TB (M.2 NVMe) ({{p:B0H3C6XHGK}}).\n- **Best for older computers:** Crucial BX500 1TB (2.5-inch SATA) ({{p:B0CCN9NHTC}}).\n- **Cheapest:** Kingston NV3 500GB (M.2 NVMe) ({{p:B0DBR9RZLV}}).\n- **Best portable:** SanDisk Extreme Portable 1TB ({{p:B0GMWYYRQL}}).\n- **Another option:** Crucial P3 Plus 1TB (M.2 NVMe) ({{p:B0BG83287J}}).\n\n### Which type fits my computer?\n\nNewer machines take a small M.2 NVMe stick. Older ones take a 2.5-inch SATA drive. Search your model name with 'SSD type', or check the manual, before you buy.\n\n### Will an SSD speed up an old laptop?\n\nYes, more than almost any other upgrade if it still has a hard drive. It starts up and opens programs much faster.\n\n### Do I need the fastest one?\n\nNot for everyday use. You'd struggle to notice the difference between NVMe drives outside big file copies.\n\n### Can I use one in a PS5?\n\nYes, an M.2 NVMe drive that's PCIe 4.0 with a heatsink. Sony recommends 5,500MB/s or faster.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Samsung SSD deals](/guides/samsung-ssd-deals-uk/), [Best external hard drive](/guides/best-external-hard-drive-uk/), [Best desktop PC](/guides/best-desktop-pc-uk/), [Best USB Sticks UK](/guides/best-usb-stick-uk/).",
+  "deals": [
+    {
+      "name": "Samsung 990 1TB (M.2 NVMe)",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0H3C6XHGK",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "PCIe 4.0, up to 7,150MB/s. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Crucial BX500 1TB (2.5-inch SATA)",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0CCN9NHTC",
+      "verdict": "Best for older computers",
+      "verdictLevel": "great",
+      "note": "Up to 540MB/s, far quicker than a hard drive. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kingston NV3 500GB (M.2 NVMe)",
+      "retailer": "Amazon",
+      "price": 88,
+      "url": "https://www.amazon.co.uk/dp/B0DBR9RZLV",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "PCIe 4.0, up to 5,000MB/s. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SanDisk Extreme Portable 1TB",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0GMWYYRQL",
+      "verdict": "Best portable",
+      "verdictLevel": "great",
+      "note": "Plugs in by USB-C, up to 2,000MB/s, drop resistant. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Crucial P3 Plus 1TB (M.2 NVMe)",
+      "retailer": "Amazon",
+      "price": 212.99,
+      "url": "https://www.amazon.co.uk/dp/B0BG83287J",
+      "verdict": "Another option",
+      "verdictLevel": "good",
+      "note": "PCIe 4.0. The Samsung is usually the better buy, so compare prices. Amazon price refreshed every morning."
+    }
+  ]
+}

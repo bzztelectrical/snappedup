@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "best-usb-stick-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best USB Sticks UK: which to buy and today's prices",
+  "seoTitle": "Best USB Sticks UK: Top Picks from {{p:B0GYQ5Y4W5}} (Prices Checked {{checked}})",
+  "description": "The best USB sticks to buy in the UK, with today's Amazon prices from {{p:B0GYQ5Y4W5}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the SanDisk Ultra Flair 128GB ({{p:B015CH1PJU}}) is our pick: metal, small and quick. The Kingston Exodia 64GB is the cheapest here at {{p:B0GYQ5Y4W5}}, and the SanDisk Dual ({{p:B01EZ0X55C}}) fits phones and laptops with USB-C**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** SanDisk Ultra Flair 128GB ({{p:B015CH1PJU}}).\n- **Cheapest:** Kingston Exodia 64GB ({{p:B0GYQ5Y4W5}}).\n- **Best for phones:** SanDisk Ultra Dual 128GB ({{p:B01EZ0X55C}}).\n- **Best multipack:** SIMMAX 32GB, 3 pack ({{p:B07K34Z48S}}).\n- **Fastest:** Samsung USB-C 256GB ({{p:B09R2CF1K2}}).\n\n### What size do I need?\n\n32GB holds thousands of documents. For photos and films, go for 128GB or more.\n\n### Why are some huge USB sticks so cheap?\n\nMany are fake. A 2TB stick for a few pounds will usually lose your files once its real, smaller space is full. Stick to known brands sold by Amazon.\n\n### Is a USB stick safe for backups?\n\nNot as your only copy, because they're easy to lose and can fail. Keep a second copy on a drive or in the cloud.\n\n### Which plug do I need?\n\nUSB-A is the older rectangular one. USB-C is the small oval one on newer laptops, tablets and phones.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best micro SD card](/guides/best-micro-sd-card-uk/), [Best external hard drive](/guides/best-external-hard-drive-uk/), [Best SSD](/guides/best-ssd-uk/).",
+  "deals": [
+    {
+      "name": "SanDisk Ultra Flair 128GB",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B015CH1PJU",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "USB 3.0, reads at up to 150MB/s. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kingston Exodia 64GB",
+      "retailer": "Amazon",
+      "price": 8.88,
+      "url": "https://www.amazon.co.uk/dp/B0GYQ5Y4W5",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "USB 3.2 Gen 1. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SanDisk Ultra Dual 128GB",
+      "retailer": "Amazon",
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B01EZ0X55C",
+      "verdict": "Best for phones",
+      "verdictLevel": "great",
+      "note": "USB-C at one end, normal USB at the other. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SIMMAX 32GB, 3 pack",
+      "retailer": "Amazon",
+      "price": 16.99,
+      "url": "https://www.amazon.co.uk/dp/B07K34Z48S",
+      "verdict": "Best multipack",
+      "verdictLevel": "good",
+      "note": "Three colours, good for school. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung USB-C 256GB",
+      "retailer": "Amazon",
+      "price": 48.99,
+      "url": "https://www.amazon.co.uk/dp/B09R2CF1K2",
+      "verdict": "Fastest",
+      "verdictLevel": "good",
+      "note": "Reads at up to 400MB/s. Amazon price refreshed every morning."
+    }
+  ]
+}

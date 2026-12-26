@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "best-razor-uk",
+  "tags": [
+    "beauty"
+  ],
+  "title": "Best Razors UK: which to buy and today's prices",
+  "seoTitle": "Best Razors UK: Top Picks from {{p:B000M45WKW}} (Prices Checked {{checked}})",
+  "description": "The best razors to buy in the UK, with today's Amazon prices from {{p:B000M45WKW}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): for men, the Wilkinson Sword Hydro 5 ({{p:B0GF9LSZN6}}) is our pick for value, and for women the Gillette Venus ComfortGlide ({{p:B079FFWFWT}} with three refills). Twenty BIC disposables are the cheapest here at {{p:B000M45WKW}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for men:** Wilkinson Sword Hydro 5 (men's) ({{p:B0GF9LSZN6}}).\n- **Best for women:** Gillette Venus ComfortGlide (women's) ({{p:B079FFWFWT}}).\n- **Cheapest:** BIC 1 Sensitive, 20 pack ({{p:B000M45WKW}}).\n- **Closest shave:** Gillette Fusion5 ({{p:B06X9NWGBX}}).\n- **Best gift set:** Estrid starter set (women's) ({{p:B0GTF6Q2GY}}).\n- **Best electric:** Philips OneBlade 360 ({{p:B0DXLBZF4Q}}).\n\n### How often should I change the blade?\n\nAfter about five to ten shaves, or as soon as it tugs.\n\n### How do I stop shaving rash?\n\nShave after a warm shower, use gel, go with the hair and don't press. A single-blade razor can help if you get ingrown hairs.\n\n### Which costs least over a year?\n\nLook at the price of the refills, not the handle. That's where the money goes.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Philips OneBlade deals](/guides/philips-oneblade-deals-uk/), [Electric shaver deals](/guides/electric-shaver-deals-uk/).",
+  "deals": [
+    {
+      "name": "Wilkinson Sword Hydro 5 (men's)",
+      "retailer": "Amazon",
+      "price": 5.66,
+      "url": "https://www.amazon.co.uk/dp/B0GF9LSZN6",
+      "verdict": "Best for men",
+      "verdictLevel": "great",
+      "note": "Five blades, one refill. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Gillette Venus ComfortGlide (women's)",
+      "retailer": "Amazon",
+      "price": 9.49,
+      "url": "https://www.amazon.co.uk/dp/B079FFWFWT",
+      "verdict": "Best for women",
+      "verdictLevel": "great",
+      "note": "Built-in moisture bars, three refills. Amazon price refreshed every morning."
+    },
+    {
+      "name": "BIC 1 Sensitive, 20 pack",
+      "retailer": "Amazon",
+      "price": 2.37,
+      "url": "https://www.amazon.co.uk/dp/B000M45WKW",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Single blade, disposable. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Gillette Fusion5",
+      "retailer": "Amazon",
+      "price": 11.99,
+      "url": "https://www.amazon.co.uk/dp/B06X9NWGBX",
+      "verdict": "Closest shave",
+      "verdictLevel": "good",
+      "note": "Five blades, two refills. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Estrid starter set (women's)",
+      "retailer": "Amazon",
+      "price": 27.49,
+      "url": "https://www.amazon.co.uk/dp/B0GTF6Q2GY",
+      "verdict": "Best gift set",
+      "verdictLevel": "good",
+      "note": "Five blades, wall mount, vegan strips. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips OneBlade 360",
+      "retailer": "Amazon",
+      "price": 54.99,
+      "url": "https://www.amazon.co.uk/dp/B0DXLBZF4Q",
+      "verdict": "Best electric",
+      "verdictLevel": "good",
+      "note": "Trims, edges and shaves stubble. Amazon price refreshed every morning."
+    }
+  ]
+}
