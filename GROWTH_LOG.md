@@ -1048,3 +1048,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - UPDATED: ps5-stock-uk (ChatGPT's 5th most-read page, 3 days old), apple-watch-deals-uk, apple-watch-series-11, boxing-day-apple (Ultra 4 genuine cut added), boxing-day-sales title now leads with "Best Boxing Day Sales" (Google Trends 20K+, +1,000%).
 - BUILT: apple-watch-ultra-4-deals-uk, boxing-day-garmin, -phone, -samsung, -gaming, -hair. Judge 28 Dec (page views and Amazon clicks per visit).
 - ChatGPT also reads: homepage (most), pokemon-tcg, clickeez keyboard price page, ipad-deals, pokemon ETB, boxing-day-sales, fitbit, brand/ring. Check Inspire 3 / Versa 4 prices on fitbit-deals (22 and 8 Dec).
+
+## 26 Dec 13:25 owner: not only ChatGPT
+- See STRATEGY.md top section for baselines. Bing is waking up; Copilot's favourite page (january-sales, 22 citations) still said the sales "will most likely start".
+- REWRITTEN at the same slugs: january-sales-2027-uk, currys-black-friday-2026 (now the Currys January sale), argos-black-friday-2026 (Argos January sale), tv-black-friday-deals-2026 (TV deals today), amazon-prime-free-trial (30 days free). Facts from TechRadar, T3, Stock Watch and shop trackers, 25-26 Dec; cards are Amazon prices checked today.
+- robots.txt: Googlebot only is kept out of /price/ (4,500 near-identical pages) so its 10-25 fetches a day go to guides. Judge 9 Jan by indexed guides; undo if no gain.
+- NEXT for Bing: john-lewis, next, boots, very, m&s, dunelm sale pages if we have slugs; "tv deals before or after christmas", "when does the amazon january sale start" are now answered.

@@ -1,55 +1,80 @@
 {
   "type": "guide",
   "date": "2026-10-27",
-  "updated": "2026-11-10",
+  "updated": "2026-12-26",
   "slug": "currys-black-friday-2026",
-  "seoTitle": "Currys Black Friday 2026: Dates, Deals & Price Promise",
+  "seoTitle": "Currys January Sale 2027: New Year Epic Deals, Dates & Price Match",
   "tags": [
     "black-friday"
   ],
-  "title": "Currys Black Friday 2026: dates, best deals and what to expect",
-  "description": "When Currys Black Friday 2026 deals start, how its price promise works, and the TV, laptop and kitchen prices worth waiting for.",
-  "intro": "**Currys's Black Friday 2026 sale has been running since 28 October and now covers more than 2,300 discounted products.** It comes with a price guarantee: if an eligible Black Friday item you buy by 24 November gets cheaper at Currys before 1 December, Currys refunds the difference, as long as you register the purchase by 27 November.\n\nStrong prices this week include the Dyson V15 Detect Absolute at £479 (close to its six-month low) and Philips's PerfectCare 8000 steam generator iron at £299.99, the lowest it has been in six months. The Shark Stratos cordless vacuum was still £199 (was £419.99) on 9 November. If you want the Ninja DualZone XL air fryer, John Lewis has it for £159.99 today, and Currys's Price Promise will match that. Last checked: 10 November 2026.",
+  "title": "Currys sale: New Year Epic Deals, price promise and what Amazon charges",
+  "description": "The Currys Boxing Day and January sale is on now, called New Year Epic Deals. What's reduced, how the price promise works, and today's Amazon prices to compare.",
+  "intro": "**Short answer (checked 26 December 2026): the Currys Boxing Day sale is on now, under the name New Year Epic Deals, with up to 40% off. Currys hasn't given an end date. Last winter its New Year deals were still running on 28 January.**\n\nCheck the price on Amazon before you buy, because Currys has a price promise (see below). Today on Amazon ({{checked}}), the Samsung 65-inch U8000H is {{p:B0GYZQXH2Y}}, the MacBook Neo is {{p:B0GR6DBM61}} and the Dyson Supersonic is {{p:B0FK5BWGGK}}.",
   "deals": [
     {
-      "name": "Dyson V15 Detect Absolute Cordless Vacuum Cleaner, Yellow and Nickel",
-      "retailer": "Currys",
-      "price": 479,
-      "was": 649,
-      "url": "https://www.currys.co.uk/search?q=dyson%20v15%20detect%20absolute",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "Dyson's flagship cordless with a laser that shows up fine dust. Which? puts its six-month average at £620 and its low at £468, so this is close to the best it gets. John Lewis and Dyson charge the same. See our [Dyson Black Friday guide](/guides/dyson-black-friday-deals-2026/)."
-    },
-    {
-      "name": "Philips PerfectCare 8000 Series PSG8300/80 Steam Generator Iron, Black and Gold",
-      "retailer": "Currys",
-      "price": 299.99,
-      "url": "https://www.currys.co.uk/products/philips-perfectcare-8000-series-psg830080-steam-generator-iron-black-and-gold-10289618.html",
-      "verdict": "Lowest price",
+      "name": "Samsung 65-inch U8000H 4K TV",
+      "retailer": "Amazon",
+      "price": 386,
+      "url": "https://www.amazon.co.uk/dp/B0GYZQXH2Y",
+      "verdict": "Best big TV deal",
       "verdictLevel": "great",
-      "note": "A powerful steam generator that needs no temperature setting, so it suits families with a lot of ironing. Which? data shows a six-month average of £486, and this matches the six-month low."
+      "note": "The lowest price at our December checks; it was as high as £449.  Amazon price refreshed every morning."
     },
     {
-      "name": "Acer Aspire Go 14 Laptop, AMD Ryzen 3 7320U, 4GB RAM, 128GB SSD, Silver",
-      "retailer": "Currys",
-      "price": 296.97,
-      "url": "https://www.currys.co.uk/products/acer-aspire-go-14-laptop-amd-ryzen-3-128-gb-ssd-silver-10284368.html",
-      "verdict": "Good price",
+      "name": "Samsung 55-inch S83H OLED TV",
+      "retailer": "Amazon",
+      "price": 886.84,
+      "url": "https://www.amazon.co.uk/dp/B0GYZKRK7N",
+      "verdict": "Best picture",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £999.  Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple MacBook Neo 13-inch",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0GR6DBM61",
+      "verdict": "Cheapest new MacBook",
       "verdictLevel": "good",
-      "note": "At its six-month low, according to Which?. With only 4GB of memory and 128GB of storage it's for browsing, email and schoolwork only, so don't buy it for anything heavier."
+      "note": "Amazon price refreshed every morning."
     },
     {
-      "name": "Sage the Barista Express Bean to Cup Coffee Machine",
-      "retailer": "Currys",
-      "price": 499.99,
-      "was": 629.99,
-      "url": "https://www.currys.co.uk/search?q=sage%20barista%20express",
-      "verdict": "Wait for BF",
-      "verdictLevel": "wait",
-      "note": "£130 off, but it sold for £449 last Black Friday and during October's Prime sale. Use the price guarantee if you buy now, or wait. Our [coffee machine guide](/guides/coffee-machine-black-friday-deals-2026/) has target prices."
+      "name": "Dyson Supersonic, Prussian Blue",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0FK5BWGGK",
+      "verdict": "Compare with Currys",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £219.99.  Amazon price refreshed every morning."
+    },
+    {
+      "name": "Hisense 3S Series 8kg washing machine",
+      "retailer": "Amazon",
+      "price": 279,
+      "url": "https://www.amazon.co.uk/dp/B08DMV1GLD",
+      "verdict": "Best washing machine",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Beko 50/50 frost-free fridge freezer",
+      "retailer": "Amazon",
+      "price": 299,
+      "url": "https://www.amazon.co.uk/dp/B0HGY97B9C",
+      "verdict": "Best fridge freezer",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Galaxy S26 FE, 128GB",
+      "retailer": "Amazon",
+      "price": 480.4,
+      "url": "https://www.amazon.co.uk/dp/B0HB9ZY2CR",
+      "verdict": "Best phone deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £545.  Amazon price refreshed every morning."
     }
   ],
-  "body": "## When does Currys Black Friday 2026 start?\n\nIt already has. Currys launched its Black Friday sale on 28 October 2026, a day or two earlier than in 2025. It started with about 1,500 discounted products and had more than 2,300 by early November, with new offers added each week. The sale is expected to run until Tuesday 1 December, the day after Cyber Monday.\n\nPast years:\n\n- **2025:** started on 29 or 30 October and ran to Cyber Monday (1 December). Most deals ended at midnight that night.\n- **2024:** the sale was already live by 1 November, with over 2,000 products reduced.\n\nThe main event runs from Black Friday (27 November) to Cyber Monday (30 November). For other retailers' dates, see our [when is Black Friday 2026 guide](/guides/when-is-black-friday-2026-uk/).\n\n## Currys's Black Friday price guarantee\n\nIf you buy an eligible Black Friday item from Currys between 28 October and 24 November 2026, and Currys then sells it for less before 1 December, it will refund the difference. You must register your purchase at curryspriceguarantee.co.uk by 27 November, so do it as soon as you order. Refunds are expected from 11 December. It only covers Currys's own price, not other shops (for those, use the everyday price match below).\n\nIn 2025, Currys also said every Black Friday deal would be 'the lowest price it's ever been' at Currys, and it labelled items with an 'Our Lowest Ever Price' badge. That's a useful check, but it only refers to Currys's own prices, not other shops.\n\n## Price matching\n\nCurrys's everyday Price Promise matches any other UK retailer's price, in store or online, including discount codes. You can claim before you buy or up to seven days after. It won't match marketplace sellers, membership or loyalty prices, or staff, student and NHS codes. So if Amazon or Argos is cheaper, ask Currys to match it.\n\n## Currys Perks, trade-in and recycling\n\n- **Apple Music:** new subscribers get two months free with selected tech bought by 21 November.\n- **Currys Perks** is free to join with an email address. Members get exclusive prices and offers, and Currys is running a prize draw for a £500 gift card ahead of Black Friday.\n- **Trade-in:** you can trade old tech for a gift card in store or a bank payment online, and put it towards something new.\n- **Recycling:** Currys will recycle any old tech for free in its stores, even if you didn't buy it there.\n\n## What was cheap at Currys last Black Friday\n\nThese 2025 Black Friday prices are a good guide to what to expect:\n\n- Ninja Max 6-in-1 Dual Zone air fryer: £158 (was £229.99)\n- De'Longhi Magnifica S bean-to-cup coffee machine: £299 (was £479.99)\n- Dyson V15s Detect Submarine: £599 (was £799)\n- Apple iPad 11in 128GB: £299 (was £329)\n- Lenovo Yoga Slim 7 OLED laptop: £549 (was £849)\n- Philips 5000 Series air fryer: £170\n\nThe best categories at Currys tend to be OLED TVs and soundbars, mid-range laptops and iPads, coffee machines, air fryers and cordless vacuums. For target prices by brand, see our guides to [TV Black Friday deals](/guides/tv-black-friday-deals-2026/), [air fryers](/guides/air-fryer-black-friday-deals-2026/) and [Dyson](/guides/dyson-black-friday-deals-2026/).\n\n## How to get the best Currys deal\n\n1. **Check the price history.** A big 'save £X' isn't always a real saving. Use a price tracker or compare with our target prices.\n2. **Use the price promise.** If you see the same product cheaper at another big retailer, ask Currys to match it.\n3. **Don't wait too long on popular TVs.** The best-value OLED sizes can sell out over Black Friday weekend.\n\n### When do Currys Black Friday deals start in 2026?\n\nThey already have. The sale started on 28 October 2026 and is expected to run until 1 December. The biggest cuts usually come over Black Friday weekend, 27 to 30 November.\n\n### Does Currys price match on Black Friday?\n\nIts Price Promise matches other UK retailers' prices, including discount codes, before you buy or up to seven days after. Marketplace sellers and membership prices are excluded.\n\n### What is the Currys Black Friday price promise?\n\nIf an eligible Black Friday item you buy by 24 November gets cheaper at Currys before 1 December, Currys refunds the difference. You must register the purchase by 27 November.\n\n### Is it worth buying from Currys now or waiting?\n\nBuying now carries little risk if you register for the price guarantee, because you'll get the difference back if the price falls. Some items, like the Dyson V15 and the Philips iron above, are already close to their lowest prices. Others, like the Sage Barista Express, were cheaper last Black Friday.\n\nSee every retailer and brand guide on our [Black Friday hub](/black-friday/).",
+  "body": "## What's in the Currys sale?\n\nTechRadar's list on 26 December 2026 has up to 40% off some LG and AEG appliances, laptops from £179, up to £500 off Sage and Ninja kitchen machines, and up to £80 off iPads. See its [full list](https://www.techradar.com/seasonal-sales/the-currys-boxing-day-sale-is-live-ive-found-the-24-best-deals-on-tvs-laptops-apple-dyson-headphones-coffee-machines-and-more).\n\n## How long does the Currys sale last?\n\nCurrys hasn't published an end date. It used the same New Year Epic Deals name in January 2026, and those deals were still on at the end of the month, so there's no need to rush for most things. Popular TVs and laptops can still sell out.\n\n## How does Currys price match?\n\nWhen we last checked its terms in November, Currys's Price Promise matched other UK shops' prices, in store or online, before you buy or up to seven days after. Marketplace sellers and members-only prices don't count. Read the current terms on its website, then show staff the cheaper price.\n\n## Is Currys cheaper than Amazon?\n\nSometimes. It's worth two minutes to check. Look for the exact model number, because TVs and laptops with similar names can be very different. The cards on this page show Amazon's price today.\n\n## FAQs\n\n### Is the Currys Boxing Day sale on now?\n\nYes. It was live online on 26 December 2026.\n\n### Does Currys have a January sale?\n\nYes. It's called New Year Epic Deals and has already started.\n\n### When is Currys Black Friday 2027?\n\nBlack Friday 2027 is Friday 26 November. In 2026 Currys started its Black Friday deals on 28 October, so expect an early start again.\n\n### Can I return a Christmas present to Currys?\n\nSee our [Christmas returns guide](/guides/christmas-returns-2026-uk/) for each shop's deadline.\n\nSee also: [January sales 2027](/guides/january-sales-2027-uk/), [Boxing Day TV deals](/guides/boxing-day-tv-deals-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Argos sale](/guides/argos-black-friday-2026/), [Boxing Day price check](/boxing-day-price-check-2026/).",
   "archived": "2026-12-16"
 }

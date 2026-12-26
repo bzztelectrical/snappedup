@@ -1,5 +1,15 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## NOT ONLY CHATGPT (owner, 26 Dec 13:25: "Remember not to only focus on ChatGPT we need all other Ais and Google to be improving too")
+EVERY pulse and review does and reports all three lines, with a number each: ChatGPT | Bing + Copilot + Perplexity + Claude + DuckDuckGo | Google. At least one action per check must be for a non-ChatGPT source.
+BASELINE 26 Dec 13:40 (judge 2 Jan and 9 Jan):
+- **Bing:** 206 impressions and 4 clicks 18-24 Dec (near zero 1-17 Dec), positions mostly 1-10. Bing Webmaster > Search Performance > 7 D > Pages.
+- **Copilot:** 39 citations 18-24 Dec: january-sales-2027 22, tv-black-friday 6, boxing-day-sales 6, argos 3, hampers 2. Bing Webmaster > AI Performance.
+- **Perplexity 5, DuckDuckGo 1, Google 1, Bing 1** UK page views in 24h (Cloudflare referers + /src/).
+- **Google:** 48 indexed, 1,758 "discovered", 189 "crawled - not indexed"; 12 clicks / 715 impressions in 28 days, position 50; **0 external links in GSC**. Links are the gate; more guides won't fix it.
+WHAT BING AND COPILOT LIKE: dated, factual sale pages (when does it start / end, which shops) at slugs they already know. So: (1) keep those slugs and roll them forward to the next event instead of making new ones; (2) refresh the text of the cited pages at every event; (3) answer the exact question in the first line with a date.
+WHAT MOVES GOOGLE: links (27 Dec price study pitch, then January sales and Valentine's data), and its crawl going to guides (Googlebot can't fetch /price/ since 26 Dec; others can).
+
 ## THREE TRACKS (owner, 17 Dec 13:35 — every daily review answers all three)
 Owner: "dont slow down, we need to increase ChatGPT volume, not just accept it, what are we doing to increase google traffic etc… we need to be moving exponentially and coming up with new things… if we lose ChatGPT we lose everything, so increase that whilst working on other things simultaneously… this needs to be in the every day review: whats working, how do we make that better and what do we need to do everywhere else."
 Every daily review has three sections, each with a number that must move and today's action:
