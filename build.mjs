@@ -216,14 +216,16 @@ function earns(raw) {
   if (/(^|\.)amazon\.co\.uk$|(^|\.)ebay\.co\.uk$|pboost\.me$/.test(h)) return true;
   return Object.entries(site.affiliate?.awinMerchants || {}).some(([d, id]) => id && h.endsWith(d));
 }
+// 26 Dec: an Amazon card whose price we could not re-check goes last (the box said "re-checked today" over a 17 Dec price).
+const oldPrice = (d) => typeof d.price === "number" && /amazon\.co\.uk/.test(d.url || "") && !d.checked && !d.noDate;
 function quickPicks(list = []) {
   if (!list || list.length < 2) return ""; // 16 Dec: was 4, so 39 guides (incl. Fire TV, AirTag, Apple Pencil landers) had no Amazon button above the fold
   // Leak fix (growth 25 Nov): within a verdict level, picks that earn (Amazon, Awin partners) come before shops that don't,
   // and a non-earning pick gets an "or compare on Amazon" link so the three most-clicked buttons on a page can still pay.
-  const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1);
+  const rank = (d) => (d.verdictLevel === "great" ? 0 : d.verdictLevel === "good" ? 1 : 2) * 2 + (earns(d.url) ? 0 : 1) + (oldPrice(d) ? 10 : 0);
   const pick = [...list].filter((d) => !d.soldOut).map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, 3).map((x) => x[0]);
   const alt = (d) => { if (earns(d.url) || d.amazonCompare === false) return ""; const m = amazonCompare(d).match(/href="([^"]+)"/); return m ? ` · <a class="qp-amz" href="${m[1]}" rel="sponsored nofollow noopener" target="_blank">compare price</a>` : ""; };
-  const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${alt(d)}${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--QPH:${m[1]}-->` : ""; })()}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
+  const row = (d) => `<li><span class="qp-name">${esc(d.name)}</span><span class="qp-meta"><strong>${gbp(d.price)}</strong> at ${esc(d.retailer || "")}${oldPrice(d) ? " when last checked<!--QPOLD-->" : ""}${alt(d)}${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--QPH:${m[1]}-->` : ""; })()}</span><a class="qp-btn" href="${esc(affiliate(d.url))}" rel="sponsored nofollow noopener" target="_blank">See deal<span aria-hidden="true"> →</span></a></li>`;
   return `<aside class="quick-picks" aria-label="Our top picks"><p class="qp-title">Our top picks right now</p><!--QPSUM--><ol>${pick.map(row).join("")}</ol><p class="qp-note">Amazon changes prices daily, so tap <strong>See deal</strong> for the live price. ${list.length > 3 ? `<a href="#deals">See all ${list.length} picks ↓</a>` : `<a href="#deals">Compare them ↓</a>`}</p></aside>`;
 }
 
@@ -658,6 +660,7 @@ for (const p of posts) {
       p.seoTitle = t.trim();
     }
   }
+  for (const p of posts) if (p.type === "guide" && (p.deals || []).some(oldPrice)) p.deals = [...p.deals.filter((d) => !oldPrice(d)), ...p.deals.filter(oldPrice)];
 }
 
 // 23 Dec (acceleration move 1): the homepage is ChatGPT's most-read page (~76 reads a day) but had no product answers in it.
@@ -1317,7 +1320,7 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
             if (!ps.length) return inner + "</ol>";
             const day = ps.map((pp) => pp.at).sort().pop(), moved = (pp) => pp.hi > pp.lo * 1.02, lows = ps.filter((pp) => moved(pp) && /Lowest|Below/.test(pp.verdict)).length, ups = ps.filter((pp) => pp.level === "wait").length;
             const msg = lows ? `${lows} of ${ps.length === 1 ? "these picks" : "these " + ps.length + " picks"} ${lows === 1 ? "is" : "are"} below ${lows === 1 ? "its" : "their"} recent high` : null;
-            if (!msg) return `<p class="qp-check"><strong>Prices re-checked ${esc(fmtDate(day))}.</strong> They move during the day, so tap through for the live price.</p>` + inner + "</ol>";
+            if (!msg) return (inner.includes("<!--QPOLD-->") ? `<p class="qp-check">Prices move during the day, so tap through for the live price.</p>` : `<p class="qp-check"><strong>Prices re-checked ${esc(fmtDate(day))}.</strong> They move during the day, so tap through for the live price.</p>`) + inner + "</ol>";
             return `<p class="qp-check"><strong>Snapped Up deal check, ${esc(fmtDate(day))}:</strong> ${msg}. Prices move during the day, so tap through for the live price.</p>` + inner + "</ol>"; })
           .replace(/<!--QPH:([A-Z0-9]{10})-->/g, (_, a) => { const pp = bySlug.get(a); if (!pp || !pp.hist || pp.hist.length < 3) return "";
             const mv = pp.hi > pp.lo * 1.02; // weekly run 23 Dec: a high over 1.6x today's price is likely another listing or a marketplace seller, so no £ figure (same cap as the card chips)

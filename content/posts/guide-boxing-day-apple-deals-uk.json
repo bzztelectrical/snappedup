@@ -11,14 +11,14 @@
   "title": "Boxing Day Apple deals 2026 UK: today's prices checked",
   "seoTitle": "Boxing Day Apple Deals 2026 UK: iPad, AirPods, Watch Prices",
   "description": "Boxing Day Apple deals 2026 UK: today's Amazon prices for iPad, AirPods and Apple Watch, the lowest we've recorded and what to pay.",
-  "intro": "**Short answer (checked {{checked}}): AirPods Pro 3 are {{p:B0FQF32239}} today and have been as low as £175 this month, so that's the price to beat. The iPad (A16) is {{p:B0DZ77X9FQ}} against Apple's £429. Apple itself rarely cuts prices on Boxing Day; Amazon does.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
+  "intro": "**Short answer (checked {{checked}}): the Apple Watch Ultra 4 is {{p:B0HJBB82TZ}} against a full price of £749, and the SE 3 is {{p:B0HJ9VKGVW}}. AirPods Pro 3 are {{p:B0FQF32239}} and have been £175 this month. The iPad (A16) is {{p:B0DZ77X9FQ}} against Apple's £429. Apple itself rarely cuts prices on Boxing Day; Amazon does.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
   "deals": [
     {
       "name": "Apple AirPods Pro 3",
       "retailer": "Amazon",
       "price": 179,
       "url": "https://www.amazon.co.uk/dp/B0FQF32239",
-      "verdict": "Most likely to drop",
+      "verdict": "Best earbuds",
       "verdictLevel": "great",
       "note": "Apple charges £219. Its price on Amazon moves every few days. Amazon price refreshed every morning."
     },
@@ -39,6 +39,24 @@
       "verdict": "Best iPad for most people",
       "verdictLevel": "good",
       "note": "Apple charges £429 since its June price rise. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Ultra 4 (GPS + Cellular, 49mm)",
+      "retailer": "Amazon",
+      "price": 627.56,
+      "url": "https://www.amazon.co.uk/dp/B0HJBB82TZ",
+      "verdict": "Biggest cut on a new Watch",
+      "verdictLevel": "great",
+      "note": "Full price is £749. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch SE 3 (GPS, 40mm)",
+      "retailer": "Amazon",
+      "price": 219,
+      "url": "https://www.amazon.co.uk/dp/B0HJ9VKGVW",
+      "verdict": "Cheapest new Watch",
+      "verdictLevel": "good",
+      "note": "Notifications, workouts and sleep tracking. Amazon price refreshed every morning."
     },
     {
       "name": "Apple iPad Air 11-inch (M4, 128GB)",
