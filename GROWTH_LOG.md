@@ -1054,3 +1054,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - REWRITTEN at the same slugs: january-sales-2027-uk, currys-black-friday-2026 (now the Currys January sale), argos-black-friday-2026 (Argos January sale), tv-black-friday-deals-2026 (TV deals today), amazon-prime-free-trial (30 days free). Facts from TechRadar, T3, Stock Watch and shop trackers, 25-26 Dec; cards are Amazon prices checked today.
 - robots.txt: Googlebot only is kept out of /price/ (4,500 near-identical pages) so its 10-25 fetches a day go to guides. Judge 9 Jan by indexed guides; undo if no gain.
 - NEXT for Bing: john-lewis, next, boots, very, m&s, dunelm sale pages if we have slugs; "tv deals before or after christmas", "when does the amazon january sale start" are now answered.
+
+## 26 Dec 16:31 pulse (Cloudflare signed out: numbers missing)
+- ChatGPT: laptop-deals led with a refurbished MacBook Air at £930 while a new MacBook Neo is £649: fixed. boxing-day-vacuum now leads with three genuine cuts (Stratos, V10, L50). fitbit leads with the two that have a price today.
+- Bing + Copilot: boots and very rolled forward to January sale at the same slugs; when-is-the-next-amazon-sale now answers "Spring Deal Days, March 2027"; NEW john-lewis-january-sale-2027-uk. All linked from january-sales (22 Copilot citations).
+- NEW: boxing-day-beauty-deals-uk, boxing-day-kitchen-deals-uk (every card at its lowest December price). Judge 28 Dec.
+- NEXT: Next and M&S sale pages (Google Trends 20-50K), but Amazon has little to match; low earnings, so only if there's time.

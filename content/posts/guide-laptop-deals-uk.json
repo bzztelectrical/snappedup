@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-13",
+  "updated": "2026-12-26",
   "slug": "laptop-deals-uk",
   "tags": [
     "laptops",
@@ -11,9 +11,18 @@
   "title": "Laptop deals UK 2026: best laptops under £300, £500 and £1,000",
   "seoTitle": "Laptop Deals UK Today: Chromebooks From {{p:B0DQ8LL4BP}}, MacBook Air M4 {{p:B0F5ZMPCV4}} (Prices Checked {{checked}})",
   "description": "The best laptop deals on Amazon UK today: Chromebooks from under £300, Windows laptops under £500 (ASUS Vivobook, HP 15, Lenovo IdeaPad Slim 3x), MacBook Air M2 and M4, Acer Nitro V16 gaming and MacBook Pro M6. Prices checked every morning.",
-  "intro": "**Short answer (checked {{checked}}): the best laptop deal for most people is the **MacBook Air M4 (13-inch, 16GB)** at {{p:B0F5ZMPCV4}}; the cheapest Mac is the MacBook Air M2 at {{p:B0C7RCT4BM}}. Under £300, the **ASUS Chromebook Plus CX1505** is {{p:B0DQ8LL4BP}}, and our pick of the cheaper Windows laptops is the Lenovo IdeaPad Slim 3x at {{p:B0HTGKLD7W}}.**\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest new MacBook is the MacBook Neo at {{p:B0GR6DBM61}}, and it's the best buy for most people who want a Mac. The best Windows deal is the ASUS Vivobook 15, on its card below. A MacBook Air M4 is {{p:B0F5ZMPCV4}}, and a Chromebook starts at under £300.**\n\nAmazon prices on each card refresh every morning.",
   "body": "## Which to buy\n\n- **Best under £300:** ASUS Chromebook Plus CX1505 (Core 3, 8GB, 256GB) ({{p:B0DQ8LL4BP}}).\n- **School / browsing:** Acer Chromebook 315 (8GB, 128GB) ({{p:B0GLP59KM8}}).\n- **Cheapest Windows:** Acer Aspire Go 15 (Snapdragon, 8GB, 128GB) ({{p:B0H6JLJ89Z}}).\n- **Windows under £400:** ASUS Vivobook 15 (Core 5, 8GB, 256GB SSD) ({{p:B0GYFCJN4N}}).\n- **Best 2-in-1:** Lenovo Chromebook Plus 2-in-1 Gen 10 (14-inch touch) ({{p:B0H6Z9CWVG}}).\n- **Most storage under £450:** HP 15 (Core i3, 8GB, 512GB SSD) ({{p:B0HJ67L4P2}}).\n- **Best under £500:** Lenovo IdeaPad Slim 3x Gen 10 (Snapdragon X) ({{p:B0HTGKLD7W}}).\n- **Cheapest Mac:** Apple MacBook Air M2 (13-inch, 8GB, 256GB) ({{p:B0C7RCT4BM}}).\n- **Best for most:** Apple MacBook Air M4 (13-inch, 16GB) ({{p:B0F5ZMPCV4}}).\n- **Bigger screen:** Apple MacBook Air M4 (15-inch, 16GB) ({{p:B0F5Z5TCCB}}).\n- **Gaming:** Acer Nitro V16 (Ryzen 7, RTX 5070, 16GB) ({{p:B089KB12LW}}).\n- **Best splurge:** Apple MacBook Pro 14-inch M6 (16GB, 1TB) ({{p:B0HPGNWFFF}}).\n\n### What is the best laptop deal right now?\n\nThe MacBook Air M4 (13-inch, 16GB) at {{p:B0F5ZMPCV4}} for most people; on a budget, the ASUS Chromebook Plus CX1505 at {{p:B0DQ8LL4BP}}.\n\n### Is 8GB of RAM enough in 2026?\n\nFor browsing, email, school work and Chromebooks, yes. For Windows with lots of tabs or photo editing, get 16GB, which every M4 MacBook Air has.\n\n### Will laptops be cheaper on Boxing Day?\n\nWindows laptops and older MacBooks are often cut in the Boxing Day and January sales; our price pages show each model's lowest tracked price so you can tell if today's is good.\n\nSee also: [MacBook and Apple deals](/guides/apple-deals-uk/), [gaming monitor deals](/guides/gaming-monitor-deals-uk/), [tech gifts under £50](/guides/tech-gifts-under-50-uk/), [iPad vs MacBook Air](/guides/ipad-vs-macbook-air-uk/), [MacBook Neo vs MacBook Air](/guides/macbook-neo-vs-macbook-air-uk/), [Mac mini M4 vs M6](/guides/mac-mini-m4-vs-m6-uk/), [MacBook Air deals](/guides/macbook-air-deals-uk/), [MacBook Neo deals](/guides/macbook-neo-deals-uk/), [MacBook Pro deals](/guides/macbook-pro-deals-uk/), [Lenovo laptop deals](/guides/lenovo-laptop-deals-uk/), [ASUS laptop deals](/guides/asus-laptop-deals-uk/), [Acer laptop deals](/guides/acer-laptop-deals-uk/), [Chromebook deals](/guides/chromebook-deals-uk/), [Microsoft Surface deals](/guides/microsoft-surface-deals-uk/), [HP laptop deals](/guides/hp-laptop-deals-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Best Budget Laptops UK](/guides/best-budget-laptop-uk/), [Best Gaming Laptops UK](/guides/best-gaming-laptop-uk/), [Best USB-C Hubs UK](/guides/best-usb-c-hub-uk/).",
   "deals": [
+    {
+      "name": "Apple MacBook Neo 13-inch (A18 Pro)",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0GR6DBM61",
+      "verdict": "Cheapest new MacBook",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
     {
       "name": "ASUS Chromebook Plus CX1505 (Core 3, 8GB, 256GB)",
       "retailer": "Amazon",

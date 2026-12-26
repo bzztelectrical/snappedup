@@ -10,8 +10,44 @@
   "title": "Boxing Day Dyson and Shark vacuum deals 2026 UK: today's prices checked",
   "seoTitle": "Boxing Day Vacuum Deals 2026 UK: Dyson & Shark Today's Prices",
   "description": "Boxing Day vacuum deals 2026 UK: today's Amazon prices for Dyson and Shark cordless vacuums, the lowest we've recorded and what to pay.",
-  "intro": "**Short answer (checked {{checked}}): the cheapest Dyson cordless on Amazon is the V8 Origin at {{p:B0C144B7XQ}}, and the cheapest Shark we'd buy is the PowerPro Pet at {{p:B0DSQZ6T9M}}. The V10 Konical with its auto-empty dock is {{p:B0GR5PGML1}}; the lowest we'd seen by 16 December was £394.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
+  "intro": "**Short answer (checked {{checked}}): the best Boxing Day vacuum deals on Amazon UK are the Shark Stratos cordless at {{p:B0B42KZTH2}}, the Dyson V10 Konical with its auto-empty dock at {{p:B0GR5PGML1}} and the DREAME L50 Ultra AE robot at {{p:B0GT1X2B1P}}. All three were at their lowest December price on 26 December.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
   "deals": [
+    {
+      "name": "Shark Stratos cordless IZ400UK",
+      "retailer": "Amazon",
+      "price": 229,
+      "url": "https://www.amazon.co.uk/dp/B0B42KZTH2",
+      "verdict": "Best cordless deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £398.  Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V10 Konical with auto-empty dock",
+      "retailer": "Amazon",
+      "price": 349,
+      "url": "https://www.amazon.co.uk/dp/B0GR5PGML1",
+      "verdict": "Best Dyson deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £549.  Amazon price refreshed every morning."
+    },
+    {
+      "name": "DREAME L50 Ultra AE robot vacuum and mop",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0GT1X2B1P",
+      "verdict": "Best robot deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £549.  Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson Clean+Wash Hygiene",
+      "retailer": "Amazon",
+      "price": 218.28,
+      "url": "https://www.amazon.co.uk/dp/B0GYXZ65YR",
+      "verdict": "Best hard floor cleaner",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £331.08.  Amazon price refreshed every morning."
+    },
     {
       "name": "Dyson V8 Origin cordless vacuum",
       "retailer": "Amazon",
@@ -40,15 +76,6 @@
       "note": "The V10 Konical without the auto-empty dock. Amazon price refreshed every morning."
     },
     {
-      "name": "Shark Stratos cordless vacuum IZ400UK",
-      "retailer": "Amazon",
-      "price": 269.99,
-      "url": "https://www.amazon.co.uk/dp/B0B42KZTH2",
-      "verdict": "Best Shark",
-      "verdictLevel": "great",
-      "note": "Anti hair wrap and strong suction on carpet. Amazon price refreshed every morning."
-    },
-    {
       "name": "Shark PowerDetect Clean and Empty IA3241UKT",
       "retailer": "Amazon",
       "price": 260,
@@ -56,15 +83,6 @@
       "verdict": "Empties itself",
       "verdictLevel": "good",
       "note": "Comes with a self-emptying dock. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Dyson V10 Konical vacuum with Auto-empty Dok",
-      "retailer": "Amazon",
-      "price": 549,
-      "url": "https://www.amazon.co.uk/dp/B0GR5PGML1",
-      "verdict": "Wait for the sale",
-      "verdictLevel": "wait",
-      "note": "Has been far cheaper this month, so don't pay today's price. Amazon price refreshed every morning."
     },
     {
       "name": "Dyson V12 Detect Slim Absolute",

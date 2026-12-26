@@ -1,27 +1,18 @@
 {
   "type": "guide",
   "date": "2026-12-08",
-  "updated": "2026-12-08",
+  "updated": "2026-12-26",
   "slug": "fitbit-deals-uk",
   "tags": [
     "tech",
     "christmas"
   ],
-  "title": "Fitbit deals UK 2026: Charge 6, Inspire 3, Versa 4, Fitbit Air",
-  "seoTitle": "Fitbit Deals UK Today: Charge 6, Inspire 3, Versa 4 & Fitbit Air (Amazon Prices)",
+  "title": "Fitbit deals UK: today's best prices",
+  "seoTitle": "Fitbit Deals UK Today: Charge 6 {{p:B0CHN2F11G}}, Fitbit Air {{p:B0GHSNQKXX}}",
   "description": "Fitbit deals on Amazon UK, checked every morning: Inspire 3, Charge 6, Fitbit Air (screenless) and Versa 4, with which to buy.",
-  "intro": "**Short answer (checked {{checked}}): the best Fitbit for most people is the Charge 6 at {{p:B0CHN2F11G}} on Amazon; the cheapest is the Inspire 3 at {{p:B0B6WRPS2L}}.**\n\nAmazon prices on each card refresh every morning.",
-  "body": "## Which to buy\n\n- **Cheapest:** Inspire 3.\n- **Best overall:** Charge 6 (built-in GPS, heart rate, Google Wallet).\n- **No screen:** Fitbit Air.\n- **Smartwatch:** Versa 4.\n\n### Which Fitbit is best?\n\nThe Charge 6 for most people: GPS, accurate heart rate and a week of battery.\n\n### Fitbit or Garmin?\n\nFitbit is simpler and cheaper; Garmin is better for runners and doesn't need a subscription for its data. See our Fitbit vs Garmin guide.\n\n### Do Fitbits need a subscription?\n\nNo, but Premium (now Google Health) unlocks extra insights; most models include a few months free.\n\nSee also: [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/), [fitness tracker deals](/guides/fitness-tracker-deals-uk/), [Garmin deals](/guides/garmin-deals-uk/), [Oura Ring vs WHOOP vs Fitbit Air](/guides/oura-ring-vs-whoop-uk/), [Fitbit Charge 6 deals](/guides/fitbit-charge-6-deals-uk/).",
+  "intro": "**Short answer (checked {{checked}}): the best Fitbit for most people is the Charge 6 at {{p:B0CHN2F11G}} on Amazon UK. If you don't want a screen, the Fitbit Air is {{p:B0GHSNQKXX}}.** The Inspire 3 and Versa 4 come and go on Amazon, so check their cards for the latest price.\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Simplest:** Inspire 3, when it's in stock.\n- **Best overall:** Charge 6 (built-in GPS, heart rate, Google Wallet).\n- **No screen:** Fitbit Air.\n- **Smartwatch:** Versa 4.\n\n### Which Fitbit is best?\n\nThe Charge 6 for most people: GPS, accurate heart rate and a week of battery.\n\n### Fitbit or Garmin?\n\nFitbit is simpler and cheaper; Garmin is better for runners and doesn't need a subscription for its data. See our Fitbit vs Garmin guide.\n\n### Do Fitbits need a subscription?\n\nNo, but Premium (now Google Health) unlocks extra insights; most models include a few months free.\n\nSee also: [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/), [fitness tracker deals](/guides/fitness-tracker-deals-uk/), [Garmin deals](/guides/garmin-deals-uk/), [Oura Ring vs WHOOP vs Fitbit Air](/guides/oura-ring-vs-whoop-uk/), [Fitbit Charge 6 deals](/guides/fitbit-charge-6-deals-uk/).",
   "deals": [
-    {
-      "name": "Fitbit Inspire 3",
-      "retailer": "Amazon",
-      "price": 59,
-      "url": "https://www.amazon.co.uk/dp/B0B6WRPS2L",
-      "verdict": "Cheapest",
-      "verdictLevel": "good",
-      "note": "Slim tracker, 10-day battery. Amazon price refreshed every morning."
-    },
     {
       "name": "Fitbit Charge 6",
       "retailer": "Amazon",
@@ -39,6 +30,15 @@
       "verdict": "No screen",
       "verdictLevel": "good",
       "note": "Screenless band. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Fitbit Inspire 3",
+      "retailer": "Amazon",
+      "price": 59,
+      "url": "https://www.amazon.co.uk/dp/B0B6WRPS2L",
+      "verdict": "Cheapest",
+      "verdictLevel": "good",
+      "note": "Slim tracker, 10-day battery. Amazon price refreshed every morning."
     },
     {
       "name": "Fitbit Versa 4",
