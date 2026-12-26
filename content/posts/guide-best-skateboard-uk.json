@@ -1,0 +1,34 @@
+{
+  "type": "guide",
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "slug": "best-skateboard-uk",
+  "tags": [
+    "toys"
+  ],
+  "title": "Best Skateboards UK: which to buy and today's prices",
+  "seoTitle": "Best Skateboards UK: Top Picks from {{p:B01B2YNSJC}} (Prices Checked {{checked}})",
+  "description": "The best skateboards to buy in the UK, with today's Amazon prices from {{p:B01B2YNSJC}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Xootz complete skateboard ({{p:B01B2YNSJC}}) is our pick for a beginner: a full-size 31 x 8 inch double-kick deck, ready to ride. For young children, the CLYCTIP 22 inch mini cruiser with light-up wheels is {{p:B0FQ41GDR2}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Xootz complete skateboard, 31 x 8 inch ({{p:B01B2YNSJC}}).\n- **Best for young children:** CLYCTIP 22 inch mini cruiser ({{p:B0FQ41GDR2}}).\n\n### What size skateboard for a beginner?\n\nA full-size deck (31 inch long, 7.75-8.25 inch wide) is best for learning tricks from about age 8 up. Mini cruisers (22 inch) are for rolling around and for younger children.\n\n### Do I need a helmet?\n\nYes, and wrist guards for beginners: falls on the hands are the most common injury.\n\n### Cruiser or trick board?\n\nCruisers have soft, big wheels for pavements. Trick boards have hard, small wheels and a kick at each end for ollies.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best roller skates](/guides/best-roller-skates-uk/), [Kids scooter deals](/guides/kids-scooter-deals-uk/).",
+  "deals": [
+    {
+      "name": "Xootz complete skateboard, 31 x 8 inch",
+      "retailer": "Amazon",
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B01B2YNSJC",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "9-ply maple, double kick. Amazon price refreshed every morning."
+    },
+    {
+      "name": "CLYCTIP 22 inch mini cruiser",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0FQ41GDR2",
+      "verdict": "Best for young children",
+      "verdictLevel": "good",
+      "note": "Flashing wheels. Amazon price refreshed every morning."
+    }
+  ]
+}

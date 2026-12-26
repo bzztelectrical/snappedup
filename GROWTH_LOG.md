@@ -1061,3 +1061,22 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - NEW: boxing-day-beauty-deals-uk, boxing-day-kitchen-deals-uk (every card at its lowest December price). Judge 28 Dec.
 - NEXT: Next and M&S sale pages (Google Trends 20-50K), but Amazon has little to match; low earnings, so only if there's time.
 - GOOGLE at 21:31 on 26 Dec (limit free from 17:10): request january-sales-2027-uk, john-lewis-january-sale-2027-uk, currys-black-friday-2026, apple-watch-ultra-4-deals-uk, best-sofa-uk, one per browser batch.
+
+## 26 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing numbers, no autocomplete (also banned by DEMAND LOOP), no live /api/amz. Every price is from data/amz-prices.json dated 26 Dec (asserted in the script).
+- **WINNER FREEZE respected** (overrides routine steps 1 new-family batch, 3 model pages, 4 lander rewrites): landers prices only. model_pages.py refreshed ~185 family pages; no pending family reached 3 priced products (iPhone 17, iMac, Dyson purifier, Ninja coffee still at 1; Xbox controller, GoPro, Surface, Oura, Ember at 2). No new families added. link_model_pages.py: 0 new links.
+- **New pages (7, tools/new_pages_1226e.py), from the 25 Dec tracked gaps the morning price run has now priced:** best-bedside-table-uk (VASAGLE 3-drawer with sockets £43.99, Vida Denver set of 2 £38.99), best-bookcase-uk (VASAGLE 6-tier £59.99, Vida Oxford £24.49, floating shelves 3-pack £27.99), best-tv-unit-uk (Blisswood 140cm £84.19, Coleshome £129.99, BONTEC stands £19.99/£28.99), best-weight-bench-uk (Mirafit M150 £159.99, YOLEO £66.49, foldable £59.99), best-necklace-uk (Swarovski Attract £34.07, Pandora Elevated Heart £79, DORANA silver chain £9.99; Valentine's lead-in), best-skateboard-uk (Xootz £22.99, CLYCTIP mini £34.99), best-bathroom-scales-uk (Salter Max £21.84, RENPHO Core 1S £9.99, Elis 1 £23.80, Withings £89.95). 26 links from related pages + product-deals-uk.
+- **Left for more products:** hot tub (1 product), rug, tent, garden furniture, blinds (2 each), kids bikes (odd listings).
+- **Tracking:** +45 queries (2,096 queries + 705 ASINs, ~2,801 keys): more hot tubs, rugs, tents, garden furniture, blinds, wellies, Pandora/Swarovski/Clogau jewellery, hoodies, Crocs/Hey Dude/Ugg/Birkenstock, Stanley/Owala, electric blanket, dehumidifier, heated airer, Ninja Crispi/Slushi/Creami, Tineco, Shark FlexStyle, Airwrap, Forerunner 265, kids/balance bikes, TV units, shelves. **27 Dec: build rug, tent, garden furniture, blinds, hot tub pages once 3 are priced.**
+- **Build:** 939 posts, check "No errors".
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per visit; these 7 by ChatGPT-User reads in 7 days and landing visits by 2 Jan.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: a "New Year home refresh" hub (bedside, bookcase, TV unit, wardrobe, chest of drawers, rug, curtains) — January is when people re-do bedrooms and living rooms, and one well-linked hub gives OpenAI's crawler a fresh path into all of them; (2) Google + AI: a "Valentine's jewellery under £50" page from the necklace/bracelet products now tracked, live by 10 Jan (Bing likes dated gift pages); (3) Everywhere else: a Pinterest "small bedroom ideas" pin set (bedside table, floating shelves, sliding wardrobe) — Pinterest's strongest home category.
+- **BING LIST for the morning run:**
+  - https://snappedupdeals.co.uk/guides/best-bedside-table-uk/
+  - https://snappedupdeals.co.uk/guides/best-bookcase-uk/
+  - https://snappedupdeals.co.uk/guides/best-tv-unit-uk/
+  - https://snappedupdeals.co.uk/guides/best-weight-bench-uk/
+  - https://snappedupdeals.co.uk/guides/best-necklace-uk/
+  - https://snappedupdeals.co.uk/guides/best-skateboard-uk/
+  - https://snappedupdeals.co.uk/guides/best-bathroom-scales-uk/
+- **GOOGLE INDEXING:** after the 16:31 list (january-sales-2027-uk, john-lewis-january-sale-2027-uk, currys, apple-watch-ultra-4, best-sofa); then best-tv-unit-uk, best-weight-bench-uk.

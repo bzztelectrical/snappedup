@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-20",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "slug": "hp-laptop-deals-uk",
   "tags": [
     "deals"
@@ -16,7 +16,7 @@
     {
       "name": "HP 14\" Laptop 14-ep2002sax",
       "retailer": "Amazon",
-      "price": 193.54,
+      "price": 192.62,
       "url": "https://www.amazon.co.uk/dp/B0GT5W1Q7G",
       "verdict": "Cheapest today",
       "verdictLevel": "great",
@@ -25,7 +25,7 @@
     {
       "name": "HP 15.6\" Laptop 15-fd0032na",
       "retailer": "Amazon",
-      "price": 499.95,
+      "price": 449,
       "url": "https://www.amazon.co.uk/dp/B0HJ67L4P2",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -34,7 +34,7 @@
     {
       "name": "HP 15.6\" Laptop 15-fd1004sax",
       "retailer": "Amazon",
-      "price": 569.99,
+      "price": 569.32,
       "url": "https://www.amazon.co.uk/dp/B0GS9C6FYS",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -43,7 +43,7 @@
     {
       "name": "HP OmniBook 5 AI Laptop",
       "retailer": "Amazon",
-      "price": 584.8,
+      "price": 597.2,
       "url": "https://www.amazon.co.uk/dp/B0HJB4WLPR",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",

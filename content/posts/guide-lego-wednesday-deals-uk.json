@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-21",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "slug": "lego-wednesday-deals-uk",
   "tags": [
     "deals"
@@ -16,7 +16,7 @@
     {
       "name": "LEGO Wednesday Black Dahlia Flower 76784",
       "retailer": "Amazon",
-      "price": 19.99,
+      "price": 13.99,
       "url": "https://www.amazon.co.uk/dp/B0DWDWWLZT",
       "verdict": "Cheapest today",
       "verdictLevel": "great",
@@ -43,7 +43,7 @@
     {
       "name": "LEGO Wednesday Addams Figure Set",
       "retailer": "Amazon",
-      "price": 68.89,
+      "price": 68.99,
       "url": "https://www.amazon.co.uk/dp/B0CWH4S4W6",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
