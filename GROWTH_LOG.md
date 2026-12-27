@@ -1103,3 +1103,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **NEXT:** safe 4.6K, hoodie 2.9K, oven 2.9K, golf clubs 2.7K, mascara 2.5K, cot 2.3K, ladder 2.1K, tent 1.9K, shredder 1.9K, towels 1.7K, hot tub 1.4K.
 - **PITCH 09:40, numbers from today's price check:** 1,750 products, 3% at least 3% cheaper than their December low, 56% within 3%, 41% dearer.
 - Google after 17:10-22:00: best-sofa-uk, 2027-calendar-uk, best-tv-unit-uk, best-blinds-uk, argos-black-friday-2026. Inbox: no press or Qwoted replies.
+
+## 27 Dec 08:45 Google query matching (owner's reel)
+- Took all 512 Search Console queries and matched them to pages. Most are finished for the year (Black Friday, hampers, advent calendars) or sit around position 80, where wording won't help. **8 all-year pages rewritten around the searches Google already shows them for:** dyson-airwrap (94 impressions, position 14.6), kindle-unlimited-free-trial (137, 16.7), treadmill-deals (142, 52; "treadmills sale" 12.6), robot-vacuum-deals (21, 24.9; "best robot vacuum deals uk" 6), home-security (34, 33.5; "ring pricing" 21.5), garmin (84, 45), dyson-v15 (13, 26), soundbar (13, 39).
+- Also fixed on them: dyson-v15 said there was no Amazon price (there is: £599.99); robot vacuums led with a deal that had ended; home security now leads with half-price Ring doorbells and cameras.
+- **Judge 10 and 24 Jan:** clicks, impressions and position for these 8 against the numbers above.
+- Google index requests: last night's five were made about 21:45-21:55, so ask for these after 22:00 tonight: robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security.

@@ -1,5 +1,10 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## GOOGLE QUERY MATCHING (owner 27 Dec 08:34, from a reel: "Can you do this to move Google traffic faster")
+
+Every Monday in the 06:30 review (first: 4 Jan): Search Console → Performance → 28 days → Queries and Pages, 500 rows, with average position. For pages in positions 5-30, answer the real searches on the page: title, short answer, one plain question each. Copy tools/google_queries_1227_0845.py. Write for a reader: no word repeated just for Google, no page per phrase.
+Baseline 27 Dec (3 months): 25 clicks, 2,670 impressions, position 40, 77 pages, 512 queries. Google showed us far more in November than it does now, so also watch impressions per day.
+
 ## CLOUDFLARE LIMITS (26 Dec 2026)
 
 - Owner moved to Workers Paid on 26 Dec: 10M requests a month included (was 100,000 a day; we had 95,827 in 24h). Mostly crawlers, not people.
