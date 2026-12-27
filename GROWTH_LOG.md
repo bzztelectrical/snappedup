@@ -1121,3 +1121,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Press:** the pitch quoted AirPods 4 at £95.25 (right at the time). If a desk replies, tell them it's now £169. The 30 Dec pitch: only quote prices that have held for 3+ days.
 - **NEXT:** hoodie 2.9K, mascara 2.5K, cot 2.3K, ladder 2.1K, tent 1.9K, shredder 1.9K, towels 1.7K, hot tub 1.4K. Google requests after 22:00: robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security.
 - Bing URLs used today: about 48 of 100.
+
+## 27 Dec 16:31 pulse
+- **72 ChatGPT visits by 16:31** (290, 50 and 42 at the same time on 26, 25 and 24 Dec). Click-through keeps slipping: 13.0% → 10.7% → 9.0%. Likely cause to test: out-of-stock and stale leads on Apple/Kindle pages (below). Compare on 28-29 Dec.
+- **FOUND: about 250 tracked products had no Amazon price at the latest check, and guides still showed yesterday's price as today's** (Apple Watch Ultra 4 £627.56 led three guides; also Series 11 42mm and Kindle Paperwhite). build.mjs now writes "(last seen 26 Dec)" after such prices, marks the card "Check it's in stock" and moves it down (367 cards). They come back by themselves when a price returns. {{below:ASIN:9999|in stock text|no price text}} switches wording on stock.
+- **REWRITTEN to lead with things in stock:** apple-watch-ultra-4, apple-watch-series-11, apple-watch, boxing-day-apple, kindle-paperwhite, google-pixel, huawei-watch, amazon-boxing-day-sale.
+- **BUILT:** google-pixel-10-pro-deals-uk (real cut £649.99 → £492.33, held 2 days, dear item), best-hot-tub-uk, best-ladder-uk, best-paper-shredder-uk. Judge 3 Jan. The Pixel 10 Pro 256GB on Amazon is RENEWED: not listed.
+- **NEXT:** the ~150 other guides whose intro leads with a no-price product (list: run the loop in tools/pulse_1227_1631.py's session notes, or grep "last seen" in dist/guides); start with ps5 disc console, macbook-air, dualsense, nespresso, echo-dot, sage. Then tent (bring in for spring), hoodie, mascara, cot, towels.
+- Bing URLs used today: about 60 of 100. Google requests after 22:00: robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security.
