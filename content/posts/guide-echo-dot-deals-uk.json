@@ -1,10 +1,10 @@
 {
   "type": "guide",
   "date": "2026-11-27",
-  "updated": "2026-12-15",
+  "updated": "2026-12-26",
   "slug": "echo-dot-deals-uk",
   "title": "Echo Dot deals UK: Echo Dot {{d:0}}, Dot Max {{d:1}}",
-  "seoTitle": "Echo Dot Deals UK Today: Dot {{d:0}}, Max {{d:1}} (Christmas)",
+  "seoTitle": "Echo Dot Deals UK Today: Dot {{p:B0GMKJ3T9X}}, Dot Max {{p:B0DKLH4NPS}}",
   "description": "Amazon Echo deals, checked {{checked}}: Echo Dot {{d:0}}, Echo Dot Max {{d:1}}, Echo Show 8 {{d:2}}, Echo Show 5 {{d:3}}.",
   "tags": [
     "amazon-devices",
@@ -12,7 +12,7 @@
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer (checked {{checked}}): the Echo Dot is {{d:0}} on Amazon, its Black Friday price, and the bigger-sounding Echo Dot Max is {{d:1}}, down from £119.99 last week.** For £10 more, the Dot Max is the one to buy for music. If you want a screen, the newest Echo Show 8 is {{d:2}}, down from £199.99.\n\nAmazon added Echo speakers to its December devices sale on 14 December. It hasn't said when the sale ends. Amazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Echo Dot is {{p:B0GMKJ3T9X}} on Amazon UK and the bigger-sounding Echo Dot Max is {{p:B0DKLH4NPS}}.** For music, the Dot Max is the one to buy. The Echo Spot alarm clock is {{p:B0C2GGRBZR}}, and if you want a screen the Echo Show 5 is {{p:B09B2R18PG}}. Amazon hasn't said when its December device sale ends.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Amazon Echo Dot (newest gen)",

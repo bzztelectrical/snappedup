@@ -1103,14 +1103,15 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
   const slugOf = (t, a) => short(t).toLowerCase().normalize("NFKD").replace(/[^\w\s-]/g, "").replace(/[\s_-]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) + "-" + a.toLowerCase();
   for (const v of byAsin.values()) {
     if ((v.at || "").slice(0, 10) < fresh) continue;
-    const name = short(v.title);
+    const renewed = /\brenewed\b|refurb/i.test(v.title); // 27 Dec: the Apple brand page led with a renewed MacBook Air and didn't say so
+    const name = short(v.title) + (renewed && !/renewed|refurb/i.test(short(v.title)) ? " (Renewed)" : "");
     const hist = Object.values(Object.fromEntries((v.h || []).map((x) => [x[0], x]))).sort((a, b) => a[0] < b[0] ? -1 : 1);
     if (!hist.length || hist[hist.length - 1][0] !== (v.at || "").slice(0, 10)) hist.push([(v.at || "").slice(0, 10), v.p]);
     const prices = hist.map((x) => x[1]); const lo = Math.min(...prices), hi = Math.max(...prices);
     const loDay = hist.find((x) => x[1] === lo)[0];
     const verdict = hist.length < 3 ? "Price tracking started" : v.p <= lo + 0.005 ? "Lowest price we've tracked" : v.p < hi * 0.92 ? "Below its recent high" : v.p >= hi - 0.005 && hi > lo * 1.05 ? "At its highest recent price" : "Typical price";
     const level = /Lowest|Below/.test(verdict) ? "great" : /highest/.test(verdict) ? "wait" : "good";
-    PRICE_PAGES.push({ asin: v.asin, name, title: v.title, p: v.p, at: (v.at || "").slice(0, 10), np: v.np && v.np > (v.at || "") ? v.np.slice(0, 10) : "", hist, lo, hi, loDay, verdict, level, slug: slugOf(v.title, v.asin), guides: inGuides.get(v.asin) || [] });
+    PRICE_PAGES.push({ asin: v.asin, name, renewed, title: v.title, p: v.p, at: (v.at || "").slice(0, 10), np: v.np && v.np > (v.at || "") ? v.np.slice(0, 10) : "", hist, lo, hi, loDay, verdict, level, slug: slugOf(v.title, v.asin), guides: inGuides.get(v.asin) || [] });
   }
   PRICE_PAGES.sort((a, b) => a.name.localeCompare(b.name));
   { const seen = new Map(); for (const pp of PRICE_PAGES) { const k = pp.name.toLowerCase(); seen.set(k, (seen.get(k) || 0) + 1); } for (const pp of PRICE_PAGES) if (seen.get(pp.name.toLowerCase()) > 1) pp.name = `${pp.name} (${pp.asin})`; }
@@ -1140,10 +1141,11 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
   globalThis.BRAND_URLS = [];
   for (const [b, list] of BRANDS) {
     const bs = brandSlug(b);
-    const sorted = [...list].sort((x, y) => (y.level === "great") - (x.level === "great") || (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi);
-    const drops = sorted.filter((pp) => pp.hist.length >= 3 && pp.p < pp.hi * 0.97 && pp.hi <= pp.p * 1.6 && pp.lo >= pp.p * 0.6).slice(0, 3);
+    const last = (pp) => (pp.np ? 2 : pp.renewed ? 1 : 0); // no Amazon price today, then renewed, go to the end
+    const sorted = [...list].sort((x, y) => last(x) - last(y) || (y.level === "great") - (x.level === "great") || (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi);
+    const drops = sorted.filter((pp) => !last(pp) && pp.hist.length >= 3 && pp.p < pp.hi * 0.97 && pp.hi <= pp.p * 1.6 && pp.lo >= pp.p * 0.6).slice(0, 3);
     const day = sorted.map((pp) => pp.at).sort().pop();
-    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td><strong>${gbp(pp.p)}</strong></td><td>${pp.hist.length >= 3 ? gbp(pp.lo) : "–"}</td><td>${esc(pp.verdict)}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></td></tr>`).join("");
+    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td>${pp.np ? `${gbp(pp.p)} on ${fmtDate(pp.at)}` : `<strong>${gbp(pp.p)}</strong>`}</td><td>${pp.hist.length >= 3 ? gbp(pp.lo) : "–"}</td><td>${pp.np ? "No Amazon price today: check stock" : esc(pp.verdict)}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></td></tr>`).join("");
     const lede = `<p><strong>We track ${list.length} ${esc(b)} products on Amazon UK and check every price each morning (last checked ${fmtDate(day)}).</strong> ${drops.length ? `Biggest drops below their recent high right now: ${drops.map((pp) => `${esc(pp.name)} at ${gbp(pp.p)} (was up to ${gbp(pp.hi)})`).join("; ")}.` : `No big drops right now: most ${esc(b)} prices are at their normal level.`}</p>`;
     const faq = [[`Are there any ${b} deals on Amazon UK today?`, drops.length ? `Yes: ${drops.map((pp) => `${pp.name} is ${gbp(pp.p)}, below its recent high of ${gbp(pp.hi)}`).join("; ")} (checked ${fmtDate(day)}).` : `Not big ones: most of the ${list.length} ${b} products we track are at their usual price (checked ${fmtDate(day)}).`], [`When are ${b} products cheapest?`, `Usually Black Friday and Prime Day, then the Boxing Day and January sales. Each product's page below shows the lowest price we've tracked.`]];
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon price tracker</a> › <a href="/brands/">Brands</a></nav>

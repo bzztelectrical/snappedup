@@ -10,7 +10,7 @@
   "title": "Boxing Day coffee machine deals 2026 UK: today's prices checked",
   "seoTitle": "Boxing Day Coffee Machine Deals 2026 UK: Today's Prices",
   "description": "Boxing Day coffee machine deals 2026 UK: today's Amazon prices for De'Longhi, Sage and Nespresso, the lowest we've recorded and what to pay.",
-  "intro": "**Short answer (checked {{checked}}): the cheapest bean-to-cup machine worth having is the De'Longhi Magnifica S at {{p:B00400OMU0}}, and the cheapest Nespresso is the Vertuo Pop at {{p:B0BB7KK5Y6}}. The Sage Bambino Plus is {{p:B07Q2LS4XK}}; the lowest we'd seen by 16 December was £359.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
+  "intro": "**Short answer (checked {{checked}}): the Sage Bambino Plus is {{p:B07Q2LS4XK}} on Amazon UK{{below:B07Q2LS4XK:358|, under the £359 low we'd seen by 16 December|}}. The De'Longhi Magnifica S is the cheapest bean-to-cup worth having at {{p:B00400OMU0}}, and the cheapest Nespresso is the Vertuo Pop at {{p:B0BB7KPPRH}}.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
   "deals": [
     {
       "name": "De'Longhi Magnifica S bean to cup",
@@ -35,7 +35,7 @@
       "retailer": "Amazon",
       "price": 349.99,
       "url": "https://www.amazon.co.uk/dp/B0GPDP94CJ",
-      "verdict": "Wait for the sale",
+      "verdict": "Compare the price history",
       "verdictLevel": "wait",
       "note": "Was £30 cheaper on 13 December. Amazon price refreshed every morning."
     },
@@ -44,7 +44,7 @@
       "retailer": "Amazon",
       "price": 399,
       "url": "https://www.amazon.co.uk/dp/B07Q2LS4XK",
-      "verdict": "Wait for the sale",
+      "verdict": "Compare the price history",
       "verdictLevel": "wait",
       "note": "Heats up fast and steams milk automatically. You need ground coffee or a grinder. Amazon price refreshed every morning."
     },
@@ -60,8 +60,8 @@
     {
       "name": "Nespresso Vertuo Pop",
       "retailer": "Amazon",
-      "price": 44.98,
-      "url": "https://www.amazon.co.uk/dp/B0BB7KK5Y6",
+      "price": 51.99,
+      "url": "https://www.amazon.co.uk/dp/B0BB7KPPRH",
       "verdict": "Cheapest Nespresso",
       "verdictLevel": "great",
       "note": "Small pod machine for a short or long coffee. Amazon price refreshed every morning."
@@ -71,7 +71,7 @@
       "retailer": "Amazon",
       "price": 99,
       "url": "https://www.amazon.co.uk/dp/B0H12CTZ8L",
-      "verdict": "Wait for the sale",
+      "verdict": "Compare the price history",
       "verdictLevel": "wait",
       "note": "Was £20 cheaper on 13 December. Amazon price refreshed every morning."
     }
