@@ -1109,3 +1109,15 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Also fixed on them: dyson-v15 said there was no Amazon price (there is: £599.99); robot vacuums led with a deal that had ended; home security now leads with half-price Ring doorbells and cameras.
 - **Judge 10 and 24 Jan:** clicks, impressions and position for these 8 against the numbers above.
 - Google index requests: last night's five were made about 21:45-21:55, so ask for these after 22:00 tonight: robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security.
+
+## 27 Dec 12:31 pulse
+- **Surge over:** 44 ChatGPT visits by 12:30 (197 on Boxing Day, 23 on 24 and 25 Dec). ChatGPT reads fell 20% since last night and click-through went 13.0% → 10.7%, so it's both.
+- **FOUND AND FIXED: AirPods 4 ANC went £129 → £95.25 (05:45) → £169 (by 11:50)** and three top Apple pages still called it the best deal. AirPods 5 lead again. The morning's "acceleration move" is judged FAILED for this product: big one-morning cuts can vanish by lunch.
+- **SYSTEMIC:** build.mjs now removes "after £X" claims and demotes "price cut" cards when the price is back up; new token {{below:ASIN:LIMIT|text if under|text if not}}. The build prints "cuts that ended". Use the token for every new cut.
+- **RULE:** never call a cut "new" from one colour: check every variant (CRISPi Cyberspace Blue was already £99.99 from 23 Dec; only Sage dropped, £129 → £99).
+- **BUILT:** best-roomba-uk (Max 775 £799 → £478.98), best-safe-uk 4.6K, best-built-in-oven-uk 2.9K, best-golf-clubs-uk 2.7K. Judge 3 Jan.
+- **REFRESHED:** ninja-crispi, 4 Ninja/air fryer pages, amazon-boxing-day-sale, apple-deals, boxing-day-ipad (told people to check back on 26 December), wireless-earbuds, lego-star-wars, pixel-watch-4 (45mm price looks unreliable: £171.66 vs £316.75), Black Friday study (now 35 products: 66% dearer, 9% same, 26% cheaper; the morning's press figures are stated on the page).
+- **Bing retailer pages:** Currys passes the live test but Bing's index still holds the 19 Dec noindex copy; resubmitted with Argos, Boots and Very. RECHECK 29 Dec.
+- **Press:** the pitch quoted AirPods 4 at £95.25 (right at the time). If a desk replies, tell them it's now £169. The 30 Dec pitch: only quote prices that have held for 3+ days.
+- **NEXT:** hoodie 2.9K, mascara 2.5K, cot 2.3K, ladder 2.1K, tent 1.9K, shredder 1.9K, towels 1.7K, hot tub 1.4K. Google requests after 22:00: robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security.
+- Bing URLs used today: about 48 of 100.
