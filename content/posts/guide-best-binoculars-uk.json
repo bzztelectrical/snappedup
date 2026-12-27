@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "slug": "best-binoculars-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Binoculars UK: which to buy and today's prices",
+  "seoTitle": "Best Binoculars UK: Top Picks from {{p:B0CCVFTSWB}} (Prices Checked {{checked}})",
+  "description": "The best binoculars to buy in the UK, with today's Amazon prices from {{p:B0CCVFTSWB}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Hontry 8x42 ({{p:B087CPKJ26}}) is our pick for birdwatching and walks. The Celestron Outland X 8x25 ({{p:B004KM82GS}}) fits in a pocket, and for children the OSDUE pair is the cheapest here at {{p:B0CCVFTSWB}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Hontry 8x42 ({{p:B087CPKJ26}}).\n- **Best pocket pair:** Celestron Outland X 8x25 ({{p:B004KM82GS}}).\n- **Best cheap adult pair:** Hontry 10x25 compact ({{p:B07Q1GHB5X}}).\n- **Cheapest, and best for children:** OSDUE 4x30 for kids ({{p:B0CCVFTSWB}}).\n- **Best zoom:** Olympus 8-16x40 S Zoom ({{p:B08L6942FF}}).\n\n### What do the numbers mean?\n\nIn 8x42, things look eight times closer and each front lens is 42mm wide. Wider lenses let in more light.\n\n### 8x or 10x?\n\n8x is steadier and shows a wider view, so it's better for most people. 10x gets closer but shakes more in your hands.\n\n### What's best for birdwatching?\n\n8x42 is the usual choice. 10x42 gets you closer, but it's harder to hold still.\n\n### Can I use them for stars?\n\nYes, 7x50 or 10x50 are good for the Moon and star clusters. Never look at the Sun through binoculars.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best telescope](/guides/best-telescope-uk/).",
+  "deals": [
+    {
+      "name": "Hontry 8x42",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B087CPKJ26",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Waterproof and fogproof as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Celestron Outland X 8x25",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B004KM82GS",
+      "verdict": "Best pocket pair",
+      "verdictLevel": "great",
+      "note": "Small and light. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Hontry 10x25 compact",
+      "retailer": "Amazon",
+      "price": 25.99,
+      "url": "https://www.amazon.co.uk/dp/B07Q1GHB5X",
+      "verdict": "Best cheap adult pair",
+      "verdictLevel": "great",
+      "note": "For concerts and trips. Amazon price refreshed every morning."
+    },
+    {
+      "name": "OSDUE 4x30 for kids",
+      "retailer": "Amazon",
+      "price": 7.89,
+      "url": "https://www.amazon.co.uk/dp/B0CCVFTSWB",
+      "verdict": "Cheapest, and best for children",
+      "verdictLevel": "great",
+      "note": "Low power, easy to hold. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Olympus 8-16x40 S Zoom",
+      "retailer": "Amazon",
+      "price": 110,
+      "url": "https://www.amazon.co.uk/dp/B08L6942FF",
+      "verdict": "Best zoom",
+      "verdictLevel": "good",
+      "note": "Goes up to 16x, steadier on a tripod. Amazon price refreshed every morning."
+    }
+  ]
+}

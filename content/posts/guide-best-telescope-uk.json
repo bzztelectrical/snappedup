@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "slug": "best-telescope-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Telescopes UK: which to buy and today's prices",
+  "seoTitle": "Best Telescopes UK: Top Picks from {{p:B0DTWFM794}} (Prices Checked {{checked}})",
+  "description": "The best telescopes to buy in the UK, with today's Amazon prices from {{p:B0DTWFM794}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Celestron Travel Scope DX 70mm ({{p:B07VY3CDG7}}) is our pick for beginners, because it comes from a proper telescope maker and packs into a backpack. For children, the NASA Lunar Telescope is {{p:B0DTWFM794}}, the cheapest here**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for beginners:** Celestron Travel Scope DX 70mm ({{p:B07VY3CDG7}}).\n- **Best for children, and cheapest:** NASA Lunar Telescope for Kids ({{p:B0DTWFM794}}).\n- **Biggest lens for the money:** 80mm refractor for beginners ({{p:B08T7844LT}}).\n- **Best for photos:** Seestar S30 Plus smart telescope ({{p:B0HMW9GDGJ}}).\n- **Best serious upgrade:** Celestron NexStar 8SE ({{p:B000GUFOC8}}).\n\n### What can I see with a beginner's telescope?\n\nThe Moon's craters, Jupiter and its four big moons, and Saturn's rings on a clear night. Galaxies look like faint smudges, not like the photos on the box.\n\n### What matters most?\n\nThe width of the lens or mirror (aperture), not the magnification. Ignore boxes that promise 500x.\n\n### Is it safe to look at the Sun?\n\nNo. Looking at the Sun through a telescope without a proper solar filter over the front can blind you. Watch children closely in the daytime.\n\n### Would binoculars be better?\n\nOften, yes. A 10x50 pair is cheaper, easier to use and good for the Moon.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best binoculars](/guides/best-binoculars-uk/).",
+  "deals": [
+    {
+      "name": "Celestron Travel Scope DX 70mm",
+      "retailer": "Amazon",
+      "price": 137,
+      "url": "https://www.amazon.co.uk/dp/B07VY3CDG7",
+      "verdict": "Best for beginners",
+      "verdictLevel": "great",
+      "note": "Tripod and backpack included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "NASA Lunar Telescope for Kids",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0DTWFM794",
+      "verdict": "Best for children, and cheapest",
+      "verdictLevel": "great",
+      "note": "Up to 90x, tabletop tripod. Amazon price refreshed every morning."
+    },
+    {
+      "name": "80mm refractor for beginners",
+      "retailer": "Amazon",
+      "price": 43.34,
+      "url": "https://www.amazon.co.uk/dp/B08T7844LT",
+      "verdict": "Biggest lens for the money",
+      "verdictLevel": "good",
+      "note": "600mm focal length, lesser-known brand. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Seestar S30 Plus smart telescope",
+      "retailer": "Amazon",
+      "price": 449,
+      "url": "https://www.amazon.co.uk/dp/B0HMW9GDGJ",
+      "verdict": "Best for photos",
+      "verdictLevel": "good",
+      "note": "Finds and photographs objects from an app. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Celestron NexStar 8SE",
+      "retailer": "Amazon",
+      "price": 1499,
+      "url": "https://www.amazon.co.uk/dp/B000GUFOC8",
+      "verdict": "Best serious upgrade",
+      "verdictLevel": "good",
+      "note": "8-inch mirror, finds objects by itself. Amazon price refreshed every morning."
+    }
+  ]
+}
