@@ -1147,3 +1147,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/apple-watch-deals-uk/
   - https://snappedupdeals.co.uk/guides/fire-tv-stick-deals-uk/
 - **GOOGLE INDEXING:** after tonight's list (robot-vacuum, dyson-airwrap, treadmill, kindle-unlimited, home-security); then best-tent-uk, best-garden-furniture-uk.
+
+## 27 Dec 21:31 pulse
+- **126 ChatGPT visits by 21:30** (371, 108 and 54 at the same time on 26, 25 and 24 Dec): the second-best day of the past week at that hour after Boxing Day.
+- **FOUND: /brand/apple/ (top human lander, 15 UK views a day) led "biggest drops" with a RENEWED MacBook Air without saying so, and had the sold-out Ultra 4 third.** build.mjs now adds "(Renewed)" to names on every price and brand page, never counts renewed or no-price items as drops, and moves them to the end of the table with "No Amazon price today: check stock".
+- **REWRITTEN to lead with new, in-stock picks:** ps5-black-friday, boxing-day-ps5, ps5-stock, dualsense-controller, macbook-air (now the new M5; M4s on Amazon are renewed), nespresso, boxing-day-coffee-machine, echo-dot, echo-show, kindle-black-friday, nintendo-switch-2-console.
+- **NOT A CUT:** Dyson V8 Cyclone £259 → £209 looked new, but it was £209 for days before. Always read the whole history, not just yesterday's price.
+- No new pages from this pulse: the 20:13 run had just built four (tent, hoodie, garden furniture, wellies); fixing wrong leads on live pages came first.
+- **NEXT:** remaining guides whose intro leads with a no-price product (grep "last seen" dist/guides), then cot 2.3K, mascara 2.5K, towels 1.7K. Bing URLs used 27 Dec: about 77 of 100.
