@@ -1090,3 +1090,16 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Bing 31 sent (then the 4 un-hidden pages); Google 4:** january-sales, john-lewis, apple-watch-ultra-4, new-year-fitness (+ Currys retry). Next for Google: best-sofa-uk, best-tv-unit-uk, best-weight-bench-uk, black-friday-2026-live-deals-uk, argos-black-friday-2026.
 - **STILL STALE, for 06:30:** guides with "checked Sunday 6 December"-style dates in the intro; shark-black-friday (upright price), hard-coded £ figures in dyson-black-friday and lego intros; "See also" lists still full of Boxing Day links (fine until 1 Jan).
 - Cloudflare's dashboard was timing out 21:32-21:47; reload after a few minutes, it isn't a sign-out.
+
+## 27 Dec 06:30 review
+- **26 Dec: 428 ChatGPT visits, 278 Amazon clicks (most in 30 days), 23 items ordered (3 on 25 Dec), £6.52.** Amazon pays when items are dispatched, so most of those 23 orders are still to come. Boxing Day demand is mixed in and can't be separated; judge on 28-29 Dec.
+- **THE GAP IS NOW £ PER CLICK:** 21-26 Dec was 542 clicks for £59.97 (£0.11 a click) against £0.23 for the month. Two causes to separate: slow dispatch over Christmas (check again 30 Dec) and visitors buying small things. If it's still under £0.15 on 30 Dec, push higher-value genuine cuts (Dyson V10, Sage, TVs, Garmin, Le Creuset) up on the top landers.
+- **BUILT (Bing 3-month UK searches):** 2027-calendar-uk 50.3K (carries the calendar and bank holidays), best-blinds 7.8K, best-iron 4.6K, best-rug 3.7K, best-binoculars 3.6K, best-oil-filled-radiator 3.1K, best-telescope 3.1K, best-freezer 2.8K. Judge 3 Jan.
+- **BIGGEST MISSED SEARCH:** Bing shows "currys black friday deals 2026" at 113.8K (3 months); our page was hidden from 16 to 26 Dec. It's back since 22:00 on 26 Dec.
+- **REFRESHED:** Beats, AirPods 5 vs Pro 3, Ninja Double Stack, ghd, coffee machines, Le Creuset, Shark, kids' tablets, AirPods Pro 3 cases (all had 1-17 Dec text). 157 typed-in prices on 46 guides now update every day.
+- **ACCELERATION MOVE:** overnight genuine cuts go straight on the busiest landers. Today: AirPods 4 with ANC £129 → £95.25, now leading boxing-day-apple (top guide), airpods deals and airpods-4. Judge 28 Dec by views and Amazon clicks.
+- **JUDGED, price checker:** /amazon-price-checker/ had 6 UK views since it launched and the Boxing Day price check 4. It isn't bringing people in. Keep it (guides link to it and it backs the press pitch), but no more work on it.
+- **STILL STALE:** kindle-black-friday, ps5-black-friday, ring-doorbell, fire-tv-stick, echo-dot, garmin-venu-3-vs-4, pixel-watch-4, pokemon-ETB (dated mentions in intros).
+- **NEXT:** safe 4.6K, hoodie 2.9K, oven 2.9K, golf clubs 2.7K, mascara 2.5K, cot 2.3K, ladder 2.1K, tent 1.9K, shredder 1.9K, towels 1.7K, hot tub 1.4K.
+- **PITCH 09:40, numbers from today's price check:** 1,750 products, 3% at least 3% cheaper than their December low, 56% within 3%, 41% dearer.
+- Google after 17:10-22:00: best-sofa-uk, 2027-calendar-uk, best-tv-unit-uk, best-blinds-uk, argos-black-friday-2026. Inbox: no press or Qwoted replies.
