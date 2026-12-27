@@ -615,7 +615,9 @@ for (const p of posts) {
   const qHist = new Map(); for (const [k, v] of Object.entries(live)) if (k.startsWith("q=")) for (const x of v.h || []) if (x[2]) { if (!qHist.has(x[2])) qHist.set(x[2], []); qHist.get(x[2]).push(x); }
   // 27 Dec: a "price cut" claim takes itself down when the price goes back up (AirPods 4 ANC: £95.25 at 05:45, £169 by 11:50, still sold as the best deal).
   // {{below:ASIN:LIMIT|text while today's price is under LIMIT|text otherwise}}; "{{p:ASIN}}, after £N…" loses the comparison; cut cards say the price went back up and drop to the end.
-  { const now = (a) => { const L = live[`asin=${a}`]; return L && L.at > fresh && L.p > 0 ? L.p : null; }, num = (x) => +x.replace(/,/g, ""), inner = "((?:[^|{}]|\\{\\{[a-z]+:[A-Z0-9]+\\}\\})*)", F = ["title", "seoTitle", "description", "intro", "body"], undone = new Set();
+  // 27 Dec 16:31: gone(asin) = Amazon showed no price at our latest check and the last real price is from an earlier day (Apple Watch Ultra 4 at £627.56 led three guides as 'today').
+  const gone = (a) => { const L = live[`asin=${a}`]; return !!(L && L.np && L.np > (L.at || "") && (L.at || "").slice(0, 10) < todayUK); };
+  { const now = (a) => { const L = live[`asin=${a}`]; return L && L.at > fresh && L.p > 0 && !gone(a) ? L.p : null; }, num = (x) => +x.replace(/,/g, ""), inner = "((?:[^|{}]|\\{\\{[a-z]+:[A-Z0-9]+\\}\\})*)", F = ["title", "seoTitle", "description", "intro", "body"], undone = new Set();
     const below = new RegExp(`\\{\\{below:([A-Z0-9]{10}):([\\d.]+)\\|${inner}\\|${inner}\\}\\}`, "g"), after = /\{\{p:([A-Z0-9]{10})\}\}((?: on Amazon UK| on Amazon)?)(, after £([\d,]+(?:\.\d+)?)(?: to £[\d,.]*\d)?[^.,;*()|{}]*)/gi;
     for (const p of posts) if (p.type === "guide") {
       for (const f of F) if (typeof p[f] === "string") p[f] = p[f].replace(below, (_, a, lim, x, y) => { const v = now(a); return v != null && v < +lim ? x : y; }).replace(after, (m, a, on, _c, n1) => { const v = now(a), n = num(n1); if (v == null || v < n * 0.99) return m; undone.add(`${p.slug} ${a} £${v} (was £${n})`); return `{{p:${a}}}${on}`; });
@@ -625,7 +627,7 @@ for (const p of posts) {
         const m = /(?:It was|was|at) £([\d,]+(?:\.\d+)?)/.exec(d.note || ""); if (!m || d.price < num(m[1]) * 0.99) continue;
         d.verdict = "Price has gone back up"; d.verdictLevel = "wait"; up.add(d); undone.add(`${p.slug} card ${d.name}`);
       }
-      if (up.size) p.deals = [...p.deals.filter((d) => !up.has(d)), ...up];
+      for (const d of up) d.toEnd = 1; // moved below, after {{d:N}} is filled in
     }
     if (undone.size) console.log(`cuts that ended (claim removed): ${[...undone].join("; ")}`);
   }
@@ -643,7 +645,7 @@ for (const p of posts) {
   for (const p of posts) {
     for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string" && p[f].includes("{{")) p[f] = sayRenewed(p[f], p.deals || []);
     const cardPrice = (a) => { const d = (p.deals || []).find((x) => String(x.url || "").includes(`/dp/${a}`)); return d && typeof d.price === "number" ? d.price : null; };
-    const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); const old = L && L.at && L.at.slice(0, 10) < yday && v != null; if (old) staleTok.add(`${p.slug}|${a}|${L.at.slice(0, 10)}`); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}${old ? ` (price from ${new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" })})` : ""}`; };
+    const pr = (a) => { const L = live[`asin=${a}`]; const v = L && L.at > fresh && L.p > 0 ? L.p : cardPrice(a); const old = L && L.at && (L.at.slice(0, 10) < yday || gone(a)) && v != null; if (old) staleTok.add(`${p.slug}|${a}|${L.at.slice(0, 10)}`); return v == null ? "" : `£${v.toFixed(2).replace(/\.00$/, "")}${old ? ` (${gone(a) ? "last seen" : "price from"} ${new Date(L.at).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" })})` : ""}`; };
     // 16 Dec: {{range:ASIN}} → what this exact product has cost on our daily checks ("£189–£229 since 7 December").
     const rng = (a) => { const m = new Map(); for (const k of [`asin=${a}`]) for (const x of live[k]?.h || []) m.set(x[0], x[1]); for (const x of qHist.get(a) || []) if (!m.has(x[0])) m.set(x[0], x[1]);
       if (m.size < 3) return "new to our tracker"; const v = [...m.values()], lo = Math.min(...v), hi = Math.max(...v), f = (n) => "£" + n.toFixed(2).replace(/\.00$/, ""), since = new Date([...m.keys()].sort()[0] + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
@@ -679,6 +681,12 @@ for (const p of posts) {
       p.seoTitle = t.trim();
     }
   }
+  let goneN = 0;
+  for (const p of posts) if (p.type === "guide") {
+    for (const d of p.deals || []) { const a = (String(d.url || "").match(/amazon\.co\.uk\/(?:[^?#]*\/)?dp\/([A-Z0-9]{10})/) || [])[1]; if (a && gone(a) && !d.soldOut && typeof d.price === "number") { d.toEnd = 1; d.verdict = "Check it's in stock"; d.verdictLevel = "wait"; goneN++; } }
+    if ((p.deals || []).some((d) => d.toEnd) && !(p.deals || []).every((d) => d.toEnd)) p.deals = [...p.deals.filter((d) => !d.toEnd), ...p.deals.filter((d) => d.toEnd)];
+  }
+  if (goneN) console.log(`no Amazon price today: ${goneN} guide cards moved down and marked "Check it's in stock"`);
   for (const p of posts) if (p.type === "guide" && (p.deals || []).some(oldPrice)) p.deals = [...p.deals.filter((d) => !oldPrice(d)), ...p.deals.filter(oldPrice)];
 }
 
