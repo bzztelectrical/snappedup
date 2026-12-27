@@ -613,6 +613,22 @@ for (const p of posts) {
   }
   if (n) console.log(`daily prices: ${n} cards updated; ${toProduct} search cards now go to the product page; ${renewed} marked Renewed; ${frozen} live matches rejected`);
   const qHist = new Map(); for (const [k, v] of Object.entries(live)) if (k.startsWith("q=")) for (const x of v.h || []) if (x[2]) { if (!qHist.has(x[2])) qHist.set(x[2], []); qHist.get(x[2]).push(x); }
+  // 27 Dec: a "price cut" claim takes itself down when the price goes back up (AirPods 4 ANC: £95.25 at 05:45, £169 by 11:50, still sold as the best deal).
+  // {{below:ASIN:LIMIT|text while today's price is under LIMIT|text otherwise}}; "{{p:ASIN}}, after £N…" loses the comparison; cut cards say the price went back up and drop to the end.
+  { const now = (a) => { const L = live[`asin=${a}`]; return L && L.at > fresh && L.p > 0 ? L.p : null; }, num = (x) => +x.replace(/,/g, ""), inner = "((?:[^|{}]|\\{\\{[a-z]+:[A-Z0-9]+\\}\\})*)", F = ["title", "seoTitle", "description", "intro", "body"], undone = new Set();
+    const below = new RegExp(`\\{\\{below:([A-Z0-9]{10}):([\\d.]+)\\|${inner}\\|${inner}\\}\\}`, "g"), after = /\{\{p:([A-Z0-9]{10})\}\}((?: on Amazon UK| on Amazon)?)(, after £([\d,]+(?:\.\d+)?)(?: to £[\d,.]*\d)?[^.,;*()|{}]*)/gi;
+    for (const p of posts) if (p.type === "guide") {
+      for (const f of F) if (typeof p[f] === "string") p[f] = p[f].replace(below, (_, a, lim, x, y) => { const v = now(a); return v != null && v < +lim ? x : y; }).replace(after, (m, a, on, _c, n1) => { const v = now(a), n = num(n1); if (v == null || v < n * 0.99) return m; undone.add(`${p.slug} ${a} £${v} (was £${n})`); return `{{p:${a}}}${on}`; });
+      const up = new Set();
+      for (const d of p.deals || []) {
+        if (!/price cut|\bcut\b|cheaper (again|than)|Best AirPods deal/i.test(d.verdict || "") || typeof d.price !== "number") continue;
+        const m = /(?:It was|was|at) £([\d,]+(?:\.\d+)?)/.exec(d.note || ""); if (!m || d.price < num(m[1]) * 0.99) continue;
+        d.verdict = "Price has gone back up"; d.verdictLevel = "wait"; up.add(d); undone.add(`${p.slug} card ${d.name}`);
+      }
+      if (up.size) p.deals = [...p.deals.filter((d) => !up.has(d)), ...up];
+    }
+    if (undone.size) console.log(`cuts that ended (claim removed): ${[...undone].join("; ")}`);
+  }
   // 8 Dec: live price tokens in page text. {{p:ASIN}} → today's Amazon price for that product (else the card's price);
   // {{checked}} → the weekday + date prices were last checked. Lets intros/titles stay in step with the cards.
   // 25 Dec: a refurbished listing's price always says so in the text and titles, not only on the card.

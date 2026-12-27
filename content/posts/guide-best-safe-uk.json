@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "slug": "best-safe-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Home Safes UK: which to buy and today's prices",
+  "seoTitle": "Best Home Safes UK: Top Picks from {{p:B0B4BJ4D63}} (Prices Checked {{checked}})",
+  "description": "The best home safes to buy in the UK, with today's Amazon prices from {{p:B0B4BJ4D63}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Phoenix Vela ({{p:B00Z1NXQV6}}) is our pick, because it comes from a specialist safe maker. The Yale Small Value Safe is the cheapest at {{p:B0B4BJ4D63}}, and for passports and papers the Master Lock is certified against fire and water at {{p:B07CF4XMBB}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** Phoenix Vela SS0801E, electronic lock ({{p:B00Z1NXQV6}}).\n- **Cheapest:** Yale Small Value Safe, digital keypad ({{p:B0B4BJ4D63}}).\n- **Best for documents:** Master Lock fire and waterproof box, 10L ({{p:B07CF4XMBB}}).\n- **Best simple safe:** Amazon Basics security safe, 14L ({{p:B00UG9HB1Q}}).\n\n### Should I bolt a safe down?\n\nYes. A small safe can be carried off and opened later. Fix it to a solid floor or wall using the holes in the back or base.\n\n### Will my insurer accept it?\n\nAsk before you buy. Insurers often want a safe with a tested cash rating, and many cheap safes don't have one, so check what yours covers.\n\n### Is every safe fireproof?\n\nNo. Only trust a fire claim that names a test or certificate and how long it lasts. An ordinary steel safe won't protect paper in a fire.\n\n### What if I forget the code?\n\nMost digital safes come with an emergency key. Keep it somewhere else, never inside the safe.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Home security deals](/guides/home-security-deals-uk/), [Household essentials](/guides/household-essentials-deals-uk/).",
+  "deals": [
+    {
+      "name": "Phoenix Vela SS0801E, electronic lock",
+      "retailer": "Amazon",
+      "price": 49.12,
+      "url": "https://www.amazon.co.uk/dp/B00Z1NXQV6",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Twin locking bolts. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Yale Small Value Safe, digital keypad",
+      "retailer": "Amazon",
+      "price": 43.99,
+      "url": "https://www.amazon.co.uk/dp/B0B4BJ4D63",
+      "verdict": "Cheapest",
+      "verdictLevel": "great",
+      "note": "Steel bolts and an emergency override. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Master Lock fire and waterproof box, 10L",
+      "retailer": "Amazon",
+      "price": 105.65,
+      "url": "https://www.amazon.co.uk/dp/B07CF4XMBB",
+      "verdict": "Best for documents",
+      "verdictLevel": "great",
+      "note": "Certified for fire and water as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Basics security safe, 14L",
+      "retailer": "Amazon",
+      "price": 56.99,
+      "url": "https://www.amazon.co.uk/dp/B00UG9HB1Q",
+      "verdict": "Best simple safe",
+      "verdictLevel": "good",
+      "note": "Electronic lock. Amazon price refreshed every morning."
+    }
+  ]
+}

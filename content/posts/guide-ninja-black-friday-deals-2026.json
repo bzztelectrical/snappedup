@@ -1,11 +1,11 @@
 {
   "type": "guide",
   "date": "2026-10-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-26",
   "slug": "ninja-black-friday-deals-2026",
   "title": "Ninja deals UK: SLUSHi, CREAMi and air fryers today",
-  "description": "Ninja prices on Amazon UK, checked {{checked}}: SLUSHi {{d:0}}, CREAMi {{d:1}}, Foodi Dual Zone AF300UK {{d:2}}, CRISPi {{d:3}} and more.",
-  "intro": "**Short answer (checked {{checked}}): the Ninja SLUSHi is {{d:0}} on Amazon, the CREAMi ice cream maker {{d:1}} and the Foodi Dual Zone air fryer {{d:2}}.** For a smaller kitchen, the glass CRISPi air fryer is {{d:3}}.\n\nAmazon prices on each card refresh every morning.",
+  "description": "Ninja prices on Amazon UK, checked {{checked}}: SLUSHi {{p:B0DKXXSTJ1}}, CREAMi {{p:B09BZS5RCD}}, Foodi Dual Zone AF300UK {{p:B08CN3G4N9}}, CRISPi {{p:B0DK258XN4}} and more.",
+  "intro": "**Short answer (checked {{checked}}): the Ninja SLUSHi is {{p:B0DKXXSTJ1}} on Amazon, the CREAMi ice cream maker {{p:B09BZS5RCD}} and the Foodi Dual Zone air fryer {{p:B08CN3G4N9}}. For one or two people, the Ninja CRISPi glass air fryer is {{p:B0DK258XN4}} in Sage.**\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "Ninja SLUSHi frozen drinks maker (FS301UK)",
@@ -15,6 +15,15 @@
       "verdict": "Gift of the year",
       "verdictLevel": "great",
       "note": "Slushies, frappés and frozen cocktails at home. The Ninja everyone's asking for {{until:2026-12-25|this Christmas|right now}}. Amazon price checked 7 Dec 2026."
+    },
+    {
+      "name": "Ninja CRISPi 3.8L glass air fryer (Sage)",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0DK258XN4",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £139. It was £129 to £139 in Sage from 23 to 26 December, but Cyberspace Blue has been £99.99 since the 23rd. Good for one or two people. Amazon price refreshed every morning."
     },
     {
       "name": "Ninja CREAMi ice cream maker (NC300UK)",
@@ -33,15 +42,6 @@
       "verdict": "Best Ninja air fryer",
       "verdictLevel": "good",
       "note": "Two drawers that finish at the same time. The one most families should buy. Amazon price checked 7 Dec 2026."
-    },
-    {
-      "name": "Ninja CRISPi 3.8L glass air fryer",
-      "retailer": "Amazon",
-      "price": 130,
-      "url": "https://www.amazon.co.uk/dp/B0DK258XN4",
-      "verdict": "Small kitchens",
-      "verdictLevel": "good",
-      "note": "Glass dish you can cook, serve and store in. Good for one or two people. Amazon price checked 7 Dec 2026."
     },
     {
       "name": "Ninja Foodi 3-in-1 toaster, grill and panini press",
@@ -72,5 +72,5 @@
     }
   ],
   "body": "## Which Ninja should I buy for Christmas?\n\n- **The one they're asking for:** Ninja SLUSHi, {{p:B0DKXXSTJ1}}.\n- **Most useful day to day:** Foodi Dual Zone AF300UK air fryer, {{p:B08CN3G4N9}}.\n- **For dessert lovers:** CREAMi, {{p:B09BZS5RCD}}.\n- **Small kitchen or one person:** CRISPi glass air fryer, {{p:B0DK258XN4}}.\n- **Under £100:** Blast Max portable blender, £84.\n\n### Is the Ninja SLUSHi worth it?\n\nIf they'll use it more than a few times a year, yes: it makes proper slush in about 15 minutes from juice or fizzy drinks. It's big, so check cupboard space.\n\n### Will Ninja be cheaper in the January sales?\n\nOften by 10–20%.\n\nSee also: [Ninja Double Stack deals](/guides/ninja-double-stack-deals-uk/), [Ninja CREAMi deals](/guides/ninja-creami-deals-uk/), [Ninja SLUSHi deals](/guides/ninja-slushi-deals-uk/) and [air fryer deals](/guides/air-fryer-deals-uk/).\n\nEvery Ninja product we track, with today's price: [Ninja deals today](/brand/ninja/).\n\nSee also: [nutribullet vs Ninja blender](/guides/nutribullet-vs-ninja-blender-uk/), [Ninja kettle, toaster and grill deals](/guides/ninja-kettle-and-toaster-deals-uk/), [Ninja Combi deals](/guides/ninja-combi-deals-uk/), [Ninja Speedi deals](/guides/ninja-speedi-deals-uk/), [Ninja Foodi SmartLid deals](/guides/ninja-foodi-smartlid-deals-uk/), [Ninja Woodfire deals](/guides/ninja-woodfire-deals-uk/), [Ninja Dual Zone deals](/guides/ninja-dual-zone-air-fryer-deals-uk/), [Boxing Day Ninja deals](/guides/boxing-day-ninja-deals-uk/).",
-  "seoTitle": "Ninja Deals UK Today: SLUSHi {{d:0}}, CREAMi {{d:1}}, Dual Zone {{d:2}}"
+  "seoTitle": "Ninja Deals UK Today: SLUSHi {{p:B0DKXXSTJ1}}, CREAMi {{p:B09BZS5RCD}}, Dual Zone {{p:B08CN3G4N9}}"
 }
