@@ -89,3 +89,4 @@ Owner added https://snappedupdeals.co.uk to the @snappedupdeals bio on 22 Dec. C
 | 24 Dec 2026 19:34 | Reel | 24-thu-1930-tonight (no prices, link in bio) | shared ✓ |
 | 25 Dec 2026 20:55 | Reel | 25-fri-1930-kindle (no prices, link in bio; browser stalled 19:01-20:53) | shared ✓ |
 | 26 Dec 2026 19:21 | Reel | 26-sat-1930-realdeal (-s smaller file, no prices, link in bio) | shared ✓ |
+| 27 Dec 2026 19:58 | Reel | 27-sun-1930-amazondevices (no prices, link in bio; claim checked against today's prices; browser stalled 19:03-19:58) | shared ✓ |

@@ -160,3 +160,4 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 24 Dec 2026 19:34 | Video | 24-thu-1930-tonight, Your brand disclosure | posted (under review); 23 Dec digital gifts: 465 views, 1 comment |
 | 25 Dec 2026 21:05 | Video | 25-fri-1930-kindle, Your brand disclosure | posted (under review); 24 Dec tonight: 498 views |
 | 26 Dec 2026 19:29 | Video | 26-sat-1930-realdeal, Your brand disclosure | posted (under review); 25 Dec Kindle: 223 views, 24 Dec tonight: 500 |
+| 27 Dec 2026 20:16 | Video | 27-sun-1930-amazondevices, Your brand disclosure | posted (under review); 26 Dec real deal: 232 views, 25 Dec Kindle: 223, 24 Dec tonight: 500 |
