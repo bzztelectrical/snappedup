@@ -36,7 +36,7 @@ Rule: personal, short, one email per journalist, no follow-up spam (max one poli
 - January sales price tracker (publish 2–5 Jan)
 
 ## Sending (owner 4 Dec): hello@ is a Gmail "Send mail as" address
-Flow (owner 4 Dec: "can you not just send them"): research the batch → create Gmail drafts from hello@ → send the owner ONE SendUserMessage listing each recipient (name, outlet, address, source of the address) and the email text → when the owner replies with a yes for THAT batch, send exactly those drafts and log them. Never send a batch without that reply; a yes covers only the batch it answers.
+**27 Dec: no owner yes needed any more, see STRATEGY.md OWNER PERMISSION.** Old flow (owner 4 Dec: "can you not just send them"): research the batch → create Gmail drafts from hello@ → send the owner ONE SendUserMessage listing each recipient (name, outlet, address, source of the address) and the email text → when the owner replies with a yes for THAT batch, send exactly those drafts and log them. Never send a batch without that reply; a yes covers only the batch it answers.
 ## Next action (5 Dec morning run): research 15–20 named UK journalists who wrote about Black Friday prices/deals in Nov–Dec 2026 (bylines on the outlets above; public contact emails only, from their author pages, outlet "contact" pages or their own public profiles; no guessing addresses), log them in the table below, and create personalised Gmail drafts.
 | Outlet | Journalist | Public email/source | Draft? | Sent | Link won |
 |---|---|---|---|---|---|
@@ -94,5 +94,5 @@ Body (sign "Kyle, founder of Snapped Up", remove Gmail signature): We tracked th
 - To: news@moneysavingexpert.com, news@cityam.com, newsdesk@men-news.co.uk, webhomepage@mirror.co.uk, newsdesk@birminghammail.net, newsdesk@nottinghampostgroup.co.uk, editorial@moneymagpie.com.
 - Subject as approved. Figures: 34 products, 23 (68%) dearer (avg +20%), 3 (9%) same, 8 (24%) cheaper. Rises quoted: Kindle 2024 £84.99 to £134.99, LEGO DUPLO Bluey's house £41.99 to £58.74, Ninja Foodi 7.6L £119.99 to £159.98. Drops: AirPods 4 ANC £129 to £95.25, VTech Duo FX £46.80 to £33.49, Galaxy Z Fold 8 £1,299 to £1,239. Small sample and affiliate commission both stated. 2 of the 34 prices were from 26 Dec.
 - NOT sent to the 3 new desks: Express site lists only complaints/letters addresses; The Sun lists only a paid tip line (exclusive@the-sun.co.uk), not a money desk; Standard contact page not found.
-- Not pitched yet: the 1,750-product check (/boxing-day-price-check-2026/: 3% really cheaper than their December low). It is the stronger data set; new wording needs an owner yes.
-- Replies: draft and show the owner first. No chasing without an owner yes.
+- Not pitched yet: the 1,750-product check (/boxing-day-price-check-2026/: 3% really cheaper than their December low). It is the stronger data set; BOOKED for Wed 30 Dec 09:10 to the same 7 desks (owner 27 Dec: no approval needed).
+- Replies: answer the same day with facts from our data, then tell the owner. One follow-up at most.

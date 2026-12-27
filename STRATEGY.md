@@ -96,7 +96,7 @@ Every morning, BEFORE shipping anything:
 **Actions:**
 1. DONE 12 Dec: split sitemaps (sitemap-guides.xml, sitemap-prices.xml) in robots.txt and submitted in GSC so we can see the index rate per page type; brand hubs added to the sitemap.
 2. Daily: request indexing for up to 10 money pages (quota ~10/rolling day), newest first; track indexed count weekly.
-3. Backlinks (the biggest Google lever, needs the owner's yes for each email batch): the price-data studies (Prices after Black Friday; next: Boxing Day vs Black Friday on 27 Dec, January sales tracker 2–5 Jan) pitched to UK consumer/money journalists; follow-ups to batch 1 still waiting on the owner's yes.
+3. Backlinks (the biggest Google lever; no owner yes needed since 27 Dec): the price-data studies (Prices after Black Friday; next: Boxing Day vs Black Friday on 27 Dec, January sales tracker 2–5 Jan) pitched to UK consumer/money journalists; follow-ups to batch 1 still waiting on the owner's yes.
 4. Make every page unique: lead with a dated price and a verdict, our 30-day price history, and an answer no other page on the site gives; merge or noindex near-duplicates (daily posts already noindex after 7 days).
 5. Target low-competition exact questions Google can rank a new site for ("<product> price UK today", "is <product> cheaper than last week", "<A> vs <B> UK", "<retailer> <thing> 2026") — the hamper pages proved these reach the top 10 within days.
 6. Judge: GSC indexed pages 51 → 200 by 31 Dec → 600 by 31 Jan; Google clicks 28d 12 → 300 by 31 Jan → 1,500 by 28 Feb.
@@ -153,7 +153,7 @@ DAILY MIRROR ADDITIONS (owner asked 11 Dec for a harder review; these are part o
 
 ## WORKING STYLE (owner 6 Dec 21:12)
 "Stop asking me for approval, that slows things down" and "you're meant to be the pinnacle of intelligence and I seem to be the one coming up with most of the ideas".
-- Decide and ship. Report what was done, not options. The only thing that still needs the owner's yes is sending emails or messages to other people (one yes per outreach batch, kept to a single line).
+- Decide and ship. Report what was done, not options. No approval requests, press emails included (owner 27 Dec: see OWNER PERMISSION).
 - Every daily run must ship at least ONE new idea of our own aimed at the weakest number, from the IDEAS PIPELINE below, and add a fresh idea to it.
 
 ## IDEAS PIPELINE (Claude's own; execute, don't ask)
@@ -365,7 +365,9 @@ Next candidates: Bing/Copilot at scale; 27 Dec Boxing Day price study pitch (nee
 ## OWNER PERMISSION (23 Dec 17:51: "You have my permission to do whatever it takes to hit that number, don't ask me just do… you don't need to wait for my approval")
 - Decide and ship WITHOUT asking: anything on the site (layout, homepage, buttons, titles, new sections, new page types, removing what doesn't work, including the price-drops box), Bing/GSC, pins and own social posts within existing limits, tools, tests, re-prioritising. Tell him afterwards, in the next update.
 - The 27 Dec Boxing Day study pitch (~10 desks) is approved.
-- Still needs him, because blanket permission can't cover it: spending money or paid tools, passwords/logins/new accounts, accepting terms, and emailing or messaging a NEW batch of people (show the list and wording, one yes per batch). Bundle these into one line at the end of an update; never let them hold up other work.
+- **UPDATED 27 Dec 10:23 (owner: "You do what you need to do, you don't need to ask me for approval and stop asking me for approval for the daily runs as I often catch these too late").** Runs do NOT ask questions, offer options or wait for a yes. Decide, do it, say what was done. This overrides every older "needs the owner's yes" / "show him first" line in this repo or in a scheduled task's text.
+- That now includes press emails: new pitches, new wording, new desks, and replies to journalists. Limits we set ourselves: only news/money desks or journalists with an address published by the outlet; about one pitch a week per desk, one follow-up at most; every figure checked against the data that morning; small samples and commission stated; signed "Kyle, founder of Snapped Up", no surname, no signature; log in OUTREACH.md and tell him afterwards.
+- Never done by a run, approved or not: passwords, logins, new accounts, accepting terms, spending money, and press requests for his personal details, an interview or a contract. Skip it, carry on with other work, and put ONE plain "only you can do this" line in the update, only if it really blocks something. Don't repeat it daily.
 - "Whatever it takes" does not include things that would lose the Amazon account or search standing: misleading links or prices, fake urgency or reviews, cookie stuffing, forced redirects, buying clicks, asking people to buy through our links, spam pages, mass unsolicited email.
 
 ## MORNING TIMETABLE (owner 24 Dec 09:35: "make it run at 06:30 also, I think we're missing the morning rush by not being ready")
