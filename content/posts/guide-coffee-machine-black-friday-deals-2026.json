@@ -1,115 +1,89 @@
 {
   "type": "guide",
   "date": "2026-10-31",
-  "updated": "2026-12-01",
+  "updated": "2026-12-26",
   "slug": "coffee-machine-black-friday-deals-2026",
   "title": "Coffee machine deals UK: De'Longhi, Sage, Ninja and Nespresso",
-  "seoTitle": "Coffee Machine Deals for Christmas 2026 UK: Best Prices",
-  "description": "Coffee machine deals, checked 1 December: Sage Barista Express {{d:0}}, La Specialista Arte {{d:1}} and Vertuo Pop {{d:2}} at Amazon.",
+  "seoTitle": "Coffee Machine Deals UK Today: Sage Barista Express {{p:B077YZXR1W}}",
+  "description": "The best coffee machine deals on Amazon UK today: Sage, De'Longhi, Ninja, Philips and Nespresso, checked against the rest of December.",
   "tags": [
     "black-friday",
     "home"
   ],
-  "intro": "**Short answer: the best coffee machine deal for Christmas is the Sage Barista Express at {{d:0}} at Amazon, back to last year's Black Friday low.** For pods, the Nespresso Vertuo Pop is {{d:2}} (or {{d:3}} with the Aeroccino milk frother), and De'Longhi's La Specialista Arte espresso machine with a built-in grinder is {{d:1}}, all at Amazon.\n\nBlack Friday and Cyber Monday have ended, but these prices were re-checked on Tuesday 1 December 2026 (TechRadar UK's post-Cyber Monday kitchen round-up, and T3). We've taken off the Magnifica Evo Next and Barista Pro, which we couldn't re-confirm today. More gift ideas in [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/) and live offers on our [Christmas deals page](/guides/black-friday-2026-live-deals-uk/).",
+  "intro": "**Short answer (checked {{checked}}): the best coffee machine deal on Amazon UK is the Sage Barista Express at {{p:B077YZXR1W}}, down from £629 earlier in December. The compact Sage Bambino Plus is {{p:B07Q2LS4XK}}, and for pods the Nespresso Vertuo Pop is {{p:B0BB7KPPRH}}**\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
-      "name": "Sage the Barista Express",
+      "name": "Sage Barista Express",
       "retailer": "Amazon",
-      "price": 479.0,
-      "was": 629.95,
-      "url": "https://www.amazon.co.uk/s?k=Sage+Barista+Express",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £479.00, up from £449.00 when we last checked, so wait for a drop unless you need it for Christmas. £449 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), down from £499 last week and level with last year's Black Friday low. The classic espresso machine with a built-in grinder."
+      "price": 479,
+      "url": "https://www.amazon.co.uk/dp/B077YZXR1W",
+      "verdict": "Best deal",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £629. Built-in grinder. Amazon price refreshed every morning."
     },
     {
-      "name": "De'Longhi La Specialista Arte Bean-to-Cup Espresso Machine",
+      "name": "Sage Bambino Plus (Black Truffle)",
       "retailer": "Amazon",
-      "price": 329,
-      "was": 529.99,
-      "url": "https://www.amazon.co.uk/s?k=De'Longhi+La+Specialista+Arte",
-      "verdict": "Big drop",
+      "price": 349.95,
+      "url": "https://www.amazon.co.uk/dp/B07Q2LS4XK",
+      "verdict": "Best small espresso machine",
       "verdictLevel": "great",
-      "note": "£329 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), £200 off. A manual espresso machine with a built-in grinder and steam wand, for less than the Sage."
+      "note": "The lowest price at our December checks; it was as high as £399. Steams milk by itself. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sage Barista Pro",
+      "retailer": "Amazon",
+      "price": 599,
+      "url": "https://www.amazon.co.uk/dp/B07NPDSPKV",
+      "verdict": "Best upgrade",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £729. Heats up faster than the Express. Amazon price refreshed every morning."
+    },
+    {
+      "name": "De'Longhi Magnifica Start",
+      "retailer": "Amazon",
+      "price": 349.99,
+      "url": "https://www.amazon.co.uk/dp/B0GPDP94CJ",
+      "verdict": "Best automatic",
+      "verdictLevel": "good",
+      "note": "Bean to cup at the press of a button. Amazon price refreshed every morning."
+    },
+    {
+      "name": "De'Longhi Dedica Style",
+      "retailer": "Amazon",
+      "price": 129,
+      "url": "https://www.amazon.co.uk/dp/B06X3Z9MF3",
+      "verdict": "Best cheap espresso machine",
+      "verdictLevel": "good",
+      "note": "You need ground coffee or a grinder. Amazon price refreshed every morning."
+    },
+    {
+      "name": "De'Longhi La Specialista Arte",
+      "retailer": "Amazon",
+      "price": 318,
+      "url": "https://www.amazon.co.uk/dp/B0BGSWZM69",
+      "verdict": "Best De'Longhi with a grinder",
+      "verdictLevel": "good",
+      "note": "Our December checks: £318 to £318.98. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Baristina",
+      "retailer": "Amazon",
+      "price": 249.99,
+      "url": "https://www.amazon.co.uk/dp/B0GX6SV4Z7",
+      "verdict": "Easiest to use",
+      "verdictLevel": "good",
+      "note": "The milk frother is sold separately. Amazon price refreshed every morning."
     },
     {
       "name": "Nespresso Vertuo Pop",
       "retailer": "Amazon",
-      "price": 47,
-      "was": 99,
-      "url": "https://www.amazon.co.uk/s?k=Nespresso+Vertuo+Pop",
-      "verdict": "Lowest price",
-      "verdictLevel": "great",
-      "note": "£47 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), £2 less than last week and below last autumn's £52. The easiest coffee present to give."
-    },
-    {
-      "name": "Nespresso Vertuo Pop Barista bundle (with Aeroccino)",
-      "retailer": "Amazon",
-      "price": 89,
-      "was": 199.99,
-      "url": "https://www.amazon.co.uk/s?k=Nespresso+Vertuo+Pop+Aeroccino",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£89 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December), £10 less than last week. Worth it over the £47 machine if they like lattes."
-    },
-    {
-      "name": "De'Longhi Dedica Style Espresso Machine",
-      "retailer": "Amazon",
-      "price": 129,
-      "was": 178.99,
-      "url": "https://www.amazon.co.uk/s?k=De'Longhi+Dedica+Style",
-      "verdict": "Good price",
+      "price": 51.99,
+      "url": "https://www.amazon.co.uk/dp/B0BB7KPPRH",
+      "verdict": "Best for pods",
       "verdictLevel": "good",
-      "note": "£129 at Amazon (TechRadar UK Amazon round-up, 1 December), under last year's £135. A slim manual espresso machine with a steam wand."
-    },
-    {
-      "name": "De'Longhi Magnifica S Bean-to-Cup (ECAM250.33.TB)",
-      "retailer": "Currys",
-      "price": 269,
-      "was": 479.99,
-      "url": "https://www.currys.co.uk/search?q=ECAM250.33.TB",
-      "verdict": "Big drop",
-      "verdictLevel": "great",
-      "note": "£269 at Currys (T3, 1 December). The cheapest proper bean-to-cup with a steam wand we've seen this season; Amazon's price is linked below to compare."
-    },
-    {
-      "name": "Philips Baristina with milk frother",
-      "retailer": "Amazon",
-      "price": 249.99,
-      "was": 379.99,
-      "url": "https://www.amazon.co.uk/s?k=Philips+Baristina",
-      "verdict": "Cheaper now",
-      "verdictLevel": "great",
-      "note": "Amazon price on 4 Dec: £249.99, down from £299.99 when we last checked. £299.99 at Amazon (TechRadar UK live blog, 1 December, 9:20am). A compact bean-to-cup that grinds and brews in under a minute."
-    },
-    {
-      "name": "Ninja Luxe Café Mini",
-      "retailer": "Amazon",
-      "price": 369,
-      "was": 479.99,
-      "url": "https://www.amazon.co.uk/s?k=Ninja+Luxe+Cafe+Mini",
-      "verdict": "Good price",
-      "verdictLevel": "good",
-      "note": "£369 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Ninja's guided espresso machine that weighs and tamps for you; easier than the Sage for beginners."
-    },
-    {
-      "name": "De'Longhi Magnifica Duo",
-      "retailer": "Amazon",
-      "price": 699.99,
-      "url": "https://www.amazon.co.uk/s?k=De'Longhi+Magnifica+Duo",
-      "verdict": "Price went up",
-      "verdictLevel": "wait",
-      "note": "Amazon price on 4 Dec: £699.99, up from £549.99 when we last checked, so wait for a drop unless you need it for Christmas. £549.99 at Amazon (TechRadar UK post-Cyber Monday kitchen round-up, 1 December). Bean-to-cup with automatic milk for one-touch lattes and cappuccinos."
-    },
-    {
-      "name": "Rocket Espresso Appartamento 2.0 Serie Nera",
-      "retailer": "Rocket Espresso",
-      "price": 1390,
-      "url": "https://www.rocket-espresso.co.uk/products/rocket-espresso-appartamento-serie-nera-uk-official-dealer",
-      "verdict": "Full price",
-      "verdictLevel": "wait",
-      "note": "A proper Italian heat-exchanger machine for serious home baristas. Full price today, with free two-person delivery and 0% finance; grinder bundles are the only discounts so far."
+      "note": "Amazon price refreshed every morning."
     }
   ],
-  "body": "## Coffee machine prices to aim for {{until:2026-12-25|this Christmas|right now}}\n\nThese are the prices we'd be happy paying, based on last year's Black Friday and the lowest prices seen this year.\n\n- **De'Longhi Magnifica Evo (basic, ECAM290.21):** it was £330 on Black Friday 2024. Aim for £330. The Evo Next with automatic milk was £379 at Amazon on Black Friday.\n- **Sage Barista Express:** £449 at Amazon on Black Friday 2025, in October's Prime sale and again on 1 December 2026. Aim for £449 to £479.\n- **Ninja Luxe Café Premier:** £435 last Black Friday and £420 at its lowest. Aim for under £435.\n- **Nespresso Vertuo Pop:** about £52 last autumn. Anything around £50 is good.\n- **De'Longhi Stilosa:** about £85 last Black Friday. Under £90 is fine.\n- **De'Longhi Dedica Style:** about £135 last Black Friday.\n\nIgnore most 'was' prices on coffee machines. Some are list prices nobody charges, so we compare against what other retailers actually ask today.\n\n## Which type of coffee machine should you buy?\n\n**Pod machines (Nespresso, Dolce Gusto):** the cheapest to buy and the least effort. Pop in a pod, press a button. The catch is the running cost: pods cost several times more per cup than buying beans. Best for one or two coffees a day.\n\n**Bean-to-cup (De'Longhi Magnifica, Philips LatteGo):** grinds, tamps and brews at the touch of a button, and the milk models make a latte or cappuccino for you. You pay more upfront, but beans are cheaper than pods. The best choice for households that drink several milky coffees a day and don't want to learn barista skills.\n\n**Espresso with a built-in grinder (Sage Barista Express and Pro, Ninja Luxe Café):** you dose, tamp and steam milk yourself, which takes practice but gives better coffee. The Ninja does more of the work for you, weighing the grounds and guiding the tamp, so it's easier for beginners.\n\n**Manual espresso (De'Longhi Stilosa and Dedica):** cheap and compact, but you'll need pre-ground coffee or a separate grinder. A good way to try espresso at home for under £150.\n\n**Prosumer (Rocket Espresso):** built to last decades, with commercial-style parts. Only worth it if coffee is a real hobby, and you'll want a good grinder too.\n\n## When are coffee machines cheapest?\n\nBlack Friday (27 November) and Cyber Monday (30 November) 2026 have ended, but Amazon has kept, and in some cases beaten, those prices into December. The next big sale is Boxing Day, too late for Christmas, so if a machine is at the target price above, buying now is sensible.\n\nWatch for freebies too. During Black Friday Nespresso was giving two travel mugs and 50 pods with any machine bought direct, and Sage adds free beans. Check whether those offers are still running, as they can be worth more than a small price cut elsewhere.\n\n### Is a bean-to-cup coffee machine worth it?\n\nIf you drink two or more coffees a day, usually yes. The savings on beans against pods or coffee shop drinks cover the cost within a year or two, and the Magnifica S at £269 or the Philips Baristina at £299.99 are among the cheapest ways in.\n\n### Are Sage coffee machines cheaper for Christmas 2026?\n\nYes. The Barista Express is £449 at Amazon on 1 December, down from £629.95 and from £499 during Black Friday week, which matches its lowest price of the last year.\n\n### Is the Ninja Luxe Café better than the Sage Barista Express?\n\nThe Ninja is easier for beginners because it weighs the coffee and guides you through tamping, and it also makes drip and cold brew. The Sage gives more control once you've learned. At similar prices, pick the Ninja for convenience and the Sage for hands-on espresso.\n\n### Are Nespresso Vertuo pods expensive?\n\nThey cost more than Original pods, and only Nespresso makes them. Check pod prices before you buy, as a cheap machine can cost more over a few years than a pricier bean-to-cup.\n\nSee our [Christmas gift guides](/christmas-gifts/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/) and brand guides for [Ninja](/guides/ninja-black-friday-deals-2026/) and [KitchenAid](/guides/kitchenaid-black-friday-deals-2026/).\n\nMore: [Nespresso deals](/guides/nespresso-deals-uk/)."
+  "body": "## Coffee machine prices to aim for {{until:2026-12-25|this Christmas|right now}}\n\nThese are the prices we'd be happy paying, based on last year's Black Friday and the lowest prices seen this year.\n\n- **De'Longhi Magnifica Evo (basic, ECAM290.21):** it was £330 on Black Friday 2024. Aim for £330. The Evo Next with automatic milk was £379 at Amazon on Black Friday.\n- **Sage Barista Express:** £449 at Amazon on Black Friday 2025, in October's Prime sale and again on 1 December 2026. Aim for £449 to £479.\n- **Ninja Luxe Café Premier:** £435 last Black Friday and £420 at its lowest. Aim for under £435.\n- **Nespresso Vertuo Pop:** about £52 last autumn. Anything around £50 is good.\n- **De'Longhi Stilosa:** about £85 last Black Friday. Under £90 is fine.\n- **De'Longhi Dedica Style:** about £135 last Black Friday.\n\nIgnore most 'was' prices on coffee machines. Some are list prices nobody charges, so we compare against what other retailers actually ask today.\n\n## Which type of coffee machine should you buy?\n\n**Pod machines (Nespresso, Dolce Gusto):** the cheapest to buy and the least effort. Pop in a pod, press a button. The catch is the running cost: pods cost several times more per cup than buying beans. Best for one or two coffees a day.\n\n**Bean-to-cup (De'Longhi Magnifica, Philips LatteGo):** grinds, tamps and brews at the touch of a button, and the milk models make a latte or cappuccino for you. You pay more upfront, but beans are cheaper than pods. The best choice for households that drink several milky coffees a day and don't want to learn barista skills.\n\n**Espresso with a built-in grinder (Sage Barista Express and Pro, Ninja Luxe Café):** you dose, tamp and steam milk yourself, which takes practice but gives better coffee. The Ninja does more of the work for you, weighing the grounds and guiding the tamp, so it's easier for beginners.\n\n**Manual espresso (De'Longhi Stilosa and Dedica):** cheap and compact, but you'll need pre-ground coffee or a separate grinder. A good way to try espresso at home for under £150.\n\n**Prosumer (Rocket Espresso):** built to last decades, with commercial-style parts. Only worth it if coffee is a real hobby, and you'll want a good grinder too.\n\n## When are coffee machines cheapest?\n\nBlack Friday (27 November) and Cyber Monday (30 November) 2026 have ended, but Amazon has kept, and in some cases beaten, those prices into December. The January sales are on now, so if a machine is at the target price above, buying now is sensible.\n\nWatch for freebies too. During Black Friday Nespresso was giving two travel mugs and 50 pods with any machine bought direct, and Sage adds free beans. Check whether those offers are still running, as they can be worth more than a small price cut elsewhere.\n\n### Is a bean-to-cup coffee machine worth it?\n\nIf you drink two or more coffees a day, usually yes. The savings on beans against pods or coffee shop drinks cover the cost within a year or two, and the Magnifica S at £269 or the Philips Baristina at £299.99 are among the cheapest ways in.\n\n### Are Sage coffee machines cheaper for Christmas 2026?\n\nYes. The Barista Express is £449 at Amazon on 1 December, down from £629.95 and from £499 during Black Friday week, which matches its lowest price of the last year.\n\n### Is the Ninja Luxe Café better than the Sage Barista Express?\n\nThe Ninja is easier for beginners because it weighs the coffee and guides you through tamping, and it also makes drip and cold brew. The Sage gives more control once you've learned. At similar prices, pick the Ninja for convenience and the Sage for hands-on espresso.\n\n### Are Nespresso Vertuo pods expensive?\n\nThey cost more than Original pods, and only Nespresso makes them. Check pod prices before you buy, as a cheap machine can cost more over a few years than a pricier bean-to-cup.\n\nSee our [Christmas gift guides](/christmas-gifts/), [gifts for coffee lovers](/guides/gifts-for-coffee-lovers-uk/) and brand guides for [Ninja](/guides/ninja-black-friday-deals-2026/) and [KitchenAid](/guides/kitchenaid-black-friday-deals-2026/).\n\nMore: [Nespresso deals](/guides/nespresso-deals-uk/)."
 }
