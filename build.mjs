@@ -678,7 +678,7 @@ for (const p of posts) {
     const chk = p.pricesChecked || p.updated || p.date;
     const day = new Date(chk + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
     // 9 Dec: {{d:N}} → deal N's price after today's live update (works for search-link cards too; tools/retrofit_tokens.py).
-    const dp = (i) => { const d = (p.deals0 || p.deals || [])[+i]; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
+    const dp = (i) => { const d = (p.deals0 || p.deals || [])[+i], as = (String(d?.url || "").match(/\/dp\/([A-Z0-9]{10})/) || [])[1]; if (as && live[`asin=${as}`] && gone(as)) return pr(as) || ""; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
     // 16 Dec: {{until:YYYY-MM-DD|text before and on that day|text after}} so offers with an end date take themselves down.
     for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string") p[f] = p[f].replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
     for (const d of p.deals || []) if (typeof d.note === "string" && d.note.includes("{{until")) d.note = d.note.replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
