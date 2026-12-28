@@ -703,6 +703,23 @@ for (const p of posts) {
   }
   if (goneN) console.log(`no Amazon price today: ${goneN} guide cards moved down and marked "Check it's in stock"`);
   for (const p of posts) if (p.type === "guide" && (p.deals || []).some(oldPrice)) p.deals = [...p.deals.filter((d) => !oldPrice(d)), ...p.deals.filter(oldPrice)];
+  // 28 Dec: when the short answer leads with something Amazon has no price for, say first what can be bought today.
+  let leadN = 0;
+  for (const p of posts) if (p.type === "guide" && !p.archived && typeof p.intro === "string") {
+    const m = p.intro.match(/^\*\*Short answer( \(checked [^)]*\))?: /); if (!m) continue;
+    const para = p.intro.slice(m[0].length).split("\n\n")[0], gi = para.indexOf("(last seen"); if (gi < 0) continue;
+    if ((para.slice(0, gi).match(/amazon\.co\.uk/g) || []).length > 0 || /£[\d.,]+(?! ?\(last)/.test(para.slice(0, gi).replace(/£[\d.,]+ ?$/, ""))) continue;
+    const okD = (p.deals || []).filter((x) => !x.toEnd && !x.soldOut && !oldPrice(x) && !x.renewedCard && typeof x.price === "number" && /amazon\.co\.uk\/(?:[^?#]*\/)?dp\//.test(x.url || "") && !/renewed|refurb/i.test(x.name));
+    const money = (d) => `[£${d.price.toFixed(2).replace(/\.00$/, "")}](${d.url})`, rest = p.intro.slice(m[0].length + para.length);
+    // generated pages: "the cheapest X product on Amazon UK today is …" must name one that can be bought
+    const c = para.match(/^the cheapest (.+?) on Amazon UK today is the .+? at (?:\[£[\d.,]+\s*\(last seen[^)]*\)\]\([^)]*\)|£[\d.,]+ \(last seen[^)]*\))/);
+    if (c) { const d = [...okD].sort((x, y) => x.price - y.price)[0]; if (d) { p.intro = `${m[0]}the cheapest ${c[1]} on Amazon UK today is the ${d.name.replace(/^the /i, "")} at ${money(d)}${para.slice(c[0].length)}${rest}`; leadN++; } continue; }
+    if (/-vs-|gifts?-|mothers-day|stocking|yoto|barbie|accessories/.test(p.slug)) continue;
+    const gonePrice = +(para.match(/£([\d.,]+) \(last seen/) || [])[1]?.replace(/,/g, "") || 0;
+    const d = okD.find((x) => ["great", "good"].includes(x.verdictLevel) && x.price >= gonePrice * 0.5); if (!d) continue;
+    p.intro = `${m[0]}the best pick here with an Amazon price today is the ${d.name.replace(/^the /i, "")} at ${money(d)}. ${para.charAt(0).toUpperCase()}${para.slice(1)}${rest}`; leadN++;
+  }
+  if (leadN) console.log(`short answers now led by something with a price: ${leadN}`);
 }
 
 // 23 Dec (acceleration move 1): the homepage is ChatGPT's most-read page (~76 reads a day) but had no product answers in it.
@@ -900,7 +917,7 @@ const latestDaily = posts.find((p) => p.type === "daily");
 const latestSpot = posts.find((p) => p.type === "spotlight");
 write("index.html", layout({
   pathname: "/",
-  seoTitle: XMAS ? site.homeTitle : "UK Deals Today: Boxing Day & January Sales | Snapped Up",
+  seoTitle: XMAS ? site.homeTitle : "UK Deals Today: Best Amazon Prices, Checked Daily | Snapped Up",
   jsonld: { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
@@ -910,9 +927,9 @@ write("index.html", layout({
   <p>Real Amazon prices, checked every day. No fake "was" prices.</p>
   <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent=d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
 </section>` : `<section class="hero xmas">
-  <p class="hero-chips"><span class="chip chip-red">Boxing Day &amp; January sales</span><span class="chip">Prices checked every morning</span></p>
-  <h1>Sale prices, <span class="hl">actually checked.</span></h1>
-  <p>We've tracked Amazon UK prices since early December, so we can tell you which sale prices are real.</p>
+  <p class="hero-chips"><span class="chip chip-red">Prices checked every morning</span>${todayUK <= "2027-01-31" ? `<a class="chip" href="/guides/${todayUK <= "2027-01-02" ? "boxing-day-sales-2026-uk" : "january-sales-2027-uk"}/">Sales now on →</a>` : ""}</p>
+  <h1>UK deals, <span class="hl">actually checked.</span></h1>
+  <p>Real Amazon prices on the things people buy all year, from vacuums to cat litter. No fake "was" prices.</p>
 </section>`}
 ${videoStrip()}
 <!--TOPTABLE-->
@@ -944,18 +961,18 @@ ${(XMAS ? [
   ["🍺", "Dad", "/guides/christmas-gifts-for-dad-2026/", "c11"],
   ["🧺", "Hampers", "/guides/christmas-hampers-2026/", "c12"],
 ] : [
-  ["💳", "Spend a gift card", "/guides/what-to-buy-with-amazon-gift-card-uk/", "c1"],
-  ["🏷️", "Boxing Day", "/guides/boxing-day-sales-2026-uk/", "c2"],
-  ["🗓️", "January sales", "/guides/january-sales-2027-uk/", "c3"],
-  ["📺", "TVs", "/guides/boxing-day-tv-deals-uk/", "c4"],
-  ["📱", "Apple", "/guides/boxing-day-apple-deals-uk/", "c5"],
-  ["🧹", "Vacuums", "/guides/boxing-day-vacuum-deals-uk/", "c6"],
-  ["🧱", "LEGO", "/guides/boxing-day-lego-deals-uk/", "c7"],
-  ["🔥", "Keep warm", "/guides/cheapest-way-to-keep-warm-uk/", "c8"],
-  ["📖", "New Kindle?", "/guides/new-kindle-what-to-do-first-uk/", "c9"],
-  ["🏋️", "Home gym", "/guides/home-gym-equipment-deals-uk/", "c10"],
-  ["⌚", "Fitness trackers", "/guides/fitness-tracker-deals-uk/", "c11"],
-  ["🍳", "Air fryers", "/guides/air-fryer-deals-uk/", "c12"],
+  ["🧹", "Vacuums", "/guides/best-hoover-uk/", "c1"],
+  ["🍳", "Air fryers", "/guides/air-fryer-deals-uk/", "c2"],
+  ["🛏️", "Mattresses", "/guides/best-mattress-uk/", "c3"],
+  ["🤖", "Robot vacuums", "/guides/robot-vacuum-deals-uk/", "c4"],
+  ["📺", "TVs", "/guides/best-tv-uk/", "c5"],
+  ["📱", "Apple", "/guides/apple-deals-uk/", "c6"],
+  ["🏋️", "Home gym", "/guides/home-gym-equipment-deals-uk/", "c7"],
+  ["💻", "Laptops", "/guides/laptop-deals-uk/", "c8"],
+  ["🧺", "Household", "/guides/household-essentials-deals-uk/", "c9"],
+  ["🛋️", "Sofas", "/guides/best-sofa-uk/", "c10"],
+  ["🐶", "Pets", "/guides/best-dog-bed-uk/", "c11"],
+  ["🏷️", "All products", "/guides/product-deals-uk/", "c12"],
 ]).filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
 </section>
 <!--ad-->
