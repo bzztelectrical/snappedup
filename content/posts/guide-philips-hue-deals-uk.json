@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-17",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "slug": "philips-hue-deals-uk",
   "tags": [
     "deals"
@@ -25,7 +25,7 @@
     {
       "name": "Philips Hue Smart A60 LED Bulb",
       "retailer": "Amazon",
-      "price": 47.37,
+      "price": 47,
       "url": "https://www.amazon.co.uk/dp/B0FJ8TQFGP",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -61,7 +61,7 @@
     {
       "name": "Philips Hue Bridge + Essential E27 Smart Bulbs",
       "retailer": "Amazon",
-      "price": 96.44,
+      "price": 110,
       "url": "https://www.amazon.co.uk/dp/B0FJXZJ9N7",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -79,7 +79,7 @@
     {
       "name": "Philips Hue Play HDMI Sync Box 8K",
       "retailer": "Amazon",
-      "price": 252.7,
+      "price": 235.77,
       "url": "https://www.amazon.co.uk/dp/B0DGQSY3ZT",
       "verdict": "Top-priced pick",
       "verdictLevel": "good",

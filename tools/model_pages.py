@@ -227,13 +227,32 @@ F = [
  ("levoit-air-purifier-deals-uk", "Levoit air purifier", r"^levoit", None, ["air-purifier-deals-uk", "philips-air-purifier-deals-uk"]),
  ("huawei-watch-deals-uk", "Huawei Watch and Band", r"^huawei (watch|band)", None, ["smartwatch-deals-uk", "fitness-tracker-deals-uk"]),
  ("xgimi-projector-deals-uk", "XGIMI projector", r"^xgimi", None, ["mini-projector-deals-uk"]),
+  # 28 Dec evening: 20 all-year families, home/kitchen/health/baby first (they pay 4-6% vs 1-3% for games and phones)
+ ("tefal-pans-deals-uk", "Tefal pans and cookware", r"^tefal .*(frying pan|crepe pan|pancake pan|pots and pans|cookware set|saucepan|wok)", r"air fryer|pressure", ["best-frying-pan-uk", "le-creuset-casserole-deals-uk"]),
+ ("silentnight-deals-uk", "Silentnight bedding", r"^silentnight", r"dog|cat\b|pet bed|mattress,", ["best-duvet-uk", "best-mattress-topper-uk", "best-pillow-uk", "silentnight-heated-throw-and-blanket-deals-uk"]),
+ ("slumberdown-deals-uk", "Slumberdown bedding", r"^slumberdown", None, ["best-duvet-uk", "best-pillow-uk", "best-mattress-topper-uk"]),
+ ("tower-kitchen-deals-uk", "Tower kitchen appliances", r"^tower .*(rice cooker|slow cooker|soup|pressure cooker|bread maker|iron)", r"air fryer", ["tower-air-fryer-deals-uk", "best-slow-cooker-uk", "best-rice-cooker-uk"]),
+ ("joseph-joseph-deals-uk", "Joseph Joseph kitchen", r"^joseph joseph", None, ["best-frying-pan-uk"]),
+ ("tassimo-deals-uk", "Tassimo machines and pods", r"^tassimo", None, ["nespresso-deals-uk", "bean-to-cup-coffee-machine-deals-uk"]),
+ ("makita-drill-deals-uk", "Makita drill", r"^makita .*drill", None, ["best-cordless-drill-uk", "bosch-deals-uk"]),
+ ("optimum-nutrition-deals-uk", "Optimum Nutrition protein and creatine", r"^optimum nutrition", None, ["best-protein-powder-uk", "best-creatine-uk"]),
+ ("wahl-deals-uk", "Wahl clippers and trimmers", r"^wahl", None, ["best-hair-clippers-uk", "electric-shaver-deals-uk"]),
+ ("irobot-roomba-deals-uk", "iRobot Roomba", r"^irobot roomba", None, ["best-roomba-uk", "robot-vacuum-deals-uk"]),
+ ("vasagle-deals-uk", "VASAGLE furniture", r"^vasagle", None, ["best-standing-desk-uk", "best-bookcase-uk", "best-bedside-table-uk", "best-bed-frame-uk"]),
+ ("epson-ecotank-deals-uk", "Epson EcoTank printer", r"^epson ecotank et-", None, ["best-printer-for-home-uk", "printer-ink-deals-uk"]),
+ ("hp-printer-deals-uk", "HP printer", r"^hp .*printer", r"ink|cartridge", ["best-printer-for-home-uk", "printer-ink-deals-uk"]),
+ ("tp-link-wifi-deals-uk", "TP-Link WiFi", r"^tp-link .*(router|mesh|extender|deco)", None, ["best-wifi-router-uk", "best-wifi-extender-uk"]),
+ ("tommee-tippee-deals-uk", "Tommee Tippee", r"^tommee tippee", None, ["best-baby-monitor-uk"]),
+ ("samsung-galaxy-a-deals-uk", "Samsung Galaxy A phones", r"^samsung .*galaxy a\d\d", r"/ds\b|dual-sim-free|^samsung a\d{3}", ["samsung-galaxy-s26-deals-uk"]),
+ ("philips-baristina-deals-uk", "Philips Baristina", r"baristina", None, ["bean-to-cup-coffee-machine-deals-uk", "nespresso-deals-uk"]),
+ ("dyson-wet-floor-cleaner-deals-uk", "Dyson wet floor cleaner", r"^dyson .*(wash|wet floor)", r"airstrait|hair|straighten", ["dyson-black-friday-deals-2026", "shark-cordless-vacuum-deals-uk"]),
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
 P = lambda a: "{{p:" + a + "}}"
 def short_name(t):
     # 17 Dec evening: never split inside brackets, and keep adding title parts while the name is still just a brand ("Barbie", "Polaroid").
-    t = re.sub(r"\s+", " ", t.replace("\u200b", "")).strip()
+    t = re.sub(r"\s+", " ", re.sub(r"â„¢|™|®", "", t.replace("\u200b", ""))).strip()  # 28 Dec: drop ™/® and their mis-encoded form
     parts = re.split(r"\s[–|—-]\s|, (?![^()]*\))|,(?=[A-Za-z])(?![^()]*\))|\| |: ", t)
     n = parts[0].strip()
     for x in parts[1:]:

@@ -1187,3 +1187,40 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **PULSE 28 Dec 16:31:** 5 all-year pages (tools/new_pages_1228_1631.py): coffee table, bunk bed, safety boots, waterproof jacket, bar stools. JUDGE 4 Jan. Galaxy S26 Ultra page said "S26+ if you don't need the S Pen" though the S26+ costs more: fixed with {{below}}. Apple Watch intro repeated itself: fixed.
 - **Bing Keyword Research limit:** "too many requests" at 16:33 after about 29 lookups at 12:35 (plus the 06:30 run). Don't work around it: at most ~25 lookups a day, all in the 06:30 review.
 - **SAFETY CHECK for new pages:** the freezer page nearly overwrote an existing one (caught before commit). Before running a new_pages script, check every slug with ls content/posts.
+
+## 28 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk or Google/Bing, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing numbers, no autocomplete, no live /api/amz. Every price is from data/amz-prices.json dated 27-28 Dec (asserted in the scripts). Hot models were picked from our own price feed by pay rate (beauty 6%, home/kitchen 5%) and the 28 Dec NEXT list.
+- **Families (model_pages.py): 16 new all-year pages**, home/kitchen/beauty/baby first: tefal-pans (8 products), silentnight (14), slumberdown (7), tower-kitchen (7), joseph-joseph (6), tassimo (7), makita-drill (6), wahl (5), irobot-roomba (6, £119-£999), vasagle (10), epson-ecotank (3), hp-printer (4), tp-link-wifi (7), tommee-tippee (5), samsung-galaxy-a (3), dyson-wet-floor-cleaner (3). Regexes tightened after reading each list: Galaxy A excludes "/DS", "Dual-SIM-Free" and "Samsung A566"-style import listings; Silentnight excludes the dog bed; Tefal pans exclude air fryers and the £8,358 ActiFry listing; HP excludes ink. short_name now strips ™/® and the mis-encoded "â„¢" (Dyson WashG1 showed it). Pending at 2: Optimum Nutrition (sizes collapse to one name), Philips Baristina (two frothers dedupe), Xbox controller, Dyson purifier, kids tablet, Surface, UltraGear, Ember, Disaronno; iPhone 17, iMac, Ninja coffee at 1. jbl-speaker already hand-built (entry dropped). link_model_pages.py: 30 links.
+- **Hand-built model pages (tools/new_pages_1228e.py), each with a "How they compare" table against its nearest rivals (PAGE RULE):** dyson-airstrait (£349 vs ghd Duet Style £269, Shark FlexStyle £269.99), philips-lumea (7000 £258.34, 9900 £330, 9000 £438.81 vs Braun Pro 5 £267.29), shark-speedstyle (Pro £121.60, Pro FLEX £139.99, Glossi £109 vs Supersonic Origin £189), ghd-duet-style (£269 vs Chronos £239, Platinum+ £186.99, Airstrait), fire-tv-soundbar (Plus £136.99 vs Sony HT-S2000 £269, JBL Bar 300 MK2 £279; small Soundbar switches by stock). 9 parent links. Left out: Lumea 9900 Pro £719.99 (no history before 23 Dec), Galaxy Z Flip 8/Fold 8 (titles look like resellers; phones pay 3%).
+- **FOUND: model_pages BAD regex "skin\b" drops Philips Lumea 9000/9900 Pro ("Smooth Skin").** Not changed tonight (would alter many families at once); fix with an OVR entry if a Lumea family is added.
+- **Landers refreshed (slugs and titles unchanged, tools/lander_fix_1228e.py):** ipad-deals-uk (intro said the Air M4 was "£80 under Apple's £749": it went £669 → £699 on 27 Dec; quoted 16-17 Dec prices; duplicated FAQ "January sales or January sales"; "buy now or wait" pointed to Boxing Day. Now price-switched wording, cheaper other-colour A16 card £404.97, 3 new FAQs: "Is now a good time to buy an iPad?", "Which iPad is the best value in 2027?", colour pricing). airtag-deals-uk (**AirTag £20.50 → £29 and 4-pack £77 → £99 on 27-28 Dec**; page still said "wait until 26 December". Now says both rose and to wait if not urgent, switching back by itself under £24; SmartTag2 card for Android; 3 new FAQs: AirTag or SmartTag2, why the price went up, how many do I need).
+- **Tracking:** +74 queries (2,215 queries + 705 ASINs = ~2,920 keys): variants for the new families (EcoTank, HP, Deco, Makita, Wahl, Tommee Tippee, Tassimo, Joseph Joseph, Tefal, Tower, VASAGLE), the pending ones (Baristina, Optimum Nutrition, Roomba Combo), the hand-built models (Airstrait Nickel Copper, Lumea 8000/Prestige, SpeedStyle, ghd Duet Blowdry, SmartTag2 2-pack, Galaxy A57/A37 128GB) and the NEXT list (nappies, mowers, bird feeder, strimmer, rabbit hutch, bath mat, high chair, dog crate, clothes steamer, hedge trimmer, upright vacuums, carpet cleaner, BBQ). **29 Dec: build nappies, lawn mower, strimmer, hedge trimmer, high chair, dog crate, clothes steamer pages once 3 are priced; Baristina and Optimum Nutrition families should reach 3.**
+- **Build:** 1,009 posts, check "No errors".
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per visit; the 21 new pages by ChatGPT-User reads in 7 days and landing visits by 4 Jan; ipad-deals and airtag-deals landing visits 29-31 Dec vs 22-28 Dec.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: a "price went up after Christmas" line generated on every product family page from our own history (AirTag, iPad Air and AirPods 4 all rose 27-28 Dec): "was £X for most of December, now £Y: wait or buy?" is a question ChatGPT can't answer without our data, so it has to send the click; (2) Google + AI: a dated "Apple prices after Christmas 2026" data page (every Apple product we track, December low vs today) for Copilot's "is X cheaper now" questions and as a 30 Dec press angle; (3) Everywhere else: a Pinterest "home office set-up" pin set from the new VASAGLE, Epson EcoTank, HP printer and TP-Link Deco pages (January work-from-home saves).
+- **BING LIST for the morning run:**
+  - https://snappedupdeals.co.uk/guides/ipad-deals-uk/
+  - https://snappedupdeals.co.uk/guides/airtag-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dyson-airstrait-deals-uk/
+  - https://snappedupdeals.co.uk/guides/philips-lumea-deals-uk/
+  - https://snappedupdeals.co.uk/guides/shark-speedstyle-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ghd-duet-style-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fire-tv-soundbar-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tefal-pans-deals-uk/
+  - https://snappedupdeals.co.uk/guides/silentnight-deals-uk/
+  - https://snappedupdeals.co.uk/guides/slumberdown-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tower-kitchen-deals-uk/
+  - https://snappedupdeals.co.uk/guides/joseph-joseph-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tassimo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/makita-drill-deals-uk/
+  - https://snappedupdeals.co.uk/guides/wahl-deals-uk/
+  - https://snappedupdeals.co.uk/guides/irobot-roomba-deals-uk/
+  - https://snappedupdeals.co.uk/guides/vasagle-deals-uk/
+  - https://snappedupdeals.co.uk/guides/epson-ecotank-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hp-printer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tp-link-wifi-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tommee-tippee-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-galaxy-a-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dyson-wet-floor-cleaner-deals-uk/
+  - https://snappedupdeals.co.uk/guides/product-deals-uk/
+- **GOOGLE INDEXING:** after the 22:10 list (best-tent, best-garden-furniture, best-sofa, 2027-calendar, best-tv-unit); then dyson-airstrait, philips-lumea, irobot-roomba, ipad-deals, airtag-deals.
