@@ -357,11 +357,12 @@ const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="
 // 26 Dec: nothing linked to the Boxing Day price check page.
 // 28 Dec: better-paying home picks on the busy tech, toy and beauty guides (home pays 5%, tech 3%, games 1%). Each shows only while Amazon's price today is under its limit.
 const HOME_PICKS = [["Tineco S7 Master floor cleaner", "B0G2KT2579", 450, "£599 until 27 December"], ["Dyson V8 Cyclone cordless vacuum", "B0GX6VQ15Y", 230, "£259 on Boxing Day"], ["Roomba Max 775 robot vacuum", "B0HF5FJ2S6", 600, "£799 on Boxing Day"], ["Remington ONE hair dryer", "B0CM6D3BCZ", 55, "£66 on 24 December"]];
+let HOME_CUTS = "";
 const HOME_STRIP = (() => {
   const all = JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")), min = new Date(Date.now() - 36 * 36e5).toISOString();
   const ok = HOME_PICKS.map(([n, a, lim, was]) => [n, a, all["asin=" + a], lim, was]).filter(([, , v, lim]) => v && v.p > 0 && v.p < lim && v.at > min && !(v.np && v.np >= v.at.slice(0, 10)));
   if (!ok.length) return "";
-  console.log("home picks strip: " + ok.length);
+  console.log("home picks strip: " + ok.length); HOME_CUTS = ok.slice(0, 3).map(([n, , v]) => `${n} £${v.p.toFixed(2).replace(/\.00$/, "")}`).join(", ");
   return `<aside class="lastmin"><strong>Real cuts for the home today</strong> ${ok.map(([n, a, v, , was]) => `<a href="${esc(affiliate("https://www.amazon.co.uk/dp/" + a))}" rel="sponsored nofollow noopener" target="_blank">${esc(n)} £${v.p.toFixed(2).replace(/\.00$/, "")} →</a> <span class="muted-small">(${was})</span>`).join(" · ")}</aside>`;
 })();
 const BDPC_STRIP = `<aside class="lastmin"><strong>Is that deal real?</strong> <a href="/boxing-day-price-check-2026/">We compared today's Amazon prices with December's →</a></aside>`;
@@ -728,6 +729,25 @@ for (const p of posts) {
     const d = okD.find((x) => ["great", "good"].includes(x.verdictLevel) && x.price >= gonePrice * 0.5); if (!d) continue;
     p.intro = `${m[0]}the best pick here with an Amazon price today is the ${d.name.replace(/^the /i, "")} at ${money(d)}. ${para.charAt(0).toUpperCase()}${para.slice(1)}${rest}`; leadN++;
   }
+  // 28 Dec: "buy now or wait" check on every guide with 4+ priced cards, from our own price history (this product's own ASIN only).
+  let bwN = 0;
+  for (const p of posts) if (p.type === "guide" && !p.archived && typeof p.intro === "string") {
+    const rows = [], seenA = new Set();
+    for (const d of p.deals || []) {
+      const a = (String(d.url || "").match(/amazon\.co\.uk\/(?:[^?#]*\/)?dp\/([A-Z0-9]{10})/) || [])[1];
+      if (!a || seenA.has(a) || d.toEnd || d.soldOut || oldPrice(d) || typeof d.price !== "number") continue; seenA.add(a);
+      const m = new Map(); for (const x of live[`asin=${a}`]?.h || []) if (!x[2] || x[2] === a) m.set(x[0], x[1]); for (const x of qHist.get(a) || []) if (!m.has(x[0])) m.set(x[0], x[1]);
+      if (m.size < 5) continue; if (Math.max(...m.values()) > d.price * 1.6) continue; const v = [...m.values(), d.price], lo = Math.min(...v), hi = Math.max(...v), moved = hi > lo * 1.05;
+      rows.push({ d, lo, hi, s: moved && d.price <= lo * 1.01 ? "low" : moved && d.price >= hi * 0.99 ? "high" : "mid" });
+    }
+    const low = rows.filter((x) => x.s === "low"), high = rows.filter((x) => x.s === "high"); if (rows.length < 4 || (!low.length && !high.length)) continue;
+    const few = low.length === 1 ? "one is" : `${low.length} are`, hw = high.length === 1 ? "one is" : `${high.length} are`;
+    const line = `**Buy now or wait?** Of the ${rows.length} we've tracked for this guide, ${[low.length ? `${few} at the lowest price we've seen` : "", high.length ? `${hw} at the highest, so wait on ${high.length === 1 ? "that" : "those"} if you can` : ""].filter(Boolean).join(" and ")}. [See which](#buy-or-wait).`;
+    const tail = p.intro.lastIndexOf("Amazon prices on each card refresh"); p.intro = tail < 0 ? `${p.intro}\n\n${line}` : `${p.intro.slice(0, tail)}${line}\n\n${p.intro.slice(tail)}`;
+    const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "")}`, ord = { low: 0, mid: 1, high: 2 };
+    p.buyWait = `<h2 id="buy-or-wait">Buy now or wait?</h2><p>Today's Amazon price against every price we've recorded for the same product.</p><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Lowest</th><th>Highest</th><th></th></tr></thead><tbody>${rows.sort((x, y) => ord[x.s] - ord[y.s]).map((x) => `<tr><td><a href="${esc(affiliate(x.d.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(x.d.name)}</a></td><td>${g(x.d.price)}</td><td>${g(x.lo)}</td><td>${g(x.hi)}</td><td>${x.s === "low" ? "Good time to buy" : x.s === "high" ? "Wait if you can" : "Normal price"}</td></tr>`).join("")}</tbody></table>`; bwN++;
+  }
+  if (bwN) console.log(`buy now or wait: ${bwN} guides`);
   if (leadN) console.log(`short answers now led by something with a price: ${leadN}`);
 }
 
@@ -884,6 +904,7 @@ for (const p of posts) {
   ${compareBox(p)}
   ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
+  ${p.buyWait || ""}
   ${p.type === "guide" && !p.archived && !HOME_PICKS.some(([, a]) => JSON.stringify(p.deals || []).includes(a)) ? HOME_STRIP : ""}
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
@@ -928,6 +949,7 @@ const latestSpot = posts.find((p) => p.type === "spotlight");
 write("index.html", layout({
   pathname: "/",
   seoTitle: XMAS ? site.homeTitle : "UK Deals Today: Best Amazon Prices, Checked Daily | Snapped Up",
+  ...(XMAS || !HOME_CUTS ? {} : { description: `Real price cuts on Amazon UK today, compared with our own daily price history: ${HOME_CUTS}. See every drop, and check any Amazon price before you buy.` }),
   jsonld: { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
@@ -1213,13 +1235,13 @@ ${disclosureNote}</article>${stickyAmazon({ deals: sorted.slice(0, 1).map((pp) =
   }
   // 23 Dec: product with no Amazon price at the latest check → say so, and offer the closest products that do have one.
   const simStop = /^(the|and|for|with|new|newest|gen|inch|pack|set|uk|black|white|blue|pink|green|grey|silver|gold|edition|release|kids|men|women|mens|womens|gift|box)$/;
-  const simToks = (n) => [...new Set(String(n).toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !simStop.test(w)))];
+  const simToks = (n) => [...new Set(String(n).replace(/\(B0[A-Z0-9]{8}\)/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !simStop.test(w)))];
   const simIndex = PRICE_PAGES.filter((x) => !x.np).map((x) => ({ x, t: new Set(simToks(x.name)), b: simToks(x.name)[0] }));
-  const similar = (name, asin, price) => {
+  const similar = (name, asin, price, max = 3) => {
     const t = simToks(name); if (t.length < 2) return [];
     return simIndex.map((o) => ({ x: o.x, n: t.filter((w) => o.t.has(w)).length, b: o.b === t[0] }))
       .filter((o) => o.b && o.n >= 2 && o.x.asin !== asin && o.x.p > price * 0.35 && o.x.p < price * 2.5)
-      .sort((a, b) => b.n - a.n || Math.abs(a.x.p - price) - Math.abs(b.x.p - price)).slice(0, 3).map((o) => o.x);
+      .sort((a, b) => b.n - a.n || Math.abs(a.x.p - price) - Math.abs(b.x.p - price)).slice(0, max).map((o) => o.x);
   };
   const similarHtml = (l) => l.length ? `<h2>Similar, with an Amazon price now</h2><div class="deals">${l.map((x) => dealCard({ name: x.name, retailer: "Amazon", price: x.p, url: `https://www.amazon.co.uk/dp/${x.asin}`, verdict: x.verdict, verdictLevel: x.level, checked: fmtDate(x.at) })).join("")}</div>` : "";
   let noPricePages = 0;
@@ -1244,6 +1266,13 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, p
     }
     const rel = pp.guides.flatMap((g) => (g.deals || []).map((d) => ((String(d.url).match(/\/dp\/([A-Z0-9]{10})/) || [])[1]))).filter((a) => a && a !== pp.asin);
     const relPages = [...new Set(rel)].map((a) => PRICE_PAGES.find((x) => x.asin === a)).filter(Boolean).slice(0, 6);
+    // 28 Dec: ChatGPT repeats a lone price and nobody visits; pages that compare get clicked. So every price page compares.
+    const ptk = simToks(pp.name), need = Math.max(2, Math.ceil(Math.min(ptk.length, 5) * 0.6));
+    const cmp = pp.p >= 5 ? similar(pp.name, pp.asin, pp.p, 12).filter((x) => { const o = new Set(simToks(x.name)); return ptk.slice(0, 5).filter((w) => o.has(w)).length >= need && !/case|cover|strap|charger|cable|film|screen protector|stand\b/i.test(x.name) === !/case|cover|strap|charger|cable|film|screen protector|stand\b/i.test(pp.name) && (/renewed|refurb/i.test(pp.name) || !/renewed|refurb/i.test(x.name + " " + (x.title || ""))); }).slice(0, 5) : [];
+    const cmpLows = cmp.filter((x) => x.level === "great").length;
+    const cmpCheaper = cmp.filter((x) => x.p < pp.p - 0.5).length;
+    const cmpLine = cmp.length >= 2 ? ` We compare it with ${cmp.length} similar ones below, from ${gbp(Math.min(...cmp.map((x) => x.p)))} to ${gbp(Math.max(...cmp.map((x) => x.p)))}${cmpCheaper ? `; ${cmpCheaper} cost${cmpCheaper === 1 ? "s" : ""} less` : ""}${cmpLows ? `${cmpCheaper ? " and" : ";"} ${cmpLows} ${cmpLows === 1 ? "is" : "are"} at or near the lowest price we've tracked` : ""}.` : "";
+    const cmpHtml = cmp.length >= 2 ? `<h2 id="compare">How it compares today</h2><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Lowest tracked</th><th>Verdict</th></tr></thead><tbody>${[pp, ...cmp].map((x, i) => `<tr><td>${i ? `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${x.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${esc(x.name)}</a>` : `<strong>${esc(x.name)}</strong> (this one)`}</td><td>${gbp(x.p)}</td><td>${gbp(x.lo)}</td><td>${esc(x.verdict)}</td></tr>`).join("")}</tbody></table>` : "";
     const card = dealCard({ name: pp.name, retailer: "Amazon", price: pp.p, url: `https://www.amazon.co.uk/dp/${pp.asin}`, verdict: pp.verdict, verdictLevel: pp.level, note: `Amazon UK price on ${fmtDate(pp.at)}.`, checked: fmtDate(pp.at) });
     const histRows = pp.hist.slice(-14).reverse().map((x) => `<tr><td>${fmtDate(x[0])}</td><td>${gbp(x[1])}</td></tr>`).join("");
     // 11 Dec: "best price this week" FAQs so ChatGPT/Bing can quote a direct answer (price pages now land ChatGPT traffic).
@@ -1257,8 +1286,9 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, p
 <p class="kicker">Amazon UK price · checked ${fmtDate(pp.at)}</p>
 <h1>${esc(pp.name)} price UK today</h1>
 ${buyBox(pp.name, pp.p, `https://www.amazon.co.uk/dp/${pp.asin}`, pp.level === "great" && pp.hi > pp.lo * 1.03 && pp.hist.length >= 3 ? `lowest we've tracked` : `checked ${fmtDate(pp.at)}`)}
-<div class="prose lede"><p><strong>The ${esc(pp.name)} is ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}).</strong> ${pp.hist.length >= 3 ? `The lowest price we've seen in the last ${pp.hist.length} checks is ${gbp(pp.lo)} (${fmtDate(pp.loDay)}) and the highest ${gbp(pp.hi)}. Verdict: <strong>${esc(pp.verdict.toLowerCase())}</strong>.` : `We check this price every morning; the history below builds up day by day.`}</p></div>
+<div class="prose lede"><p><strong>The ${esc(pp.name)} is ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}).</strong> ${pp.hist.length >= 3 ? `The lowest price we've seen in the last ${pp.hist.length} checks is ${gbp(pp.lo)} (${fmtDate(pp.loDay)}) and the highest ${gbp(pp.hi)}. Verdict: <strong>${esc(pp.verdict.toLowerCase())}</strong>.` : `We check this price every morning; the history below builds up day by day.`}${cmpLine}</p></div>
 <div class="deals" id="deals">${card}</div>
+${cmpHtml}
 <!--ad-->
 <h2>Price history (Amazon UK)</h2><table class="price-hist"><thead><tr><th>Date</th><th>Price</th></tr></thead><tbody>${histRows}</tbody></table>
 <h2>Is now a good time to buy?</h2><p>${pp.level === "great" ? "Yes: today's price is at or near the lowest we've tracked." : pp.level === "wait" ? "If you can wait, maybe not: it's at the top of its recent range. Amazon prices often dip again within a few weeks." : "It's at a normal price. If you're not in a hurry, wait for it to get closer to its low."}</p>
@@ -1269,7 +1299,7 @@ ${relPages.length ? `<h2>Related prices</h2><ul>${relPages.map((r) => `<li><a hr
 ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" }] })}`;
     const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } }, { "@type": "FAQPage", mainEntity: pfaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
-    write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. Price history and whether to buy now.`, pathname: `/price/${pp.slug}/`, body, jsonld }));
+    write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. ${cmp.length >= 2 ? `Compared with ${cmp.length} similar ones, plus price history.` : "Price history and whether to buy now."}`, pathname: `/price/${pp.slug}/`, body, jsonld }));
   }
   // 19 Dec: never 404 a /price/ URL we have published (Cloudflare AI Crawl Control: ~1,050 crawler 404s in 7 days,
   // nearly all vanished price pages; ChatGPT cites them). data/price-registry.json (tools/price_registry.py) lists
