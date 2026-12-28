@@ -1224,3 +1224,7 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/dyson-wet-floor-cleaner-deals-uk/
   - https://snappedupdeals.co.uk/guides/product-deals-uk/
 - **GOOGLE INDEXING:** after the 22:10 list (best-tent, best-garden-furniture, best-sofa, 2027-calendar, best-tv-unit); then dyson-airstrait, philips-lumea, irobot-roomba, ipad-deals, airtag-deals.
+- **PULSE 28 Dec 21:31:** 4 all-year pages (tools/new_pages_1228_2131.py): stair gate, circular saw, tool box, dog harness (JUDGE 4 Jan). Echo Show 8 (36 AI reads a day) opened with an old price: rewritten with a stock switch.
+- **FOUND: about 40 guide titles said "today" next to a price only an out-of-stock product had** (Oura, Bose, Echo Show 15, Ninja Slushi, Instax…). New build rule rewords them and puts the price back when Amazon has one again ("titles with an old price reworded").
+- **Early sign:** today's new pages are already being read by AIs the same day (car seat 7, extension lead 7, mascara 7, cot 7 reads in 24h, all AI crawlers).
+- GOOGLE REQUESTS 28 Dec (after 22:15): see the line below.

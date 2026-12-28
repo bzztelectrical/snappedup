@@ -748,6 +748,19 @@ for (const p of posts) {
     p.buyWait = `<h2 id="buy-or-wait">Buy now or wait?</h2><p>Today's Amazon price against every price we've recorded for the same product.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Lowest</th><th>Highest</th><th></th></tr></thead><tbody>${rows.sort((x, y) => ord[x.s] - ord[y.s]).map((x) => `<tr><td><a href="${esc(affiliate(x.d.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(x.d.name)}</a></td><td>${g(x.d.price)}</td><td>${g(x.lo)}</td><td>${g(x.hi)}</td><td>${x.s === "low" ? "Good time to buy" : x.s === "high" ? "Wait if you can" : "Normal price"}</td></tr>`).join("")}</tbody></table></div>`; bwN++;
   }
   if (bwN) console.log(`buy now or wait: ${bwN} guides`);
+  // 28 Dec: a title must not give a price that only a product with no Amazon price today has.
+  let titN = 0;
+  for (const p of posts) if (p.type === "guide" && !p.archived && typeof p.seoTitle === "string" && /£\d/.test(p.seoTitle)) {
+    const g = (n) => `£${Number(n).toFixed(2).replace(/\.00$/, "")}`, nums = (t) => (t.match(/£[\d,]+(?:\.\d+)?/g) || []).map((x) => x.replace(/,/g, ""));
+    const goneP = new Set((p.deals || []).filter((d) => typeof d.price === "number" && (d.toEnd || d.soldOut || oldPrice(d))).map((d) => g(d.price)));
+    for (const x of p.intro?.match(/£[\d,.]*\d(?=[^£]{0,3}\(last seen)/g) || []) goneP.add(x.replace(/,/g, ""));
+    const nowP = new Set((p.deals || []).filter((d) => typeof d.price === "number" && !d.toEnd && !d.soldOut && !oldPrice(d)).map((d) => g(d.price)));
+    if (!/\(last seen/.test(p.seoTitle) && !nums(p.seoTitle).some((x) => goneP.has(x) && !nowP.has(x))) continue;
+    const t = p.seoTitle;
+    p.seoTitle = /Cheapest Price Today £/.test(t) ? t.replace(/Cheapest Price Today £.*$/, "Today's Prices and Stock") : /Top Picks from £/.test(t) ? t.replace(/Top Picks from £.*$/, "Which to Buy and Today's Prices") : `${t.split(/: (?=[^:]*£)|(?<=Today) (?=[^:]*£)/)[0].replace(/\s*£.*$/, "").replace(/ Today$/, "").trim()}: ${/ vs /.test(t) ? "Which to Buy" : "Today's Prices and Stock"}`;
+    titN++;
+  }
+  if (titN) console.log(`titles with an old price reworded: ${titN}`);
   if (leadN) console.log(`short answers now led by something with a price: ${leadN}`);
 }
 
