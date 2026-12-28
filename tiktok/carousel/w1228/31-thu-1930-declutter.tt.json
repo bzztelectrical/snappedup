@@ -1,0 +1,45 @@
+{
+ "kicker": "NEW YEAR RESET",
+ "hook": "3 small jobs for a tidier 2027",
+ "sub": "Ten minutes each",
+ "countup": true,
+ "picks": [
+  {
+   "label": "JOB 1",
+   "shop": "Amazon",
+   "big": "DRAWER",
+   "name": "Sort one drawer",
+   "line": "Drawer dividers stop it filling back up."
+  },
+  {
+   "label": "JOB 2",
+   "shop": "Amazon",
+   "big": "SHOES",
+   "name": "Clear the hallway",
+   "line": "A shoe rack by the door saves the most mess."
+  },
+  {
+   "label": "JOB 3",
+   "shop": "Amazon",
+   "big": "BOXES",
+   "name": "Box up Christmas",
+   "line": "Label each box so next year is easy."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Measure first",
+  "rows": [
+   "Measure the space and the door",
+   "Clear out before you buy storage",
+   "See-through boxes save time"
+  ]
+ },
+ "endq": "Which job are you putting off?",
+ "endsub": "Storage picks with today's prices",
+ "footpre": "Storage ideas → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Storage ideas → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

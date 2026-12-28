@@ -1,0 +1,44 @@
+{
+ "kicker": "BACK TO WORK",
+ "hook": "3 swaps that save money every week",
+ "sub": "Easy ones for January",
+ "countup": true,
+ "picks": [
+  {
+   "label": "COFFEE",
+   "shop": "Amazon",
+   "big": "MUG",
+   "name": "A travel mug",
+   "line": "Make it at home and take it with you."
+  },
+  {
+   "label": "LUNCH",
+   "shop": "Amazon",
+   "big": "FLASK",
+   "name": "A food flask",
+   "line": "Last night's leftovers, still hot at lunchtime."
+  },
+  {
+   "label": "DINNER",
+   "shop": "Amazon",
+   "big": "COOKER",
+   "name": "A slow cooker",
+   "line": "Put it on in the morning, skip the takeaway."
+  }
+ ],
+ "tip": {
+  "label": "MAKE IT STICK",
+  "title": "The night before",
+  "rows": [
+   "Fill the kettle and set out the mug",
+   "Pack lunch while you clear up dinner",
+   "Cook double and freeze half"
+  ]
+ },
+ "endq": "What's your best money-saving swap?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Today's price → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

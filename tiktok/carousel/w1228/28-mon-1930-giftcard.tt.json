@@ -1,0 +1,45 @@
+{
+ "kicker": "GOT A GIFT CARD?",
+ "hook": "Got an Amazon gift card? Do this first",
+ "sub": "Before you spend it",
+ "countup": true,
+ "picks": [
+  {
+   "label": "STEP 1",
+   "shop": "",
+   "big": "ADD IT",
+   "name": "Add it to your account",
+   "line": "The balance waits there, so you can't lose the card."
+  },
+  {
+   "label": "STEP 2",
+   "shop": "",
+   "big": "WAIT",
+   "name": "Don't rush",
+   "line": "Make a list and watch the prices for a few days."
+  },
+  {
+   "label": "STEP 3",
+   "shop": "",
+   "big": "CHECK",
+   "name": "Check the price history",
+   "line": "Some sale prices were lower before Christmas."
+  }
+ ],
+ "tip": {
+  "label": "WORTH KNOWING",
+  "title": "Spend it well",
+  "rows": [
+   "You can use part of it and keep the rest",
+   "Pay the difference with your card",
+   "Check who sells it before you buy"
+  ]
+ },
+ "endq": "What are you spending yours on?",
+ "endsub": "Ideas for every gift card",
+ "footpre": "Gift ideas → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/tt",
+ "foot": "Gift ideas → snappedupdeals.co.uk/tt",
+ "follow": "Follow for a new list every day"
+}

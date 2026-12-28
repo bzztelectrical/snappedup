@@ -356,6 +356,21 @@ const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="
 // 25 Dec: from Christmas morning people have gift cards to spend, so the strip helps with that instead (to 6 January).
 // 26 Dec: nothing linked to the Boxing Day price check page.
 const BDPC_STRIP = `<aside class="lastmin"><strong>Is that deal real?</strong> <a href="/boxing-day-price-check-2026/">We compared today's Amazon prices with December's →</a></aside>`;
+// 28 Dec: what each reel promises, so people who come from Instagram or TikTok find it (the bio and /ig, /tt pages didn't link to it). Newest first, for 7 days. Add a row per reel in the weekly social batch.
+const VIDEO_LINKS = [
+  ["2026-12-28", [["Add your Amazon gift card", "how-to-redeem-amazon-gift-card-uk"], ["What to buy with it", "what-to-buy-with-amazon-gift-card-uk"]]],
+  ["2026-12-29", [["Dyson V8 deals", "dyson-v8-deals-uk"], ["Tineco floor cleaners", "tineco-deals-uk"], ["Carpet cleaners", "best-carpet-cleaner-uk"]]],
+  ["2026-12-30", [["Christmas return dates by shop", "christmas-returns-2026-uk"]]],
+  ["2026-12-31", [["Home storage", "best-home-storage-uk"], ["Shoe racks", "best-shoe-rack-uk"]]],
+  ["2027-01-01", [["Yoga mats", "best-yoga-mat-uk"], ["Resistance bands", "best-resistance-bands-uk"], ["Dumbbells", "best-adjustable-dumbbells-uk"]]],
+  ["2027-01-02", [["Fans", "best-fan-uk"], ["Tents", "best-tent-uk"], ["Garden furniture", "best-garden-furniture-uk"]]],
+  ["2027-01-03", [["Travel mugs", "best-travel-mug-uk"], ["Food flasks", "best-flask-uk"], ["Slow cookers", "best-slow-cooker-uk"]]],
+];
+const videoStrip = () => {
+  const t = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10), from = new Date(Date.parse(t) - 6 * 864e5).toISOString().slice(0, 10);
+  const on = VIDEO_LINKS.filter(([d]) => d <= t && d >= from).reverse().flatMap(([, l]) => l).filter(([, g]) => fs.existsSync(path.join(ROOT, "content/posts", `guide-${g}.json`)));
+  return on.length ? `<aside class="lastmin"><strong>Seen our video?</strong> <span class="lm-links">${on.map(([n, g]) => `<a href="/guides/${g}/">${n} →</a>`).join(" ")}</span></aside>` : "";
+};
 const giftCardStrip = `<aside class="lastmin"><strong>Got an Amazon gift card for Christmas?</strong> <a href="/guides/how-to-redeem-amazon-gift-card-uk/">Add it to your account →</a> <span class="lm-links">What to buy with <a href="/guides/what-to-buy-with-25-amazon-gift-card-uk/">£25 →</a> · <a href="/guides/what-to-buy-with-50-amazon-gift-card-uk/">£50 →</a> · <a href="/guides/what-to-buy-with-100-amazon-gift-card-uk/">£100 →</a> · <a href="/amazon-price-checker/">Is it a good price? Check first →</a></span></aside>`;
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
 
@@ -899,6 +914,7 @@ write("index.html", layout({
   <h1>Sale prices, <span class="hl">actually checked.</span></h1>
   <p>We've tracked Amazon UK prices since early December, so we can tell you which sale prices are real.</p>
 </section>`}
+${videoStrip()}
 <!--TOPTABLE-->
 ${(() => {
   const seen = new Set(), hot = [];
@@ -1012,6 +1028,7 @@ for (const pg of pages) {
   ].filter((x) => x[2]);
   const body = `<section class="page-head"><h1>Today's best deals</h1><p>Picked and price-checked by Snapped Up. Tap any deal to see it at the shop.</p>
 <p class="start-links">${links.map(([t, u]) => `<a class="btn start-btn" href="${u}">${esc(t)} →</a>`).join(" ")}</p></section>
+${videoStrip()}
 ${deals(top)}
 ${signupBox("start")}
 ${disclosureNote}`;

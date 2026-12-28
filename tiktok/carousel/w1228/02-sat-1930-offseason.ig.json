@@ -1,0 +1,44 @@
+{
+ "kicker": "THINK AHEAD",
+ "hook": "3 summer things to look at in January",
+ "sub": "Before everyone else wants them",
+ "countup": true,
+ "picks": [
+  {
+   "label": "HOT NIGHTS",
+   "shop": "Amazon",
+   "big": "FAN",
+   "name": "A tower fan",
+   "line": "Good ones can sell out in the first heatwave."
+  },
+  {
+   "label": "WEEKENDS AWAY",
+   "shop": "Amazon",
+   "big": "TENT",
+   "name": "A tent",
+   "line": "Time to put it up once in the garden and check it."
+  },
+  {
+   "label": "OUTSIDE",
+   "shop": "Amazon",
+   "big": "GARDEN",
+   "name": "Garden furniture",
+   "line": "More choice now than on the first sunny weekend."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Plan it",
+  "rows": [
+   "Check you can store it until spring",
+   "Read how long the returns last",
+   "Watch the price for a few weeks"
+  ]
+ },
+ "endq": "What do you always buy too late?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

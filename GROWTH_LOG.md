@@ -1166,3 +1166,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **ACCELERATION MOVE:** rank by what Amazon pays (STRATEGY.md): dear home, kitchen, health and beauty first.
 - **NEXT list (searches x price x rate):** carbon monoxide detector 1.9K, chainsaw 1.9K, leggings 2.1K, fish tank 1.7K, towels 1.7K, cat litter 1.4K, toilet seat 1.3K, air conditioner 1.1K (dear), handbag 1.1K. ~150 guides still have a no-price product in the short answer (list: run the loop in this review); busiest first.
 - Google requests: next allowed after ~22:10 tonight (best-tent, best-garden-furniture, best-sofa, 2027-calendar, best-tv-unit).
+
+## 28 Dec 07:30 weekly social batch
+- **Verdict: social still sends almost nobody.** 21-27 Dec: Instagram 2 page views, TikTok 0, from 14 posts (TikTok 223-696 views each). Two weeks under 10 a week.
+- **FOUND: the videos promised things the link didn't show.** The bio goes to the homepage and /ig, /tt to a general deals list; neither linked to return dates, storage, fitness and so on. build.mjs VIDEO_LINKS now adds a "Seen our video?" line to the homepage, /ig and /tt with that day's guides (newest first, 7 days). Add a row per reel each week.
+- Built 7 reels in about 10 minutes from the w1221 template. JUDGE 4 Jan: if /src/instagram/ + /src/tiktok/ are still under 10 with the links in place, recommend dropping TikTok (no clickable link) and keeping Instagram at the lowest effort.

@@ -1,0 +1,45 @@
+{
+ "kicker": "WRONG GIFT?",
+ "hook": "Unwanted gift? 3 things to do now",
+ "sub": "Don't leave it too late",
+ "countup": true,
+ "picks": [
+  {
+   "label": "STEP 1",
+   "shop": "",
+   "big": "RECEIPT",
+   "name": "Find the gift receipt",
+   "line": "Without one, you may only be offered a voucher or nothing."
+  },
+  {
+   "label": "STEP 2",
+   "shop": "",
+   "big": "DATE",
+   "name": "Check the last return date",
+   "line": "Many shops give extra time at Christmas, but not all."
+  },
+  {
+   "label": "STEP 3",
+   "shop": "",
+   "big": "SEALED",
+   "name": "Keep it unopened",
+   "line": "Most shops want it unused, in its packaging."
+  }
+ ],
+ "tip": {
+  "label": "IF IT'S FAULTY",
+  "title": "That's different",
+  "rows": [
+   "Ask the buyer to contact the shop",
+   "The shop has to deal with it, not the maker",
+   "Act quickly"
+  ]
+ },
+ "endq": "Return it, regift it or keep it?",
+ "endsub": "Christmas return dates by shop",
+ "footpre": "Return dates → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Return dates → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

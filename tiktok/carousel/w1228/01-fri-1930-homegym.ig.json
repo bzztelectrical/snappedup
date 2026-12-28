@@ -1,0 +1,45 @@
+{
+ "kicker": "HAPPY NEW YEAR",
+ "hook": "Start a home gym with just 3 things",
+ "sub": "No big machine needed",
+ "countup": true,
+ "picks": [
+  {
+   "label": "START HERE",
+   "shop": "Amazon",
+   "big": "MAT",
+   "name": "A yoga mat",
+   "line": "For stretching, core work and saving your knees."
+  },
+  {
+   "label": "STRENGTH",
+   "shop": "Amazon",
+   "big": "BANDS",
+   "name": "Resistance bands",
+   "line": "They fit in a drawer and work your whole body."
+  },
+  {
+   "label": "NEXT STEP",
+   "shop": "Amazon",
+   "big": "WEIGHTS",
+   "name": "Adjustable dumbbells",
+   "line": "One pair does the job of a whole rack."
+  }
+ ],
+ "tip": {
+  "label": "KEEP IT GOING",
+  "title": "Start small",
+  "rows": [
+   "Pick two days a week",
+   "Leave the mat out where you'll see it",
+   "Buy more only when you need it"
+  ]
+ },
+ "endq": "What's your 2027 goal?",
+ "endsub": "Home fitness picks with today's prices",
+ "footpre": "Fitness picks → ",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Fitness picks → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}

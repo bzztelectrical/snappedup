@@ -1,0 +1,44 @@
+{
+ "kicker": "SALES CHECK",
+ "hook": "3 sale buys worth checking this week",
+ "sub": "From our daily price tracking",
+ "countup": true,
+ "picks": [
+  {
+   "label": "FLOORS",
+   "shop": "Amazon",
+   "big": "VACUUM",
+   "name": "Cordless vacuums",
+   "line": "Some Dyson prices really have dropped since Boxing Day."
+  },
+  {
+   "label": "HARD FLOORS",
+   "shop": "Amazon",
+   "big": "MOP",
+   "name": "Wet and dry floor cleaners",
+   "line": "Vacuum and mop in one go. Big price swings this month."
+  },
+  {
+   "label": "CARPETS",
+   "shop": "Amazon",
+   "big": "CARPET",
+   "name": "Carpet cleaners",
+   "line": "Good after a house full of guests."
+  }
+ ],
+ "tip": {
+  "label": "BEFORE YOU BUY",
+  "title": "Is it a real deal?",
+  "rows": [
+   "Compare with last month, not the 'was' price",
+   "Check the exact model",
+   "Prices can change by lunchtime"
+  ]
+ },
+ "endq": "What are you waiting to go on sale?",
+ "endsub": "Today's price on every pick",
+ "swipe": "Watch for all 3 ↓",
+ "url": "snappedupdeals.co.uk/ig",
+ "foot": "Today's price → snappedupdeals.co.uk/ig",
+ "follow": "Follow for a new list every day"
+}
