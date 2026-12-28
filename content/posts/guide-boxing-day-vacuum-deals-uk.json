@@ -10,8 +10,17 @@
   "title": "Boxing Day Dyson and Shark vacuum deals 2026 UK: today's prices checked",
   "seoTitle": "Boxing Day Vacuum Deals 2026 UK: Dyson & Shark Today's Prices",
   "description": "Boxing Day vacuum deals 2026 UK: today's Amazon prices for Dyson and Shark cordless vacuums, the lowest we've recorded and what to pay.",
-  "intro": "**Short answer (checked {{checked}}): the best Boxing Day vacuum deals on Amazon UK are the Dyson V10 Konical with its auto-empty dock at {{p:B0GR5PGML1}} and the DREAME L50 Ultra AE robot at {{p:B0GT1X2B1P}}. The Shark Stratos is {{p:B0B42KZTH2}}; it was £229 until the morning of 26 December, so wait for it to drop again.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
+  "intro": "**Short answer (checked {{checked}}): the best vacuum deals on Amazon UK are the Dyson V8 Cyclone at {{p:B0GX6VQ15Y}}, the Dyson V10 Konical with its auto-empty dock at {{p:B0GR5PGML1}} and the DREAME L50 Ultra AE robot at {{p:B0GT1X2B1P}}. The Shark Stratos is {{p:B0B42KZTH2}}; it was £229 until the morning of 26 December, so wait for it to drop again.**\n\nThe Boxing Day sales are on. Judge each price against what it cost before Christmas. See which prices really dropped in our [Boxing Day price check](/boxing-day-price-check-2026/).",
   "deals": [
+    {
+      "name": "Dyson V8 Cyclone cordless vacuum",
+      "retailer": "Amazon",
+      "price": 207,
+      "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
+      "verdict": "Price cut",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £279.15. It was £259 on Boxing Day and £287.40 in mid-December. Up to 60 minutes a charge. Amazon price refreshed every morning."
+    },
     {
       "name": "Dyson V10 Konical with auto-empty dock",
       "retailer": "Amazon",

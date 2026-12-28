@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-12-23",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "slug": "best-carpet-cleaner-uk",
   "tags": [
     "home"
@@ -20,6 +20,15 @@
       "verdict": "Best for whole rooms",
       "verdictLevel": "great",
       "note": "Upright washer. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bissell ProHeat 2X Revolution Pet Pro carpet cleaner",
+      "retailer": "Amazon",
+      "price": 189.6,
+      "url": "https://www.amazon.co.uk/dp/B07C78HWM5",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £270. It was £270 on Boxing Day, and £211.47 at its lowest in December before now. Amazon price refreshed every morning."
     },
     {
       "name": "Vax SpotWash Mini",
@@ -56,15 +65,6 @@
       "verdict": "Strongest spot cleaner",
       "verdictLevel": "good",
       "note": "750W, 2.8L. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Bissell ProHeat 2X Revolution Pet Pro",
-      "retailer": "Amazon",
-      "price": 247.57,
-      "url": "https://www.amazon.co.uk/dp/B07C78HWM5",
-      "verdict": "Pet homes",
-      "verdictLevel": "good",
-      "note": "Upright for bigger areas. Amazon price refreshed every morning."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-26",
   "slug": "electric-shaver-deals-uk",
   "tags": [
     "beauty",
@@ -23,6 +23,15 @@
       "note": "Foil shaver, wet and dry, up to 60 minutes cordless. Amazon price refreshed every morning."
     },
     {
+      "name": "Philips Electric Shaver 3000 Series",
+      "retailer": "Amazon",
+      "price": 49.89,
+      "url": "https://www.amazon.co.uk/dp/B0CHMPJB3Y",
+      "verdict": "Price cut today",
+      "verdictLevel": "good",
+      "note": "Our December checks: £48.13 to £119.99. It was £119.99 from 23 to 27 December, and about £48 to £50 before that. Amazon price refreshed every morning."
+    },
+    {
       "name": "Braun Series 9 PRO+",
       "retailer": "Amazon",
       "price": 179.99,
@@ -30,15 +39,6 @@
       "verdict": "Closest shave",
       "verdictLevel": "good",
       "note": "Best for thick stubble and daily use. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Philips Electric Shaver Series 3000",
-      "retailer": "Amazon",
-      "price": 49.99,
-      "url": "https://www.amazon.co.uk/dp/B0CHMPJB3Y",
-      "verdict": "Best under £50",
-      "verdictLevel": "good",
-      "note": "Rotary heads, wet and dry. Amazon price refreshed every morning."
     },
     {
       "name": "Philips OneBlade",
