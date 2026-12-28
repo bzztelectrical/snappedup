@@ -348,6 +348,16 @@ Maths (23 Dec): £1,000/week = £143/day. About £0.33 per Amazon click for plan
 | 20 Jan | 193 | ~£445 |
 | 27 Jan | 308 | ~£710 |
 | 1 Feb | 430 | ~£995 |
+**REBASED 28 Dec (owner: "I don't see the uplift strategy"). This replaces the table above.** December paid £0.22 a click (£564.55 / 2,574); 21-27 Dec paid £0.11. £1,000/week needs ~650 clicks/day at £0.22, or ~1,300 at £0.11. Start: 97/day (67 without Boxing Day). That is about +46% every week: a stretch, not a forecast.
+| Week ending | Clicks/day | At £0.22 a click |
+|---|---|---|
+| 3 Jan | 142 | ~£220 |
+| 10 Jan | 207 | ~£320 |
+| 17 Jan | 303 | ~£465 |
+| 24 Jan | 443 | ~£680 |
+| 31 Jan | 650 | ~£1,000 |
+Four jobs, in order: (1) ChatGPT demand moments and product-line pages (Boxing Day: 428 visits against ~70-150 on days either side); (2) £ per click: dear home, kitchen, health first; (3) links from press, because Google has 46 of ~2,180 known pages indexed; (4) stop what fails. DECISION RULE 10 Jan: if the week is under 100 clicks/day or under £0.15 a click, routine page building stops and the time goes to press data stories and the top 20 landers. Morning message always shows this week's row, actual, and gap.
+
 Every update must:
 1. Say ON or OFF the path (latest clicks/day vs the row for this week) and the gap as a number. The morning review uses clicks; daytime pulses use ChatGPT visits x 0.5 clicks per visit as an estimate, labelled as one.
 2. Name the ONE thing holding growth back most right now: people arriving, clicks per visitor, or pounds per click.
