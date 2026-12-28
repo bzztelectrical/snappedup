@@ -1228,3 +1228,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **FOUND: about 40 guide titles said "today" next to a price only an out-of-stock product had** (Oura, Bose, Echo Show 15, Ninja Slushi, Instax…). New build rule rewords them and puts the price back when Amazon has one again ("titles with an old price reworded").
 - **Early sign:** today's new pages are already being read by AIs the same day (car seat 7, extension lead 7, mascara 7, cot 7 reads in 24h, all AI crawlers).
 - GOOGLE REQUESTS 28 Dec (after 22:15): see the line below.
+- **PRICE RUN FAILED 28 Dec 22:02 (my mistake):** new prices were injected while GitHub's scheduled run was going, the commit clashed and the run's prices were lost. FIXED: tools/merge_prices.py merges product by product, newest wins, and prices.yml uses it. Rerun started straight after. Still check the run's status right before "inject": a wait loop that ends is not proof that the run finished.

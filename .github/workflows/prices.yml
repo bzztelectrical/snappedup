@@ -39,5 +39,15 @@ jobs:
           # 24 Dec: a leftover file from the build stopped the rebase and threw away a whole morning's prices.
           git status --short | head
           git reset -q --hard HEAD
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          # 28 Dec: if main moved during the run, merge product by product (newest wins) instead of failing on a clash.
+          git diff --quiet origin/main HEAD -- data && exit 0
+          mkdir -p /tmp/bot && cp data/amz-prices.json data/search-tried.json data/price-registry.json /tmp/bot/ 
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/merge_prices.py /tmp/bot
+            git add data/search-tried.json data/amz-prices.json data/price-registry.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Daily Amazon prices $(date -u +%F)" && git push && exit 0
+            sleep 10
+          done
           exit 1
