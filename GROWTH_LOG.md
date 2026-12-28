@@ -1171,3 +1171,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Verdict: social still sends almost nobody.** 21-27 Dec: Instagram 2 page views, TikTok 0, from 14 posts (TikTok 223-696 views each). Two weeks under 10 a week.
 - **FOUND: the videos promised things the link didn't show.** The bio goes to the homepage and /ig, /tt to a general deals list; neither linked to return dates, storage, fitness and so on. build.mjs VIDEO_LINKS now adds a "Seen our video?" line to the homepage, /ig and /tt with that day's guides (newest first, 7 days). Add a row per reel each week.
 - Built 7 reels in about 10 minutes from the w1221 template. JUDGE 4 Jan: if /src/instagram/ + /src/tiktok/ are still under 10 with the links in place, recommend dropping TikTok (no clickable link) and keeping Instagram at the lowest effort.
+
+## 28 Dec 10:00 owner: "Stop focusing on seasonal stuff we need to be hitting everything"
+- STRATEGY.md: at least 80% of building time on all-year products, best-paying first; dated events get one or two pages.
+- **8 all-year pages (tools/new_pages_1228_1000.py):** leggings, carbon monoxide alarm, chainsaw, towels, cat litter, toilet seat, portable air conditioner, handbag: about 12.5K UK Bing searches between them; 28 links. Fish tank left out (one suitable tank priced). JUDGE 3 Jan: landings and Amazon clicks per page.
+- NEXT list is used up: size 20+ new all-year categories in Bing at the next check.
