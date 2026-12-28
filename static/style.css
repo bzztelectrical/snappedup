@@ -507,3 +507,5 @@ article.deal{cursor:pointer}
 .pc-pick, .pc-eg { list-style: none; padding: 0; } .pc-pick li, .pc-eg li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .pc-pick button { font: inherit; text-align: left; background: none; border: 0; padding: 6px 0; color: var(--ink); text-decoration: underline; cursor: pointer; }
 .pc-out > .bb-btn { display: inline-block; margin-top: 10px; }
+
+#buy-or-wait,#compare{scroll-margin-top:calc(var(--hd-h,60px) + 90px)}
