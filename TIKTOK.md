@@ -161,5 +161,6 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 25 Dec 2026 21:05 | Video | 25-fri-1930-kindle, Your brand disclosure | posted (under review); 24 Dec tonight: 498 views |
 | 26 Dec 2026 19:29 | Video | 26-sat-1930-realdeal, Your brand disclosure | posted (under review); 25 Dec Kindle: 223 views, 24 Dec tonight: 500 |
 | 27 Dec 2026 20:16 | Video | 27-sun-1930-amazondevices, Your brand disclosure | posted (under review); 26 Dec real deal: 232 views, 25 Dec Kindle: 223, 24 Dec tonight: 500 |
+| 28 Dec 2026 19:51 | Video | 28-mon-1930-giftcard, Your brand disclosure (browser stalled about 23 min after the upload) | posted (under review); 27 Dec Amazon devices: 229 views, 26 Dec real deal: 232 |
 
 ## Week 28 Dec - 3 Jan: same 7 topics as INSTAGRAM.md, files tiktok/carousel/w1228/reels/*.tt.mp4, captions in w1228/captions.json, Your brand disclosure on.
