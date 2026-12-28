@@ -1,0 +1,43 @@
+{
+  "type": "guide",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "slug": "best-car-battery-charger-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Car Battery Chargers UK: which to buy and today's prices",
+  "seoTitle": "Best Car Battery Chargers UK: Top Picks from {{p:B0CV4D5V6H}} (Prices Checked {{checked}})",
+  "description": "The best car battery chargers to buy in the UK, with today's Amazon prices from {{p:B0CV4D5V6H}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the CTEK MXS 5.0 ({{p:B00FC42HAA}}) is our pick, because it can stay connected to look after the battery. The NOCO Genius5 is {{p:B0828HLDZC}}, and the Ring SmartCharge is the cheapest at {{p:B0CV4D5V6H}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best overall:** CTEK MXS 5.0 ({{p:B00FC42HAA}}).\n- **Best for lithium and 6V batteries too:** NOCO Genius5 ({{p:B0828HLDZC}}).\n- **Best for very flat batteries, and cheapest:** Ring SmartCharge 8A ({{p:B0CV4D5V6H}}).\n\n### How long does it take to charge a car battery?\n\nOften overnight. Divide the battery's size in amp-hours by the charger's amps for a rough number of hours: a 60Ah battery on a 5A charger takes about 12.\n\n### Can I charge the battery while it's in the car?\n\nUsually, yes. Turn everything off, follow your car's handbook for where to connect, and work somewhere with fresh air, because batteries can give off gas.\n\n### Which charger does a stop-start car need?\n\nOne that lists AGM or EFB batteries. Check the label on your battery first.\n\n### Charger or jump starter?\n\nA jump starter gets you going in minutes. A charger fills the battery properly, which is what an old or little-used car needs.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best tyre inflator](/guides/best-tyre-inflator-uk/), [Generators and power stations](/guides/best-generator-power-station-uk/), [Best extension lead](/guides/best-extension-lead-uk/).",
+  "deals": [
+    {
+      "name": "CTEK MXS 5.0",
+      "retailer": "Amazon",
+      "price": 76.99,
+      "url": "https://www.amazon.co.uk/dp/B00FC42HAA",
+      "verdict": "Best overall",
+      "verdictLevel": "great",
+      "note": "Adjusts to the temperature by itself. Amazon price refreshed every morning."
+    },
+    {
+      "name": "NOCO Genius5",
+      "retailer": "Amazon",
+      "price": 65.99,
+      "url": "https://www.amazon.co.uk/dp/B0828HLDZC",
+      "verdict": "Best for lithium and 6V batteries too",
+      "verdictLevel": "great",
+      "note": "Works with 6V and 12V. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ring SmartCharge 8A",
+      "retailer": "Amazon",
+      "price": 34.41,
+      "url": "https://www.amazon.co.uk/dp/B0CV4D5V6H",
+      "verdict": "Best for very flat batteries, and cheapest",
+      "verdictLevel": "great",
+      "note": "Charges from as low as 1 volt as listed, with a cold weather mode. Amazon price refreshed every morning."
+    }
+  ]
+}

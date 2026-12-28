@@ -355,6 +355,15 @@ const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h
 const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="lastmin"><strong>Need it for Christmas?</strong> Prime members can often still get one-day delivery: check the delivery date on Amazon before you order. <span class="lm-links">Too late for delivery? <a href="/guides/digital-christmas-gifts-uk/">Digital gifts that arrive instantly →</a> · <a href="/guides/gift-cards-christmas-uk/">Gift cards →</a> · <a class="lm-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank">Prime free trial for faster delivery →</a></span></aside>`;
 // 25 Dec: from Christmas morning people have gift cards to spend, so the strip helps with that instead (to 6 January).
 // 26 Dec: nothing linked to the Boxing Day price check page.
+// 28 Dec: better-paying home picks on the busy tech, toy and beauty guides (home pays 5%, tech 3%, games 1%). Each shows only while Amazon's price today is under its limit.
+const HOME_PICKS = [["Tineco S7 Master floor cleaner", "B0G2KT2579", 450, "£599 until 27 December"], ["Dyson V8 Cyclone cordless vacuum", "B0GX6VQ15Y", 230, "£259 on Boxing Day"], ["Roomba Max 775 robot vacuum", "B0HF5FJ2S6", 600, "£799 on Boxing Day"], ["Remington ONE hair dryer", "B0CM6D3BCZ", 55, "£66 on 24 December"]];
+const HOME_STRIP = (() => {
+  const all = JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")), min = new Date(Date.now() - 36 * 36e5).toISOString();
+  const ok = HOME_PICKS.map(([n, a, lim, was]) => [n, a, all["asin=" + a], lim, was]).filter(([, , v, lim]) => v && v.p > 0 && v.p < lim && v.at > min && !(v.np && v.np >= v.at.slice(0, 10)));
+  if (!ok.length) return "";
+  console.log("home picks strip: " + ok.length);
+  return `<aside class="lastmin"><strong>Real cuts for the home today</strong> ${ok.map(([n, a, v, , was]) => `<a href="${esc(affiliate("https://www.amazon.co.uk/dp/" + a))}" rel="sponsored nofollow noopener" target="_blank">${esc(n)} £${v.p.toFixed(2).replace(/\.00$/, "")} →</a> <span class="muted-small">(${was})</span>`).join(" · ")}</aside>`;
+})();
 const BDPC_STRIP = `<aside class="lastmin"><strong>Is that deal real?</strong> <a href="/boxing-day-price-check-2026/">We compared today's Amazon prices with December's →</a></aside>`;
 // 28 Dec: what each reel promises, so people who come from Instagram or TikTok find it (the bio and /ig, /tt pages didn't link to it). Newest first, for 7 days. Add a row per reel in the weekly social batch.
 const VIDEO_LINKS = [
@@ -875,6 +884,7 @@ for (const p of posts) {
   ${compareBox(p)}
   ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
+  ${p.type === "guide" && !p.archived && !HOME_PICKS.some(([, a]) => JSON.stringify(p.deals || []).includes(a)) ? HOME_STRIP : ""}
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
   ${stickyAmazon(p.type === "guide" ? p : null)}
