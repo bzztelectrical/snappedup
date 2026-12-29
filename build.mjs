@@ -949,7 +949,7 @@ for (const p of posts) {
         { "@type": "ListItem", position: 1, name: "Home", item: site.url + "/" },
         { "@type": "ListItem", position: 2, name: LABEL[p.type] === "Buying guide" ? "Buying guides" : LABEL[p.type] === "Spotlight" ? "Spotlights" : "Daily deals", item: `${site.url}/${SECTION[p.type] || "deals"}/` },
         { "@type": "ListItem", position: 3, name: p.title, item: site.url + postUrl(p) } ] },
-      ...(p.type === "guide" && (p.deals || []).some((d) => typeof d.price === "number") ? [{ "@type": "ItemList", name: p.title, itemListElement: (p.deals || []).filter((d) => typeof d.price === "number").slice(0, 20).map((d, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Product", name: d.name, offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "GBP", url: affiliate(d.url), seller: { "@type": "Organization", name: d.retailer || "Amazon" }, ...(d.checked || p.pricesChecked ? { priceValidUntil: undefined } : {}) } } })) }] : []),
+      ...(p.type === "guide" && (p.deals || []).some((d) => typeof d.price === "number") ? [{ "@type": "ItemList", name: p.title, itemListElement: (p.deals || []).filter((d) => typeof d.price === "number").slice(0, 20).map((d, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Product", name: d.name, ...((String(d.url || "").match(/\/dp\/([A-Z0-9]{10})/) || [])[1] ? { url: `@@PRICE:${String(d.url).match(/\/dp\/([A-Z0-9]{10})/)[1]}@@` } : {}), offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "GBP", seller: { "@type": "Organization", name: d.retailer || "Amazon" }, ...(d.checked || p.pricesChecked ? { priceValidUntil: undefined } : {}) } } })) }] : []),
       ...(faqs(p.body).length ? [{ "@type": "FAQPage", mainEntity: faqs(p.body).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
     ] },
   });
@@ -1156,6 +1156,7 @@ ${disclosureNote}</article>${stickyAmazon(null)}`;
 // prices bot, which now keeps a 30-day history). Each page: today's price, lowest/highest we've seen, a buy-now verdict,
 // the history table, related guides and products. Grows automatically as data/track.json and the guides add products.
 const PRICE_PAGES = [];
+const IMG_OF = Object.fromEntries(Object.values(JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8"))).filter((v) => v && v.asin && v.img).map((v) => [v.asin, v.img]));
 const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 {
   let pr = {}; try { pr = JSON.parse(fs.readFileSync(path.join(ROOT, "data/amz-prices.json"), "utf8")); } catch {}
@@ -1311,7 +1312,7 @@ ${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) 
 ${relPages.length ? `<h2>Related prices</h2><ul>${relPages.map((r) => `<li><a href="/price/${r.slug}/">${esc(r.name)}</a>: ${gbp(r.p)}</li>`).join("")}</ul>` : ""}
 ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https://www.amazon.co.uk/dp/${pp.asin}`, price: pp.p, verdictLevel: "good" }] })}`;
-    const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "Product", name: pp.title.slice(0, 150), sku: pp.asin, offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", url: affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`), seller: { "@type": "Organization", name: "Amazon" } } }, { "@type": "FAQPage", mainEntity: pfaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
+    const jsonld = { "@context": "https://schema.org", "@graph": [{ "@type": "Product", name: pp.name, sku: pp.asin, url: `${site.url}/price/${pp.slug}/`, ...(IMG_OF[pp.asin] ? { image: IMG_OF[pp.asin] } : {}), offers: { "@type": "Offer", price: pp.p.toFixed(2), priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${site.url}/price/${pp.slug}/`, seller: { "@type": "Organization", name: "Amazon" } } }, { "@type": "FAQPage", mainEntity: pfaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] };
     write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK today`, seoTitle: `${pp.name} Price UK Today: ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}). Lowest tracked ${gbp(pp.lo)}. ${cmp.length >= 2 ? `Compared with ${cmp.length} similar ones, plus price history.` : "Price history and whether to buy now."}`, pathname: `/price/${pp.slug}/`, body, jsonld }));
   }
   // 19 Dec: never 404 a /price/ URL we have published (Cloudflare AI Crawl Control: ~1,050 crawler 404s in 7 days,
@@ -1573,4 +1574,16 @@ write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 ${posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${site.url}${postUrl(p)}</link><guid>${site.url}${postUrl(p)}</guid><pubDate>${new Date(p.date + "T07:00:00Z").toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join("\n")}
 </channel></rss>\n`);
 
+// 29 Dec (owner's phone test): ChatGPT read our robot vacuum page, then sent people to a rival's product page and straight to Amazon,
+// because the page's HTML had 69 Amazon links and 14 to our own product pages. Now the HTML of every page points each product at our own
+// /price/ page, and the script below turns those links into direct tagged Amazon links for anyone using a browser. A price page keeps its own Amazon link as it was.
+{
+  const slugOf = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); let nL = 0, nF = 0;
+  const up = `<script>(function(){var l=document.querySelectorAll('a[data-amz]');for(var i=0;i<l.length;i++)l[i].href='https://www.amazon.co.uk/dp/'+l[i].getAttribute('data-amz')+'?tag=${site.amazonTag || "snappedup-21"}'})()</script>`;
+  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) { if (e.name !== "src") walk(f); continue; } if (!e.name.endsWith(".html")) continue;
+    const own = (path.relative(OUT, f).match(/^price[\\/].*-(b0[a-z0-9]{8})[\\/]/) || [])[1]?.toUpperCase(), h = fs.readFileSync(f, "utf8").replace(/"url":"@@PRICE:([A-Z0-9]{10})@@",?/g, (_, a) => (slugOf.get(a) ? `"url":"${site.url}/price/${slugOf.get(a)}/",` : "")); let n = 0;
+    let o = h.replace(/href="https:\/\/www\.amazon\.co\.uk\/dp\/([A-Z0-9]{10})\?tag=snappedup-21"/g, (m, a) => { const sl = slugOf.get(a); if (!sl || a === own) return m; n++; return `href="/price/${sl}/" data-amz="${a}"`; });
+    if (n && o.includes("</body>")) o = o.replace("</body>", `${up}</body>`); else if (n) o = h; if (o === fs.readFileSync(f, "utf8")) continue; fs.writeFileSync(f, o); nL += n; nF++; } };
+  walk(OUT); console.log(`product links now lead AI readers to our own pages: ${nL} links on ${nF} pages`);
+}
 console.log(`Built ${posts.length} posts, ${pages.length} pages → dist/`);
