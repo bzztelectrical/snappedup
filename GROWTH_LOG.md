@@ -1259,3 +1259,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **FIXED (today-lists.mjs + build.mjs):** 62 category guides now carry a "deals today" line (up to 8 products, price, % off, linked), a comparison table of up to 20 with our own lowest price, and a description naming the top 3. Rebuilt from each price run. 9 missing category pages built (tools/new_pages_1229_0800.py).
 - **Where we already win:** AirPods (2 of our links), robot vacuum top pick, iPad. Apple Watch: ChatGPT goes to Currys and John Lewis.
 - **JUDGE 1 Jan:** same 7 searches. If we're not above 8 links, compare page by page again (next suspects: short product links, search feed, how often ChatGPT re-reads us).
+- Bing 29 Dec: 45 category guides sent after this change (82 of 100 used today).
