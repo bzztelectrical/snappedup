@@ -52,7 +52,7 @@ function record(k, j, asin, searched) {
   const o = out[k];
   if (j.was > j.price) { o.was = j.was; o.wl = j.wasLabel; if (j.off) o.off = j.off; }
   const old = prevFacts.get(o.asin) || {};
-  if (j.feats || old.f) o.f = j.feats ? j.feats.slice(0, 3).map((x) => x.slice(0, 130)) : old.f;
+  if (j.feats || old.f) o.f = j.feats ? j.feats.slice(0, 3).map((x) => [...x.normalize("NFKC").toWellFormed()].slice(0, 130).join("")) : old.f;
   if (j.brand || old.br) o.br = j.brand || old.br;
   if (j.seller) o.sl = j.seller;
   if (j.rank) { o.rk = j.rank; o.ri = j.rankIn; }

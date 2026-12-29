@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "printer-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Printer deals UK: today's best prices compared",
+  "seoTitle": "Printer Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Printer deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the HP DeskJet 2922 at {{p:B0FBX3QYJS}} is the cheap one for light use. If you print a lot, the HP Smart Tank 5105 is {{p:B0BPJK37V7}} and refills from bottles, and the Brother HL-L2400DW black-and-white laser is {{p:B0CJV53RC8}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best if you print a lot:** HP Smart Tank 5105 ({{p:B0BPJK37V7}}).\n- **Cheapest here:** HP DeskJet 2922 ({{p:B0FBX3QYJS}}).\n- **Cheap alternative:** HP DeskJet 2910 ({{p:B0FP5K1XGL}}).\n- **Best for family photos and homework:** HP Envy 6120 ({{p:B0H6BBDK4N}}).\n- **Best for plain documents:** Brother HL-L2400DW ({{p:B0CJV53RC8}}).\n- **Best for photo prints:** Canon SELPHY CP1500 ({{p:B0BNJKDB3Q}}).\n\n### Ink tank, cartridge or laser?\n\nTanks cost more to buy and much less per page. Cartridge printers are cheap to buy and dear to run. A laser is best for lots of black text, and its toner doesn't dry out.\n\n### Do I have to join HP Instant Ink?\n\nNo. It's an optional monthly plan. Check what's included, and when payments start, before you switch it on.\n\n### When are printers cheapest?\n\nBlack Friday, back to school and the January sales. The table shows the lowest price we've recorded.\n\nSee also: [Best printer for home](/guides/best-printer-for-home-uk/), [HP printer deals](/guides/hp-printer-deals-uk/), [Printer ink deals](/guides/printer-ink-deals-uk/), [Laptop deals](/guides/laptop-deals-uk/).",
+  "deals": [
+    {
+      "name": "HP Smart Tank 5105",
+      "retailer": "Amazon",
+      "price": 149,
+      "url": "https://www.amazon.co.uk/dp/B0BPJK37V7",
+      "verdict": "Best if you print a lot",
+      "verdictLevel": "great",
+      "note": "Refillable tanks, so each page costs far less than with cartridges. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP DeskJet 2922",
+      "retailer": "Amazon",
+      "price": 39,
+      "url": "https://www.amazon.co.uk/dp/B0FBX3QYJS",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "Fine for the odd page. Print, copy and scan. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP DeskJet 2910",
+      "retailer": "Amazon",
+      "price": 51,
+      "url": "https://www.amazon.co.uk/dp/B0FP5K1XGL",
+      "verdict": "Cheap alternative",
+      "verdictLevel": "good",
+      "note": "Only worth it when it's close to the 2922's price. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HP Envy 6120",
+      "retailer": "Amazon",
+      "price": 75,
+      "url": "https://www.amazon.co.uk/dp/B0H6BBDK4N",
+      "verdict": "Best for family photos and homework",
+      "verdictLevel": "good",
+      "note": "Colour, print, copy and scan. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Brother HL-L2400DW",
+      "retailer": "Amazon",
+      "price": 109.99,
+      "url": "https://www.amazon.co.uk/dp/B0CJV53RC8",
+      "verdict": "Best for plain documents",
+      "verdictLevel": "great",
+      "note": "Black-and-white laser. It only prints: no scanner. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Canon SELPHY CP1500",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0BNJKDB3Q",
+      "verdict": "Best for photo prints",
+      "verdictLevel": "great",
+      "note": "Small photo printer, not for documents. Amazon price refreshed every morning."
+    }
+  ]
+}

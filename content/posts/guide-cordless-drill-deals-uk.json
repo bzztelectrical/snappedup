@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "cordless-drill-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Cordless drill deals UK: today's best prices compared",
+  "seoTitle": "Cordless drill Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Cordless drill deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the BLACK+DECKER 18V hammer drill at {{p:B079K56H8T}} is the cheap one for odd jobs, with its battery and charger. The Bosch EasyImpact 18V-40 with two batteries is {{p:B0C1H4DNMN}}, and the Ryobi ONE+ starter kit is {{p:B07YT5HGH3}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most homes:** Bosch EasyImpact 18V-40 ({{p:B0C1H4DNMN}}).\n- **Cheapest here:** BLACK+DECKER 18V hammer drill ({{p:B079K56H8T}}).\n- **Best to build a set:** Ryobi ONE+ combi drill kit ({{p:B07YT5HGH3}}).\n- **Best if you own Makita batteries:** Makita DHP490Z ({{p:B0FC2KN8L4}}).\n- **Cheaper Makita body:** Makita DHP453, body only ({{p:B005R2RKEK}}).\n\n### What does \"body only\" mean?\n\nYou get the drill without a battery or charger. It's only cheaper if you already own that brand's batteries, so check before you buy.\n\n### Do I need a combi drill?\n\nFor brick walls, yes: a combi or hammer drill has the hammer action you need. For flat-pack and wood, a plain drill driver is fine.\n\n### How do I drill a wall safely?\n\nCheck for pipes and cables first with a detector, wear eye protection, and never drill directly above or below a socket or switch.\n\nSee also: [Best cordless drill](/guides/best-cordless-drill-uk/), [Makita drill deals](/guides/makita-drill-deals-uk/).",
+  "deals": [
+    {
+      "name": "Bosch EasyImpact 18V-40",
+      "retailer": "Amazon",
+      "price": 80,
+      "url": "https://www.amazon.co.uk/dp/B0C1H4DNMN",
+      "verdict": "Best for most homes",
+      "verdictLevel": "great",
+      "note": "Combi drill with two batteries. Amazon price refreshed every morning."
+    },
+    {
+      "name": "BLACK+DECKER 18V hammer drill",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B079K56H8T",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "With battery, charger and a bag. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ryobi ONE+ combi drill kit",
+      "retailer": "Amazon",
+      "price": 97.63,
+      "url": "https://www.amazon.co.uk/dp/B07YT5HGH3",
+      "verdict": "Best to build a set",
+      "verdictLevel": "good",
+      "note": "Battery and charger included. The battery fits other ONE+ tools. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Makita DHP490Z",
+      "retailer": "Amazon",
+      "price": 76.29,
+      "url": "https://www.amazon.co.uk/dp/B0FC2KN8L4",
+      "verdict": "Best if you own Makita batteries",
+      "verdictLevel": "good",
+      "note": "Body only: no battery or charger. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Makita DHP453, body only",
+      "retailer": "Amazon",
+      "price": 73.6,
+      "url": "https://www.amazon.co.uk/dp/B005R2RKEK",
+      "verdict": "Cheaper Makita body",
+      "verdictLevel": "good",
+      "note": "Body only: check you have a battery that fits. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -14,5 +14,7 @@ for name in ("amz-prices.json", "search-tried.json", "price-registry.json"):
             if k not in M or when(v) >= when(M[k]): out[k] = v
     else: out = B
     multi = raw.count("\n") > 2
-    json.dump(out, open(m, "w", encoding="utf-8"), ensure_ascii=False, **({"indent": 1} if multi else {"separators": (",", ":")}))
+    txt = json.dumps(out, ensure_ascii=False, **({"indent": 1} if multi else {"separators": (",", ":")}))
+    txt = txt.encode("utf-8", "ignore").decode("utf-8")  # 29 Dec: half a cut emoji or fancy letter threw away the 15:28 run
+    open(m, "w", encoding="utf-8").write(txt)
     print(name, "bot", len(B), "main", len(M), "merged", len(out))

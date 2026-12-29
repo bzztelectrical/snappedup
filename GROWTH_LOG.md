@@ -1278,3 +1278,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Evidence for "<product> deals" pages:** "keyboard deals uk" linked our Logitech deals page before we had a general one.
 - **Google Trends, past day, "deals":** boots tuesday deals, best car deals, ps5 black friday deals. Nothing big to build.
 - **OpenAI's search crawler reads are up (1.49k → 1.64k), Googlebot 7 → 17.** Click-through 6.1%, still falling; first look 21:31.
+
+## 29 Dec 16:31 pulse
+- **BROKEN AND FIXED:** the 15:28 price run failed at 16:03. This morning's "main features" change cut text at 130 characters, sometimes through the middle of a fancy letter, and the merge step couldn't save it. Fixed at the source (tools/refresh_prices.mjs) and in tools/merge_prices.py; tested with the same bad character. Prices on the site were from the 13:29 run, so nothing showed out of date.
+- **Shipped:** printer-deals-uk, blender-deals-uk, wifi-router-deals-uk, cordless-drill-deals-uk (tools/new_pages_1229_1631.py) with today's-deals lists. NOT at Bing yet (100 used): send at 06:30 on 30 Dec.
+- **Rival's fresh addresses again:** best-printers-h122903 and -h122908 in one answer, so ChatGPT picks up a new address within hours. Our /t/ test went live at 08:50; look for /t/ addresses in ChatGPT-User's reads at 21:31.
+- First sign from today's pages: cordless-vacuum-deals-uk had 3 UK page views on day one (may include our own checks).

@@ -58,7 +58,11 @@ export const TODAY = [
   ["electric shaver", "shaver|electric razor", "head|lady|blade|foil", 25, ["electric-shaver-deals-uk"]],
   ["washing machine", "washing machine|washer dryer", "clean|tablet|pod|ball|stand|toy|bag|descal|salt|hose", 150, ["best-washing-machine-uk"]],
   ["fridge freezer", "fridge|freezer", "magnet|thermometer|organi|toy|bag|lunch|car ", 90, ["best-fridge-uk", "best-freezer-uk"]],
-].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods/.test(label) ? "compatible with|charger|cable|protector" : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
+  ["printer", "\\bprinters?\\b", "printer ink|ink cartridge|paper|3d|label|instant camera|instax|cartridge|toner|link 3", 35, ["printer-deals-uk", "best-printer-for-home-uk"]],
+  ["blender", "blender|nutribullet|smoothie maker", "\\bcups?\\b|blade|toy|bottle", 20, ["blender-deals-uk"]],
+  ["Wi-Fi router", "\\brouter\\b|mesh wi-?fi|\\bdeco\\b", "chair|wood|extender|router bit|palm", 30, ["wifi-router-deals-uk", "best-wifi-router-uk"]],
+  ["cordless drill", "\\bdrill\\b|combi drill|impact driver", "drill bit|bit set|toy|kids|sds|drill press", 35, ["cordless-drill-deals-uk", "best-cordless-drill-uk"]],
+].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router/.test(label) ? (/drill|router/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|, (?=[A-Z0-9])|,(?=[A-Z])|\s*[\[(:]|\. | with /)[0].replace(/[™®\u200b-\u200f\ufeff]/g, "").replace(/(Supersonic|Ball|Konical|Dok|Fluffycones|PencilVac)TM\b/g, "$1").replace(/\s+/g, " ").trim().slice(0, 62).replace(/\s+\S{0,3}$/, (m, i, s) => s.length >= 60 ? "" : m).replace(/[ ,-]+$/, "");
