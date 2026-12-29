@@ -42,11 +42,21 @@ function shortTitle(t) {
   t = String(t || ""); const s = t.slice(0, 80), R = /\brenewed\b|refurb/i;
   return R.test(t) && !R.test(s) ? t.slice(0, 69) + " (Renewed)" : s;
 }
+const prevFacts = new Map(Object.values(out).filter((v) => v && v.asin && v.f).map((v) => [v.asin, { f: v.f, br: v.br }]));
 function record(k, j, asin, searched) {
   const day = today();
   const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
   h.push([day, j.price, j.asin || asin]);
   out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined, h: h.slice(-30) };
+  // 29 Dec: Amazon's own list price and facts for the product pages (batch calls only; was/off always belong to this same check).
+  const o = out[k];
+  if (j.was > j.price) { o.was = j.was; o.wl = j.wasLabel; if (j.off) o.off = j.off; }
+  const old = prevFacts.get(o.asin) || {};
+  if (j.feats || old.f) o.f = j.feats ? j.feats.slice(0, 3).map((x) => x.slice(0, 130)) : old.f;
+  if (j.brand || old.br) o.br = j.brand || old.br;
+  if (j.seller) o.sl = j.seller;
+  if (j.rank) { o.rk = j.rank; o.ri = j.rankIn; }
+  if (!k.startsWith("asin=")) { delete o.f; delete o.sl; delete o.rk; delete o.ri; } // facts live on the product's own row
   ok++;
 }
 // 23 Dec, step 1: every key whose product ID we know, ten IDs per Amazon call (was one call per key, which covered
@@ -65,7 +75,7 @@ for (let i = 0; i < ids.length && Date.now() < deadline; i += 10) {
   const part = ids.slice(i, i + 10);
   let j = null;
   for (let t = 0; t < 3; t++) {
-    try { j = await fetch(`https://snappedupdeals.co.uk/api/amz?asins=${part.join(",")}`, { ...UA, signal: AbortSignal.timeout(20000) }).then((r) => r.json()); } catch { j = null; }
+    try { j = await fetch(`https://snappedupdeals.co.uk/api/amz?asins=${part.join(",")}&full=1`, { ...UA, signal: AbortSignal.timeout(20000) }).then((r) => r.json()); } catch { j = null; }
     if (j && j.ok) break;
     await wait(/paused|429/.test((j && j.error) || "") ? 65000 : 5000);
   }
