@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "slug": "best-monitor-arm-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Best Monitor Arms UK: which to buy and today's prices",
+  "seoTitle": "Best Monitor Arms UK: Top Picks from {{p:B09963RQ6Y}} (Prices Checked {{checked}})",
+  "description": "The best monitor arms to buy in the UK, with today's Amazon prices from {{p:B09963RQ6Y}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the Invision MX200 ({{p:B09963RQ6Y}}) is our pick for one screen, and the cheapest here. For two screens the Invision MX400 is {{p:B09CQCYH75}}, and the Ergotron LX Pro is the premium one at {{p:B0DSJJMRFL}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for one screen, and cheapest:** Invision MX200, single ({{p:B09963RQ6Y}}).\n- **Best for two screens:** Invision MX400, dual ({{p:B09CQCYH75}}).\n- **Best for smaller screens too:** Huanuo single arm ({{p:B07T3KCQ94}}).\n- **Best premium arm:** Ergotron LX Pro ({{p:B0DSJJMRFL}}).\n\n### Will a monitor arm fit my screen?\n\nCheck three things: the VESA holes on the back (usually 75 or 100mm apart), the screen's weight without its stand, and its size.\n\n### Will it fit my desk?\n\nMeasure the desk's thickness and the lip at the back. Glass and very thin desks aren't suitable for most clamps.\n\n### Why does my screen droop?\n\nThe spring is set for a different weight. Turn the tension screw with the hex key until the screen stays where you put it.\n\n### What height should my monitor be?\n\nWith the top of the screen at or just below eye level, about an arm's length away.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Gaming monitor deals](/guides/gaming-monitor-deals-uk/), [Best extension lead](/guides/best-extension-lead-uk/), [Best shelves](/guides/best-shelves-uk/).",
+  "deals": [
+    {
+      "name": "Invision MX200, single",
+      "retailer": "Amazon",
+      "price": 19.99,
+      "url": "https://www.amazon.co.uk/dp/B09963RQ6Y",
+      "verdict": "Best for one screen, and cheapest",
+      "verdictLevel": "great",
+      "note": "For 19 to 32 inch screens of 2 to 9kg as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Invision MX400, dual",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B09CQCYH75",
+      "verdict": "Best for two screens",
+      "verdictLevel": "great",
+      "note": "The same limits for each screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Huanuo single arm",
+      "retailer": "Amazon",
+      "price": 27.97,
+      "url": "https://www.amazon.co.uk/dp/B07T3KCQ94",
+      "verdict": "Best for smaller screens too",
+      "verdictLevel": "great",
+      "note": "For 13 to 32 inches, up to 9kg. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ergotron LX Pro",
+      "retailer": "Amazon",
+      "price": 139.71,
+      "url": "https://www.amazon.co.uk/dp/B0DSJJMRFL",
+      "verdict": "Best premium arm",
+      "verdictLevel": "good",
+      "note": "For screens up to 34 inches, ultrawides included. Amazon price refreshed every morning."
+    }
+  ]
+}

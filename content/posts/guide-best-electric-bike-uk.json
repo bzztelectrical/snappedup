@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "slug": "best-electric-bike-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Best Electric Bikes UK: which to buy and today's prices",
+  "seoTitle": "Best Electric Bikes UK: Top Picks from {{p:B0F6LW81W5}} (Prices Checked {{checked}})",
+  "description": "The best electric bikes to buy in the UK, with today's Amazon prices from {{p:B0F6LW81W5}}: our top pick, the cheapest worth having and the upgrade.",
+  "intro": "**Short answer (checked {{checked}}): the ADO Air28 ({{p:B0GWYTZ4DS}}) is our pick for commuting, because its belt drive doesn't need oiling like a chain. The cheapest is the small folding Urlife at {{p:B0F6LW81W5}}, and a step-through bike is {{p:B0HCCD3KCX}}. All five here list a 250W motor, the UK limit**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for commuting:** ADO Air28 ({{p:B0GWYTZ4DS}}).\n- **Best for trains and car boots, and cheapest:** Urlife 14-inch folding ({{p:B0F6LW81W5}}).\n- **Easiest to get on and off:** 26-inch step-through ({{p:B0HCCD3KCX}}).\n- **Best for hills:** Varun 27.5-inch, 21-speed ({{p:B09JB3YKNW}}).\n- **Best full-size bike on a budget:** Aairsk 24-inch ({{p:B0HQ2SCDN5}}).\n\n### What makes an electric bike legal in the UK?\n\nIt needs working pedals, a motor rated at no more than 250 watts, and help that cuts out at 15.5mph. You also have to be at least 14.\n\n### Do I need a licence or insurance?\n\nNot if the bike meets those rules. A bike that's faster or more powerful counts as a moped or motorbike, so it needs registering, tax, insurance and a licence.\n\n### How do I charge an e-bike safely?\n\nUse only the charger made for it, unplug it when it's full, and don't charge it overnight or in a hallway you'd need in a fire.\n\n### How far will it go?\n\nUsually less than the listing says. Hills, cold weather, heavy loads and higher power settings all shorten the range.\n\n### Can I use the Cycle to Work scheme?\n\nPossibly, if your employer offers it, but usually only with shops in that scheme. Ask before you buy from Amazon.\n\n### How did you choose these?\n\nBy today's Amazon UK price, the features on each listing and how well known the model is. We haven't lab-tested them; we track the prices every morning so you can see what each one really costs.\n\nSee also: [Best mobility scooter](/guides/best-mobility-scooter-uk/), [Best exercise bike](/guides/best-exercise-bike-uk/), [Best tyre inflator](/guides/best-tyre-inflator-uk/).",
+  "deals": [
+    {
+      "name": "ADO Air28",
+      "retailer": "Amazon",
+      "price": 999,
+      "url": "https://www.amazon.co.uk/dp/B0GWYTZ4DS",
+      "verdict": "Best for commuting",
+      "verdictLevel": "great",
+      "note": "Belt drive and a removable battery. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Urlife 14-inch folding",
+      "retailer": "Amazon",
+      "price": 299.99,
+      "url": "https://www.amazon.co.uk/dp/B0F6LW81W5",
+      "verdict": "Best for trains and car boots, and cheapest",
+      "verdictLevel": "great",
+      "note": "Small wheels, so best for short trips. Amazon price refreshed every morning."
+    },
+    {
+      "name": "26-inch step-through",
+      "retailer": "Amazon",
+      "price": 459.99,
+      "url": "https://www.amazon.co.uk/dp/B0HCCD3KCX",
+      "verdict": "Easiest to get on and off",
+      "verdictLevel": "great",
+      "note": "Front suspension and disc brakes. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Varun 27.5-inch, 21-speed",
+      "retailer": "Amazon",
+      "price": 599,
+      "url": "https://www.amazon.co.uk/dp/B09JB3YKNW",
+      "verdict": "Best for hills",
+      "verdictLevel": "great",
+      "note": "More gears than the others here. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Aairsk 24-inch",
+      "retailer": "Amazon",
+      "price": 409.99,
+      "url": "https://www.amazon.co.uk/dp/B0HQ2SCDN5",
+      "verdict": "Best full-size bike on a budget",
+      "verdictLevel": "good",
+      "note": "A less known brand, so check the warranty. Amazon price refreshed every morning."
+    }
+  ]
+}
