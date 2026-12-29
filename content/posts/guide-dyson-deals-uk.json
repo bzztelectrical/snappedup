@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "dyson-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Dyson deals UK: today's best prices compared",
+  "seoTitle": "Dyson Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Dyson deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Dyson V8 Cyclone cordless vacuum is {{p:B0GX6VQ15Y}}, the Supersonic Origin hair dryer {{p:B0HD1NWZ79}} and the Airwrap i.d. {{p:B0HKY6WT94}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best cordless for most homes:** Dyson V8 Cyclone ({{p:B0GX6VQ15Y}}).\n- **Best hair dryer value:** Dyson Supersonic Origin ({{p:B0HD1NWZ79}}).\n- **Best for carpets:** Dyson Ball Animal Origin ({{p:B0HDSQYQCL}}).\n- **Best for styling:** Dyson Airwrap i.d. ({{p:B0HKY6WT94}}).\n- **Best self-emptying:** Dyson V10 Konical + Auto-empty Dok ({{p:B0GR5PGML1}}).\n- **Best for hard floors:** Dyson W1 PencilWash ({{p:B0HFJRRZG1}}).\n\n### Is Dyson cheaper on Amazon or from Dyson?\n\nThe same item is often within a few pounds. Dyson's own site sometimes adds free attachments, so check both before you buy.\n\n### Which Dyson vacuum should I buy?\n\nThe V8 suits flats and smaller homes. Choose a corded Ball for a house full of carpet, and the V10 with a dock if you don't want to empty the bin.\n\n### When does Dyson have sales?\n\nThe biggest cuts are usually around Black Friday, Boxing Day and Prime Day. The table shows the lowest price we've recorded.\n\nSee also: [Dyson V8 deals](/guides/dyson-v8-deals-uk/), [Dyson Airwrap deals](/guides/dyson-airwrap-deals-uk/), [Dyson Supersonic deals](/guides/dyson-supersonic-deals-uk/), [Cordless vacuum deals](/guides/cordless-vacuum-deals-uk/).",
+  "deals": [
+    {
+      "name": "Dyson V8 Cyclone",
+      "retailer": "Amazon",
+      "price": 207,
+      "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
+      "verdict": "Best cordless for most homes",
+      "verdictLevel": "great",
+      "note": "150 air watts and up to 60 minutes as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson Supersonic Origin",
+      "retailer": "Amazon",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B0HD1NWZ79",
+      "verdict": "Best hair dryer value",
+      "verdictLevel": "great",
+      "note": "The simpler Supersonic. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson Ball Animal Origin",
+      "retailer": "Amazon",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B0HDSQYQCL",
+      "verdict": "Best for carpets",
+      "verdictLevel": "great",
+      "note": "Corded, so there's no battery to run out. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson Airwrap i.d.",
+      "retailer": "Amazon",
+      "price": 349,
+      "url": "https://www.amazon.co.uk/dp/B0HKY6WT94",
+      "verdict": "Best for styling",
+      "verdictLevel": "good",
+      "note": "Dries, curls and waves. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V10 Konical + Auto-empty Dok",
+      "retailer": "Amazon",
+      "price": 349,
+      "url": "https://www.amazon.co.uk/dp/B0GR5PGML1",
+      "verdict": "Best self-emptying",
+      "verdictLevel": "good",
+      "note": "Empties itself into its dock. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson W1 PencilWash",
+      "retailer": "Amazon",
+      "price": 229,
+      "url": "https://www.amazon.co.uk/dp/B0HFJRRZG1",
+      "verdict": "Best for hard floors",
+      "verdictLevel": "good",
+      "note": "A slim cordless wet cleaner. Amazon price refreshed every morning."
+    }
+  ]
+}

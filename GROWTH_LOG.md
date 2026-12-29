@@ -1253,3 +1253,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **JUDGE 1 Jan (with the link change):** UK views of /price/ pages, ChatGPT click-through, and the owner's same phone search.
 - **First run with the new fields 07:31-07:41:** 5,461 /price/ pages; 4,798 have a photo, 3,672 have features, 1,848 show a genuine % off.
 - **Live 07:46 and checked in the browser** (photo, 20% off, facts; 50 of 50 Amazon links tagged). 26 product pages sent to Bing (37 of 100 used today).
+
+## 29 Dec 08:00 FIRST RIVAL REVIEW (7 real ChatGPT searches): us 4 links, checkeddeals.co.uk 21
+- **WHY they win:** (1) every category has one page listing about 30 products, and near the top a dated summary: product, price, % off, each linked to its own page. ChatGPT's answers repeat those products and prices. (2) Our guides showed about 6 products, no % off in the text. (3) No general page at all for cordless vacuum, coffee machine, headphones, TV, tablet, Dyson, Shark, Ninja, security camera. (4) Their description names products and prices. Cause is inferred from what the answers match, not proven.
+- **FIXED (today-lists.mjs + build.mjs):** 62 category guides now carry a "deals today" line (up to 8 products, price, % off, linked), a comparison table of up to 20 with our own lowest price, and a description naming the top 3. Rebuilt from each price run. 9 missing category pages built (tools/new_pages_1229_0800.py).
+- **Where we already win:** AirPods (2 of our links), robot vacuum top pick, iPad. Apple Watch: ChatGPT goes to Currys and John Lewis.
+- **JUDGE 1 Jan:** same 7 searches. If we're not above 8 links, compare page by page again (next suspects: short product links, search feed, how often ChatGPT re-reads us).

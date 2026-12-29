@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "headphone-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Headphone deals UK: today's best prices compared",
+  "seoTitle": "Headphone Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Headphone deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Beats Studio Pro at {{p:B0C95J98LV}} are our pick for over-ear noise cancelling. On a budget, the Soundcore Q20i are {{p:B0C3HCD34R}} and the Sony WF-C510 earbuds {{p:B0DBLN4C47}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best over-ear pick:** Beats Studio Pro ({{p:B0C95J98LV}}).\n- **Cheapest here:** Sony WF-C510 ({{p:B0DBLN4C47}}).\n- **Best cheap over-ear:** Soundcore Q20i ({{p:B0C3HCD34R}}).\n- **Best value noise-cancelling earbuds:** Soundcore Liberty 4 NC ({{p:B0BZV8HLX3}}).\n- **Best for running:** Shokz OpenRun Pro 2 ({{p:B0D2HKCMBP}}).\n- **Best for the gym:** Beats Powerbeats Pro 2 ({{p:B0DT4W6GGL}}).\n\n### Over-ear or earbuds?\n\nOver-ear pairs are more comfortable for long flights and usually last longer on a charge. Earbuds are easier to carry and better for exercise.\n\n### Is noise cancelling worth paying for?\n\nFor trains, planes and offices, yes. At home in a quiet room you'll notice it less.\n\n### When are headphones cheapest?\n\nBlack Friday, Boxing Day and Prime Day. The table shows the lowest price we've recorded for each pair.\n\nSee also: [Best headphones](/guides/best-headphones-uk/), [Noise-cancelling headphone deals](/guides/noise-cancelling-headphones-deals-uk/), [Sony headphone deals](/guides/sony-headphones-deals-uk/), [AirPods Pro deals](/guides/airpods-pro-deals-uk/).",
+  "deals": [
+    {
+      "name": "Beats Studio Pro",
+      "retailer": "Amazon",
+      "price": 125,
+      "url": "https://www.amazon.co.uk/dp/B0C95J98LV",
+      "verdict": "Best over-ear pick",
+      "verdictLevel": "great",
+      "note": "Noise cancelling, for iPhone and Android. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony WF-C510",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B0DBLN4C47",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "Small wireless earbuds. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Soundcore Q20i",
+      "retailer": "Amazon",
+      "price": 31.99,
+      "url": "https://www.amazon.co.uk/dp/B0C3HCD34R",
+      "verdict": "Best cheap over-ear",
+      "verdictLevel": "great",
+      "note": "Noise cancelling. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Soundcore Liberty 4 NC",
+      "retailer": "Amazon",
+      "price": 45.59,
+      "url": "https://www.amazon.co.uk/dp/B0BZV8HLX3",
+      "verdict": "Best value noise-cancelling earbuds",
+      "verdictLevel": "great",
+      "note": "In-ear. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shokz OpenRun Pro 2",
+      "retailer": "Amazon",
+      "price": 119,
+      "url": "https://www.amazon.co.uk/dp/B0D2HKCMBP",
+      "verdict": "Best for running",
+      "verdictLevel": "good",
+      "note": "Leaves your ears open to traffic. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Beats Powerbeats Pro 2",
+      "retailer": "Amazon",
+      "price": 135,
+      "url": "https://www.amazon.co.uk/dp/B0DT4W6GGL",
+      "verdict": "Best for the gym",
+      "verdictLevel": "good",
+      "note": "Ear hooks keep them in place. Amazon price refreshed every morning."
+    }
+  ]
+}

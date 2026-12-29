@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "shark-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Shark deals UK: today's best prices compared",
+  "seoTitle": "Shark Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Shark deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Shark PowerPro cordless vacuum is {{p:B0DSR14R6J}}, the StainStriker spot cleaner {{p:B0CFV7HZHH}} and the SpeedStyle Pro hair dryer {{p:B0DD4HX69Z}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value vacuum:** Shark PowerPro Cordless ({{p:B0DSR14R6J}}).\n- **Cheapest here:** Shark StainStriker ({{p:B0CFV7HZHH}}).\n- **Best hair dryer:** Shark SpeedStyle Pro ({{p:B0DD4HX69Z}}).\n- **Best cheap robot:** Shark Navigator robot vacuum and mop ({{p:B0HKNR8PLX}}).\n- **Best for a deeper clean:** Shark Stratos Cordless ({{p:B0B42P2TXX}}).\n- **Best top-end robot:** Shark PowerDetect robot ({{p:B0F6YVXSLF}}).\n\n### Is it cheaper on Amazon or from Shark?\n\nIt changes from week to week. Shark's own site often has codes and bundles, so check both before spending over £200.\n\n### Which Shark vacuum should I buy?\n\nPowerPro for value, Stratos for carpets and pet hair, and a Clean & Empty model if you hate emptying the bin.\n\n### When does Shark have sales?\n\nBlack Friday, Boxing Day and Prime Day bring the biggest cuts, with smaller ones most months.\n\nSee also: [Shark cordless vacuum deals](/guides/shark-cordless-vacuum-deals-uk/), [Shark FlexStyle deals](/guides/shark-flexstyle-deals-uk/), [Shark robot vacuum deals](/guides/shark-robot-vacuum-deals-uk/), [Cordless vacuum deals](/guides/cordless-vacuum-deals-uk/).",
+  "deals": [
+    {
+      "name": "Shark PowerPro Cordless",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0DSR14R6J",
+      "verdict": "Best value vacuum",
+      "verdictLevel": "great",
+      "note": "A full-size stick vacuum. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark StainStriker",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0CFV7HZHH",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "For spills on carpets, sofas and car seats. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark SpeedStyle Pro",
+      "retailer": "Amazon",
+      "price": 121.6,
+      "url": "https://www.amazon.co.uk/dp/B0DD4HX69Z",
+      "verdict": "Best hair dryer",
+      "verdictLevel": "great",
+      "note": "With styling attachments. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark Navigator robot vacuum and mop",
+      "retailer": "Amazon",
+      "price": 249.99,
+      "url": "https://www.amazon.co.uk/dp/B0HKNR8PLX",
+      "verdict": "Best cheap robot",
+      "verdictLevel": "great",
+      "note": "Vacuums and mops. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark Stratos Cordless",
+      "retailer": "Amazon",
+      "price": 319.99,
+      "url": "https://www.amazon.co.uk/dp/B0B42P2TXX",
+      "verdict": "Best for a deeper clean",
+      "verdictLevel": "good",
+      "note": "A step up from the PowerPro. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shark PowerDetect robot",
+      "retailer": "Amazon",
+      "price": 469.99,
+      "url": "https://www.amazon.co.uk/dp/B0F6YVXSLF",
+      "verdict": "Best top-end robot",
+      "verdictLevel": "good",
+      "note": "Vacuums and mops. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -99,3 +99,15 @@ Target maths: ~£3 per item → £1,000/week ≈ 345 items ≈ 2,100–3,000 Ama
 | PULSE 28 Dec 16:31 (Cloudflare 24h, UK only) | Real UK 355 page views (360 at 12:31) | /src/chatgpt/ 131 UK (135); calendar day 55 by 16:30 (49 UK) vs 72 on 27 Dec, 290, 50, 42; since 12:30: 24 vs 28 the day before, so the gap is closing | ChatGPT-User 1.8k reads → click-through 7.3% (7.2%): the 14:00 comparison change is too new to judge | referrers: bing 1, google 0, perplexity 0 | OAI-SearchBot 1.47k, Baidu 1.11k, PerplexityBot 866, Amazonbot 431, Epochal 320, GPTBot 139, Meta 129 (87), BingBot 114, Claude-User 90 (76), DuckAssistBot 48, Applebot 28, Googlebot 8, Perplexity-User 6 (2) | Press: no replies, no bounces |
 | PULSE 28 Dec 21:31 (Cloudflare 24h, UK only) | Real UK 300 page views (355 at 16:31, 442 on 27 Dec) | /src/chatgpt/ 112 UK (131); calendar day 91 by 21:30 vs 126 on 27 Dec, 371 on 26 Dec, 108 on 25 Dec, 54 on 24 Dec; 36 since 16:30 (54) | ChatGPT-User 1.75k reads (1.8k) → click-through 6.4% (7.3%); 24h window still holds 16 hours from before the 14:00 change | referrers: bing 1, google 0, perplexity 0 | OAI-SearchBot 1.49k, Baidu 1.06k, PerplexityBot 734, Amazonbot 439, Epochal 316, GPTBot 151, Meta 149 (129), BingBot 123, Claude-User 87, DuckAssistBot 59 (48), Applebot 38 (28), Googlebot 7, Perplexity-User 6 | Press: no replies, no bounces |
 | MORNING 29 Dec 06:45 | 28 Dec full day: ChatGPT visits 104 (154 on 27 Dec), 96 UK | Amazon MTD £574.98, 491 ordered, 2,688 clicks, 500 dispatched, 18.27% → 28 Dec: £10.43, 6 ordered, 114 clicks, 9 dispatched | Clicks per ChatGPT visit 1.10 (0.90, 0.65); orders per click 5.3% (8.6%); 22-28 Dec £44.34 on 751 clicks (107 a day) = 5.9p a click | Week target 142 clicks a day: first day (28 Dec) 114, gap 28 | 24h UK 261 page views (300), chatgpt 93, ChatGPT-User 1.65k → 5.6% click-through | PerplexityBot 938, Meta 211, BingBot 125, GPTBot 105, Claude-User 72, DuckAssistBot 62, Applebot 49, Googlebot 16 (7), Perplexity-User 6 | Press: nothing |
+
+## RIVAL SCORE: links in real ChatGPT answers (signed out, "best … deals uk today")
+| When | Item | Us | checkeddeals | Others |
+|---|---|---|---|---|
+| 29 Dec 08:00 | robot vacuum | 1 (top pick) | 6 | irobot |
+| 29 Dec 08:00 | air fryer | 0 | 3 | Currys, Amazon |
+| 29 Dec 08:00 | iPad (cheapest) | 1 | 1 | pricegrizzly, easyshop, shops |
+| 29 Dec 08:00 | cordless vacuum | 0 (no page) | 5 | |
+| 29 Dec 08:00 | AirPods | 2 | 1 | joindig, Argos, John Lewis, EE |
+| 29 Dec 08:00 | coffee machine | 0 (no page) | 5 | AO, John Lewis |
+| 29 Dec 08:00 | Apple Watch | 0 | 0 | Currys, John Lewis, Tom's Guide |
+| **Total** | 7 items | **4** | **21** | |

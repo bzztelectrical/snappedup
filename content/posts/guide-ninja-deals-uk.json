@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "ninja-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Ninja deals UK: today's best prices compared",
+  "seoTitle": "Ninja Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Ninja deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Ninja Foodi Dual Zone air fryer is {{p:B08CN3G4N9}}, the CREAMi Deluxe {{p:B0CRTL6WQ6}} and the 11-in-1 SmartLid multi-cooker {{p:B09C874YNC}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best air fryer for families:** Ninja Foodi Dual Zone 7.6L (AF300UK) ({{p:B08CN3G4N9}}).\n- **Best all-in-one cooker:** Ninja Foodi 11-in-1 SmartLid 6L ({{p:B09C874YNC}}).\n- **Best ice cream maker:** Ninja CREAMi Deluxe ({{p:B0CRTL6WQ6}}).\n- **Best for one or two people:** Ninja CRISPi 3.8L ({{p:B0DK253CM2}}).\n- **Best kettle:** Ninja Perfect Temperature Kettle ({{p:B09KM4H1VL}}).\n- **Cheapest here:** Ninja Blast portable blender ({{p:B0CNH4G2TV}}).\n\n### Is Ninja cheaper on Amazon or from Ninja?\n\nIt varies. Ninja's own site runs codes and bundles, so compare both on anything over £100.\n\n### Which Ninja air fryer should I buy?\n\nThe 7.6L Dual Zone suits a family of four. Choose the FlexDrawer for bigger joints, a Double Stack if you're short of worktop, or the CRISPi for one or two people.\n\n### When does Ninja have sales?\n\nBlack Friday, Boxing Day and Prime Day bring the biggest cuts. The table shows the lowest price we've recorded.\n\nSee also: [Ninja air fryer deals](/guides/ninja-air-fryer-deals-uk/), [Ninja CREAMi deals](/guides/ninja-creami-deals-uk/), [Ninja blender deals](/guides/ninja-blender-deals-uk/), [Air fryer deals](/guides/air-fryer-deals-uk/).",
+  "deals": [
+    {
+      "name": "Ninja Foodi Dual Zone 7.6L (AF300UK)",
+      "retailer": "Amazon",
+      "price": 159.98,
+      "url": "https://www.amazon.co.uk/dp/B08CN3G4N9",
+      "verdict": "Best air fryer for families",
+      "verdictLevel": "great",
+      "note": "Two drawers that can finish together. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Foodi 11-in-1 SmartLid 6L",
+      "retailer": "Amazon",
+      "price": 164.98,
+      "url": "https://www.amazon.co.uk/dp/B09C874YNC",
+      "verdict": "Best all-in-one cooker",
+      "verdictLevel": "great",
+      "note": "Pressure cooks, air fries and slow cooks. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja CREAMi Deluxe",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0CRTL6WQ6",
+      "verdict": "Best ice cream maker",
+      "verdictLevel": "great",
+      "note": "You freeze the tub overnight first. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja CRISPi 3.8L",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "url": "https://www.amazon.co.uk/dp/B0DK253CM2",
+      "verdict": "Best for one or two people",
+      "verdictLevel": "great",
+      "note": "Cooks in a glass dish you can store food in. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Perfect Temperature Kettle",
+      "retailer": "Amazon",
+      "price": 69,
+      "url": "https://www.amazon.co.uk/dp/B09KM4H1VL",
+      "verdict": "Best kettle",
+      "verdictLevel": "good",
+      "note": "Choose the temperature for tea or coffee. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Blast portable blender",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0CNH4G2TV",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "530ml, rechargeable. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -904,6 +904,28 @@ function compareBox(p) {
   return `<p class="compare-box"><strong>Comparing?</strong> ${hits.map((q) => `<a href="/guides/${q.slug}/">${shortLabel(q)}</a>`).join(" · ")}</p>`;
 }
 
+// 29 Dec: "today's deals" line and table on the category guides (today-lists.mjs): what ChatGPT copied from a rival, built from Amazon's own figures and our history.
+{
+  const { TODAY, todayRows, money } = await import("./today-lists.mjs");
+  const facts = Object.entries(JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8"))).filter(([k]) => k.startsWith("asin=")).map(([, v]) => v);
+  const cnt = {}; for (const v of facts) if (v.p) cnt[(v.at || "").slice(0, 10)] = (cnt[(v.at || "").slice(0, 10)] || 0) + 1;
+  const day = Object.keys(cnt).filter((d) => cnt[d] >= 1000).sort().pop(), yest = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  let n = 0;
+  if (day && day >= yest) for (const c of TODAY) {
+    const rows = todayRows(c, facts, day); if (rows.length < 5) continue;
+    const L = c.label, cap = L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
+    const off = (r) => r.off ? `, ${r.off}% off ${money(r.was)}` : r.low ? ", lowest we've tracked" : "";
+    const cuts = rows.filter((r) => r.off >= 5).length, best = Math.max(...rows.map((r) => r.off));
+    for (const slug of c.slugs) {
+      const p = posts.find((x) => x.type === "guide" && x.slug === slug && !x.archived); if (!p) continue;
+      p.todayLine = `<div class="today-line"><p><strong>${esc(cap)} deals today (${fmtDate(day)}), checked on Amazon UK:</strong> ${rows.slice(0, 8).map((r) => `${a(r, `${esc(r.name)} <strong>${money(r.p)}</strong>`)}${off(r)}`).join("; ")}.</p><p class="muted-small">${cuts ? "% off is against Amazon's own list or previous price. " : ""}<a href="#todays-prices">Compare all ${rows.length}</a></p></div>`;
+      p.todayTable = `<h2 id="todays-prices">${esc(cap)} prices compared today</h2><p>${rows.length} checked on ${fmtDate(day)}${cuts ? `; ${cuts} ${cuts === 1 ? "is" : "are"} below Amazon's own list or previous price, by up to ${best}%` : ""}. "Lowest" is the lowest price we've recorded ourselves.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${r.was ? money(r.was) : "–"}</td><td>${r.off ? `${r.off}%` : "–"}</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
+      p.description = `${cap} deals UK today (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)}${r.off ? ` (${r.off}% off)` : ""}`).join("; ")}. ${rows.length} compared.`; n++;
+    }
+  }
+  console.log(`today's deals line and table: ${n} guides`);
+}
+
 // Posts
 for (const p of posts) {
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/${SECTION[p.type] || "deals"}/">${p.type === "guide" ? "Buying guides" : p.type === "spotlight" ? "Spotlights" : "Daily deals"}</a></nav>
@@ -914,9 +936,11 @@ for (const p of posts) {
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
+  ${p.todayLine || ""}
   ${compareBox(p)}
   ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
+  ${p.todayTable || ""}
   ${p.buyWait || ""}
   ${p.type === "guide" && !p.archived && !HOME_PICKS.some(([, a]) => JSON.stringify(p.deals || []).includes(a)) ? HOME_STRIP : ""}
   ${p.__ads.top}

@@ -1,0 +1,69 @@
+// 29 Dec (owner: "work out why ChatGPT picks these websites over us"). In 7 real ChatGPT searches a rival got 21 product links to our 4. It reads the
+// rival's category summary (product, price, % off, one link each) and copies it. These lists put the same, from Amazon's own figures plus our price history, on our category guides.
+// [label, include, exclude, minimum price, guide slugs]
+const acc = "case|cover|liner|filter|charger|cable|strap|band|protector|replacement|accessor|spare|battery for|stand for|mount|bag for|pods|capsules|descal|cleaning (solution|tablet)|compatible with|brush head|refill|mat for|sleeve|adapter|kit for|remote control for|skin|holder";
+export const TODAY = [
+  ["robot vacuum", "robot(ic)? vacuum|vacuum robot", "lawn|window", 90, ["robot-vacuum-deals-uk", "boxing-day-robot-vacuum-deals-uk"]],
+  ["cordless vacuum", "cordless.{0,40}vacuum|vacuum.{0,60}cordless", "robot|handheld vacuum|car vac|floor one|wet|mattress|wash", 60, ["cordless-vacuum-deals-uk", "best-hoover-uk", "boxing-day-vacuum-deals-uk"]],
+  ["air fryer", "air fryer", "oven liner|cookbook|paper|toaster", 35, ["air-fryer-deals-uk", "boxing-day-air-fryer-deals-uk"]],
+  ["coffee machine", "coffee (machine|maker)|espresso machine|bean to cup|barista (express|pro|touch)|nespresso (vertuo|original|essenza)", "grinder only|milk frother|mug|beans", 35, ["coffee-machine-deals-uk", "boxing-day-coffee-machine-deals-uk"]],
+  ["bean to cup coffee machine", "bean.to.cup|magnifica|rivelia|eletta|barista (express|pro|touch)|specialista|lattego|luxe caf", "milk frother|mug", 150, ["bean-to-cup-coffee-machine-deals-uk"]],
+  ["Apple Watch", "^apple watch", "pencil", 100, ["apple-watch-deals-uk", "boxing-day-apple-watch-deals-uk"]],
+  ["iPad", "apple.{0,12}ipad", "keyboard|pencil|folio|stylus", 150, ["ipad-deals-uk", "boxing-day-ipad-deals-uk"]],
+  ["AirPods", "apple airpods", "", 60, ["airpods-pro-deals-uk", "airpods-4-deals-uk", "airpods-5-deals-uk", "boxing-day-airpods-deals-uk"]],
+  ["headphone", "headphones|earbuds", "kids|children|swim", 25, ["headphone-deals-uk", "best-headphones-uk", "boxing-day-headphones-deals-uk"]],
+  ["TV", "\\b(4k|oled|qled|smart|mini.led)\\b.{0,60}\\btv\\b|\\btv\\b.{0,60}\\b(4k|oled|qled)\\b", "soundbar|stick|cube|box|projector|bracket|antenna|aerial|light", 120, ["tv-deals-uk", "best-tv-uk", "boxing-day-tv-deals-uk", "samsung-tv-deals-uk"]],
+  ["laptop", "laptop|macbook|chromebook|notebook pc", "backpack|rucksack|cooler|desk|tray|lock|table|kids|vtech|docking|hub|bag", 150, ["laptop-deals-uk", "best-budget-laptop-uk", "boxing-day-laptop-deals-uk"]],
+  ["tablet", "\\btablet\\b|ipad|galaxy tab|fire hd|fire max", "graphic|drawing|vitamin|dishwasher|keyboard|pencil|pen |stylus|pillow", 60, ["tablet-deals-uk", "best-tablet-uk"]],
+  ["Kindle", "kindle", "unlimited|cable", 60, ["kindle-deals-uk", "boxing-day-kindle-deals-uk"]],
+  ["Echo", "echo (dot|show|pop|spot|studio|auto|hub)", "", 15, ["amazon-echo-deals-uk", "boxing-day-echo-deals-uk"]],
+  ["electric toothbrush", "electric toothbrush|oral-b (io|pro|vitality)|sonicare", "heads|kids|paste", 18, ["electric-toothbrush-deals-uk"]],
+  ["hair dryer", "hair ?dryer|supersonic", "brush only|diffuser only|holder", 20, ["hair-dryer-deals-uk"]],
+  ["Garmin watch", "garmin", "scale|edge|index|dash|hrm|inreach|tacx", 70, ["garmin-deals-uk", "boxing-day-garmin-deals-uk"]],
+  ["dehumidifier", "dehumidifier", "moisture absorber|crystals|sachet", 35, ["dehumidifier-deals-uk"]],
+  ["electric heater", "heater|radiator", "heated|car |water heater|patio|underfloor|valve|hand warmer", 20, ["electric-heater-deals-uk"]],
+  ["electric blanket", "electric (blanket|under|over|heated)|heated (throw|blanket|underblanket|overblanket)", "airer|gilet|vest|jacket|scarf|pad", 20, ["electric-blanket-deals-uk"]],
+  ["kettle", "\\bkettle\\b", "toaster set|toy|camping|bell|barbecue|bbq|weber", 15, ["kettle-deals-uk"]],
+  ["Ninja", "ninja", "lego|costume|turtle|kidz|toy", 40, ["ninja-deals-uk", "boxing-day-ninja-deals-uk"]],
+  ["Dyson", "dyson", "toy|casdon", 90, ["dyson-deals-uk", "boxing-day-dyson-deals-uk"]],
+  ["Shark", "\\bshark\\b", "toy|plush|costume|slipper|steak", 60, ["shark-deals-uk", "boxing-day-shark-deals-uk"]],
+  ["microwave", "microwave", "steriliser|popcorn|bowl|plate|rice cooker|container", 45, ["best-microwave-uk"]],
+  ["mattress", "mattress", "topper|vacuum|air ?bed|inflatable|crib|cot|electric", 70, ["best-mattress-uk"]],
+  ["pressure washer", "pressure washer", "hose|nozzle|detergent|patio cleaner head", 50, ["best-pressure-washer-uk"]],
+  ["treadmill", "treadmill|walking pad", "", 90, ["best-treadmill-uk", "treadmill-deals-uk"]],
+  ["exercise bike", "exercise bike|spin bike", "seat cushion", 70, ["best-exercise-bike-uk"]],
+  ["LEGO", "^lego", "storage|book|advent", 15, ["best-lego-sets-uk", "boxing-day-lego-deals-uk"]],
+  ["security camera", "(security|outdoor|indoor|doorbell).{0,40}camera|video doorbell|blink outdoor|ring (stick|spotlight)", "dash|baby|sign", 18, ["security-camera-deals-uk", "best-indoor-security-camera-uk"]],
+  ["Samsung Galaxy phone", "galaxy (s2|z |a\\d)", "watch|buds|tab", 100, ["samsung-galaxy-s26-deals-uk", "samsung-galaxy-a-deals-uk"]],
+  ["soundbar", "sound ?bar", "", 40, ["soundbar-deals-uk", "best-soundbar-uk"]],
+  ["Bluetooth speaker", "bluetooth.{0,30}speaker|speaker.{0,60}bluetooth", "soundbar|kids|tonie|karaoke|echo", 20, ["bluetooth-speaker-deals-uk", "best-bluetooth-speaker-uk"]],
+  ["stand mixer", "stand mixer", "", 50, ["stand-mixer-deals-uk", "best-stand-mixer-uk"]],
+  ["carpet cleaner", "carpet (cleaner|washer)|spot ?clean|proheat", "solution|shampoo|formula|powder|robot", 60, ["carpet-cleaner-deals-uk", "best-carpet-cleaner-uk"]],
+  ["air purifier", "air purifier", "", 40, ["air-purifier-deals-uk", "best-air-purifier-uk"]],
+  ["monitor", "(gaming|inch|4k|hz).{0,50}\\bmonitor\\b", "arm|baby|blood|heart|light|laptop|desk", 70, ["monitor-deals-uk", "best-monitor-uk", "best-gaming-monitor-uk"]],
+].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods/.test(label) ? "compatible with|charger|cable|protector" : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
+
+const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
+export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|, (?=[A-Z0-9])|,(?=[A-Z])|\s*[\[(:]|\. | with /)[0].replace(/[™®\u200b-\u200f\ufeff]/g, "").replace(/(Supersonic|Ball|Konical|Dok|Fluffycones|PencilVac)TM\b/g, "$1").replace(/\s+/g, " ").trim().slice(0, 62).replace(/\s+\S{0,3}$/, (m, i, s) => s.length >= 60 ? "" : m).replace(/[ ,-]+$/, "");
+const named = (v) => {
+  let n = cleanShort(v.title); const t = String(v.title).normalize("NFKC");
+  if (n.length < 12) n = cleanShort(t.replace(/[,:|]/, " ").replace(/\s+-\s+/, " ")); 
+  if (v.br && v.br.length < 18 && !t.slice(0, 40).toLowerCase().includes(v.br.toLowerCase().split(" ")[0]) && !/generic/i.test(v.br)) n = `${v.br} ${n}`;
+  if (/ipad|macbook|galaxy|pixel|iphone|kindle|tablet/i.test(n)) { const g = (t.match(/\b((?:32|64|128|256|512)\s?GB|[12]\s?TB)\b(?! ?RAM| LPDDR| Unified)/i) || [])[1]; if (g && !n.includes(g)) n += ` ${g.replace(/\s/, "")}`; if (/ipad/i.test(n)) { const c = (t.match(/\b(A\d{2}(?: Pro)?|M\d)\b/) || [])[1]; if (c && !n.includes(c)) n += ` (${c})`; } }
+  return n;
+};
+export function todayRows(cat, facts, day) {
+  const out = [];
+  for (const v of facts) {
+    if (!v.asin || !(v.p >= cat.min) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at)) continue;
+    const head = String(v.title).normalize("NFKC").slice(0, 110); if (!cat.inc.test(head) || cat.exc.test(head)) continue;
+    const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own);
+    const off = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0;
+    out.push({ asin: v.asin, name: named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
+  }
+  // popular products with a real cut first, then other cuts, then the rest; the same product in another colour is listed once
+  const score = (r) => (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
+  const seen = new Set(), key = (r) => r.name.toLowerCase().replace(/\b(black|white|blue|pink|green|grey|gray|silver|gold|starlight|midnight|purple|red|navy|charcoal|teal|copper|nickel|aluminium)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 20);
+}
+export const money = g;

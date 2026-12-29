@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "tv-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "TV deals UK: today's best prices compared",
+  "seoTitle": "TV Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "TV deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the TCL 43-inch V5D QLED at {{p:B0H7GVPLVH}} is the cheapest good size here. The Samsung 65-inch U8000H is {{p:B0GYZQXH2Y}}, and for a better picture the TCL 65-inch P8L Mini LED is {{p:B0GY582KSN}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Cheapest here:** TCL 43-inch V5D QLED ({{p:B0H7GVPLVH}}).\n- **Best cheap big screen:** Samsung 65-inch U8000H ({{p:B0GYZQXH2Y}}).\n- **Best small 4K:** Samsung 43-inch U8000H ({{p:B0GYZQ5XDK}}).\n- **Best mid-size:** LG 50-inch NU80 ({{p:B0GTBTSKWP}}).\n- **Best with Fire TV:** Amazon Ember 55-inch Mini-LED ({{p:B0C7SJFB2W}}).\n- **Best picture for the money:** TCL 65-inch P8L Mini LED ({{p:B0GY582KSN}}).\n\n### What size TV should I buy?\n\nA common rule is to sit about 1.5 times the screen's diagonal size away. For a sofa 2 to 2.5 metres back, that points to 55 to 65 inches.\n\n### OLED, QLED or Mini LED?\n\nOLED has the deepest blacks and suits dark rooms. Mini LED gets brighter, so it suits sunny rooms, and usually costs less. QLED is the budget step up from basic LED.\n\n### When are TVs cheapest?\n\nBlack Friday to the January sales, then again in spring when new models arrive.\n\nSee also: [Best TV](/guides/best-tv-uk/), [55-inch TV deals](/guides/55-inch-tv-deals-uk/), [65-inch TV deals](/guides/65-inch-tv-deals-uk/), [OLED TV deals](/guides/oled-tv-deals-uk/).",
+  "deals": [
+    {
+      "name": "TCL 43-inch V5D QLED",
+      "retailer": "Amazon",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B0H7GVPLVH",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "Full HD, not 4K: fine at this size for everyday TV. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung 65-inch U8000H",
+      "retailer": "Amazon",
+      "price": 386,
+      "url": "https://www.amazon.co.uk/dp/B0GYZQXH2Y",
+      "verdict": "Best cheap big screen",
+      "verdictLevel": "great",
+      "note": "4K. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung 43-inch U8000H",
+      "retailer": "Amazon",
+      "price": 224,
+      "url": "https://www.amazon.co.uk/dp/B0GYZQ5XDK",
+      "verdict": "Best small 4K",
+      "verdictLevel": "great",
+      "note": "4K. Amazon price refreshed every morning."
+    },
+    {
+      "name": "LG 50-inch NU80",
+      "retailer": "Amazon",
+      "price": 256,
+      "url": "https://www.amazon.co.uk/dp/B0GTBTSKWP",
+      "verdict": "Best mid-size",
+      "verdictLevel": "great",
+      "note": "4K. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Ember 55-inch Mini-LED",
+      "retailer": "Amazon",
+      "price": 559.99,
+      "url": "https://www.amazon.co.uk/dp/B0C7SJFB2W",
+      "verdict": "Best with Fire TV",
+      "verdictLevel": "good",
+      "note": "4K with Fire TV built in. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TCL 65-inch P8L Mini LED",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0GY582KSN",
+      "verdict": "Best picture for the money",
+      "verdictLevel": "great",
+      "note": "4K Mini LED. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "security-camera-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Security camera deals UK: today's best prices compared",
+  "seoTitle": "Security Camera Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Security camera deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Blink Mini 2K+ at {{p:B0F3BQK4R4}} is our cheap indoor pick. Outdoors, the Ring Outdoor Camera Battery is {{p:B0C5QXCP7Z}}, and the Ring Battery Video Doorbell 2K is {{p:B0FHJ91JY5}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best outdoor pick:** Ring Outdoor Camera Battery ({{p:B0C5QXCP7Z}}).\n- **Best cheap indoor pick:** Blink Mini 2K+ ({{p:B0F3BQK4R4}}).\n- **Cheapest video doorbell here:** Blink Battery Video Doorbell 2K+ ({{p:B0G62K1Y6C}}).\n- **Best doorbell for most homes:** Ring Battery Video Doorbell 2K ({{p:B0FHJ91JY5}}).\n- **Best Ring for indoors:** Ring Indoor Camera Plus ({{p:B0DXMGKCN1}}).\n- **Best if you have doorbell wiring:** Ring Wired Video Doorbell 2K Plus ({{p:B0FR9RHCBQ}}).\n\n### Do I need a subscription?\n\nLive view and alerts are free on Ring and Blink. Saving and watching back recordings needs a paid plan, though some Blink cameras can save to a USB stick with a Sync Module 2.\n\n### Ring or Blink?\n\nBlink costs less to buy and run. Ring has more features and a wider range. Both are owned by Amazon and work with Alexa.\n\n### Can I point a camera at the street?\n\nTry to cover only your own property. If it records a neighbour's garden or the pavement, UK data protection rules apply, and the ICO has guidance on home CCTV.\n\nSee also: [Blink camera deals](/guides/blink-camera-deals-uk/), [Ring camera deals](/guides/ring-camera-deals-uk/), [Ring doorbell deals](/guides/ring-battery-doorbell-deals-uk/), [Best indoor security camera](/guides/best-indoor-security-camera-uk/).",
+  "deals": [
+    {
+      "name": "Ring Outdoor Camera Battery",
+      "retailer": "Amazon",
+      "price": 34.99,
+      "url": "https://www.amazon.co.uk/dp/B0C5QXCP7Z",
+      "verdict": "Best outdoor pick",
+      "verdictLevel": "great",
+      "note": "No wiring needed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Blink Mini 2K+",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3BQK4R4",
+      "verdict": "Best cheap indoor pick",
+      "verdictLevel": "great",
+      "note": "Plugs in. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Blink Battery Video Doorbell 2K+",
+      "retailer": "Amazon",
+      "price": 24.99,
+      "url": "https://www.amazon.co.uk/dp/B0G62K1Y6C",
+      "verdict": "Cheapest video doorbell here",
+      "verdictLevel": "great",
+      "note": "Runs on batteries. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ring Battery Video Doorbell 2K",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B0FHJ91JY5",
+      "verdict": "Best doorbell for most homes",
+      "verdictLevel": "great",
+      "note": "Rechargeable battery. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ring Indoor Camera Plus",
+      "retailer": "Amazon",
+      "price": 24.99,
+      "url": "https://www.amazon.co.uk/dp/B0DXMGKCN1",
+      "verdict": "Best Ring for indoors",
+      "verdictLevel": "good",
+      "note": "Plugs in. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ring Wired Video Doorbell 2K Plus",
+      "retailer": "Amazon",
+      "price": 89.99,
+      "url": "https://www.amazon.co.uk/dp/B0FR9RHCBQ",
+      "verdict": "Best if you have doorbell wiring",
+      "verdictLevel": "good",
+      "note": "No battery to charge. Amazon price refreshed every morning."
+    }
+  ]
+}

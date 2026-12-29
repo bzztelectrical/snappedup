@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "tablet-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Tablet deals UK: today's best prices compared",
+  "seoTitle": "Tablet Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Tablet deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Amazon Alexa Tablet 8 at {{p:B0FL9QBGYJ}} is the cheapest good one here. The Samsung Galaxy Tab A11 is {{p:B0FQD6MJQ7}}, and the iPad (A16) is {{p:B0DZ76CW2K}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** Apple iPad 11-inch (A16), 128GB ({{p:B0DZ76CW2K}}).\n- **Cheapest here:** Amazon Alexa Tablet 8, 64GB ({{p:B0FL9QBGYJ}}).\n- **Best cheap Android:** Samsung Galaxy Tab A11, 64GB ({{p:B0FQD6MJQ7}}).\n- **Best for young children:** Amazon Kids Tablet 8 ({{p:B0FL9S3163}}).\n- **Best cheap big screen:** Amazon Alexa Tablet 11, 64GB ({{p:B0F5FKXFDH}}).\n\n### iPad, Samsung or Amazon tablet?\n\nAn iPad has the best apps and lasts longest. Samsung is the pick if you want Android and Google apps. Amazon's are the cheapest and fine for video and books, but have a smaller app store.\n\n### How much storage do I need?\n\n64GB is enough for streaming. Choose 128GB or more if you download films or games.\n\n### When are tablets cheapest?\n\nAmazon's own tablets drop often through the year. iPads move less, so a small cut is worth taking.\n\nSee also: [Best tablet](/guides/best-tablet-uk/), [iPad deals](/guides/ipad-deals-uk/), [Amazon Alexa tablet deals](/guides/amazon-alexa-tablet-deals-uk/), [Samsung Galaxy Tab deals](/guides/samsung-galaxy-tab-deals-uk/).",
+  "deals": [
+    {
+      "name": "Apple iPad 11-inch (A16), 128GB",
+      "retailer": "Amazon",
+      "price": 404.97,
+      "url": "https://www.amazon.co.uk/dp/B0DZ76CW2K",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Runs the widest choice of apps. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Alexa Tablet 8, 64GB",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "url": "https://www.amazon.co.uk/dp/B0FL9QBGYJ",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "For streaming, reading and browsing. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Galaxy Tab A11, 64GB",
+      "retailer": "Amazon",
+      "price": 124.98,
+      "url": "https://www.amazon.co.uk/dp/B0FQD6MJQ7",
+      "verdict": "Best cheap Android",
+      "verdictLevel": "great",
+      "note": "Has the Google Play store. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Kids Tablet 8",
+      "retailer": "Amazon",
+      "price": 124.99,
+      "url": "https://www.amazon.co.uk/dp/B0FL9S3163",
+      "verdict": "Best for young children",
+      "verdictLevel": "great",
+      "note": "Comes with a tough case. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Alexa Tablet 11, 64GB",
+      "retailer": "Amazon",
+      "price": 169.99,
+      "url": "https://www.amazon.co.uk/dp/B0F5FKXFDH",
+      "verdict": "Best cheap big screen",
+      "verdictLevel": "good",
+      "note": "11-inch screen. Amazon price refreshed every morning."
+    }
+  ]
+}

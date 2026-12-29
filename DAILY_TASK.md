@@ -1,5 +1,7 @@
 # Snapped Up — daily publishing instructions
 
+**EVERY REVIEW AND PULSE: do the RIVAL CHECK (STRATEGY.md) and report "ChatGPT picks: us X, rivals Y" with what was fixed.**
+
 
 ## THE DAILY MIRROR (owner, 4 Dec 2026, standing order: read this first, every run)
 "Each day you need to remember the strategy, be super critical and push for the goal… every day should be a hard look in the mirror and make it happen."

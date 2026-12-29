@@ -13,6 +13,14 @@ Baseline 27 Dec (3 months): 25 clicks, 2,670 impressions, position 40, 77 pages,
 - Meta's crawlers read /guides/christmas-returns-2026-uk/ about 13,000 times in 24h on 26 Dec. Not people. Keep that page right and watch /src/meta-ai/.
 
 ## NOT ONLY CHATGPT (owner, 26 Dec 13:25: "Remember not to only focus on ChatGPT we need all other Ais and Google to be improving too")
+## RIVAL CHECK: EVERY REVIEW (owner, 29 Dec 07:52: "on every review… work out why ChatGPT and everything else is picking these websites over us… we need to be better")
+- **How (about 5 minutes):** Chrome → chatgpt.com signed out (reject cookies, never log in, accept nothing). One new chat per question, typed like a shopper: "best <item> deals uk today". 06:30 review: 6 items (3 best payers, 2 top landers, 1 riser). 12:31, 16:31, 21:31: 2 items each. 08:31: none. Read every link: `[...document.querySelectorAll('main a[href^=http]')]`, host + path.
+- **Also:** 06:30 review, one item on Bing (Copilot answer) and one on Google: who's named and is it us? If a page asks for a CAPTCHA, a login or terms, skip it and say so.
+- **Score:** links to us vs links to each rival, per item, logged in the RIVAL SCORE table in SCORECARD.md. First score 29 Dec 08:00, 7 items: **us 4, checkeddeals.co.uk 21.**
+- **Then WHY, then FIX, same run:** open the page that won and ours side by side: product count, price, % off, photo, date, per-product links, page title. Fix the biggest gap on the TEMPLATE (all pages), not one page. No page for that item = build it.
+- **Never copy** a rival's words, pictures or data, never use their API or feeds, never knock them publicly. Their inflated-looking discounts aren't ours to repeat: use Amazon's own list or previous price only.
+- **Report one line every time:** "ChatGPT picks: us X, rivals Y (was …)" and what was fixed.
+
 PRIORITY (owner, 26 Dec 13:38: "obviously ChatGPT is the priority but we shouldn't neglect the others"): 1) ChatGPT first: protect and grow it, fix its landing pages before anything else. 2) Bing + Copilot, then Perplexity, Claude and DuckDuckGo. 3) Google: links and crawl focus, a slow build. Never skip 2 and 3; never let them delay a ChatGPT fix.
 EVERY pulse and review does and reports all three lines, with a number each: ChatGPT | Bing + Copilot + Perplexity + Claude + DuckDuckGo | Google. At least one action per check must be for a non-ChatGPT source.
 BASELINE 26 Dec 13:40 (judge 2 Jan and 9 Jan):
