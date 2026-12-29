@@ -1284,3 +1284,53 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Shipped:** printer-deals-uk, blender-deals-uk, wifi-router-deals-uk, cordless-drill-deals-uk (tools/new_pages_1229_1631.py) with today's-deals lists. NOT at Bing yet (100 used): send at 06:30 on 30 Dec.
 - **Rival's fresh addresses again:** best-printers-h122903 and -h122908 in one answer, so ChatGPT picks up a new address within hours. Our /t/ test went live at 08:50; look for /t/ addresses in ChatGPT-User's reads at 21:31.
 - First sign from today's pages: cordless-vacuum-deals-uk had 3 UK page views on day one (may include our own checks).
+
+## 29 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk, Google or Bing, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing numbers, no autocomplete, no live /api/amz. Every price is from data/amz-prices.json dated 28-29 Dec (asserted in the scripts). Hot models picked from our own price feed (fresh priced products by brand, pay rate first) and the 28 Dec NEXT list.
+- **Families (model_pages.py): 28 new pages.** Kitchen/home: morphy-richards (8), breville (5), dualit (5), salter (5), ninja-foodi (13), brita (4), karcher (7), vax (7), ryobi (6), stanley-flask (5), hydro-flask (4), lawn-mower (10), hedge-trimmer (5), grass-trimmer (3), upright-vacuum (4), nappies (3). Beauty: the-body-shop (5), baylis-and-harding (4), cath-kidston (5), braun-shaver (9). Tech/toys: garmin-instinct (3), xiaomi-pad (5), lenovo-ideapad (6), samsung-odyssey (5), schleich (5), needoh (6). Plus optimum-nutrition (4) and philips-baristina (3), which reached 3 products today. Tightened after reading each list: BRITA gets an OVR so jugs and cartridges aren't dropped as "filter/refill"; Vax excludes batteries; Braun excludes shaver heads; Body Shop and NeeDoh exclude advent calendars; lawn mower excludes the Manscaped trimmer; Xiaomi excludes the "Mi Tablet" Pad 7 Pro listing. **ROG Xbox Ally built then dropped:** listings looked like resellers/imports (UK plug, old ASINs, £1,199 vs £799 RRP). clothes-steamer pending at 2. link_model_pages.py: 20 links.
+- **Hand-built model pages (tools/new_pages_1229e.py), each with a "How they compare" table:** garmin-venu-4 (41mm £319.95, 45mm £339 vs Venu 3 £268, Venu X1 £412.78), sonos-era-100 (£159, SL £139, Roam 2 £179, Move 2 £359), sonos-beam (£449, low £339, vs Arc Ultra £799, Sub Mini £339), bissell-little-green (Mini £74.99, Little Green £105, SpotClean ProHeat £119.80, Pro £186.76 vs Vax SpotWash Mini £69), dreame-wet-dry-vacuum (H12 Pro £299, H14 £368.69, H15 Pro £431.43 vs Tineco S7 Master £399), braun-series-9 (Pro+ £219.99 vs Series 7 £128.60, Philips 9000 £249.99), delonghi-dedica (Style £129, Duo £193 vs Stilosa £99, Sage Bambino £329). 6 parent links; generated parents (vax, braun-shaver) link back automatically. Left out: Kärcher WV 5 Plus (£46.60, below the WV 2 Plus: wrong-looking), Sonos Era 300 (£718 vs £449 RRP), Dedica Arte (£291.75).
+- **Landers refreshed (slugs and titles unchanged, tools/lander_fix_1229e.py):** meta-quest-3s-deals-uk (128GB £286.99 → £319 on Christmas Day, held 5 days; 256GB ~£467 vs £359.99 mid-Dec; short answer now switches to "good time to buy" by itself under £300; 4 new FAQs: price right now, on sale after Christmas, 3S or 3, what to buy with it; deal-card prices were stale). oral-b-black-friday-deals-2026 (iO Kids Stitch £30.56 → £45 and iO3 £50 → £55 after Christmas; page still said "through Boxing Day"; adds iO5 £84.99 and iO6 £93 to the table; 3 new FAQs: which iO to buy, iO2 vs iO3, how much iO heads cost (4-pack £20)).
+- **FOUND:** the Meta Quest Elite Strap (B0CD15C641) comes back from the ASIN lookup titled "Lehua Lite" (price £48.99 unchanged). Card still reads correctly (name is ours); morning run: check the ASIN on /api/amz?asin= and replace it if Amazon now lists a different product.
+- **Tracking:** +92 queries (2,307 queries + 777 ASINs = ~3,084 keys): variants for every new family and hand-built model (Dualit 4-slice, Kärcher K3/K4/WV 6, Ryobi kits, Braun Series 8/6/3, Instinct E, Xiaomi Pad 7, Odyssey G7, Era 300, Dedica Maestro, Pampers/Huggies sizes, Flymo/Bosch mowers…).
+- **Build:** 1,077 posts, check "No errors".
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per visit; the 35 new pages by AI-crawler reads in 7 days and landing visits by 5 Jan; meta-quest-3s and oral-b landing visits 30 Dec-1 Jan vs 23-29 Dec.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: a "price after Christmas" line on every lander built from our own history (Quest 3S, iO3, iO Kids, AirTag and iPad Air all rose 25-28 Dec): "£X before Christmas, £Y now" is a fact ChatGPT can only get from us, so it has to cite and link; (2) Google + AI: a dated "January 2027 garden tools prices" page joining the new lawn mower, hedge trimmer, grass trimmer and Ryobi pages, ahead of the spring search rise (Copilot likes dated pages); (3) Everywhere else: a Pinterest "small kitchen appliances under £30" pin set from the Morphy Richards, Breville, Salter and BRITA pages (January kitchen refresh saves).
+- **BING LIST for the morning run (35 new + 2 refreshed):**
+  - https://snappedupdeals.co.uk/guides/meta-quest-3s-deals-uk/
+  - https://snappedupdeals.co.uk/guides/oral-b-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/garmin-venu-4-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sonos-era-100-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sonos-beam-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bissell-little-green-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dreame-wet-dry-vacuum-deals-uk/
+  - https://snappedupdeals.co.uk/guides/braun-series-9-deals-uk/
+  - https://snappedupdeals.co.uk/guides/delonghi-dedica-deals-uk/
+  - https://snappedupdeals.co.uk/guides/morphy-richards-deals-uk/
+  - https://snappedupdeals.co.uk/guides/breville-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dualit-deals-uk/
+  - https://snappedupdeals.co.uk/guides/salter-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ninja-foodi-deals-uk/
+  - https://snappedupdeals.co.uk/guides/brita-deals-uk/
+  - https://snappedupdeals.co.uk/guides/karcher-deals-uk/
+  - https://snappedupdeals.co.uk/guides/vax-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ryobi-deals-uk/
+  - https://snappedupdeals.co.uk/guides/stanley-flask-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hydro-flask-deals-uk/
+  - https://snappedupdeals.co.uk/guides/the-body-shop-deals-uk/
+  - https://snappedupdeals.co.uk/guides/baylis-and-harding-deals-uk/
+  - https://snappedupdeals.co.uk/guides/cath-kidston-deals-uk/
+  - https://snappedupdeals.co.uk/guides/braun-shaver-deals-uk/
+  - https://snappedupdeals.co.uk/guides/garmin-instinct-deals-uk/
+  - https://snappedupdeals.co.uk/guides/schleich-deals-uk/
+  - https://snappedupdeals.co.uk/guides/needoh-deals-uk/
+  - https://snappedupdeals.co.uk/guides/xiaomi-pad-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lenovo-ideapad-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-odyssey-deals-uk/
+  - https://snappedupdeals.co.uk/guides/lawn-mower-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hedge-trimmer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/grass-trimmer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/upright-vacuum-deals-uk/
+  - https://snappedupdeals.co.uk/guides/nappies-deals-uk/
+  - https://snappedupdeals.co.uk/guides/optimum-nutrition-deals-uk/
+  - https://snappedupdeals.co.uk/guides/philips-baristina-deals-uk/
+- **GOOGLE INDEXING (after the 28 Dec queue: best-garden-furniture, best-bunk-bed, best-circular-saw, irobot-roomba-deals, ipad-deals):** garmin-venu-4, sonos-era-100, bissell-little-green, delonghi-dedica, lawn-mower-deals.

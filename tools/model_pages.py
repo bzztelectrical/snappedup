@@ -19,6 +19,7 @@ OVR = {  # 22 Dec: families where a BAD word is part of the product itself
  "huawei-watch-deals-uk": re.compile(BAD.pattern.replace(r"band\b|", "").replace(r"case\b|", ""), re.I),
  "turtle-beach-deals-uk": re.compile(BAD.pattern.replace("|ps5|xbox|", "|"), re.I),
  "xgimi-projector-deals-uk": re.compile(BAD.pattern.replace(r"stand\b|", ""), re.I),
+ "brita-deals-uk": re.compile(BAD.pattern.replace(r"|filter|", "|").replace(r"|refill|", "|"), re.I),  # 29 Dec: jugs and cartridges are filters
 }
 # (slug, display name, include regex, extra exclude regex or None, see-also guide slugs)
 F = [
@@ -246,6 +247,35 @@ F = [
  ("samsung-galaxy-a-deals-uk", "Samsung Galaxy A phones", r"^samsung .*galaxy a\d\d", r"/ds\b|dual-sim-free|^samsung a\d{3}", ["samsung-galaxy-s26-deals-uk"]),
  ("philips-baristina-deals-uk", "Philips Baristina", r"baristina", None, ["bean-to-cup-coffee-machine-deals-uk", "nespresso-deals-uk"]),
  ("dyson-wet-floor-cleaner-deals-uk", "Dyson wet floor cleaner", r"^dyson .*(wash|wet floor)", r"airstrait|hair|straighten", ["dyson-black-friday-deals-2026", "shark-cordless-vacuum-deals-uk"]),
+  # 29 Dec evening: 20 more all-year families, kitchen/home/beauty/tools first
+ ("morphy-richards-deals-uk", "Morphy Richards", r"^morphy richards", None, ["kettle-deals-uk", "best-slow-cooker-uk", "russell-hobbs-deals-uk"]),
+ ("breville-deals-uk", "Breville", r"^breville", None, ["kettle-deals-uk", "toaster-deals-uk", "russell-hobbs-deals-uk"]),
+ ("dualit-deals-uk", "Dualit toasters and kettles", r"^dualit", None, ["toaster-deals-uk", "kettle-deals-uk", "smeg-deals-uk"]),
+ ("salter-deals-uk", "Salter", r"^salter", None, ["russell-hobbs-deals-uk", "tower-kitchen-deals-uk"]),
+ ("ninja-foodi-deals-uk", "Ninja Foodi", r"^ninja foodi", None, ["ninja-deals-uk", "ninja-air-fryer-deals-uk", "ninja-foodi-smartlid-deals-uk"]),
+ ("brita-deals-uk", "BRITA water filter jugs and cartridges", r"^brita", None, ["kettle-deals-uk"]),
+ ("karcher-deals-uk", "Kärcher", r"^k(a|ä)rcher", None, ["vacuum-cleaner-deals-uk", "bosch-deals-uk"]),
+ ("vax-deals-uk", "Vax", r"^vax", r"battery", ["vacuum-cleaner-deals-uk", "bissell-deals-uk", "shark-cordless-vacuum-deals-uk"]),
+ ("ryobi-deals-uk", "Ryobi 18V ONE+", r"^ryobi", None, ["cordless-drill-deals-uk", "makita-drill-deals-uk", "bosch-deals-uk"]),
+ ("stanley-flask-deals-uk", "Stanley flask", r"^stanley (1913 )?classic.*flask", None, ["stanley-cup-deals-uk", "thermos-deals-uk", "yeti-deals-uk"]),
+ ("hydro-flask-deals-uk", "Hydro Flask", r"^hydro flask", None, ["stanley-cup-deals-uk", "owala-freesip-deals-uk", "yeti-deals-uk"]),
+ ("the-body-shop-deals-uk", "The Body Shop", r"^the body shop", r"advent", ["sanctuary-spa-deals-uk", "molton-brown-deals-uk"]),
+ ("baylis-and-harding-deals-uk", "Baylis & Harding", r"^baylis", None, ["sanctuary-spa-deals-uk", "molton-brown-gift-set-deals-uk"]),
+ ("cath-kidston-deals-uk", "Cath Kidston beauty", r"^cath kidston", None, ["sanctuary-spa-deals-uk", "baylis-and-harding-deals-uk"]),
+ ("braun-shaver-deals-uk", "Braun Series shavers and trimmers", r"^braun series \d.*(shaver|trimmer)", r"head", ["braun-deals-uk", "electric-shaver-deals-uk", "philips-oneblade-deals-uk"]),
+ ("garmin-instinct-deals-uk", "Garmin Instinct", r"^garmin instinct", None, ["garmin-deals-uk", "garmin-fenix-deals-uk", "garmin-forerunner-deals-uk"]),
+ ("schleich-deals-uk", "Schleich", r"^schleich", None, ["sylvanian-families-deals-uk", "playmobil-deals-uk"]),
+ ("needoh-deals-uk", "NeeDoh", r"needoh|nee doh", r"advent", ["squishmallows-deals-uk"]),
+ ("xiaomi-pad-deals-uk", "Xiaomi Pad", r"^xiaomi pad", r"mi tablet", ["samsung-galaxy-tab-deals-uk", "lenovo-tablet-deals-uk"]),
+ ("lenovo-ideapad-deals-uk", "Lenovo IdeaPad", r"^lenovo idea ?pad", None, ["lenovo-laptop-deals-uk", "asus-laptop-deals-uk"]),
+ ("samsung-odyssey-deals-uk", "Samsung Odyssey gaming monitor", r"samsung odyssey", None, ["gaming-monitor-deals-uk", "monitor-deals-uk"]),
+ ("lawn-mower-deals-uk", "Lawn mower", r"lawn ?mower", r"manscaped|groin|body hair|blade|toy", ["best-garden-furniture-uk", "bosch-deals-uk"]),
+ ("hedge-trimmer-deals-uk", "Hedge trimmer", r"hedge trimmer", None, ["ryobi-deals-uk", "bosch-deals-uk", "cordless-drill-deals-uk"]),
+ ("grass-trimmer-deals-uk", "Grass trimmer and strimmer", r"strimmer|grass trimmer", r"line|spool", ["ryobi-deals-uk", "bosch-deals-uk"]),
+ ("nappies-deals-uk", "Nappies", r"\bnappies\b", r"bin|bag|cake|changing", ["tommee-tippee-deals-uk", "best-baby-monitor-uk"]),
+ ("clothes-steamer-deals-uk", "Clothes steamer", r"clothes steamer|garment steamer", None, ["russell-hobbs-deals-uk", "tefal-pans-deals-uk"]),
+ ("upright-vacuum-deals-uk", "Upright vacuum cleaner", r"upright vacuum", r"carpet cleaner|carpet & upholstery|shampoo", ["vacuum-cleaner-deals-uk", "shark-stratos-deals-uk", "vax-deals-uk"]),
+  # rog-xbox-ally left out 29 Dec: listings read like resellers/imports (UK plug, old ASINs, £1,199 vs £799 RRP)
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
