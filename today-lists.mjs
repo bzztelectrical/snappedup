@@ -66,6 +66,6 @@ export function todayRows(cat, facts, day) {
   // popular products with a real cut first, then other cuts, then the rest; the same product in another colour is listed once
   const score = (r) => (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
   const seen = new Set(), key = (r) => r.name.toLowerCase().replace(/\b(black|white|blue|pink|green|grey|gray|silver|gold|starlight|midnight|purple|red|navy|charcoal|teal|copper|nickel|aluminium)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 20);
+  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 30);
 }
 export const money = g;
