@@ -1335,3 +1335,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/philips-baristina-deals-uk/
 - **GOOGLE INDEXING (after the 28 Dec queue: best-garden-furniture, best-bunk-bed, best-circular-saw, irobot-roomba-deals, ipad-deals):** garmin-venu-4, sonos-era-100, bissell-little-green, delonghi-dedica, lawn-mower-deals.
 - 29 Dec 21:15: Instagram floor care reel shared, 2 h late (browser stalled on the upload). TikTok held back so another stall can't block the 21:31 pulse: POST 29-tue-1930-homecuts.tt.mp4 ON TIKTOK AS THE LAST STEP OF THE 21:31 PULSE, after the Google requests.
+
+## 29 Dec 21:31 pulse
+- **BIG FIND, wasted reads:** ChatGPT's most-read page is our homepage (79 of 1.64k), then /prices/ (44, about 230 KB each). Neither named a best deal or a % off, so there was little to quote. Both now show "Best Amazon UK deals today by category" (20 rows, was price, % off, link) near the top (MIX_HTML in build.mjs). JUDGE 2 Jan: click-through, and visits landing on category guides.
+- **BUG FIXED, whole site:** a product that sold out later the same day was still recommended with its morning price. The Dyson V8 Cyclone (our most-used pick) had no price from 19:00 and 0 on a live check at 21:34, while we led at least 5 pages with £207. gone() in build.mjs now counts same-day sell-outs; V8 pages lead with the Shark PowerPro or the V10 Konical until it's back (tools/evening_1229_2131.py). Homepage strip: V10 Konical with dock instead.
+- **Click-through first look: 4.8%, down from 7.2% when the change went live.** Verdict 31 Dec as planned; if under 9% (nearly certain), do the 20-page test: exact prices out of the first sentence.
+- No new pages in this pulse: the evening run shipped 35.
