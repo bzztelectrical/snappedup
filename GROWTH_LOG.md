@@ -1271,3 +1271,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Found:** broad "best X uk" questions mostly give no links; "<product> deals uk" and sales questions do. We had no monitor, mattress, vacuum cleaner or camera "deals" page, though they're among the biggest searches we've sized.
 - **Shipped:** monitor-deals-uk, mattress-deals-uk, vacuum-cleaner-deals-uk, camera-deals-uk (tools/new_pages_1229_0930.py); today's-deals lists added to perfume, aftershave, gaming monitor, camera, gaming chair, office chair; the Boxing Day and January sales pages now lead with one real cut from each category.
 - JUDGE 1 Jan with the rest.
+- Live and checked 09:45; 10 pages sent to Bing (92 of 100 used on 29 Dec).
