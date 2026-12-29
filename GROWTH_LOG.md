@@ -1334,3 +1334,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/optimum-nutrition-deals-uk/
   - https://snappedupdeals.co.uk/guides/philips-baristina-deals-uk/
 - **GOOGLE INDEXING (after the 28 Dec queue: best-garden-furniture, best-bunk-bed, best-circular-saw, irobot-roomba-deals, ipad-deals):** garmin-venu-4, sonos-era-100, bissell-little-green, delonghi-dedica, lawn-mower-deals.
+- 29 Dec 21:15: Instagram floor care reel shared, 2 h late (browser stalled on the upload). TikTok held back so another stall can't block the 21:31 pulse: POST 29-tue-1930-homecuts.tt.mp4 ON TIKTOK AS THE LAST STEP OF THE 21:31 PULSE, after the Google requests.

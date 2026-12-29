@@ -91,6 +91,7 @@ Owner added https://snappedupdeals.co.uk to the @snappedupdeals bio on 22 Dec. C
 | 26 Dec 2026 19:21 | Reel | 26-sat-1930-realdeal (-s smaller file, no prices, link in bio) | shared ✓ |
 | 27 Dec 2026 19:58 | Reel | 27-sun-1930-amazondevices (no prices, link in bio; claim checked against today's prices; browser stalled 19:03-19:58) | shared ✓ |
 | 28 Dec 2026 19:28 | Reel | 28-mon-1930-giftcard (no prices, link in bio; browser stalled about 25 min after the upload) | shared ✓ |
+| 29 Dec 2026 21:15 | Reel | 29-tue-1930-homecuts (V8 Cyclone checked: £207 vs £259 on Boxing Day; browser stalled about 2 h after the upload; left menu now has a "Post" icon at (28,531) from the profile page) | shared ✓ |
 
 ## Week 28 Dec - 3 Jan (reels, 19:00 daily via send_later; files tiktok/carousel/w1228/reels/*.ig.mp4, also Desktop\snapped-up\w1228)
 28 gift card · 29 vacuums and floor cleaners · 30 returns · 31 tidy-up · 1 home gym · 2 summer things early · 3 back-to-work swaps. All files 2.2-2.4 MB.
