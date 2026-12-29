@@ -1252,3 +1252,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Rival facts:** 9,166 deals, prices checked round the clock, JSON feed, llms-full.txt, Pinterest, Telegram, Bluesky. Our price job already runs five times a day (03:23, 05:11, 06:47, 11:17, 16:23 UTC). NEXT: JSON feed.
 - **JUDGE 1 Jan (with the link change):** UK views of /price/ pages, ChatGPT click-through, and the owner's same phone search.
 - **First run with the new fields 07:31-07:41:** 5,461 /price/ pages; 4,798 have a photo, 3,672 have features, 1,848 show a genuine % off.
+- **Live 07:46 and checked in the browser** (photo, 20% off, facts; 50 of 50 Amazon links tagged). 26 product pages sent to Bing (37 of 100 used today).
