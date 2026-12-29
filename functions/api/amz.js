@@ -10,6 +10,9 @@ const MARKET = "www.amazon.co.uk";
 const TAG = "snappedup-21";
 const RESOURCES = ["images.primary.large", "itemInfo.title", "offersV2.listings.price", "offersV2.listings.isBuyBoxWinner"];
 
+// 29 Dec: extra facts for our product pages (list price, features, seller, best-seller rank). Only for the price bot's ?asins=…&full=1 calls.
+const FULL = [...RESOURCES, "itemInfo.features", "itemInfo.byLineInfo", "offersV2.listings.merchantInfo", "browseNodeInfo.browseNodes", "browseNodeInfo.browseNodes.salesRank"];
+
 let cachedToken = null;
 let tokenExpires = 0;
 // Circuit breaker (28 Nov): after Amazon says "rate limit" or "not eligible", stop calling it from this
@@ -79,6 +82,18 @@ async function callApi(env, op, body) {
   return JSON.parse(text);
 }
 
+// Amazon's own reference price ("List price", "Was price"…), exactly as Amazon labels it, plus a few facts. Never worked out by us.
+function extras(it, l) {
+  const o = {}, sb = l?.price?.savingBasis, w = sb?.money?.amount ?? sb?.amount, pc = l?.price?.savings?.percentage;
+  if (w > 0) { o.was = Number(w); o.wasLabel = String(sb?.savingBasisTypeLabel || sb?.label || sb?.savingBasisType || "").slice(0, 40); if (pc > 0) o.off = Number(pc); }
+  const fe = it?.itemInfo?.features?.displayValues; if (Array.isArray(fe) && fe.length) o.feats = fe.slice(0, 4).map((x) => String(x).replace(/\s+/g, " ").trim().slice(0, 160));
+  const br = it?.itemInfo?.byLineInfo?.brand?.displayValue; if (br) o.brand = String(br).slice(0, 40);
+  const mi = l?.merchantInfo?.name; if (mi) o.seller = String(mi).slice(0, 60);
+  const bn = (it?.browseNodeInfo?.browseNodes || []).filter((x) => x?.salesRank > 0).sort((a, b) => a.salesRank - b.salesRank)[0];
+  if (bn && bn.salesRank <= 100) { o.rank = bn.salesRank; o.rankIn = String(bn.contextFreeName || bn.displayName || "").slice(0, 60); }
+  return o;
+}
+
 function shape(it) {
   if (!it) return { ok: false, error: "no confident match" };
   const img = it?.images?.primary?.large?.url;
@@ -91,7 +106,7 @@ function shape(it) {
   const pr = l?.price || {};
   const amt = pr?.money?.amount ?? pr?.amount ?? null;
   const disp = pr?.money?.displayAmount || pr?.displayAmount || (amt != null ? `£${Number(amt).toFixed(2)}` : null);
-  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "", price: amt != null ? Number(amt) : null, priceText: disp, at: new Date().toISOString() };
+  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "", ...extras(it, l), price: amt != null ? Number(amt) : null, priceText: disp, at: new Date().toISOString() };
 }
 
 export async function onRequestGet({ request, env, waitUntil }) {
@@ -107,14 +122,17 @@ export async function onRequestGet({ request, env, waitUntil }) {
   if (list.length) {
     if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
     if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 60);
-    const bkey = new Request("https://cache.snappedup/amz?asins=" + list.join(","));
+    const full = u.searchParams.get("full") === "1";
+    const bkey = new Request("https://cache.snappedup/amz?asins=" + list.join(",") + (full ? "&full=1" : ""));
     const bhit = await caches.default.match(bkey);
     if (bhit) return bhit;
     try {
-      const j = await callApi(env, "getItems", { itemIds: list, itemIdType: "ASIN" });
+      let j, note = "";
+      try { j = await callApi(env, "getItems", { itemIds: list, itemIdType: "ASIN", ...(full ? { resources: FULL } : {}) }); }
+      catch (e) { if (!full || !/ 400 /.test(String(e.message))) throw e; note = String(e.message).slice(0, 160); j = await callApi(env, "getItems", { itemIds: list, itemIdType: "ASIN" }); } // Amazon refused an extra: prices still come through
       const items = {};
       for (const it of j?.itemsResult?.items || []) items[it.asin] = shape(it);
-      const res = json({ ok: true, items }, 3600);
+      const res = json({ ok: true, items, ...(note ? { note } : {}) }, 3600);
       waitUntil(caches.default.put(bkey, res.clone()));
       return res;
     } catch (e) {
