@@ -1341,3 +1341,5 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **BUG FIXED, whole site:** a product that sold out later the same day was still recommended with its morning price. The Dyson V8 Cyclone (our most-used pick) had no price from 19:00 and 0 on a live check at 21:34, while we led at least 5 pages with £207. gone() in build.mjs now counts same-day sell-outs; V8 pages lead with the Shark PowerPro or the V10 Konical until it's back (tools/evening_1229_2131.py). Homepage strip: V10 Konical with dock instead.
 - **Click-through first look: 4.8%, down from 7.2% when the change went live.** Verdict 31 Dec as planned; if under 9% (nearly certain), do the 20-page test: exact prices out of the first sentence.
 - No new pages in this pulse: the evening run shipped 35.
+
+- 29 Dec 22:52: TikTok posted the 2 Jan "summer things" reel instead of homecuts (V8 sold out, claim no longer true). So on 2 Jan TikTok gets homecuts only if a Dyson cordless vacuum is cheaper than on Boxing Day, otherwise skip. Video uploads stall the browser 25 min to 2 h: never start one within 2 hours before a review or pulse.
