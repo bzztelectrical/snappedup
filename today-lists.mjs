@@ -50,6 +50,14 @@ export const TODAY = [
   ["camera", "(mirrorless|digital|compact|dslr|vlogging|action|instant).{0,25}camera|gopro|instax mini|eos r|osmo pocket|osmo action", "security|dash|kids|children|printer|link 3|film pack|baby|webcam|doorbell|binocular|tripod", 60, ["camera-deals-uk", "best-camera-uk"]],
   ["gaming chair", "gaming chair", "mat|wheels|rug", 50, ["best-gaming-chair-uk"]],
   ["office chair", "office chair|desk chair", "mat|wheels|gaming|caster", 40, ["best-office-chair-uk"]],
+  ["keyboard", "keyboard", "piano|case|ipad|cover|stand|yamaha|casio|toy|lego|wrist|midi|kids|tray", 18, ["keyboard-deals-uk", "best-keyboard-uk", "best-gaming-keyboard-uk"]],
+  ["SSD", "\\bssd\\b|solid state", "laptop|mini pc|geekom|surface|playstation 5 console|enclosure|heatsink|desktop", 30, ["ssd-deals-uk", "best-ssd-uk"]],
+  ["microphone", "microphone", "karaoke|kids|stand|headset|cover", 20, ["microphone-deals-uk", "best-microphone-uk"]],
+  ["duvet", "duvet", "cover set|clip", 15, ["duvet-deals-uk", "best-duvet-uk"]],
+  ["power bank", "power ?bank", "", 15, ["power-bank-deals-uk"]],
+  ["electric shaver", "shaver|electric razor", "head|lady|blade|foil", 25, ["electric-shaver-deals-uk"]],
+  ["washing machine", "washing machine|washer dryer", "clean|tablet|pod|ball|stand|toy|bag|descal|salt|hose", 150, ["best-washing-machine-uk"]],
+  ["fridge freezer", "fridge|freezer", "magnet|thermometer|organi|toy|bag|lunch|car ", 90, ["best-fridge-uk", "best-freezer-uk"]],
 ].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods/.test(label) ? "compatible with|charger|cable|protector" : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;

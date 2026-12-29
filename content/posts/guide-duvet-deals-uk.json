@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "duvet-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Duvet deals UK: today's best prices compared",
+  "seoTitle": "Duvet Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Duvet deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Silentnight Hotel Collection 10.5 tog double at {{p:B01FMHEV0U}} is our all-year pick. For winter, the Silentnight Warm & Cosy 13.5 tog double is {{p:B01N0NU0TW}}, and the Slumberdown Feels Like Down double is {{p:B086FF1YQH}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best all year:** Silentnight Hotel Collection, 10.5 tog double ({{p:B01FMHEV0U}}).\n- **Best for winter:** Silentnight Warm & Cosy, 13.5 tog double ({{p:B01N0NU0TW}}).\n- **Cheapest here:** Slumberdown Feels Like Down, 10.5 tog double ({{p:B086FF1YQH}}).\n- **Best cheap Silentnight:** Silentnight Anti Allergy, 10.5 tog double ({{p:B001AH2LKE}}).\n- **Best without a cover:** Night Lark Coverless, 10.5 tog double ({{p:B0D9HM519S}}).\n\n### What tog duvet do I need?\n\n4.5 tog suits summer, 10.5 tog most of the year, and 13.5 tog a cold bedroom in winter.\n\n### What size is a double duvet?\n\nA UK double duvet is 200 x 200cm. A single is 135 x 200cm and a king 225 x 220cm. Many couples go up a size.\n\n### When are duvets cheapest?\n\nThe January sales are the classic time for bedding. The table shows the lowest price we've recorded.\n\nSee also: [Best duvet](/guides/best-duvet-uk/), [Mattress deals](/guides/mattress-deals-uk/), [Best mattress topper](/guides/best-mattress-topper-uk/).",
+  "deals": [
+    {
+      "name": "Silentnight Hotel Collection, 10.5 tog double",
+      "retailer": "Amazon",
+      "price": 31.2,
+      "url": "https://www.amazon.co.uk/dp/B01FMHEV0U",
+      "verdict": "Best all year",
+      "verdictLevel": "great",
+      "note": "Double size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Silentnight Warm & Cosy, 13.5 tog double",
+      "retailer": "Amazon",
+      "price": 27.99,
+      "url": "https://www.amazon.co.uk/dp/B01N0NU0TW",
+      "verdict": "Best for winter",
+      "verdictLevel": "great",
+      "note": "Double size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Slumberdown Feels Like Down, 10.5 tog double",
+      "retailer": "Amazon",
+      "price": 20,
+      "url": "https://www.amazon.co.uk/dp/B086FF1YQH",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "Double size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Silentnight Anti Allergy, 10.5 tog double",
+      "retailer": "Amazon",
+      "price": 22.66,
+      "url": "https://www.amazon.co.uk/dp/B001AH2LKE",
+      "verdict": "Best cheap Silentnight",
+      "verdictLevel": "great",
+      "note": "Double size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Night Lark Coverless, 10.5 tog double",
+      "retailer": "Amazon",
+      "price": 75,
+      "url": "https://www.amazon.co.uk/dp/B0D9HM519S",
+      "verdict": "Best without a cover",
+      "verdictLevel": "good",
+      "note": "No duvet cover to wrestle with. Check it fits your washing machine. Amazon price refreshed every morning."
+    }
+  ]
+}

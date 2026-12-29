@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "microphone-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Microphone deals UK: today's best prices compared",
+  "seoTitle": "Microphone Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Microphone deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the FIFINE K669B at {{p:B06XQ39XCY}} is the cheap pick for calls and first recordings. The Logitech Blue Yeti is {{p:B00N1YPXW2}}, and the HyperX QuadCast 2 is {{p:B0D9MCK4R8}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** Logitech G Blue Yeti ({{p:B00N1YPXW2}}).\n- **Best cheap pick:** FIFINE K669B ({{p:B06XQ39XCY}}).\n- **Best small one for gaming:** HyperX SoloCast ({{p:B08KFL3SFV}}).\n- **Best for streaming:** HyperX QuadCast 2 ({{p:B0D9MCK4R8}}).\n- **Best for podcasts:** Shure MV7+ ({{p:B0CTJ7PVN1}}).\n\n### USB or XLR?\n\nUSB plugs straight into a computer and is right for most people. XLR needs an audio interface, and suits a proper studio setup.\n\n### Condenser or dynamic?\n\nA condenser picks up more detail, and more of the room. A dynamic mic is better if there's noise around you.\n\n### Do I need a microphone for video calls?\n\nA cheap USB one sounds clearly better than most laptop mics, mainly because it sits closer to you.\n\nSee also: [Best microphone](/guides/best-microphone-uk/), [Headphone deals](/guides/headphone-deals-uk/).",
+  "deals": [
+    {
+      "name": "Logitech G Blue Yeti",
+      "retailer": "Amazon",
+      "price": 74.99,
+      "url": "https://www.amazon.co.uk/dp/B00N1YPXW2",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "USB, for recording and streaming. Amazon price refreshed every morning."
+    },
+    {
+      "name": "FIFINE K669B",
+      "retailer": "Amazon",
+      "price": 29.99,
+      "url": "https://www.amazon.co.uk/dp/B06XQ39XCY",
+      "verdict": "Best cheap pick",
+      "verdictLevel": "great",
+      "note": "USB, with a metal body. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HyperX SoloCast",
+      "retailer": "Amazon",
+      "price": 48.99,
+      "url": "https://www.amazon.co.uk/dp/B08KFL3SFV",
+      "verdict": "Best small one for gaming",
+      "verdictLevel": "great",
+      "note": "USB, with tap to mute. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HyperX QuadCast 2",
+      "retailer": "Amazon",
+      "price": 99.1,
+      "url": "https://www.amazon.co.uk/dp/B0D9MCK4R8",
+      "verdict": "Best for streaming",
+      "verdictLevel": "good",
+      "note": "USB, with controls on the mic. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Shure MV7+",
+      "retailer": "Amazon",
+      "price": 249,
+      "url": "https://www.amazon.co.uk/dp/B0CTJ7PVN1",
+      "verdict": "Best for podcasts",
+      "verdictLevel": "good",
+      "note": "Works by USB-C or XLR. Amazon price refreshed every morning."
+    }
+  ]
+}

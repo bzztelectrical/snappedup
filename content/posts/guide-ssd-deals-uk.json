@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "ssd-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "SSD deals UK: today's best prices compared",
+  "seoTitle": "SSD Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "SSD deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): for a portable drive, the 1TB Samsung T9 is {{p:B0CGQ466W8}} and the 1TB SanDisk Extreme Portable {{p:B0GMWYYRQL}}. To fit inside a PC, the 1TB Samsung 990 is {{p:B0H3C6XHGK}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best portable:** Samsung T9 Portable, 1TB ({{p:B0CGQ466W8}}).\n- **Best portable alternative:** SanDisk Extreme Portable, 1TB ({{p:B0GMWYYRQL}}).\n- **Simple everyday portable:** Samsung T7 Portable, 1TB ({{p:B087DFLF9S}}).\n- **Best to fit inside a PC:** Samsung 990, 1TB ({{p:B0H3C6XHGK}}).\n- **Cheapest here:** Kingston NV3, 500GB ({{p:B0DBR9RZLV}}).\n\n### Portable or internal?\n\nA portable SSD plugs in by USB and works with almost anything. An internal M.2 drive is faster but has to be fitted, so check your PC or laptop has a slot.\n\n### How much space do I need?\n\n1TB suits most people. Choose 2TB for a big game library or video.\n\n### Are SSD prices going up or down?\n\nThey move a lot from month to month. Check the lowest price we've recorded in the table before you buy.\n\nSee also: [Best SSD](/guides/best-ssd-uk/), [Samsung SSD deals](/guides/samsung-ssd-deals-uk/), [Laptop deals](/guides/laptop-deals-uk/).",
+  "deals": [
+    {
+      "name": "Samsung T9 Portable, 1TB",
+      "retailer": "Amazon",
+      "price": 173.02,
+      "url": "https://www.amazon.co.uk/dp/B0CGQ466W8",
+      "verdict": "Best portable",
+      "verdictLevel": "great",
+      "note": "Up to 2,000MB/s as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "SanDisk Extreme Portable, 1TB",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0GMWYYRQL",
+      "verdict": "Best portable alternative",
+      "verdictLevel": "good",
+      "note": "Up to 2,000MB/s as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung T7 Portable, 1TB",
+      "retailer": "Amazon",
+      "price": 179.99,
+      "url": "https://www.amazon.co.uk/dp/B087DFLF9S",
+      "verdict": "Simple everyday portable",
+      "verdictLevel": "good",
+      "note": "Slower than the T9, so only worth it when it's cheaper. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung 990, 1TB",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0H3C6XHGK",
+      "verdict": "Best to fit inside a PC",
+      "verdictLevel": "great",
+      "note": "M.2 drive. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Kingston NV3, 500GB",
+      "retailer": "Amazon",
+      "price": 88,
+      "url": "https://www.amazon.co.uk/dp/B0DBR9RZLV",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "M.2 drive, half the space of the others. Amazon price refreshed every morning."
+    }
+  ]
+}

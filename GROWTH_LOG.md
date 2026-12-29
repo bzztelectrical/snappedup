@@ -1272,3 +1272,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Shipped:** monitor-deals-uk, mattress-deals-uk, vacuum-cleaner-deals-uk, camera-deals-uk (tools/new_pages_1229_0930.py); today's-deals lists added to perfume, aftershave, gaming monitor, camera, gaming chair, office chair; the Boxing Day and January sales pages now lead with one real cut from each category.
 - JUDGE 1 Jan with the rest.
 - Live and checked 09:45; 10 pages sent to Bing (92 of 100 used on 29 Dec).
+
+## 29 Dec 12:31 pulse
+- **Shipped:** keyboard-deals-uk (27.3K), microphone-deals-uk (18K), ssd-deals-uk (7.8K), duvet-deals-uk (tools/new_pages_1229_1231.py); today's-deals lists now on 89 guides (adds keyboards, SSDs, microphones, duvets, power banks, shavers, washing machines, fridges and freezers). Judge 5 Jan.
+- **Evidence for "<product> deals" pages:** "keyboard deals uk" linked our Logitech deals page before we had a general one.
+- **Google Trends, past day, "deals":** boots tuesday deals, best car deals, ps5 black friday deals. Nothing big to build.
+- **OpenAI's search crawler reads are up (1.49k → 1.64k), Googlebot 7 → 17.** Click-through 6.1%, still falling; first look 21:31.
