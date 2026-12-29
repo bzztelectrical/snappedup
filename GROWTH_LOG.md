@@ -1266,3 +1266,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Cause found 1, coverage:** 72 of the products ChatGPT names or that sit in those categories weren't tracked (all Tapo robots, Dreame D10 Plus Gen 2, Xiaomi X20+, Philips LatteGo, L'OR Barista...). Added to data/track.json; price run 08:28-08:46 landed them. Robot vacuum guide now compares 30 (was 6 cards).
 - **Cause found 2, likely, fresh addresses:** the rival links to itself with addresses stamped month-day-hour (/t/best-robot-vacuums-h122903, /g/boxing-day-robot-vacuum-deals-h122711) that redirect to the normal page. ChatGPT answers used them; one was 2 days old, so its saved copies can lag by days. TEST: functions/t/[slug].js + stamped links per category in llms.txt (with 8 products each). Judge 1 Jan.
 - **Expect a lag:** do not read "still 0" on 29-30 Dec as failure of the change.
+
+## 29 Dec 09:14 owner: test the terms people search and that are trending, not his words
+- **Found:** broad "best X uk" questions mostly give no links; "<product> deals uk" and sales questions do. We had no monitor, mattress, vacuum cleaner or camera "deals" page, though they're among the biggest searches we've sized.
+- **Shipped:** monitor-deals-uk, mattress-deals-uk, vacuum-cleaner-deals-uk, camera-deals-uk (tools/new_pages_1229_0930.py); today's-deals lists added to perfume, aftershave, gaming monitor, camera, gaming chair, office chair; the Boxing Day and January sales pages now lead with one real cut from each category.
+- JUDGE 1 Jan with the rest.

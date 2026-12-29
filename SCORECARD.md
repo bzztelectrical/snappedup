@@ -115,3 +115,5 @@ Target maths: ~£3 per item → £1,000/week ≈ 345 items ≈ 2,100–3,000 Ama
 | 29 Dec 08:55 | same, x2, after the fixes | **0** | 6 | Amazon |
 
 SHORT CHECK 29 Dec 08:45: ChatGPT visits today to 08:45 = 17 (UK 12) vs 12 (UK 11) on 28 Dec. Morning share on 28 Dec: 12 of 104 before 08:45 = 12% (24 Dec: 23%).
+
+RIVAL SCORE 29 Dec 09:20, searched and trending terms, one run each: best boxing day sales deals (top rising term): us 0, Independent 2, TechRadar 2, Which? 1 | perfume deals uk (16.6K Bing): us 0, perfume shops and Boots 4 | monitor deals uk (14.7K): us 0, checkeddeals 2, compareempire 1, Tom's Hardware 1 | best camera uk (69.9K): us 0, Wex 1, Digital Camera World 1 | best mattress uk (128.9K) and best hoover uk (6.8K): no links to anyone | best headphones uk: answer didn't load, not counted. **Us 0 of 13 product/guide links.**

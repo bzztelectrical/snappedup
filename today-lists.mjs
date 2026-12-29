@@ -29,7 +29,7 @@ export const TODAY = [
   ["Dyson", "dyson", "toy|casdon", 90, ["dyson-deals-uk", "boxing-day-dyson-deals-uk"]],
   ["Shark", "\\bshark\\b", "toy|plush|costume|slipper|steak", 60, ["shark-deals-uk", "boxing-day-shark-deals-uk"]],
   ["microwave", "microwave", "steriliser|popcorn|bowl|plate|rice cooker|container", 45, ["best-microwave-uk"]],
-  ["mattress", "mattress", "topper|vacuum|air ?bed|inflatable|crib|cot|electric", 70, ["best-mattress-uk"]],
+  ["mattress", "mattress", "topper|vacuum|air ?bed|inflatable|crib|cot|electric", 70, ["mattress-deals-uk", "best-mattress-uk"]],
   ["pressure washer", "pressure washer", "hose|nozzle|detergent|patio cleaner head", 50, ["best-pressure-washer-uk"]],
   ["treadmill", "treadmill|walking pad", "", 90, ["best-treadmill-uk", "treadmill-deals-uk"]],
   ["exercise bike", "exercise bike|spin bike", "seat cushion", 70, ["best-exercise-bike-uk"]],
@@ -43,6 +43,13 @@ export const TODAY = [
   ["carpet cleaner", "carpet (cleaner|washer)|spot ?clean|proheat", "solution|shampoo|formula|powder|robot", 60, ["carpet-cleaner-deals-uk", "best-carpet-cleaner-uk"]],
   ["air purifier", "air purifier", "", 40, ["air-purifier-deals-uk", "best-air-purifier-uk"]],
   ["monitor", "(gaming|inch|4k|hz).{0,50}\\bmonitor\\b", "arm|baby|blood|heart|light|laptop|desk", 70, ["monitor-deals-uk", "best-monitor-uk", "best-gaming-monitor-uk"]],
+  ["gaming monitor", "gaming.{0,60}\\bmonitor\\b|\\bmonitor\\b.{0,60}gaming|ultragear|odyssey", "arm|light|laptop|desk|chair", 80, ["gaming-monitor-deals-uk"]],
+  ["perfume", "eau de (parfum|toilette)|perfume|\\bedp\\b|\\bedt\\b", "\\bmen'?s?\\b|homme|\\bhim\\b|aftershave|sauvage|candle|diffuser|body (lotion|mist|spray|perfume)|mist|lego|refill|roll|sample|dupe|inspired|storage|atomi[sz]er|oil", 15, ["perfume-deals-uk"]],
+  ["aftershave", "aftershave|(eau de|edt|edp|cologne).{0,60}(\\bmen\\b|homme|\\bhim\\b)|(\\bmen\\b|homme|\\bhim\\b|sauvage|bleu).{0,60}(eau de|edt|edp)", "balm|women|femme|sample|dupe|inspired|shower|deodorant", 15, ["aftershave-deals-uk"]],
+  ["vacuum cleaner", "vacuum cleaner|hoover|cordless vacuum|\\bhenry\\b", "robot|car vac|handheld vacuum|wet|toy|floor one|lawn|leaf", 60, ["vacuum-cleaner-deals-uk"]],
+  ["camera", "(mirrorless|digital|compact|dslr|vlogging|action|instant).{0,25}camera|gopro|instax mini|eos r|osmo pocket|osmo action", "security|dash|kids|children|printer|link 3|film pack|baby|webcam|doorbell|binocular|tripod", 60, ["camera-deals-uk", "best-camera-uk"]],
+  ["gaming chair", "gaming chair", "mat|wheels|rug", 50, ["best-gaming-chair-uk"]],
+  ["office chair", "office chair|desk chair", "mat|wheels|gaming|caster", 40, ["best-office-chair-uk"]],
 ].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods/.test(label) ? "compatible with|charger|cable|protector" : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;

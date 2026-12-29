@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "mattress-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Mattress deals UK: today's best prices compared",
+  "seoTitle": "Mattress Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Mattress deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Emma Original double at {{p:B0HK5SNJBY}} is our pick for most people. The Zinus double is {{p:B0H7VZ5CQ1}}, and the Simba Hybrid Pro double is {{p:B076PLV4Z7}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** Emma Original, double ({{p:B0HK5SNJBY}}).\n- **Cheapest double here:** Zinus, double ({{p:B0H7VZ5CQ1}}).\n- **Best cheap step up:** Inofia, double ({{p:B0F1X6LHK8}}).\n- **Best memory foam:** Dormeo Memory Deluxe, double ({{p:B00Y2AW1E2}}).\n- **Best with pocket springs:** Silentnight Mirapocket 1000 ({{p:B0066KUMT2}}).\n- **Best top-end pick:** Simba Hybrid Pro, double ({{p:B076PLV4Z7}}).\n\n### Is it cheaper to buy a mattress on Amazon or direct?\n\nMattress brands run sales on their own sites almost all year, so check both. Buying direct often comes with a longer home trial.\n\n### Foam, springs or hybrid?\n\nFoam moves less when your partner turns over. Pocket springs feel bouncier and cooler. A hybrid mixes both and costs more.\n\n### Which size is a UK double?\n\n135 x 190cm. A king is 150 x 200cm and a single 90 x 190cm.\n\nSee also: [Best mattress](/guides/best-mattress-uk/), [Best mattress topper](/guides/best-mattress-topper-uk/).",
+  "deals": [
+    {
+      "name": "Emma Original, double",
+      "retailer": "Amazon",
+      "price": 237.15,
+      "url": "https://www.amazon.co.uk/dp/B0HK5SNJBY",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Foam, 22cm deep as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Zinus, double",
+      "retailer": "Amazon",
+      "price": 129.99,
+      "url": "https://www.amazon.co.uk/dp/B0H7VZ5CQ1",
+      "verdict": "Cheapest double here",
+      "verdictLevel": "great",
+      "note": "A simple budget choice. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Inofia, double",
+      "retailer": "Amazon",
+      "price": 169.99,
+      "url": "https://www.amazon.co.uk/dp/B0F1X6LHK8",
+      "verdict": "Best cheap step up",
+      "verdictLevel": "good",
+      "note": "Double size. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dormeo Memory Deluxe, double",
+      "retailer": "Amazon",
+      "price": 359.99,
+      "url": "https://www.amazon.co.uk/dp/B00Y2AW1E2",
+      "verdict": "Best memory foam",
+      "verdictLevel": "good",
+      "note": "Medium to soft as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Silentnight Mirapocket 1000",
+      "retailer": "Amazon",
+      "price": 385,
+      "url": "https://www.amazon.co.uk/dp/B0066KUMT2",
+      "verdict": "Best with pocket springs",
+      "verdictLevel": "good",
+      "note": "Check the size before you buy. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Simba Hybrid Pro, double",
+      "retailer": "Amazon",
+      "price": 909,
+      "url": "https://www.amazon.co.uk/dp/B076PLV4Z7",
+      "verdict": "Best top-end pick",
+      "verdictLevel": "good",
+      "note": "Springs and foam, 28cm deep as listed. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -925,6 +925,16 @@ function compareBox(p) {
       p.description = `${cap} deals UK today (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)}${r.off ? ` (${r.off}% off)` : ""}`).join("; ")}. ${rows.length} compared.`; n++;
     }
   }
+  // 29 Dec: the most searched rising terms are "best boxing day sales / deals": one genuine cut from each category on the two sales pages
+  { const seen = new Set(), mix = []; for (const t of globalThis.TODAY_LISTS || []) { const r = t.rows.find((x) => x.off >= 20 && x.rk <= 100 && !seen.has(x.asin)); if (r) { seen.add(r.asin); mix.push({ ...r, cap: t.cap }); } }
+    mix.sort((x, y) => (y.low - x.low) || y.off - x.off); const rows = mix.slice(0, 24);
+    if (rows.length >= 10) for (const [slug, cap, until] of [["boxing-day-sales-2026-uk", "Best Boxing Day deals", "2027-01-02"], ["january-sales-2027-uk", "Best January sale deals", "2027-01-31"], ["amazon-boxing-day-sale-2026", "Best Amazon Boxing Day deals", "2027-01-02"]]) {
+      const p = posts.find((x) => x.type === "guide" && x.slug === slug); if (!p || todayUK > until) continue;
+      const a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
+      p.todayLine = `<div class="today-line"><p><strong>${cap} today (${fmtDate(day)}), one from each category:</strong> ${rows.slice(0, 10).map((r) => `${a(r, `${esc(r.name)} <strong>${money(r.p)}</strong>`)}, ${r.off}% off ${money(r.was)}`).join("; ")}.</p><p class="muted-small">% off is against Amazon's own list or previous price. <a href="#todays-prices">See all ${rows.length}</a></p></div>`;
+      p.todayTable = `<h2 id="todays-prices">${cap} by category</h2><p>The pick of the cuts in each category on ${fmtDate(day)}. "Lowest" is the lowest price we've recorded ourselves; a tick means today matches it.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${money(r.was)}</td><td>${r.off}%</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
+      p.description = `${cap} UK (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)} (${r.off}% off)`).join("; ")}. ${rows.length} compared.`; n++;
+    } }
   console.log(`today's deals line and table: ${n} guides`);
 }
 

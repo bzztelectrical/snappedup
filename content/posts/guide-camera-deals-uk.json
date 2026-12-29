@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "camera-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Camera deals UK: today's best prices compared",
+  "seoTitle": "Camera Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Camera deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): for a first proper camera, the Canon EOS R100 is {{p:B0C65KGFTM}} and the Canon EOS R50 with a lens is {{p:B0BWS15F7Y}}. For video, the DJI Osmo Pocket 3 is {{p:B0CG19QXWD}}, and for instant prints the Instax Mini 12 is {{p:B0BV6JGPTG}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best first proper camera:** Canon EOS R100 ({{p:B0C65KGFTM}}).\n- **Best step up:** Canon EOS R50 with 18-45mm lens ({{p:B0BWS15F7Y}}).\n- **Best for video:** DJI Osmo Pocket 3 ({{p:B0CG19QXWD}}).\n- **Best travel zoom:** Panasonic Lumix TZ99 ({{p:B0DQYCXLT9}}).\n- **Best for instant prints:** Instax Mini 12 ({{p:B0BV6JGPTG}}).\n\n### Is a camera better than my phone?\n\nFor zoom, moving subjects and low light, yes. For everyday snaps, a recent phone is often just as good.\n\n### Body only or with a lens?\n\nIf it's your first camera, buy a kit with a lens. A body on its own can't take a photo.\n\n### When are cameras cheapest?\n\nBlack Friday and the January sales, and brands such as Canon also run cashback offers, so check those too.\n\nSee also: [Best camera](/guides/best-camera-uk/), [Instax Mini deals](/guides/instax-mini-camera-deals-uk/), [Polaroid deals](/guides/polaroid-camera-deals-uk/).",
+  "deals": [
+    {
+      "name": "Canon EOS R100",
+      "retailer": "Amazon",
+      "price": 459,
+      "url": "https://www.amazon.co.uk/dp/B0C65KGFTM",
+      "verdict": "Best first proper camera",
+      "verdictLevel": "great",
+      "note": "Mirrorless. Check whether a lens is included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Canon EOS R50 with 18-45mm lens",
+      "retailer": "Amazon",
+      "price": 649,
+      "url": "https://www.amazon.co.uk/dp/B0BWS15F7Y",
+      "verdict": "Best step up",
+      "verdictLevel": "great",
+      "note": "Small, with a lens in the box. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DJI Osmo Pocket 3",
+      "retailer": "Amazon",
+      "price": 309,
+      "url": "https://www.amazon.co.uk/dp/B0CG19QXWD",
+      "verdict": "Best for video",
+      "verdictLevel": "great",
+      "note": "Pocket size, with a steady gimbal. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Panasonic Lumix TZ99",
+      "retailer": "Amazon",
+      "price": 419,
+      "url": "https://www.amazon.co.uk/dp/B0DQYCXLT9",
+      "verdict": "Best travel zoom",
+      "verdictLevel": "good",
+      "note": "Compact with a long zoom. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Instax Mini 12",
+      "retailer": "Amazon",
+      "price": 69.99,
+      "url": "https://www.amazon.co.uk/dp/B0BV6JGPTG",
+      "verdict": "Best for instant prints",
+      "verdictLevel": "great",
+      "note": "Film costs extra. Amazon price refreshed every morning."
+    }
+  ]
+}

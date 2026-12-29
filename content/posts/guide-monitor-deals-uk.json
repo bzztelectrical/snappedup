@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "slug": "monitor-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Monitor deals UK: today's best prices compared",
+  "seoTitle": "Monitor Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Monitor deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Dell P2425H 24-inch at {{p:B0CZ7N3RH8}} is a good one for work. For games, the LG UltraGear 27-inch QHD is {{p:B0FWQ8GJP6}}, and the AOC 34-inch curved ultrawide is {{p:B0GWDZGT4T}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for work:** Dell P2425H, 24-inch ({{p:B0CZ7N3RH8}}).\n- **Cheapest here:** Dell 27 Gaming Monitor ({{p:B0GGRHTZQ5}}).\n- **Best for most gamers:** LG UltraGear 27G610A, 27-inch QHD ({{p:B0FWQ8GJP6}}).\n- **Best value QHD:** MSI MAG 275QF, 27-inch ({{p:B0D1R9TMX7}}).\n- **Best ultrawide:** AOC CU34G4AD, 34-inch ultrawide ({{p:B0GWDZGT4T}}).\n- **Best big curved screen:** Samsung Odyssey 32-inch G55H ({{p:B0HG2R7DX3}}).\n\n### What size monitor should I buy?\n\n24 inches suits Full HD and small desks. 27 inches is the sweet spot for QHD. Go to 32 or an ultrawide if you like two windows side by side.\n\n### Do I need 144Hz or more?\n\nFor fast games, yes, if your PC or console can run them that quickly. For work and films, 60 to 100Hz is fine.\n\n### When are monitors cheapest?\n\nBlack Friday, Prime Day and the January sales. The table shows the lowest price we've recorded.\n\nSee also: [Best monitor](/guides/best-monitor-uk/), [Gaming monitor deals](/guides/gaming-monitor-deals-uk/), [Best monitor arm](/guides/best-monitor-arm-uk/), [Laptop deals](/guides/laptop-deals-uk/).",
+  "deals": [
+    {
+      "name": "Dell P2425H, 24-inch",
+      "retailer": "Amazon",
+      "price": 119.97,
+      "url": "https://www.amazon.co.uk/dp/B0CZ7N3RH8",
+      "verdict": "Best for work",
+      "verdictLevel": "great",
+      "note": "Full HD, made for office use. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dell 27 Gaming Monitor",
+      "retailer": "Amazon",
+      "price": 119,
+      "url": "https://www.amazon.co.uk/dp/B0GGRHTZQ5",
+      "verdict": "Cheapest here",
+      "verdictLevel": "great",
+      "note": "27-inch gaming screen. Amazon price refreshed every morning."
+    },
+    {
+      "name": "LG UltraGear 27G610A, 27-inch QHD",
+      "retailer": "Amazon",
+      "price": 169,
+      "url": "https://www.amazon.co.uk/dp/B0FWQ8GJP6",
+      "verdict": "Best for most gamers",
+      "verdictLevel": "great",
+      "note": "QHD at 200Hz as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MSI MAG 275QF, 27-inch",
+      "retailer": "Amazon",
+      "price": 166,
+      "url": "https://www.amazon.co.uk/dp/B0D1R9TMX7",
+      "verdict": "Best value QHD",
+      "verdictLevel": "good",
+      "note": "Compare it with the LG on the day. Amazon price refreshed every morning."
+    },
+    {
+      "name": "AOC CU34G4AD, 34-inch ultrawide",
+      "retailer": "Amazon",
+      "price": 229.99,
+      "url": "https://www.amazon.co.uk/dp/B0GWDZGT4T",
+      "verdict": "Best ultrawide",
+      "verdictLevel": "great",
+      "note": "Curved, for games or two windows side by side. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Odyssey 32-inch G55H",
+      "retailer": "Amazon",
+      "price": 263.74,
+      "url": "https://www.amazon.co.uk/dp/B0HG2R7DX3",
+      "verdict": "Best big curved screen",
+      "verdictLevel": "good",
+      "note": "QHD at 180Hz as listed. Amazon price refreshed every morning."
+    }
+  ]
+}
