@@ -1260,3 +1260,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Where we already win:** AirPods (2 of our links), robot vacuum top pick, iPad. Apple Watch: ChatGPT goes to Currys and John Lewis.
 - **JUDGE 1 Jan:** same 7 searches. If we're not above 8 links, compare page by page again (next suspects: short product links, search feed, how often ChatGPT re-reads us).
 - Bing 29 Dec: 45 category guides sent after this change (82 of 100 used today).
+
+## 29 Dec 08:20 owner's own search: "Best robot vacuum deal" → rival, not us
+- **I was wrong to report us as top pick:** one run, different words. His exact words, 5 runs: us 0, checkeddeals 19.
+- **Cause found 1, coverage:** 72 of the products ChatGPT names or that sit in those categories weren't tracked (all Tapo robots, Dreame D10 Plus Gen 2, Xiaomi X20+, Philips LatteGo, L'OR Barista...). Added to data/track.json; price run 08:28-08:46 landed them. Robot vacuum guide now compares 30 (was 6 cards).
+- **Cause found 2, likely, fresh addresses:** the rival links to itself with addresses stamped month-day-hour (/t/best-robot-vacuums-h122903, /g/boxing-day-robot-vacuum-deals-h122711) that redirect to the normal page. ChatGPT answers used them; one was 2 days old, so its saved copies can lag by days. TEST: functions/t/[slug].js + stamped links per category in llms.txt (with 8 products each). Judge 1 Jan.
+- **Expect a lag:** do not read "still 0" on 29-30 Dec as failure of the change.

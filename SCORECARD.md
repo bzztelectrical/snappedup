@@ -111,3 +111,7 @@ Target maths: ~£3 per item → £1,000/week ≈ 345 items ≈ 2,100–3,000 Ama
 | 29 Dec 08:00 | coffee machine | 0 (no page) | 5 | AO, John Lewis |
 | 29 Dec 08:00 | Apple Watch | 0 | 0 | Currys, John Lewis, Tom's Guide |
 | **Total** | 7 items | **4** | **21** | |
+| 29 Dec 08:20 | "Best robot vacuum deal" (owner's words) x3 | **0** | 13 | Tapo |
+| 29 Dec 08:55 | same, x2, after the fixes | **0** | 6 | Amazon |
+
+SHORT CHECK 29 Dec 08:45: ChatGPT visits today to 08:45 = 17 (UK 12) vs 12 (UK 11) on 28 Dec. Morning share on 28 Dec: 12 of 104 before 08:45 = 12% (24 Dec: 23%).
