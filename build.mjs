@@ -356,7 +356,7 @@ const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="
 // 25 Dec: from Christmas morning people have gift cards to spend, so the strip helps with that instead (to 6 January).
 // 26 Dec: nothing linked to the Boxing Day price check page.
 // 28 Dec: better-paying home picks on the busy tech, toy and beauty guides (home pays 5%, tech 3%, games 1%). Each shows only while Amazon's price today is under its limit.
-const HOME_PICKS = [["Tineco S7 Master floor cleaner", "B0G2KT2579", 450, "£599 until 27 December"], ["Dyson V8 Cyclone cordless vacuum", "B0GX6VQ15Y", 230, "£259 on Boxing Day"], ["Roomba Max 775 robot vacuum", "B0HF5FJ2S6", 600, "£799 on Boxing Day"], ["Remington ONE hair dryer", "B0CM6D3BCZ", 55, "£66 on 24 December"]];
+const HOME_PICKS = [["Tineco S7 Master floor cleaner", "B0G2KT2579", 450, "£599 until 27 December"], ["Dyson V10 Konical vacuum with auto-empty dock", "B0GR5PGML1", 400, "£549 until 22 December"], ["Roomba Max 775 robot vacuum", "B0HF5FJ2S6", 600, "£799 on Boxing Day"], ["Remington ONE hair dryer", "B0CM6D3BCZ", 55, "£66 on 24 December"]];
 let HOME_CUTS = "";
 const HOME_STRIP = (() => {
   const all = JSON.parse(fs.readFileSync("data/amz-prices.json", "utf8")), min = new Date(Date.now() - 36 * 36e5).toISOString();
@@ -641,7 +641,7 @@ for (const p of posts) {
   // 27 Dec: a "price cut" claim takes itself down when the price goes back up (AirPods 4 ANC: £95.25 at 05:45, £169 by 11:50, still sold as the best deal).
   // {{below:ASIN:LIMIT|text while today's price is under LIMIT|text otherwise}}; "{{p:ASIN}}, after £N…" loses the comparison; cut cards say the price went back up and drop to the end.
   // 27 Dec 16:31: gone(asin) = Amazon showed no price at our latest check and the last real price is from an earlier day (Apple Watch Ultra 4 at £627.56 led three guides as 'today').
-  const gone = (a) => { const L = live[`asin=${a}`]; return !!(L && L.np && L.np > (L.at || "") && (L.at || "").slice(0, 10) < todayUK); };
+  const gone = (a) => { const L = live[`asin=${a}`]; return !!(L && L.np && L.np > (L.at || "")); }; // 29 Dec: same-day sell-outs count too (the V8 Cyclone led 8 pages for hours after it sold out)
   { const now = (a) => { const L = live[`asin=${a}`]; return L && L.at > fresh && L.p > 0 && !gone(a) ? L.p : null; }, num = (x) => +x.replace(/,/g, ""), inner = "((?:[^|{}]|\\{\\{[a-z]+:[A-Z0-9]+\\}\\})*)", F = ["title", "seoTitle", "description", "intro", "body"], undone = new Set();
     const below = new RegExp(`\\{\\{below:([A-Z0-9]{10}):([\\d.]+)\\|${inner}\\|${inner}\\}\\}`, "g"), after = /\{\{p:([A-Z0-9]{10})\}\}((?: on Amazon UK| on Amazon)?)(, after £([\d,]+(?:\.\d+)?)(?: to £[\d,.]*\d)?[^.,;*()|{}]*)/gi;
     for (const p of posts) if (p.type === "guide") {
@@ -926,8 +926,8 @@ function compareBox(p) {
     }
   }
   // 29 Dec: the most searched rising terms are "best boxing day sales / deals": one genuine cut from each category on the two sales pages
-  { const seen = new Set(), mix = []; for (const t of globalThis.TODAY_LISTS || []) { const r = t.rows.find((x) => x.off >= 20 && x.rk <= 100 && !seen.has(x.asin)); if (r) { seen.add(r.asin); mix.push({ ...r, cap: t.cap }); } }
-    mix.sort((x, y) => (y.low - x.low) || y.off - x.off); const rows = mix.slice(0, 24);
+  { const seen = new Set(), mix = []; for (const t of globalThis.TODAY_LISTS || []) { const r = t.rows.find((x) => x.off >= 20 && x.rk <= 100 && !seen.has(x.asin)); if (r) { seen.add(r.asin); mix.push({ ...r, cap: t.cap, slug: t.slug }); } }
+    mix.sort((x, y) => (y.low - x.low) || y.off - x.off); const rows = mix.slice(0, 24); globalThis.TODAY_MIX = { rows: mix, day };
     if (rows.length >= 10) for (const [slug, cap, until] of [["boxing-day-sales-2026-uk", "Best Boxing Day deals", "2027-01-02"], ["january-sales-2027-uk", "Best January sale deals", "2027-01-31"], ["amazon-boxing-day-sale-2026", "Best Amazon Boxing Day deals", "2027-01-02"]]) {
       const p = posts.find((x) => x.type === "guide" && x.slug === slug); if (!p || todayUK > until) continue;
       const a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
@@ -1412,12 +1412,18 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
       console.log(`homepage lows strip: ${lows.length}`);
     }
   }
+  // 29 Dec 21:31: ChatGPT-User's two most-read pages are / (79 reads a day) and /prices/ (44), and neither said which deals are best. Now both do, one per category.
+  const MIX = globalThis.TODAY_MIX, mixHtml = MIX && MIX.rows.length >= 10 ? (() => {
+    const m = (n) => gbp(n), R = MIX.rows.slice(0, 20), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
+    return `<section class="more best-by-cat"><div class="section-head"><h2>Best Amazon UK deals today by category</h2><a href="/guides/product-deals-uk/">All categories →</a></div><p class="lw-note">Checked ${fmtDate(MIX.day)}. The pick of today's price cuts in each category. Was = Amazon's own list or previous price.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Category</th><th>Best deal today</th><th>Price</th><th>Off</th></tr></thead><tbody>${R.map((r) => `<tr><td><a href="/guides/${r.slug}/">${esc(r.cap)}</a></td><td>${a(r, esc(r.name))}</td><td><strong>${m(r.p)}</strong> <s>${m(r.was)}</s></td><td>${r.off}%</td></tr>`).join("")}</tbody></table></div></section>`; })() : "";
+  globalThis.MIX_HTML = mixHtml;
   if (PRICE_PAGES.length) {
     const body = `<section class="page-head"><h1>Amazon UK price tracker</h1><p><a href="/brands/">Browse by brand →</a></p><p>${PRICE_PAGES.length} products we check on Amazon UK every morning, with today's price, the lowest we've seen and whether to buy now.</p></section>
+${mixHtml}
 ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6 && pp.at >= yesterdayUK).sort((x, y) => (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi).slice(0, 12); return l.length < 3 ? "" : `<section class="more lows"><div class="section-head"><h2>At their lowest price now</h2><a href="/lowest-prices-today/">See all →</a></div><p class="lw-note">Struck-through price = highest we've seen recently.</p><ol class="lows-list">${l.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></li>`).join("")}</ol></section>`; })()}
 <!--ad-->
 <div class="prose"><ul class="price-index">${PRICE_PAGES.map((pp) => `<li><a href="/price/${pp.slug}/">${esc(pp.name)}</a> <span>${gbp(pp.p)}${pp.level === "great" ? " · low" : ""}</span></li>`).join("")}</ul></div>${stickyAmazon(null)}`;
-    write(path.join("prices", "index.html"), layout({ title: "Amazon UK price tracker", seoTitle: `Amazon UK Price Tracker: ${PRICE_PAGES.length} Products Checked Every Morning`, description: `Today's Amazon UK price for ${PRICE_PAGES.length} popular products, with price history and buy-now verdicts.`, pathname: "/prices/", body }));
+    write(path.join("prices", "index.html"), layout({ title: "Amazon UK price tracker", seoTitle: `Amazon UK Price Tracker & Best Deals Today: ${PRICE_PAGES.length} Products`, description: `Best Amazon UK deals today by category, and today's price for ${PRICE_PAGES.length} products.${MIX ? ` ${MIX.rows.slice(0, 3).map((r) => `${r.name} ${gbp(r.p)} (${r.off}% off)`).join("; ")}.` : ""}`, pathname: "/prices/", body }));
   }
 }
 
@@ -1595,7 +1601,7 @@ var q0=new URLSearchParams(location.search).get('q');if(q0){Q.value=q0.slice(0,3
 { // fill the homepage table once today's prices are loaded
   const f = path.join(OUT, "index.html"), rows = TOP_ASKED.map(([n, a, g]) => { const pp = PRICE_PAGES.find((x) => x.asin === a); return pp && pp.at >= yesterdayUK ? [n, a, g, pp] : null; }).filter(Boolean);
   const latest = rows.map((x) => x[3].at).sort().pop();
-  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? "" : `<form class="pc-form pc-home" action="/amazon-price-checker/" method="get"><label for="pc-home-q">Is it a good price? Paste an Amazon link or type a product</label><div><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></div></form><section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal →</a></li>`).join("")}</ol></section>`));
+  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? (globalThis.MIX_HTML || "") : `<form class="pc-form pc-home" action="/amazon-price-checker/" method="get"><label for="pc-home-q">Is it a good price? Paste an Amazon link or type a product</label><div><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></div></form><section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal →</a></li>`).join("")}</ol></section>${globalThis.MIX_HTML || ""}`));
 }
 write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.

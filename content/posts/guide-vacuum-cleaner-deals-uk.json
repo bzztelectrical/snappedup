@@ -9,17 +9,26 @@
   "title": "Vacuum cleaner deals UK: today's best prices compared",
   "seoTitle": "Vacuum cleaner Deals UK Today: Prices Compared (Checked {{checked}})",
   "description": "Vacuum cleaner deals on Amazon UK today, compared by price and % off.",
-  "intro": "**Short answer (checked {{checked}}): the Dyson V8 Cyclone is our cordless pick at {{p:B0GX6VQ15Y}}. If you'd rather plug in, the Henry HVR160 is {{p:B079976RXR}} and the Dyson Ball Animal Origin {{p:B0HDSQYQCL}}**\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}): {{below:B0GX6VQ15Y:9999|the Dyson V8 Cyclone is our cordless pick at {{p:B0GX6VQ15Y}}|the Shark PowerPro is our cordless pick at {{p:B0DSR14R6J}} while the Dyson V8 Cyclone is sold out}}. If you'd rather plug in, the Henry HVR160 is {{p:B079976RXR}} and the Dyson Ball Animal Origin {{p:B0HDSQYQCL}}**\n\nAmazon prices on each card refresh every morning.",
   "body": "## Which to buy\n\n- **Best cordless:** Dyson V8 Cyclone ({{p:B0GX6VQ15Y}}).\n- **Best plug-in for most homes:** Henry HVR160 ({{p:B079976RXR}}).\n- **Best for carpets:** Dyson Ball Animal Origin ({{p:B0HDSQYQCL}}).\n- **Best for pet hair:** Shark corded upright, pet model ({{p:B07WQH7TJ4}}).\n- **Cheapest cordless here:** Vax Blade 4 Classic Plus ({{p:B0DVGSKZVR}}).\n- **Best value Shark:** Shark PowerPro Cordless ({{p:B0DSR14R6J}}).\n\n### Corded or cordless?\n\nCorded never runs out and suits bigger homes with lots of carpet. Cordless is easier for stairs and quick cleans, but the battery wears over the years.\n\n### Bagged or bagless?\n\nBags keep dust shut away, which helps if it makes you sneeze, but you have to keep buying them.\n\n### When are vacuums cheapest?\n\nBlack Friday, Boxing Day and Prime Day. The table shows the lowest price we've recorded.\n\nSee also: [Best hoover](/guides/best-hoover-uk/), [Cordless vacuum deals](/guides/cordless-vacuum-deals-uk/), [Robot vacuum deals](/guides/robot-vacuum-deals-uk/), [Dyson deals](/guides/dyson-deals-uk/), [Kärcher deals](/guides/karcher-deals-uk/), [Vax deals](/guides/vax-deals-uk/).",
   "deals": [
     {
-      "name": "Dyson V8 Cyclone",
+      "name": "Shark PowerPro Cordless",
       "retailer": "Amazon",
-      "price": 207,
-      "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
-      "verdict": "Best cordless",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B0DSR14R6J",
+      "verdict": "Best value Shark",
       "verdictLevel": "great",
-      "note": "Up to 60 minutes as listed. Amazon price refreshed every morning."
+      "note": "A full-size stick vacuum. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V10 Konical",
+      "retailer": "Amazon",
+      "price": 259,
+      "url": "https://www.amazon.co.uk/dp/B0GR6CYS31",
+      "verdict": "Best Dyson step up",
+      "verdictLevel": "good",
+      "note": "150 air watts as listed. Newer than the V8. Amazon price refreshed every morning."
     },
     {
       "name": "Henry HVR160",
@@ -40,6 +49,15 @@
       "note": "Corded upright. Amazon price refreshed every morning."
     },
     {
+      "name": "Dyson V8 Cyclone",
+      "retailer": "Amazon",
+      "price": 207,
+      "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
+      "verdict": "Best cordless",
+      "verdictLevel": "great",
+      "note": "Up to 60 minutes as listed. Amazon price refreshed every morning."
+    },
+    {
       "name": "Shark corded upright, pet model",
       "retailer": "Amazon",
       "price": 219,
@@ -56,15 +74,6 @@
       "verdict": "Cheapest cordless here",
       "verdictLevel": "great",
       "note": "For smaller homes and quick cleans. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Shark PowerPro Cordless",
-      "retailer": "Amazon",
-      "price": 199,
-      "url": "https://www.amazon.co.uk/dp/B0DSR14R6J",
-      "verdict": "Best value Shark",
-      "verdictLevel": "great",
-      "note": "A full-size stick vacuum. Amazon price refreshed every morning."
     }
   ]
 }
