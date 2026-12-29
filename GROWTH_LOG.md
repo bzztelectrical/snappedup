@@ -1343,3 +1343,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - No new pages in this pulse: the evening run shipped 35.
 
 - 29 Dec 22:52: TikTok posted the 2 Jan "summer things" reel instead of homecuts (V8 sold out, claim no longer true). So on 2 Jan TikTok gets homecuts only if a Dyson cordless vacuum is cheaper than on Boxing Day, otherwise skip. Video uploads stall the browser 25 min to 2 h: never start one within 2 hours before a review or pulse.
+- **GOOGLE REQUESTS 29 Dec 22:54-22:59, all five accepted:** best-garden-furniture, best-bunk-bed, best-circular-saw, irobot-roomba-deals (all "unknown to Google") and ipad-deals ("Crawled, currently not indexed", last crawl 22 Nov). Next five after 23:00 on 30 Dec: garmin-venu-4, sonos-era-100, bissell-little-green, delonghi-dedica, lawn-mower-deals.
