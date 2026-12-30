@@ -539,6 +539,15 @@ if(r.indexOf('snappedupdeals')>=0)return;var s=
 r?'other-site':m?'other-app':/iPhone|iPad/.test(u)?'direct-iphone':/Android/.test(u)?'direct-android':'direct-desktop';
 sessionStorage.setItem('su_src',s);var f=document.createElement('iframe');f.src='/src/'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;(document.body||document.documentElement).appendChild(f);}catch(e){}})();
 </script>
+<script>
+/* 30 Dec weekly experiment (pounds per click 11p, orders per click 5-9% vs 18% for December): on iPhone, ChatGPT opens links in its own
+   browser, where Amazon is signed out, so buyers must log in again. ChatGPT visitors on iPhone/iPad get one line under the first Amazon button
+   saying how to carry on in Safari or the Amazon app. Count shown: /src/tip-ios/ page views. */
+(function(){try{if(sessionStorage.getItem('su_src')!=='chatgpt'||!/iPhone|iPad/.test(navigator.userAgent||''))return;var b=document.querySelector('main .btn-amz, main .qp-btn, .btn-amz');if(!b||document.getElementById('su-tip'))return;
+var p=document.createElement('p');p.id='su-tip';p.className='su-tip';p.textContent='Opened this in the ChatGPT app? Amazon may ask you to sign in there. Open the deal, then tap the compass icon to carry on in Safari or the Amazon app, where you\\u2019re already signed in.';
+var host=b.closest('aside.quick-picks,article.deal,.buybox')||b.parentNode;host.parentNode.insertBefore(p,host.nextSibling);
+if(!sessionStorage.getItem('su_tip')){sessionStorage.setItem('su_tip','1');var f=document.createElement('iframe');f.src='/src/tip-ios/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;document.body.appendChild(f);}}catch(e){}})();
+</script>
 ${body.includes('class="sticky-amz"') ? "" : stickyAmazon(null)}
 </body>
 </html>`;
@@ -634,7 +643,14 @@ for (const p of posts) {
     if (/\bBF\b|Black Friday|Cyber/i.test(d.verdict || "")) d.verdict = d.verdictLevel === "wait" ? "Wait if you can" : "Good price";
     if (d.checked && d.note) d.note = d.note.replace(/^Amazon price on \d+ \w+: £[\d.,]+, (up|down) from £[\d.,]+ when we last checked(, so wait for a drop unless you need it for Christmas)?\.\s*/, "").replace(/\s*Amazon price checked \d+ \w+( 2026)?\.$/, "");
     if (d.note && d.verdict === "Price went up") d.note = d.note.replace(/The lowest price at our December checks[^.]*(\.\d+)?\.\s*/, ""); // 26 Dec: 'lowest price' stayed on the card after the price rose
-    if (!d.checked && !d.liveNote && !d.until && !d.noDate && !d.soldOut && typeof d.price === "number" && w < old5) d.liveNote = `Price from ${new Date(w + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: check today's price before you buy.`;
+    if (!d.checked && !d.liveNote && !d.until && !d.noDate && !d.soldOut && typeof d.price === "number" && w < old5) {
+      d.liveNote = `Price from ${new Date(w + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" })}: check today's price before you buy.`;
+      // 30 Dec weekly leak audit: 222 cards with an old price still said "Cheaper now"/"Big drop", showed a −% badge and kept notes like
+      // "Amazon price on 4 Dec: £332, down from £429". A price we couldn't re-check makes no saving claim at all.
+      if (d.verdictLevel !== "wait") { d.verdict = "Check today's price"; d.verdictLevel = "good"; }
+      delete d.was; d.staleCard = true;
+      if (d.note) d.note = d.note.replace(/^Amazon price on \d+ \w+: £[\d.,]+, (up|down) from £[\d.,]+ when we last checked(, so wait for a drop unless you need it for Christmas)?\.\s*/, "").replace(/\s*Amazon price checked \d+ \w+( 2026)?\.$/, "");
+    }
   }
   if (n) console.log(`daily prices: ${n} cards updated; ${toProduct} search cards now go to the product page; ${renewed} marked Renewed; ${frozen} live matches rejected`);
   const qHist = new Map(); for (const [k, v] of Object.entries(live)) if (k.startsWith("q=")) for (const x of v.h || []) if (x[2]) { if (!qHist.has(x[2])) qHist.set(x[2], []); qHist.get(x[2]).push(x); }
@@ -681,6 +697,16 @@ for (const p of posts) {
     const dp = (i) => { const d = (p.deals0 || p.deals || [])[+i], as = (String(d?.url || "").match(/\/dp\/([A-Z0-9]{10})/) || [])[1]; if (as && live[`asin=${as}`] && gone(as)) return pr(as) || ""; return d && typeof d.price === "number" ? `£${d.price.toFixed(2).replace(/\.00$/, "")}` : ""; };
     // 16 Dec: {{until:YYYY-MM-DD|text before and on that day|text after}} so offers with an end date take themselves down.
     for (const f of ["title", "seoTitle", "description", "intro", "body"]) if (typeof p[f] === "string") p[f] = p[f].replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
+    // 30 Dec weekly run: the 31 Boxing Day product pages roll forward to the January sales on 1 January (STRATEGY: keep the slugs Bing and ChatGPT
+    // already know, move the event on). Title, Google title and description only; the body's Boxing Day facts and links stay as they are.
+    if (todayUK >= "2027-01-01" && p.type === "guide" && /^boxing-day-/.test(p.slug) && !/vs-black-friday|sales-2026/.test(p.slug) && !p.keepEvent)
+      for (const f of ["title", "seoTitle", "description"]) if (typeof p[f] === "string")
+        p[f] = p[f].replace(/Boxing Day 2026/g, f === "seoTitle" ? "January Sale 2027" : "January sale 2027").replace(/Boxing Day/g, f === "seoTitle" ? "January Sale" : "January sale").replace(/\b2026\b/g, "2027");
+    // 30 Dec weekly run: from 1 January, all-year pages say 2027 in title, Google title and description ("best gifts for 10 year olds 2027").
+    // Slugs never change. Event pages (by slug), fields that mention Christmas/Black Friday/Boxing Day/advent, month dates and "2026's" keep 2026.
+    if (todayUK >= "2027-01-01" && p.type === "guide" && !p.keepYear && !/black-friday|cyber|christmas|xmas|boxing|advent|study|returns|posting|stocking|new-year|nye|hamper|halloween|bonfire|santa|december|november|jumper|price-check|live-deals|price-changes|when-is|when-did|last-minute|calendar|diary|planner|prices-after/i.test(p.slug))
+      for (const f of ["title", "seoTitle", "description"]) if (typeof p[f] === "string" && p[f].includes("2026") && !/christmas|xmas|black friday|cyber monday|boxing day|advent|santa|stocking/i.test(p[f]))
+        p[f] = p[f].replace(/\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* )?2026\b(?!['’]s|[-/])/g, (m, mon) => (mon ? m : "2027"));
     for (const d of p.deals || []) if (typeof d.note === "string" && d.note.includes("{{until")) d.note = d.note.replace(/\{\{until:(\d{4}-\d{2}-\d{2})\|([^|]*)\|([^}]*)\}\}/g, (_, day, a, b) => (todayUK <= day ? a : b));
     p.deals0 = p.deals || [];
     p.deals = p.deals0.filter((d) => !(d.until && d.until < todayUK) && !(d.from && d.from > todayUK));
@@ -914,7 +940,7 @@ function compareBox(p) {
   globalThis.TODAY_LISTS = [];
   if (day && day >= yest) for (const c of TODAY) {
     const rows = todayRows(c, facts, day); if (rows.length < 5) continue;
-    const L = c.label, cap = L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
+    const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
     const off = (r) => r.off ? `, ${r.off}% off ${money(r.was)}` : r.low ? ", lowest we've tracked" : "";
     const cuts = rows.filter((r) => r.off >= 5).length, best = Math.max(...rows.map((r) => r.off));
     { const g0 = c.slugs.find((s) => posts.some((x) => x.type === "guide" && x.slug === s && !x.archived)); if (g0) globalThis.TODAY_LISTS.push({ cap, slug: g0, rows, day }); }
@@ -1619,7 +1645,7 @@ write("robots.txt", `User-agent: Googlebot\nAllow: /\nDisallow: /price/\nDisallo
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).
-for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "claude", "grok", "mistral", "deepseek", "other-ai", "duckduckgo", "brave", "ecosia", "yahoo", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop"])
+for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "claude", "grok", "mistral", "deepseek", "other-ai", "duckduckgo", "brave", "ecosia", "yahoo", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop", "tip-ios"])
   write(`src/${s}/index.html`, `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>src ${s}</title></head><body>${s}</body></html>`);
 write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>

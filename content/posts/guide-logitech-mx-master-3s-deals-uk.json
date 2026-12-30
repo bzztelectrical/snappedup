@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-30",
   "slug": "logitech-mx-master-3s-deals-uk",
   "tags": [
     "tech"
@@ -20,6 +20,15 @@
       "verdict": "Best work mouse",
       "verdictLevel": "great",
       "note": "Quiet clicks, MagSpeed wheel. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Logitech MX Master 4",
+      "retailer": "Amazon",
+      "price": 95.62,
+      "url": "https://www.amazon.co.uk/dp/B0FHHSZ8WM",
+      "verdict": "Newer model",
+      "verdictLevel": "good",
+      "note": "The 2025 successor, with a haptic thumb panel. Worth the extra only if you want the newest model; the 3S does the same everyday job."
     }
   ]
 }

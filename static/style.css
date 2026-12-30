@@ -509,3 +509,4 @@ article.deal{cursor:pointer}
 .pc-out > .bb-btn { display: inline-block; margin-top: 10px; }
 
 #buy-or-wait,#compare{scroll-margin-top:calc(var(--hd-h,60px) + 90px)}
+.su-tip { font-size: .85rem; color: var(--muted, #555); background: var(--good-soft, #f3f6f4); border-radius: 8px; padding: .5rem .75rem; margin: .5rem 0 1rem; }

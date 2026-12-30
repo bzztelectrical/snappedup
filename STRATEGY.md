@@ -3,7 +3,14 @@
 ## GOOGLE QUERY MATCHING (owner 27 Dec 08:34, from a reel: "Can you do this to move Google traffic faster")
 
 Every Monday in the 06:30 review (first: 4 Jan): Search Console → Performance → 28 days → Queries and Pages, 500 rows, with average position. For pages in positions 5-30, answer the real searches on the page: title, short answer, one plain question each. Copy tools/google_queries_1227_0845.py. Write for a reader: no word repeated just for Google, no page per phrase.
+**SAVE THE EXPORT (weekly review 30 Dec):** the same Monday run writes the Pages table (page, clicks, impressions, position) to data/gsc-pages.json with the date. Without it no browserless run can apply the 21-day kill rule or pick near-page-1 pages, which is why neither has ever been applied.
 Baseline 27 Dec (3 months): 25 clicks, 2,670 impressions, position 40, 77 pages, 512 queries. Google showed us far more in November than it does now, so also watch impressions per day.
+
+## WEEKLY REVIEW 30 DEC: what the evidence changed
+1. **£ per click is the gap, not clicks per visitor.** 23-29 Dec: 782 clicks (+45% on the week before) but £88.52 (−62%): 11.3p a click, orders per click 5-9% against 18% in December. More pages won't fix that. Test the causes one at a time: (a) live 30 Dec: iPhone ChatGPT visitors told how to continue in Safari/the Amazon app, where they're signed in (judge 6 Jan, orders ÷ clicks); (b) next: dearer 5% home/kitchen cards first in January.
+2. **1 January is automatic.** build.mjs rolls 2026 → 2027 in the titles, H1 and descriptions of all-year guides, and turns the 31 boxing-day-* product pages into "January Sale … 2027" pages on the same slugs. Daily runs: don't hand-edit those titles; opt a page out with "keepYear": true / "keepEvent": true. Preview: BUILD_DATE=2027-01-02 node build.mjs.
+3. **A price we couldn't re-check makes no claim.** Cards with a price older than 5 days now say "Check today's price", with no % badge and no dated "down from" note. Don't add verdicts by hand to cards without a live price.
+4. **Every new page gets 2+ links from siblings the same day** (38 had fewer than 2 on 30 Dec, mostly 26-29 Dec pages). Check: inbound-link count in the weekly run.
 
 ## CLOUDFLARE LIMITS (26 Dec 2026)
 
