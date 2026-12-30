@@ -8,10 +8,12 @@ const TOKEN_URLS = ["https://api.amazon.co.uk/auth/o2/token", "https://api.amazo
 const API = "https://creatorsapi.amazon/catalog/v1";
 const MARKET = "www.amazon.co.uk";
 const TAG = "snappedup-21";
-const RESOURCES = ["images.primary.large", "itemInfo.title", "offersV2.listings.price", "offersV2.listings.isBuyBoxWinner"];
+const RESOURCES = ["images.primary.large", "itemInfo.title", "offersV2.listings.price", "offersV2.listings.isBuyBoxWinner", "offersV2.listings.merchantInfo"];
+// 30 Dec: "Amazon Resale" (was Amazon Warehouse) sells used and returned items. Its price must never be shown as the price of a new product.
+const USED = /amazon\s*(resale|warehouse)/i;
 
 // 29 Dec: extra facts for our product pages (list price, features, seller, best-seller rank). Only for the price bot's ?asins=…&full=1 calls.
-const FULL = [...RESOURCES, "itemInfo.features", "itemInfo.byLineInfo", "offersV2.listings.merchantInfo", "browseNodeInfo.browseNodes", "browseNodeInfo.browseNodes.salesRank"];
+const FULL = [...RESOURCES, "itemInfo.features", "itemInfo.byLineInfo", "browseNodeInfo.browseNodes", "browseNodeInfo.browseNodes.salesRank"];
 
 let cachedToken = null;
 let tokenExpires = 0;
@@ -102,11 +104,12 @@ function shape(it) {
   if (!img) return { ok: false, error: "no image" };
   // Live Amazon price (buy-box listing). Shown with the time it was fetched, as Amazon requires.
   const ls = it?.offersV2?.listings || [];
-  const l = ls.find((x) => x?.isBuyBoxWinner) || ls[0];
+  const fresh = ls.filter((x) => !USED.test(x?.merchantInfo?.name || "")), used = ls.length > 0 && !fresh.length;
+  const l = fresh.find((x) => x?.isBuyBoxWinner) || fresh[0];
   const pr = l?.price || {};
   const amt = pr?.money?.amount ?? pr?.amount ?? null;
   const disp = pr?.money?.displayAmount || pr?.displayAmount || (amt != null ? `£${Number(amt).toFixed(2)}` : null);
-  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "", ...extras(it, l), price: amt != null ? Number(amt) : null, priceText: disp, at: new Date().toISOString() };
+  return { ok: true, asin: it.asin, img, url, title: it?.itemInfo?.title?.displayValue || "", ...extras(it, l), price: amt != null ? Number(amt) : null, priceText: disp, ...(used ? { used: true } : {}), at: new Date().toISOString() };
 }
 
 export async function onRequestGet({ request, env, waitUntil }) {
@@ -123,7 +126,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
     if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 60);
     const full = u.searchParams.get("full") === "1";
-    const bkey = new Request("https://cache.snappedup/amz?asins=" + list.join(",") + (full ? "&full=1" : ""));
+    const bkey = new Request("https://cache.snappedup/amz3?asins=" + list.join(",") + (full ? "&full=1" : ""));
     const bhit = await caches.default.match(bkey);
     if (bhit) return bhit;
     try {
@@ -148,7 +151,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 300);
 
   const cache = caches.default;
-  const key = new Request(`https://cache.snappedup/amz?${asin ? "asin=" + asin : "q=" + encodeURIComponent(q.toLowerCase()) + (/\bpack\b/i.test(q) ? "&v=2" : "")}`);
+  const key = new Request(`https://cache.snappedup/amz3?${asin ? "asin=" + asin : "q=" + encodeURIComponent(q.toLowerCase()) + (/\bpack\b/i.test(q) ? "&v=2" : "")}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
