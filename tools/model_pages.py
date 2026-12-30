@@ -326,6 +326,12 @@ F = [
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
 fmt = lambda x: f"£{x:,.2f}".replace(".00", "") if x >= 100 else f"£{x:.2f}"
 P = lambda a: "{{p:" + a + "}}"
+GENERIC = set(re.findall(r'"([a-z0-9-]+-deals-uk)"', open("today-lists.mjs").read()))
+def plain(name, slug):
+    # 30 Dec: category pages said "the cheapest Washing machine product"
+    return name[0].lower() + name[1:] if slug in GENERIC and name[1:2].islower() and not re.match(r"(Apple|Samsung|Kindle|Echo|Dyson|Shark|Ninja|Garmin|Lego)", name) else name
+
+
 def short_name(t):
     # 17 Dec evening: never split inside brackets, and keep adding title parts while the name is still just a brand ("Barbie", "Polaroid").
     t = re.sub(r"\s+", " ", re.sub(r"â„¢|™|®", "", t.replace("\u200b", ""))).strip()  # 28 Dec: drop ™/® and their mis-encoded form
@@ -368,7 +374,7 @@ for slug, name, inc, exc, see in F:
     deals = [{"name": short_name(r["title"]), "retailer": "Amazon", "price": r["p"], "url": f"https://www.amazon.co.uk/dp/{r['asin']}",
               "verdict": ("Cheapest today" if i == 0 else "Top-priced pick" if i == len(picks) - 1 else "Also on Amazon"),
               "verdictLevel": "great" if i == 0 else "good", "note": "Amazon price refreshed every morning."} for i, r in enumerate(picks)]
-    short = (f"the cheapest {name} product on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
+    short = (f"the cheapest {plain(name, slug)} we track on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
              f"We compare {len(picks)} products below, from {P(lo['asin'])} to {P(hi['asin'])}, and re-check every price each morning.")
     lines = "\n".join(f"- **{short_name(r['title'])}:** {P(r['asin'])} on Amazon. Our daily checks: {{{{range:{r['asin']}}}}}." for r in picks)
     faqs = [(f"What's the cheapest {name} in the UK today?", f"On Amazon UK it's the {short_name(lo['title'])} at {P(lo['asin'])} (checked {{{{checked}}}}). Prices change daily; every card on this page refreshes each morning."),

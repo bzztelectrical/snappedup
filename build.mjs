@@ -940,7 +940,7 @@ function compareBox(p) {
   let n = 0;
   globalThis.TODAY_LISTS = [];
   if (day && day >= yest) for (const c of TODAY) {
-    const rows = todayRows(c, facts, day); if (rows.length < 5) continue;
+    const rows = todayRows(c, facts, day); if (rows.length < 4) continue;
     const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
     const off = (r) => r.off ? `, ${r.off}% off ${money(r.was)}` : r.low ? ", lowest we've tracked" : "";
     const cuts = rows.filter((r) => r.off >= 5).length, best = Math.max(...rows.map((r) => r.off));
