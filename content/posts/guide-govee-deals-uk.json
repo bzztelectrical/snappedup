@@ -1,0 +1,44 @@
+{
+  "type": "guide",
+  "generated": "model_pages",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "govee-deals-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "Govee smart lights deals UK: today's cheapest prices",
+  "seoTitle": "Govee smart lights Deals UK: Cheapest Price Today {{p:B07QCMCVD7}}",
+  "description": "Govee smart lights deals in the UK: today's Amazon prices for 3 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest Govee smart lights product on Amazon UK today is the Govee WiFi LED Strip Light 5m at {{p:B07QCMCVD7}}. We compare 3 products below, from {{p:B07QCMCVD7}} to {{p:B09TQG813W}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Govee smart lights prices on Amazon UK today\n\n- **Govee WiFi LED Strip Light 5m:** {{p:B07QCMCVD7}} on Amazon. Our daily checks: {{range:B07QCMCVD7}}.\n- **Govee LED Strip Light 20m:** {{p:B0CTH7VBT4}} on Amazon. Our daily checks: {{range:B0CTH7VBT4}}.\n- **Govee LED Floor Lamp:** {{p:B09TQG813W}} on Amazon. Our daily checks: {{range:B09TQG813W}}.\n\n### What's the cheapest Govee smart lights in the UK today?\n\nOn Amazon UK it's the Govee WiFi LED Strip Light 5m at {{p:B07QCMCVD7}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Govee smart lights prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Govee smart lights on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [smart plug deals](/guides/smart-plug-deals-uk/), [philips hue deals](/guides/philips-hue-deals-uk/), [all product deals pages](/guides/product-deals-uk/).",
+  "deals": [
+    {
+      "name": "Govee WiFi LED Strip Light 5m",
+      "retailer": "Amazon",
+      "price": 24.99,
+      "url": "https://www.amazon.co.uk/dp/B07QCMCVD7",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Govee LED Strip Light 20m",
+      "retailer": "Amazon",
+      "price": 45.99,
+      "url": "https://www.amazon.co.uk/dp/B0CTH7VBT4",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Govee LED Floor Lamp",
+      "retailer": "Amazon",
+      "price": 53.98,
+      "url": "https://www.amazon.co.uk/dp/B09TQG813W",
+      "verdict": "Top-priced pick",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    }
+  ]
+}

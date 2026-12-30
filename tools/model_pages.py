@@ -19,8 +19,12 @@ OVR = {  # 22 Dec: families where a BAD word is part of the product itself
  "huawei-watch-deals-uk": re.compile(BAD.pattern.replace(r"band\b|", "").replace(r"case\b|", ""), re.I),
  "turtle-beach-deals-uk": re.compile(BAD.pattern.replace("|ps5|xbox|", "|"), re.I),
  "xgimi-projector-deals-uk": re.compile(BAD.pattern.replace(r"stand\b|", ""), re.I),
+ "kenwood-deals-uk": re.compile(BAD.pattern.replace(r"stand\b|", ""), re.I),  # 30 Dec: "Stand Mixer" is the product
+ "stand-mixer-deals-uk": re.compile(BAD.pattern.replace(r"stand\b|", ""), re.I),
  "brita-deals-uk": re.compile(BAD.pattern.replace(r"|filter|", "|").replace(r"|refill|", "|"), re.I),  # 29 Dec: jugs and cartridges are filters
 }
+# 30 Dec evening: listings dropped by hand after reading the lists (reseller duplicates, Amazon Global imports, generic copies)
+DROP = {"B0874YJP92", "B07N1GCPC9", "B002KV383S", "B0DXF7DXBK", "B0000BZHGV", "B0G1V685WC", "B094BB1STS"}
 # (slug, display name, include regex, extra exclude regex or None, see-also guide slugs)
 F = [
  ("iphone-17-deals-uk", "iPhone 17", r"^apple iphone 17", None, ["apple-deals-uk", "iphone-17-accessories-uk"]),
@@ -275,6 +279,48 @@ F = [
  ("nappies-deals-uk", "Nappies", r"\bnappies\b", r"bin|bag|cake|changing", ["tommee-tippee-deals-uk", "best-baby-monitor-uk"]),
  ("clothes-steamer-deals-uk", "Clothes steamer", r"clothes steamer|garment steamer", None, ["russell-hobbs-deals-uk", "tefal-pans-deals-uk"]),
  ("upright-vacuum-deals-uk", "Upright vacuum cleaner", r"upright vacuum", r"carpet cleaner|carpet & upholstery|shampoo", ["vacuum-cleaner-deals-uk", "shark-stratos-deals-uk", "vax-deals-uk"]),
+  # 30 Dec evening: 30 more all-year families: generic "<product> deals UK" categories with no page yet, electricals/kitchen first
+ ("food-processor-deals-uk", "Food processor", r"food processor", r"blade|bowl|disc|lid", ["best-food-processor-uk", "kenwood-deals-uk", "ninja-deals-uk"]),
+ ("microwave-deals-uk", "Microwave", r"microwave", r"sterili|plate cover|rice cooker|steamer|egg|bowl|container|cleaner|popcorn|chips|pasta|mitt|food cover|cookware", ["best-microwave-uk", "russell-hobbs-deals-uk"]),
+ ("hot-tub-deals-uk", "Hot tub", r"hot tub", r"chemical|chlorine|bromine|thermometer|step|cover|cartridge|pillow|cup holder|tray|cleaner|test strip|float", ["best-hot-tub-uk"]),
+ ("external-hard-drive-deals-uk", "External hard drive and portable SSD", r"external (hard drive|ssd)|portable (external )?(hard drive|ssd)", r"enclosure|caddy|docking", ["best-external-hard-drive-uk", "ssd-deals-uk", "samsung-ssd-deals-uk"]),
+ ("bathroom-scales-deals-uk", "Bathroom scales", r"scales? for body weight|bathroom scale|body fat scale|smart (weight )?scale|weighing scale", r"kitchen|food|luggage|baby", ["best-bathroom-scales-uk", "best-smart-scale-uk"]),
+ ("washing-machine-deals-uk", "Washing machine", r"washing machine", r"cleaner|tablet|descaler|pods?\b|capsule|liquid|stand|feet|pedestal|cover|bag|ball", ["best-washing-machine-uk", "tumble-dryer-deals-uk"]),
+ ("fridge-freezer-deals-uk", "Fridge freezer", r"fridge freezer", r"thermometer|magnet|organiser|liner|seal", ["best-fridge-uk", "best-freezer-uk"]),
+ ("tumble-dryer-deals-uk", "Tumble dryer", r"tumble dryer", r"ball|sheet|vent|hose|stack|kit|cover", ["best-tumble-dryer-uk", "washing-machine-deals-uk"]),
+ ("pressure-washer-deals-uk", "Pressure washer", r"pressure washer", r"lance|nozzle|hose\b|patio cleaner|detergent|surface cleaner|brush", ["karcher-deals-uk", "bosch-deals-uk"]),
+ ("sewing-machine-deals-uk", "Sewing machine", r"sewing machine", r"needle|thread|bobbin|foot\b|feet\b|oil|table|bag", ["gifts-for-crafters-uk"]),
+ ("oil-filled-radiator-deals-uk", "Oil filled radiator", r"oil.?filled radiator", None, ["electric-heater-deals-uk", "cheapest-way-to-keep-warm-uk"]),
+ ("video-doorbell-deals-uk", "Video doorbell", r"video doorbell|doorbell camera", r"chime|mount|wedge|plate|transformer|battery\b.*only|faceplate|sign|outdoor (\d|2k\+?) camera", ["ring-battery-doorbell-deals-uk", "ring-doorbell-black-friday-deals-2026", "home-security-deals-uk"]),
+ ("ipl-hair-removal-deals-uk", "IPL hair removal", r"\bipl\b", None, ["beauty-deals-uk"]),
+ ("dab-radio-deals-uk", "DAB radio", r"\bdab\b", r"aerial|antenna|car|adapter", ["bluetooth-speaker-deals-uk"]),
+ ("beard-trimmer-deals-uk", "Beard trimmer", r"beard trimmer", r"electric shaver", ["braun-shaver-deals-uk", "philips-oneblade-deals-uk", "electric-shaver-deals-uk"]),
+ ("gaming-chair-deals-uk", "Gaming chair", r"gaming chair", r"cushion|mat\b|caster|wheel", ["gifts-for-gamers-uk", "office-chair-deals-uk"]),
+ ("office-chair-deals-uk", "Office chair", r"office chair|desk chair", r"gaming chair|cushion|mat\b|caster|wheel|cover", ["gaming-chair-deals-uk"]),
+ ("graphics-card-deals-uk", "Graphics card", r"graphics card|geforce rtx|radeon rx", r"laptop|desktop pc|gaming pc|riser|bracket|support", ["gaming-monitor-deals-uk"]),
+ ("gaming-mouse-deals-uk", "Gaming mouse", r"gaming mouse", r"mat\b|pad\b|skates|feet|bungee", ["logitech-mouse-deals-uk", "gifts-for-gamers-uk"]),
+ ("electric-scooter-deals-uk", "Electric scooter", r"electric scooter|e-?scooter", r"kids|children|toy|lock|helmet|tyre|tire|inner tube|bag", ["kids-scooter-deals-uk"]),
+ ("exercise-bike-deals-uk", "Exercise bike", r"exercise bike|spin bike|indoor (cycling|cycle|bike)", r"mat\b|seat cover|shoes|turbo trainer", ["treadmill-deals-uk", "best-rowing-machine-uk"]),
+ ("dumbbells-deals-uk", "Dumbbells", r"dumbbell", r"rack|stand|bar only|handle|\blbs?\b", ["kettlebell-deals-uk", "yoga-mat-deals-uk"]),
+ ("coffee-grinder-deals-uk", "Coffee grinder", r"coffee grinder|burr grinder|bean grinder", r"brush|cleaning", ["bean-to-cup-coffee-machine-deals-uk", "delonghi-coffee-machine-deals-uk"]),
+ ("multi-cooker-deals-uk", "Pressure cooker and multi-cooker", r"pressure cooker|multi.?cooker", r"seal|ring|rack|liner|book", ["instant-pot-deals-uk", "ninja-speedi-deals-uk", "ninja-foodi-deals-uk"]),
+ ("ice-cream-maker-deals-uk", "Ice cream maker", r"ice cream maker|ice cream machine", r"scoop|mix|book", ["ninja-creami-deals-uk"]),
+ ("smart-plug-deals-uk", "Smart plug", r"smart plug|smart socket", None, ["google-nest-deals-uk", "amazon-echo-deals-uk"]),
+ ("baby-monitor-deals-uk", "Baby monitor", r"baby monitor", r"mount|holder|shelf|cover", ["best-baby-monitor-uk", "nappies-deals-uk"]),
+ ("record-player-deals-uk", "Record player and turntable", r"record player|turntable", r"needle|stylus|mat\b|brush|cleaner|sleeve|crate|storage|stand", ["bluetooth-speaker-deals-uk"]),
+ ("dishwasher-deals-uk", "Dishwasher", r"(freestanding|slimline|table ?top|integrated|built.?in|place settings?).*dishwasher|dishwasher.*(freestanding|slimline|place settings)", r"tablet|salt|rinse|cleaner|capsule|proof|safe\b", ["best-dishwasher-uk", "washing-machine-deals-uk", "comfee-deals-uk"]),
+ ("stand-mixer-deals-uk", "Stand mixer", r"stand mixer|food mixer|kitchen machine", r"bowl\b.*only|beater|hook|attachment|splash guard|cover|scraper|whisk\b", ["best-stand-mixer-uk", "kitchenaid-artisan-stand-mixer-deals-uk", "kenwood-deals-uk"]),
+ ("kenwood-deals-uk", "Kenwood", r"^kenwood", r"^kenwood stand mixer for baking", ["best-stand-mixer-uk", "food-processor-deals-uk", "kitchenaid-artisan-stand-mixer-deals-uk"]),
+ ("henry-hoover-deals-uk", "Henry hoover", r"^henry (hetty|pet|quick|hvr|xtra|micro|allergy)|^numatic henry", r"bags?\b|attachment|tool kit", ["best-hoover-uk", "vacuum-cleaner-deals-uk", "upright-vacuum-deals-uk"]),
+ ("flymo-deals-uk", "Flymo", r"^flymo", r"blade|spool|line", ["lawn-mower-deals-uk", "grass-trimmer-deals-uk"]),
+ ("pro-breeze-deals-uk", "Pro Breeze", r"^pro breeze", None, ["dehumidifier-deals-uk", "meaco-dehumidifier-deals-uk", "electric-heater-deals-uk"]),
+ ("black-and-decker-deals-uk", "BLACK+DECKER", r"^black\s*\+\s*decker", None, ["cordless-drill-deals-uk", "hedge-trimmer-deals-uk"]),
+ ("einhell-deals-uk", "Einhell 18V Power X-Change", r"^einhell", None, ["ryobi-deals-uk", "cordless-drill-deals-uk"]),
+ ("dell-monitor-deals-uk", "Dell monitor", r"^dell .*monitor", None, ["monitor-deals-uk", "gaming-monitor-deals-uk"]),
+ ("govee-deals-uk", "Govee smart lights", r"^govee", None, ["smart-plug-deals-uk", "philips-hue-deals-uk"]),
+ ("ooni-pizza-oven-deals-uk", "Ooni pizza oven", r"^ooni (koda|karu|fyra|volt|halo)", r"cover|peel|bag|stone|burner", ["best-garden-furniture-uk"]),
+ ("victorinox-deals-uk", "Victorinox", r"^victorinox", None, ["knife-set-deals-uk", "gifts-for-him-uk"]),
+ ("comfee-deals-uk", "COMFEE'", r"^comfee", None, ["washing-machine-deals-uk", "fridge-freezer-deals-uk"]),
   # rog-xbox-ally left out 29 Dec: listings read like resellers/imports (UK plug, old ASINs, £1,199 vs £799 RRP)
 ]
 existing = {f[6:-5] for f in os.listdir("content/posts") if f.startswith("guide-")}
@@ -308,7 +354,7 @@ for slug, name, inc, exc, see in F:
         try: owned = json.load(open(f"content/posts/guide-{slug}.json")).get("generated") == "model_pages"
         except Exception: pass
         if not owned: skipped.append((slug, "exists")); continue
-    rows = [v for v in BY.values() if re.search(inc, v["title"], re.I) and not OVR.get(slug, BAD).search(v["title"]) and not (exc and re.search(exc, v["title"], re.I))]
+    rows = [v for v in BY.values() if v["asin"] not in DROP and re.search(inc, v["title"], re.I) and not OVR.get(slug, BAD).search(v["title"]) and not (exc and re.search(exc, v["title"], re.I))]
     if len(rows) >= 3:  # drop price outliers (accessory leaks or resellers): keep 0.2x..5x of the median
         med = statistics.median(r["p"] for r in rows); rows = [r for r in rows if med * 0.2 <= r["p"] <= med * 5]
     seen, uniq = set(), []

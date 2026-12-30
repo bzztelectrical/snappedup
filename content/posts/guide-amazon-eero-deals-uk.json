@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "amazon-eero-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Amazon eero deals UK: today's cheapest prices",
+  "seoTitle": "Amazon eero Deals UK: Cheapest Price Today {{p:B08ZK15LWW}} (Checked {{checked}})",
+  "description": "Amazon eero deals in the UK: today's Amazon price for every version, how it compares with its nearest rivals, and whether to buy now or wait. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Amazon eero 6+ 3-pack is {{p:B08ZK15LWW}} on Amazon UK today and it's Amazon's best-selling router. The faster eero Pro 6E 3-pack is {{p:B091G3SLBM}}. For less, TP-Link's Deco X50 3-pack mesh system is {{p:B09MFWNYC3}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which Amazon eero to buy\n\n- **Best seller:** Amazon eero 6+, 3-pack ({{p:B08ZK15LWW}}). Wi-Fi 6 mesh for a whole house; simple app set-up.\n- **Faster:** Amazon eero Pro 6E, 3-pack ({{p:B091G3SLBM}}). Wi-Fi 6E and 2.5Gbps Ethernet, for gigabit-plus broadband.\n- **Cheaper mesh:** TP-Link Deco X50, 3-pack ({{p:B09MFWNYC3}}). Wi-Fi 6 mesh from TP-Link; sold by Amazon.\n- **Alternative:** TP-Link Deco X55, 3-pack ({{p:B0B8F146PQ}}). Similar to the X50 with extra Ethernet ports.\n\n## How they compare\n\n| Model | Today on Amazon | Our daily checks | Best for |\n|---|---|---|---|\n| eero 6+ 3-pack | {{p:B08ZK15LWW}} | {{range:B08ZK15LWW}} | Most homes up to 1Gbps broadband |\n| eero Pro 6E 3-pack | {{p:B091G3SLBM}} | {{range:B091G3SLBM}} | Full-fibre over 1Gbps, busy homes |\n| Deco X50 3-pack | {{p:B09MFWNYC3}} | {{range:B09MFWNYC3}} | Mesh on a tighter budget |\n| Deco X55 3-pack | {{p:B0B8F146PQ}} | {{range:B0B8F146PQ}} | Wired devices in several rooms |\n\n### What's the cheapest Amazon eero in the UK today?\n\nThe eero 6+ 3-pack is {{p:B08ZK15LWW}} on Amazon UK (checked {{checked}}).\n\n### Does eero work with BT, Sky or Virgin Media?\n\nYes. eero plugs into your provider's router (or replaces it where allowed) and creates one mesh Wi-Fi network around the home. On Virgin Media, put the Hub into modem mode first.\n\n### eero 6+ or eero Pro 6E?\n\nThe eero 6+ is enough for broadband up to about 1Gbps. The Pro 6E adds Wi-Fi 6E and 2.5Gbps Ethernet, which only matters on faster full-fibre plans or with many Wi-Fi 6E devices.\n\n### eero or TP-Link Deco?\n\nBoth are reliable mesh systems. eero's app is simpler and it works as an Alexa smart-home hub; the Deco X50 3-pack at {{p:B09MFWNYC3}} costs less.\n\n### Will the eero be cheaper soon?\n\nAmazon's own devices usually get their biggest cuts on Prime Day (July) and Black Friday. The table above shows the lowest and highest prices we've recorded for each model, so you can see whether today is a good day.\n\nSee also: [Wi-Fi router deals](/guides/wifi-router-deals-uk/), [Amazon Echo deals](/guides/amazon-echo-deals-uk/), [smart plug deals](/guides/smart-plug-deals-uk/).",
+  "deals": [
+    {
+      "name": "Amazon eero 6+, 3-pack",
+      "retailer": "Amazon",
+      "price": 299.99,
+      "url": "https://www.amazon.co.uk/dp/B08ZK15LWW",
+      "verdict": "Best seller",
+      "verdictLevel": "great",
+      "note": "Wi-Fi 6 mesh for a whole house; simple app set-up. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon eero Pro 6E, 3-pack",
+      "retailer": "Amazon",
+      "price": 449.99,
+      "url": "https://www.amazon.co.uk/dp/B091G3SLBM",
+      "verdict": "Faster",
+      "verdictLevel": "good",
+      "note": "Wi-Fi 6E and 2.5Gbps Ethernet, for gigabit-plus broadband. It was £349.99 until 28 December, so wait if you can. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TP-Link Deco X50, 3-pack",
+      "retailer": "Amazon",
+      "price": 189,
+      "url": "https://www.amazon.co.uk/dp/B09MFWNYC3",
+      "verdict": "Cheaper mesh",
+      "verdictLevel": "good",
+      "note": "Wi-Fi 6 mesh from TP-Link; sold by Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "TP-Link Deco X55, 3-pack",
+      "retailer": "Amazon",
+      "price": 179.99,
+      "url": "https://www.amazon.co.uk/dp/B0B8F146PQ",
+      "verdict": "Alternative",
+      "verdictLevel": "good",
+      "note": "Similar to the X50 with extra Ethernet ports. Amazon price refreshed every morning."
+    }
+  ]
+}

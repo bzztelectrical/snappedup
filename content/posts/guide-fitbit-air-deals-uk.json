@@ -1,0 +1,52 @@
+{
+  "type": "guide",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "fitbit-air-deals-uk",
+  "tags": [
+    "tech"
+  ],
+  "title": "Fitbit Air deals UK: today's cheapest prices",
+  "seoTitle": "Fitbit Air Deals UK: Cheapest Price Today {{p:B0GHSNQKXX}} (Checked {{checked}})",
+  "description": "Fitbit Air deals in the UK: today's Amazon price for every version, how it compares with its nearest rivals, and whether to buy now or wait. Checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the Fitbit Air, Google's screenless activity tracker, is {{p:B0GHSNQKXX}} on Amazon UK today, sold by Amazon, and it's Amazon's best-selling activity tracker. Rivals without a screen: the Amazfit Helio Strap is {{p:B0F8HJCB47}} and WHOOP One with a 12-month membership {{p:B0DY2VVZWZ}}. For a cheap band with a screen, the Xiaomi Smart Band 10 is {{p:B0DYF82545}}.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which Fitbit Air to buy\n\n- **Best seller:** Fitbit Air ({{p:B0GHSNQKXX}}). Screenless band: steps, heart rate and sleep in the Fitbit app; sold by Amazon.\n- **No subscription:** Amazfit Helio Strap ({{p:B0F8HJCB47}}). Screenless strap; all data free in the Zepp app.\n- **Recovery tracking:** WHOOP One, 12-month membership ({{p:B0DY2VVZWZ}}). Price includes a year's membership, which WHOOP needs to work.\n- **Cheapest, with a screen:** Xiaomi Smart Band 10 ({{p:B0DYF82545}}). Shows the time and notifications; 21-day battery.\n\n## How they compare\n\n| Model | Today on Amazon | Our daily checks | Best for |\n|---|---|---|---|\n| Fitbit Air | {{p:B0GHSNQKXX}} | {{range:B0GHSNQKXX}} | Simple tracking, Android or iPhone |\n| Amazfit Helio Strap | {{p:B0F8HJCB47}} | {{range:B0F8HJCB47}} | Screenless, no monthly fee |\n| WHOOP One (12 months) | {{p:B0DY2VVZWZ}} | {{range:B0DY2VVZWZ}} | Training and recovery scores |\n| Xiaomi Smart Band 10 | {{p:B0DYF82545}} | {{range:B0DYF82545}} | Lowest price, with a screen |\n\n### What's the cheapest Fitbit Air in the UK today?\n\nOn Amazon UK it's {{p:B0GHSNQKXX}} (checked {{checked}}).\n\n### What is the Fitbit Air?\n\nA thin band without a screen that tracks steps, heart rate and sleep and shows everything in the Fitbit app on your phone. It's for people who want tracking without another screen on their wrist.\n\n### Fitbit Air or WHOOP?\n\nBoth are screenless. WHOOP needs a paid membership to work (the {{p:B0DY2VVZWZ}} listing includes 12 months); the Fitbit Air works out of the box, with extra features in the optional Fitbit Premium.\n\n### Does the Fitbit Air work with iPhone?\n\nYes, through the Fitbit app on iPhone and Android.\n\n### Will the Fitbit Air be cheaper soon?\n\nAmazon's biggest cuts usually come in the January sales, Prime Day (July) and Black Friday. The table above shows the lowest and highest prices we've recorded for each model, so you can see whether today is a good day.\n\nSee also: [Fitbit deals](/guides/fitbit-deals-uk/), [Fitbit vs Garmin](/guides/fitbit-vs-garmin-uk/), [smartwatch deals](/guides/smartwatch-deals-uk/), [Fitbit Charge 6 deals](/guides/fitbit-charge-6-deals-uk/).",
+  "deals": [
+    {
+      "name": "Fitbit Air",
+      "retailer": "Amazon",
+      "price": 84.99,
+      "url": "https://www.amazon.co.uk/dp/B0GHSNQKXX",
+      "verdict": "Best seller",
+      "verdictLevel": "great",
+      "note": "Screenless band: steps, heart rate and sleep in the Fitbit app; sold by Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazfit Helio Strap",
+      "retailer": "Amazon",
+      "price": 99.9,
+      "url": "https://www.amazon.co.uk/dp/B0F8HJCB47",
+      "verdict": "No subscription",
+      "verdictLevel": "good",
+      "note": "Screenless strap; all data free in the Zepp app. Amazon price refreshed every morning."
+    },
+    {
+      "name": "WHOOP One, 12-month membership",
+      "retailer": "Amazon",
+      "price": 169,
+      "url": "https://www.amazon.co.uk/dp/B0DY2VVZWZ",
+      "verdict": "Recovery tracking",
+      "verdictLevel": "good",
+      "note": "Price includes a year's membership, which WHOOP needs to work. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Xiaomi Smart Band 10",
+      "retailer": "Amazon",
+      "price": 36.39,
+      "url": "https://www.amazon.co.uk/dp/B0DYF82545",
+      "verdict": "Cheapest, with a screen",
+      "verdictLevel": "good",
+      "note": "Shows the time and notifications; 21-day battery. Amazon price refreshed every morning."
+    }
+  ]
+}

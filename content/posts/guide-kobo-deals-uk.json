@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-17",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "slug": "kobo-deals-uk",
   "tags": [
     "deals"
@@ -16,7 +16,7 @@
     {
       "name": "Kobo Clara BW eReader",
       "retailer": "Amazon",
-      "price": 149,
+      "price": 134.1,
       "url": "https://www.amazon.co.uk/dp/B0CZXYV8GT",
       "verdict": "Cheapest today",
       "verdictLevel": "great",
@@ -43,7 +43,7 @@
     {
       "name": "Kobo Elipsa 2E eReader + Stylus 2",
       "retailer": "Amazon",
-      "price": 302.42,
+      "price": 304.01,
       "url": "https://www.amazon.co.uk/dp/B0C15G7J3V",
       "verdict": "Top-priced pick",
       "verdictLevel": "good",

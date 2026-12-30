@@ -1,0 +1,44 @@
+{
+  "type": "guide",
+  "generated": "model_pages",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "xbox-controller-deals-uk",
+  "tags": [
+    "deals"
+  ],
+  "title": "Xbox controller deals UK: today's cheapest prices",
+  "seoTitle": "Xbox controller Deals UK: Cheapest Price Today {{p:B0F2NC69KK}}",
+  "description": "Xbox controller deals in the UK: today's Amazon prices for 3 products, cheapest first, checked every morning.",
+  "intro": "**Short answer (checked {{checked}}): the cheapest Xbox controller product on Amazon UK today is the Xbox Wireless Controller at {{p:B0F2NC69KK}}. We compare 3 products below, from {{p:B0F2NC69KK}} to {{p:B07SR4R8K1}}, and re-check every price each morning.**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Xbox controller prices on Amazon UK today\n\n- **Xbox Wireless Controller:** {{p:B0F2NC69KK}} on Amazon. Our daily checks: {{range:B0F2NC69KK}}.\n- **Xbox Elite Bluetooth Wireless Controller Series 2:** {{p:B0B9GJLV2D}} on Amazon. Our daily checks: {{range:B0B9GJLV2D}}.\n- **Xbox Elite Wireless Controller Series 2:** {{p:B07SR4R8K1}} on Amazon. Our daily checks: {{range:B07SR4R8K1}}.\n\n### What's the cheapest Xbox controller in the UK today?\n\nOn Amazon UK it's the Xbox Wireless Controller at {{p:B0F2NC69KK}} (checked {{checked}}). Prices change daily; every card on this page refreshes each morning.\n\n### When are Xbox controller prices lowest?\n\nAmazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal.\n\n### Is it safe to buy Xbox controller on Amazon?\n\nBuy items sold or dispatched by Amazon for the easiest returns and warranty claims, and avoid unusually cheap listings from unknown sellers. We only list new products and skip refurbished and imported stock.\n\n### How do you check these prices?\n\nWe read each product's Amazon UK price every morning and only show prices dated today or yesterday. If a price looks out of line with the rest of the range, we leave it out.\n\nSee also: [gifts for gamers](/guides/gifts-for-gamers-uk/), [all product deals pages](/guides/product-deals-uk/).",
+  "deals": [
+    {
+      "name": "Xbox Wireless Controller",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0F2NC69KK",
+      "verdict": "Cheapest today",
+      "verdictLevel": "great",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Xbox Elite Bluetooth Wireless Controller Series 2",
+      "retailer": "Amazon",
+      "price": 111.19,
+      "url": "https://www.amazon.co.uk/dp/B0B9GJLV2D",
+      "verdict": "Also on Amazon",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    },
+    {
+      "name": "Xbox Elite Wireless Controller Series 2",
+      "retailer": "Amazon",
+      "price": 149.97,
+      "url": "https://www.amazon.co.uk/dp/B07SR4R8K1",
+      "verdict": "Top-priced pick",
+      "verdictLevel": "good",
+      "note": "Amazon price refreshed every morning."
+    }
+  ]
+}

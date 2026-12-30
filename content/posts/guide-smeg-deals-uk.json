@@ -2,7 +2,7 @@
   "type": "guide",
   "generated": "model_pages",
   "date": "2026-12-18",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "slug": "smeg-deals-uk",
   "tags": [
     "deals"
@@ -61,7 +61,7 @@
     {
       "name": "Smeg TSF01PGUK 2 Slice Toaster",
       "retailer": "Amazon",
-      "price": 127.96,
+      "price": 119,
       "url": "https://www.amazon.co.uk/dp/B00NSW6QG4",
       "verdict": "Also on Amazon",
       "verdictLevel": "good",
@@ -106,7 +106,7 @@
     {
       "name": "Smeg TSF03BLUK 4 Slice Toaster",
       "retailer": "Amazon",
-      "price": 168.99,
+      "price": 168,
       "url": "https://www.amazon.co.uk/dp/B07KSJSMLP",
       "verdict": "Top-priced pick",
       "verdictLevel": "good",
