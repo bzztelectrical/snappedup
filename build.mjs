@@ -1632,10 +1632,10 @@ ${posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${sit
 // /price/ page, and the script below turns those links into direct tagged Amazon links for anyone using a browser. A price page keeps its own Amazon link as it was.
 {
   const slugOf = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); let nL = 0, nF = 0;
-  const up = `<script>(function(){var l=document.querySelectorAll('a[data-amz]');for(var i=0;i<l.length;i++)l[i].href='https://www.amazon.co.uk/dp/'+l[i].getAttribute('data-amz')+'?tag=${site.amazonTag || "snappedup-21"}'})()</script>`;
+  const up = `<script>(function(){var l=document.querySelectorAll('a[data-amz]');for(var i=0;i<l.length;i++)if(/^[A-Z0-9]{10}$/.test(l[i].getAttribute('data-amz')))l[i].href='https://www.amazon.co.uk/dp/'+l[i].getAttribute('data-amz')+'?tag=${site.amazonTag || "snappedup-21"}'})()</script>`;
   const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) { if (e.name !== "src") walk(f); continue; } if (!e.name.endsWith(".html")) continue;
     const own = (path.relative(OUT, f).match(/^price[\\/].*-(b0[a-z0-9]{8})[\\/]/) || [])[1]?.toUpperCase(), h = fs.readFileSync(f, "utf8").replace(/"url":"@@PRICE:([A-Z0-9]{10})@@",?/g, (_, a) => (slugOf.get(a) ? `"url":"${site.url}/price/${slugOf.get(a)}/",` : "")); let n = 0;
-    let o = h.replace(/href="https:\/\/www\.amazon\.co\.uk\/dp\/([A-Z0-9]{10})\?tag=snappedup-21"/g, (m, a) => { const sl = slugOf.get(a); if (!sl || a === own) return m; n++; return `href="/price/${sl}/" data-amz="${a}"`; });
+    let o = h.replace(/(<a [^>]*?)href="https:\/\/www\.amazon\.co\.uk\/dp\/([A-Z0-9]{10})\?tag=snappedup-21"([^>]*>)/g, (m0, pre, a, post) => { const m = m0; if (/class="[^"]*(btn|sticky-amz)/.test(pre + post)) return m0; const sl = slugOf.get(a); if (!sl || a === own) return m; n++; return `${pre}href="/price/${sl}/" data-amz="${a}"${post}`; });
     if (n && o.includes("</body>")) o = o.replace("</body>", `${up}</body>`); else if (n) o = h; if (o === fs.readFileSync(f, "utf8")) continue; fs.writeFileSync(f, o); nL += n; nF++; } };
   walk(OUT); console.log(`product links now lead AI readers to our own pages: ${nL} links on ${nF} pages`);
 }
