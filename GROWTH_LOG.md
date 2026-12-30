@@ -1468,3 +1468,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
   - https://snappedupdeals.co.uk/guides/washing-machine-deals-uk/
   - https://snappedupdeals.co.uk/guides/xbox-controller-deals-uk/
 - **GOOGLE INDEXING (5):** washing-machine-deals-uk, henry-hoover-deals-uk, roborock-qrevo-deals-uk, fridge-freezer-deals-uk, stand-mixer-deals-uk.
+
+## 30 Dec 21:31 pulse
+- **BUSIEST UK GUIDE WAS WRONG:** ring-doorbell-black-friday-deals-2026 (6 UK views in 24h, top guide) still said "half price again … £79.99, down from £79.99". Rewritten: back at its usual price, was £39.99 mid-December, wait if you can; leads with the Ring Wired 2K £50, Tapo TD21 £44.99, eufy E340 £109.99.
+- **NEW CHECK: python3 tools/stale_claims.py after a build** lists guides claiming a cut that has ended. RUN IT IN EVERY REVIEW. Tonight it found one more (teenage boys gifts), fixed.
+- **Today's deals lists on 147 guides (120):** 27 of the evening run's new category pages now have the dated list with % off (washing machine, video doorbell, food processor, IPL, beard trimmer …). Minimum list length 4 (was 5).
+- **Plain English:** "the cheapest Washing machine product" and ranges with "(last seen …)" removed from the generated pages and from tools/model_pages.py.
+- **RIVALS:** checkeddeals was the ONLY link for "video doorbell deals uk"; ours is an hour old. Repeat on 1 Jan. Washing machines went to AO/Currys. ChatGPT quoted Amazon's £279 Hisense there: our page now leads its list with it.
+- Bing: 20 sent, 100 of 100 used. Evening pages still to send on 31 Dec: the rest of the 48 list above. Press inbox: nothing.

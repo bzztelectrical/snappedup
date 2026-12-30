@@ -375,7 +375,7 @@ for slug, name, inc, exc, see in F:
               "verdict": ("Cheapest today" if i == 0 else "Top-priced pick" if i == len(picks) - 1 else "Also on Amazon"),
               "verdictLevel": "great" if i == 0 else "good", "note": "Amazon price refreshed every morning."} for i, r in enumerate(picks)]
     short = (f"the cheapest {plain(name, slug)} we track on Amazon UK today is the {short_name(lo['title'])} at {P(lo['asin'])}. "
-             f"We compare {len(picks)} products below, from {P(lo['asin'])} to {P(hi['asin'])}, and re-check every price each morning.")
+             f"We compare {len(picks)} of them below and re-check every price each morning.")
     lines = "\n".join(f"- **{short_name(r['title'])}:** {P(r['asin'])} on Amazon. Our daily checks: {{{{range:{r['asin']}}}}}." for r in picks)
     faqs = [(f"What's the cheapest {name} in the UK today?", f"On Amazon UK it's the {short_name(lo['title'])} at {P(lo['asin'])} (checked {{{{checked}}}}). Prices change daily; every card on this page refreshes each morning."),
             (f"When are {name} prices lowest?", f"Amazon's biggest cuts usually land in Prime Day (July), Black Friday (late November), Boxing Day and the January sales. Each product's price page shows the lowest price we've tracked, so you can tell whether today's price is a genuine deal."),
