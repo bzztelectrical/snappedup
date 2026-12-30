@@ -968,7 +968,7 @@ function compareBox(p) {
 for (const p of posts) {
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/${SECTION[p.type] || "deals"}/">${p.type === "guide" ? "Buying guides" : p.type === "spotlight" ? "Spotlights" : "Daily deals"}</a></nav>
 <article class="post">
-  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? "Buying guide · Updated" : "Daily deals"} · <time datetime="${p.updated || p.date}">${fmtDate(p.updated || p.date)}</time>${p.type === "guide" ? ` · By <a href="/about/">Kyle, founder of Snapped Up</a>` : ""}</p>
+  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? ((p.pricesChecked || "") > (p.updated || p.date) ? "Buying guide · Prices checked" : "Buying guide · Updated") : "Daily deals"} · <time datetime="${p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date}">${fmtDate(p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date)}</time>${p.type === "guide" ? ` · By <a href="/about/">Kyle, founder of Snapped Up</a>` : ""}</p>
   <h1>${esc(p.title)}</h1>
   ${eventNotice(p)}
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}

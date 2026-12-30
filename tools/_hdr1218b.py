@@ -3,7 +3,8 @@
 # Prices: data/amz-prices.json dated 17 Dec + today's /api/amz (API below). Only Amazon, only fresh prices.
 # Rejected today: Galaxy Tab S11 (Renewed), Tab S10 FE (import), iPhone 17/17 Pro ("SIM Global"/Renewed), Pixel 10/10 Pro (implausible vs RRP),
 # Meta Quest 3 512GB £940 (reseller), Fire TV Stick 4K Max listing at £99.99 (old listing; newest gen used), Xbox query returned a stand.
-import json, re
+import json, re, datetime
+TODAY = datetime.date.today().isoformat()  # 30 Dec: was fixed at 18 Dec, so every later page said "Updated 18 December"
 D = json.load(open("data/amz-prices.json"))
 BY = {}
 for v in D.values():
@@ -21,7 +22,7 @@ def page(slug, title, seo, desc, short, picks, faqs, see, tags):
     ds = [{"name": n, "retailer": "Amazon", "price": price(a), "url": A(a), "verdict": v, "verdictLevel": l, "note": f"{note} {NOTE}"} for (n, a, v, l, note) in picks]
     buy = [f"**{v}:** {n} ({P(a)})." for (n, a, v, l, note) in picks]
     body = "## Which to buy\n\n" + "\n".join(f"- {b}" for b in buy) + "\n\n" + "\n\n".join(f"### {q}\n\n{a}" for q, a in faqs) + "\n\nSee also: " + ", ".join(f"[{t}](/guides/{s}/)" for t, s in see) + "."
-    p = {"type": "guide", "date": "2026-12-18", "updated": "2026-12-18", "slug": slug, "tags": list(tags), "title": title, "seoTitle": seo, "description": desc,
+    p = {"type": "guide", "date": TODAY, "updated": TODAY, "slug": slug, "tags": list(tags), "title": title, "seoTitle": seo, "description": desc,
          "intro": f"**Short answer (checked {{{{checked}}}}): {short}**\n\nAmazon prices on each card refresh every morning.", "body": body, "deals": ds}
     json.dump(p, open(f"content/posts/guide-{slug}.json", "w"), indent=2, ensure_ascii=False); NEW.append(slug)
 def deals(slug, model, lead, picks, short, faqs, rel):
