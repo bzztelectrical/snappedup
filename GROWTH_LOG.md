@@ -1397,3 +1397,11 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **WHY WE LOST running shoes and TVs:** for shoes ChatGPT went to shops' own sale pages with 36-40% off current models (Evo SL, Novablast 6, Pegasus 42); Amazon doesn't have those cuts today, so a hard one to win. For TVs it quoted Argos, Which? and checkeddeals; we lacked the £279 TCL 55V6D it led with (now queued).
 - ChatGPT-User's most read: / 74, /prices/ 49, amazon-boxing-day-sale 31, ipad-deals 30, ps5-stock 29, eufy C10 price page 26, brand/apple 26, brand/samsung 24, Sony Pulse Elite price page 24 (last priced 13 Dec: queued), brand/lenovo 24. Next: brand pages deserve a one-line "best deal today" with % off.
 - Bing: 8 sent, 67 of 100 used today. Press inbox: nothing.
+
+## 30 Dec 16:31 pulse
+- **Brand pages fixed (171 of 227):** they were among ChatGPT-User's most-read yet named no real deal. Now open with today's best cut (price, % off, Amazon's list/previous price) and a table of up to 6. Dear items from outside sellers with big "cuts" are left out (Galaxy S26 Ultra from a reseller). Judge 2 Jan.
+- **Hidden hole fixed:** the "today's deals" lists only counted products tracked by ASIN, so anything found by search was missing (TCL 55V6D, Clifton, Novablast, protein, pans). Now included, on 118 guides (106).
+- **Built:** steam iron, knife set, pan, protein deals pages. Electric guitar has 5 products, juicer 4, women's boots 2: still short.
+- **CORRECTION, mirror 64.2K:** the word "mirror" is almost certainly mostly people looking for the newspaper, so that size is not demand for mirrors. RULE: before trusting a one-word size, ask what else the word means, and size "<product> deals" or a two-word form.
+- **PATTERN in today's 10 rival searches (one run each):** we were linked for blender and robot vacuum; for running shoes, perfume, mirrors, smart TVs, laptops ChatGPT mostly sent people to shops' own sale pages. Working idea, not proven: we do best in home/kitchen electricals with many brands on Amazon, and worst in fashion, fragrance and decor. NEXT BUILDS: electricals and kitchen first; no more fashion/decor pages until one of today's wins a link.
+- Bing 13 sent, 80 of 100 used. Press inbox: nothing.
