@@ -96,3 +96,9 @@ Body (sign "Kyle, founder of Snapped Up", remove Gmail signature): We tracked th
 - NOT sent to the 3 new desks: Express site lists only complaints/letters addresses; The Sun lists only a paid tip line (exclusive@the-sun.co.uk), not a money desk; Standard contact page not found.
 - Not pitched yet: the 1,750-product check (/boxing-day-price-check-2026/: 3% really cheaper than their December low). It is the stronger data set; BOOKED for Wed 30 Dec 09:10 to the same 7 desks (owner 27 Dec: no approval needed).
 - Replies: answer the same day with facts from our data, then tell the owner. One follow-up at most.
+
+### 30 Dec 09:10: 1,750-product pitch HELD, nothing sent
+- Why: (1) the same 7 desks were pitched on 27 Dec, and our limit is about one pitch a week per desk; no replies or bounces in hello@ so far. (2) Amazon Resale (used) prices sat in our December history until this morning, and the seller is only recorded since 29 Dec, so "lowest December price" wasn't solid enough to quote.
+- Fixed on the page: December low = lowest price seen on at least TWO days; sold-out products left out (V8 Cyclone at £207 was still listed). 30 Dec: 1,669 products, 6% at least 3% cheaper than that low, 53% within 3%, 41% dearer. The finding holds.
+- **CORRECTION OWED:** the 27 Dec email quoted AirPods 4 with ANC at £95.25 as a real drop. It lasted one morning and was probably a used-item price (not provable: no seller recorded then). The study page shows the current price. Say so plainly in the next email.
+- NEXT: Mon 4 Jan 09:10, reframed for the January sales, figures re-run that morning, examples only where `sl` is not Resale and the price has held for 2+ days.
