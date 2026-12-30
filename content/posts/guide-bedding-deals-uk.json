@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "bedding-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Bedding deals UK: today's best prices compared",
+  "seoTitle": "Bedding Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Bedding deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Amazon Basics double duvet set is {{p:B0DQWGC665}} and the Brentfords teddy fleece double set is {{p:B08KJHDNQ5}}. For something smarter, Bedsure's white seersucker double set is {{p:B0FSZZZRZ4}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for cold nights:** Brentfords teddy fleece duvet set, double ({{p:B08KJHDNQ5}}).\n- **Best plain set:** Amazon Basics microfibre duvet set, double ({{p:B0DQWGC665}}).\n- **Best looking set:** Bedsure seersucker duvet cover set, double ({{p:B0FSZZZRZ4}}).\n- **Best other teddy set:** Sleepdown teddy fleece duvet cover set ({{p:B07WBTFZTY}}).\n- **Best for kids:** Bedlam glow-in-the-dark dinosaur duvet cover, double ({{p:B07X275YML}}).\n\n### Does a duvet set include the duvet?\n\nAlmost never. It's the cover and pillowcases, so buy the duvet separately.\n\n### What size duvet cover do I need?\n\nA UK double is 200 x 200cm, a king is 225 x 220cm and a single is 135 x 200cm. Sizes from other countries differ, so check the centimetres.\n\n### Is teddy fleece too hot?\n\nIt suits cold rooms and winter. If you get hot at night, cotton is a better choice.\n\nSee also: [Best bedding sets](/guides/best-bedding-uk/), [Duvet deals](/guides/duvet-deals-uk/), [Best pillows](/guides/best-pillow-uk/), [Mattress deals](/guides/mattress-deals-uk/).",
+  "deals": [
+    {
+      "name": "Brentfords teddy fleece duvet set, double",
+      "retailer": "Amazon",
+      "price": 12.98,
+      "url": "https://www.amazon.co.uk/dp/B08KJHDNQ5",
+      "verdict": "Best for cold nights",
+      "verdictLevel": "great",
+      "note": "Soft fleece in charcoal and silver. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Amazon Basics microfibre duvet set, double",
+      "retailer": "Amazon",
+      "price": 14.29,
+      "url": "https://www.amazon.co.uk/dp/B0DQWGC665",
+      "verdict": "Best plain set",
+      "verdictLevel": "great",
+      "note": "A duvet cover with a zip and two pillowcases. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bedsure seersucker duvet cover set, double",
+      "retailer": "Amazon",
+      "price": 22.99,
+      "url": "https://www.amazon.co.uk/dp/B0FSZZZRZ4",
+      "verdict": "Best looking set",
+      "verdictLevel": "great",
+      "note": "White, 200 x 200cm, polyester. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sleepdown teddy fleece duvet cover set",
+      "retailer": "Amazon",
+      "price": 15.75,
+      "url": "https://www.amazon.co.uk/dp/B07WBTFZTY",
+      "verdict": "Best other teddy set",
+      "verdictLevel": "great",
+      "note": "Check the size and colour before you buy. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bedlam glow-in-the-dark dinosaur duvet cover, double",
+      "retailer": "Amazon",
+      "price": 9.6,
+      "url": "https://www.amazon.co.uk/dp/B07X275YML",
+      "verdict": "Best for kids",
+      "verdictLevel": "great",
+      "note": "Reversible. Amazon price refreshed every morning."
+    }
+  ]
+}

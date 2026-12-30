@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "jeans-deals-uk",
+  "tags": [
+    "fashion"
+  ],
+  "title": "Jeans deals UK: today's best prices compared",
+  "seoTitle": "Jeans Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Jeans deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): men's Lee Extreme Motion straight jeans are {{p:B07J9Y8STC}} and Wrangler Texas are {{p:B000Y3WYFC}}. Levi's men's 501s are {{p:B001QOJ1MM}} and women's Levi's 724s are {{p:B07SCR6G4G}}, both in the size we check**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for comfort:** Lee Extreme Motion straight, men's ({{p:B07J9Y8STC}}).\n- **Best classic fit:** Wrangler Texas straight, men's ({{p:B000Y3WYFC}}).\n- **Best known:** Levi's 501 Original, men's ({{p:B001QOJ1MM}}).\n- **Best slim fit:** Levi's 511 Slim, men's ({{p:B00VGIPLFO}}).\n- **Best women's pair here:** Levi's 724 high rise straight, women's ({{p:B07SCR6G4G}}).\n\n### Why does the price change with my size?\n\nAmazon prices every size and colour on its own. Choose your size first, then look through the colours.\n\n### Are jeans on Amazon genuine?\n\nLook under the price for the seller. Buying from Amazon itself, the brand or a known denim shop is the safest.\n\n### Can I send jeans back if they don't fit?\n\nUsually, yes. Check for free returns on the listing before you order, and keep the labels on.\n\nSee also: [Best jeans](/guides/best-jeans-uk/), [Men's jacket deals](/guides/mens-jacket-deals-uk/), [Slippers](/guides/best-slippers-uk/).",
+  "deals": [
+    {
+      "name": "Lee Extreme Motion straight, men's",
+      "retailer": "Amazon",
+      "price": 40.43,
+      "url": "https://www.amazon.co.uk/dp/B07J9Y8STC",
+      "verdict": "Best for comfort",
+      "verdictLevel": "great",
+      "note": "Stretchy denim. Sold by Jean Scene on Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Wrangler Texas straight, men's",
+      "retailer": "Amazon",
+      "price": 47.49,
+      "url": "https://www.amazon.co.uk/dp/B000Y3WYFC",
+      "verdict": "Best classic fit",
+      "verdictLevel": "great",
+      "note": "Sits at the waist. Sold by Jean Scene on Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Levi's 501 Original, men's",
+      "retailer": "Amazon",
+      "price": 48.58,
+      "url": "https://www.amazon.co.uk/dp/B001QOJ1MM",
+      "verdict": "Best known",
+      "verdictLevel": "good",
+      "note": "Button fly. This is the price of the 36W 32L stonewash. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Levi's 511 Slim, men's",
+      "retailer": "Amazon",
+      "price": 60,
+      "url": "https://www.amazon.co.uk/dp/B00VGIPLFO",
+      "verdict": "Best slim fit",
+      "verdictLevel": "good",
+      "note": "With stretch. This is the price of the 32W 32L. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Levi's 724 high rise straight, women's",
+      "retailer": "Amazon",
+      "price": 51.06,
+      "url": "https://www.amazon.co.uk/dp/B07SCR6G4G",
+      "verdict": "Best women's pair here",
+      "verdictLevel": "good",
+      "note": "This is the price of the 29W 30L. Amazon price refreshed every morning."
+    }
+  ]
+}

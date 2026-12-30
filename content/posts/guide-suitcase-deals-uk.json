@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "suitcase-deals-uk",
+  "tags": [
+    "travel"
+  ],
+  "title": "Suitcase deals UK: today's best prices compared",
+  "seoTitle": "Suitcase Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Suitcase deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Antler Logo cabin case is {{p:B0DKXZ1FDJ}} and the large Antler Logo 2.0 is {{p:B0HSYMXMY6}}. The cheapest cabin case here is the Cabin Max 55 x 40 x 20cm at {{p:B09GBKRG34}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best cabin case:** Antler Logo cabin suitcase, 55 x 40 x 20cm ({{p:B0DKXZ1FDJ}}).\n- **Best for two weeks away:** Antler Logo 2.0 large suitcase ({{p:B0HSYMXMY6}}).\n- **Best cheap cabin case:** Cabin Max suitcase, 55 x 40 x 20cm ({{p:B09GBKRG34}}).\n- **Best expanding cabin case:** American Tourister Soundbox cabin, 55cm ({{p:B06XSSJQDB}}).\n- **Best tough large case:** Samsonite S'Cure, 75cm ({{p:B007WQJSGM}}).\n- **Best for children:** Trunki ride-on kids' suitcase ({{p:B0GY5421CC}}).\n\n### Will a 55 x 40 x 20cm case fit on any airline?\n\nNo. Many airlines allow it, but some only with priority boarding or a dearer ticket. Check your airline's own page before you fly, and measure with the wheels on.\n\n### Hard or soft suitcase?\n\nHard shells protect what's inside and wipe clean. Soft ones usually have outside pockets and squash into a car boot more easily.\n\n### When are suitcases cheapest?\n\nBlack Friday, January and Prime Day. Colours are priced separately, so check them all.\n\nSee also: [Best suitcases](/guides/best-suitcase-uk/), [Best travel mug](/guides/best-travel-mug-uk/).",
+  "deals": [
+    {
+      "name": "Antler Logo cabin suitcase, 55 x 40 x 20cm",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0DKXZ1FDJ",
+      "verdict": "Best cabin case",
+      "verdictLevel": "great",
+      "note": "Hard shell, 2.75kg, with a TSA lock as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Antler Logo 2.0 large suitcase",
+      "retailer": "Amazon",
+      "price": 138,
+      "url": "https://www.amazon.co.uk/dp/B0HSYMXMY6",
+      "verdict": "Best for two weeks away",
+      "verdictLevel": "great",
+      "note": "Hard shell, and it expands. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Cabin Max suitcase, 55 x 40 x 20cm",
+      "retailer": "Amazon",
+      "price": 54.95,
+      "url": "https://www.amazon.co.uk/dp/B09GBKRG34",
+      "verdict": "Best cheap cabin case",
+      "verdictLevel": "great",
+      "note": "Made for airlines with a 55 x 40 x 20cm limit. Amazon price refreshed every morning."
+    },
+    {
+      "name": "American Tourister Soundbox cabin, 55cm",
+      "retailer": "Amazon",
+      "price": 114.98,
+      "url": "https://www.amazon.co.uk/dp/B06XSSJQDB",
+      "verdict": "Best expanding cabin case",
+      "verdictLevel": "good",
+      "note": "Goes from 35.5 to 41 litres as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsonite S'Cure, 75cm",
+      "retailer": "Amazon",
+      "price": 139.85,
+      "url": "https://www.amazon.co.uk/dp/B007WQJSGM",
+      "verdict": "Best tough large case",
+      "verdictLevel": "good",
+      "note": "102 litres and 4.6kg, so it's heavier than most. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Trunki ride-on kids' suitcase",
+      "retailer": "Amazon",
+      "price": 49.98,
+      "url": "https://www.amazon.co.uk/dp/B0GY5421CC",
+      "verdict": "Best for children",
+      "verdictLevel": "great",
+      "note": "17.6 litres, and they can sit on it. Amazon price refreshed every morning."
+    }
+  ]
+}
