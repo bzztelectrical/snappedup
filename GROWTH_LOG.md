@@ -1476,3 +1476,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Plain English:** "the cheapest Washing machine product" and ranges with "(last seen …)" removed from the generated pages and from tools/model_pages.py.
 - **RIVALS:** checkeddeals was the ONLY link for "video doorbell deals uk"; ours is an hour old. Repeat on 1 Jan. Washing machines went to AO/Currys. ChatGPT quoted Amazon's £279 Hisense there: our page now leads its list with it.
 - Bing: 20 sent, 100 of 100 used. Evening pages still to send on 31 Dec: the rest of the 48 list above. Press inbox: nothing.
+- **GOOGLE REQUESTS 30 Dec 23:03-23:09, all five accepted:** garmin-venu-4, sonos-era-100, bissell-little-green, delonghi-dedica, lawn-mower-deals (all not on Google before). Next five after 23:10 on 31 Dec: washing-machine, henry-hoover, roborock-qrevo, fridge-freezer, stand-mixer-deals. (The first click on Request indexing can miss: check for "Indexing requested" each time.)
