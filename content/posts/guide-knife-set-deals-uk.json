@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "knife-set-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Knife set deals UK: today's best prices compared",
+  "seoTitle": "Knife set Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Knife set deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Victorinox Swiss Classic 5-piece set is {{p:B07PFW7NWS}} and the Ninja StaySharp 6-piece block is {{p:B09WYZ4CNS}}. The cheapest known brand here is Stellar's block with 5 knives at {{p:B079SR9YLQ}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most cooks:** Victorinox Swiss Classic, 5 pieces ({{p:B07PFW7NWS}}).\n- **Best with a sharpener:** Ninja Foodi StaySharp block, 6 pieces ({{p:B09WYZ4CNS}}).\n- **Best cheap block:** Stellar beechwood block with 5 knives ({{p:B079SR9YLQ}}).\n- **Best big set:** Ninja Foodi StaySharp block, 14 pieces ({{p:B0DB6CNH2M}}).\n- **Best classic block:** HENCKELS Accent block, 7 pieces ({{p:B0FY6PSSWT}}).\n\n### How many knives do I need?\n\nThree do most jobs: a chef's knife, a small paring knife and a bread knife. Big sets add steak knives and ones you may never use.\n\n### Can kitchen knives go in the dishwasher?\n\nWash them by hand if you can. Dishwashers dull the edge, even when the listing says they're safe.\n\n### Is there an age limit for buying knives?\n\nYes. It's illegal to sell most knives to anyone under 18 ([GOV.UK](https://www.gov.uk/buying-carrying-knives)), so expect an age check at the door.\n\nSee also: [Best knife sets](/guides/best-knife-set-uk/), [Pan deals](/guides/pan-deals-uk/), [Ninja deals](/guides/ninja-deals-uk/).",
+  "deals": [
+    {
+      "name": "Victorinox Swiss Classic, 5 pieces",
+      "retailer": "Amazon",
+      "price": 69.59,
+      "url": "https://www.amazon.co.uk/dp/B07PFW7NWS",
+      "verdict": "Best for most cooks",
+      "verdictLevel": "great",
+      "note": "Includes a chef's knife and a bread knife. No block. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Foodi StaySharp block, 6 pieces",
+      "retailer": "Amazon",
+      "price": 129.99,
+      "url": "https://www.amazon.co.uk/dp/B09WYZ4CNS",
+      "verdict": "Best with a sharpener",
+      "verdictLevel": "great",
+      "note": "The sharpener is built into the block. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Stellar beechwood block with 5 knives",
+      "retailer": "Amazon",
+      "price": 50,
+      "url": "https://www.amazon.co.uk/dp/B079SR9YLQ",
+      "verdict": "Best cheap block",
+      "verdictLevel": "great",
+      "note": "Stainless steel knives in a wooden block. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Foodi StaySharp block, 14 pieces",
+      "retailer": "Amazon",
+      "price": 204.99,
+      "url": "https://www.amazon.co.uk/dp/B0DB6CNH2M",
+      "verdict": "Best big set",
+      "verdictLevel": "good",
+      "note": "Built-in sharpener, forged German steel as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "HENCKELS Accent block, 7 pieces",
+      "retailer": "Amazon",
+      "price": 169,
+      "url": "https://www.amazon.co.uk/dp/B0FY6PSSWT",
+      "verdict": "Best classic block",
+      "verdictLevel": "good",
+      "note": "Comes with kitchen scissors. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# 30 Dec 16:31 pulse: irons, knife sets, pans, protein (home, kitchen, health).
+exec(open("tools/_hdr1218b.py").read())
+import os
+g,o="great","good"
+def cat(slug,name,short,picks,faqs,see,tags=("home",)):
+    page(slug,f"{name} deals UK: today's best prices compared",f"{name} Deals UK Today: Prices Compared (Checked {{{{checked}}}})",f"{name} deals on Amazon UK today, compared by price and % off.",short,picks,faqs,see,tags)
+cat("steam-iron-deals-uk","Steam iron",f"the Philips Azur 7000 is {P('B0BS745W9C')} and the Russell Hobbs Power Steam Ultra is {P('B00K8S8OXO')}. For big piles, the Russell Hobbs steam generator is {P('B099X5J9PP')}, and the Tower cordless iron is {P('B07B12SYMM')}",
+[("Philips Azur 7000 steam iron, 2800W","B0BS745W9C","Best for most people",g,"250g steam boost as listed."),("Russell Hobbs Power Steam Ultra, 3100W","B00K8S8OXO","Best value powerful iron",g,"210g steam shot and a big 350ml tank."),("Russell Hobbs steam generator, 1.3 litre","B099X5J9PP","Best for big piles",g,"A separate tank, so you refill less often."),("Tower CeraGlide cordless, 2400W","B07B12SYMM","Best cordless",g,"Works with or without the cord."),("Morphy Richards TurboGlide","B0886MWD3H","Best other everyday iron",o,"Ceramic soleplate and a 150g boost."),("Tefal ProExpress Protect, 7.5 bar","B0BLP9X6L5","Best premium steam generator",o,"The most powerful here, and it takes up the most room.")],
+[("Steam iron or steam generator?","A steam iron is enough for a few shirts a week. A steam generator costs more and takes up space, but gets through a family's ironing faster."),("Do I need descaled water?","Most irons take tap water. In a hard-water area, descale it as often as the manual says, or it can leave marks."),("Are cordless irons any good?","For quick jobs, yes. They cool as you use them, so you put them back on the base to reheat.")],
+[("Best irons","best-iron-uk"),("Heated clothes airer deals","heated-clothes-airer-deals-uk"),("Kettle deals","kettle-deals-uk")],("home",))
+cat("knife-set-deals-uk","Knife set",f"the Victorinox Swiss Classic 5-piece set is {P('B07PFW7NWS')} and the Ninja StaySharp 6-piece block is {P('B09WYZ4CNS')}. The cheapest known brand here is Stellar's block with 5 knives at {P('B079SR9YLQ')}",
+[("Victorinox Swiss Classic, 5 pieces","B07PFW7NWS","Best for most cooks",g,"Includes a chef's knife and a bread knife. No block."),("Ninja Foodi StaySharp block, 6 pieces","B09WYZ4CNS","Best with a sharpener",g,"The sharpener is built into the block."),("Stellar beechwood block with 5 knives","B079SR9YLQ","Best cheap block",g,"Stainless steel knives in a wooden block."),("Ninja Foodi StaySharp block, 14 pieces","B0DB6CNH2M","Best big set",o,"Built-in sharpener, forged German steel as listed."),("HENCKELS Accent block, 7 pieces","B0FY6PSSWT","Best classic block",o,"Comes with kitchen scissors.")],
+[("How many knives do I need?","Three do most jobs: a chef's knife, a small paring knife and a bread knife. Big sets add steak knives and ones you may never use."),("Can kitchen knives go in the dishwasher?","Wash them by hand if you can. Dishwashers dull the edge, even when the listing says they're safe."),("Is there an age limit for buying knives?","Yes. In the UK it's illegal to sell most knives to under-18s ([GOV.UK](https://www.gov.uk/buying-carrying-knives)), so expect an age check at the door.")],
+[("Best knife sets","best-knife-set-uk"),("Pan deals","pan-deals-uk"),("Ninja deals","ninja-deals-uk")],("home",))
+cat("pan-deals-uk","Pan",f"the Tefal Stone 28cm frying pan is {P('B0CGB12Q8H')} and Tower's 3-piece saucepan set is {P('B00NSKW4OO')}. The Lodge cast iron skillet is {P('B0754224V7')}",
+[("Tefal Stone frying pan, 28cm","B0CGB12Q8H","Best everyday frying pan",g,"Works on induction hobs."),("Tower Cerasure saucepan set, 3 pieces","B00NSKW4OO","Best saucepan set",g,"Non-stick, and listed for all hobs."),("GreenPan SmartShape, 28cm","B08BFYVNHX","Best ceramic pan",g,"No rivets inside, so it's easy to wipe."),("Lodge cast iron skillet, 26cm","B0754224V7","Best for steaks",g,"Heavy, and lasts for decades if you keep it oiled."),("Tefal Jamie Oliver pan set, 20 and 28cm","B08GHD3JWQ","Best stainless steel pair",o,"Non-stick inside."),("Our Place Always Pan 2.0","B0C6SPHV19","Best do-it-all pan",o,"Comes with a lid and a spatula."),("Ninja ZEROSTICK Ceramic Pro, 3 pieces","B0F3JFWYQP","Best premium set",o,"Green finish.")],
+[("Will it work on my induction hob?","Look for the word induction on the listing, or hold a magnet to the base. If it sticks, the pan will work."),("Ceramic or normal non-stick?","Ceramic copes with higher heat, but tends to lose its slip sooner. Normal non-stick lasts longer if you keep the heat at medium."),("Why has my pan stopped being non-stick?","High heat, metal utensils and the dishwasher are the usual causes. Use medium heat and wash it by hand.")],
+[("Best frying pans","best-frying-pan-uk"),("Tefal pan deals","tefal-pans-deals-uk"),("Knife set deals","knife-set-deals-uk")],("home",))
+cat("protein-deals-uk","Protein powder and bar",f"Optimum Nutrition Gold Standard whey, 900g, is {P('B000GISTZ4')} and the 2.26kg tub is {P('B000QSNYGI')}. Myprotein Impact Whey, 30 servings, is {P('B0GRHP47MF')}, and 12 Grenade OREO bars are {P('B0BS49D1G5')}",
+[("Optimum Nutrition Gold Standard whey, 900g","B000GISTZ4","Best known powder",g,"24g of protein a serving as listed."),("Optimum Nutrition Gold Standard whey, 2.26kg","B000QSNYGI","Best big tub",g,"Double Rich Chocolate. Cheaper per kilo than the 900g tub."),("Myprotein Impact Whey, 30 servings","B0GRHP47MF","Best simple whey",g,"Up to 23g of protein a serving as listed."),("Myprotein Clear Whey, 20 servings","B0CK5TJD95","Best if you don't like milky shakes",o,"Vimto flavour, more like squash."),("Grenade OREO protein bars, 12","B0BS49D1G5","Best bars",g,"Over 21g of protein a bar as listed."),("Huel Black Edition powder, 17 meals","B0CTXB1TPJ","Best vegan option",o,"A meal replacement with 40g of protein a serving as listed.")],
+[("Do I need protein powder?","Most people get enough from food. Powder is just a handy way to get more if you train a lot. The [NHS](https://www.nhs.uk/live-well/eat-well/) has advice on a balanced diet."),("How do I compare protein prices?","Work out the cost per serving, and check how much protein is in each one. A bigger tub isn't always cheaper."),("Is whey suitable for vegans?","No, whey comes from milk. Look for pea, soy or rice protein.")],
+[("Best protein powder","best-protein-powder-uk"),("Vitamin deals","vitamin-deals-uk"),("Blender deals","blender-deals-uk")],("health",))
+# links: reverse of each page's own see-also list
+n=0
+for s in NEW:
+    q=json.load(open(f"content/posts/guide-{s}.json")); t=q["title"].split(":")[0]
+    for h in list(dict.fromkeys(re.findall(r"/guides/([a-z0-9-]+)/",q["body"].split("See also:")[-1])))+["product-deals-uk"]:
+        f=f"content/posts/guide-{h}.json"
+        if not os.path.exists(f): continue
+        raw=open(f).read(); p=json.loads(raw); b=p.get("body","")
+        if f"/guides/{s}/" in b: continue
+        if h=="product-deals-uk": b=b.replace("## Everyday best buys\n\n",f"## Everyday best buys\n\n- [{t}](/guides/{s}/)\n",1)
+        else:
+            m=list(re.finditer(r"See also: (.*)$",b,re.M))
+            if m: x=m[-1]; b=b[:x.start(1)]+x.group(1).rstrip().rstrip(".")+f", [{t}](/guides/{s}/)."+b[x.end(1):]
+            else: b=b.rstrip()+f"\n\nSee also: [{t}](/guides/{s}/)."
+        p["body"]=b; open(f,"w").write(json.dumps(p,indent=2,ensure_ascii=False)+("\n" if raw.endswith("\n") else "")); n+=1
+print(len(NEW),"pages; links",n)

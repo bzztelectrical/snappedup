@@ -1,0 +1,79 @@
+{
+  "type": "guide",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "pan-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Pan deals UK: today's best prices compared",
+  "seoTitle": "Pan Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Pan deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Tefal Stone 28cm frying pan is {{p:B0CGB12Q8H}} and Tower's 3-piece saucepan set is {{p:B00NSKW4OO}}. The Lodge cast iron skillet is {{p:B0754224V7}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best everyday frying pan:** Tefal Stone frying pan, 28cm ({{p:B0CGB12Q8H}}).\n- **Best saucepan set:** Tower Cerasure saucepan set, 3 pieces ({{p:B00NSKW4OO}}).\n- **Best ceramic pan:** GreenPan SmartShape, 28cm ({{p:B08BFYVNHX}}).\n- **Best for steaks:** Lodge cast iron skillet, 26cm ({{p:B0754224V7}}).\n- **Best stainless steel pair:** Tefal Jamie Oliver pan set, 20 and 28cm ({{p:B08GHD3JWQ}}).\n- **Best do-it-all pan:** Our Place Always Pan 2.0 ({{p:B0C6SPHV19}}).\n- **Best premium set:** Ninja ZEROSTICK Ceramic Pro, 3 pieces ({{p:B0F3JFWYQP}}).\n\n### Will it work on my induction hob?\n\nLook for the word induction on the listing, or hold a magnet to the base. If it sticks, the pan will work.\n\n### Ceramic or normal non-stick?\n\nCeramic copes with higher heat, but tends to lose its slip sooner. Normal non-stick lasts longer if you keep the heat at medium.\n\n### Why has my pan stopped being non-stick?\n\nHigh heat, metal utensils and the dishwasher are the usual causes. Use medium heat and wash it by hand.\n\nSee also: [Best frying pans](/guides/best-frying-pan-uk/), [Tefal pan deals](/guides/tefal-pans-deals-uk/), [Knife set deals](/guides/knife-set-deals-uk/).",
+  "deals": [
+    {
+      "name": "Tefal Stone frying pan, 28cm",
+      "retailer": "Amazon",
+      "price": 29,
+      "url": "https://www.amazon.co.uk/dp/B0CGB12Q8H",
+      "verdict": "Best everyday frying pan",
+      "verdictLevel": "great",
+      "note": "Works on induction hobs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tower Cerasure saucepan set, 3 pieces",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B00NSKW4OO",
+      "verdict": "Best saucepan set",
+      "verdictLevel": "great",
+      "note": "Non-stick, and listed for all hobs. Amazon price refreshed every morning."
+    },
+    {
+      "name": "GreenPan SmartShape, 28cm",
+      "retailer": "Amazon",
+      "price": 47.9,
+      "url": "https://www.amazon.co.uk/dp/B08BFYVNHX",
+      "verdict": "Best ceramic pan",
+      "verdictLevel": "great",
+      "note": "No rivets inside, so it's easy to wipe. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Lodge cast iron skillet, 26cm",
+      "retailer": "Amazon",
+      "price": 58.32,
+      "url": "https://www.amazon.co.uk/dp/B0754224V7",
+      "verdict": "Best for steaks",
+      "verdictLevel": "great",
+      "note": "Heavy, and lasts for decades if you keep it oiled. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tefal Jamie Oliver pan set, 20 and 28cm",
+      "retailer": "Amazon",
+      "price": 72,
+      "url": "https://www.amazon.co.uk/dp/B08GHD3JWQ",
+      "verdict": "Best stainless steel pair",
+      "verdictLevel": "good",
+      "note": "Non-stick inside. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Our Place Always Pan 2.0",
+      "retailer": "Amazon",
+      "price": 79,
+      "url": "https://www.amazon.co.uk/dp/B0C6SPHV19",
+      "verdict": "Best do-it-all pan",
+      "verdictLevel": "good",
+      "note": "Comes with a lid and a spatula. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja ZEROSTICK Ceramic Pro, 3 pieces",
+      "retailer": "Amazon",
+      "price": 174.99,
+      "url": "https://www.amazon.co.uk/dp/B0F3JFWYQP",
+      "verdict": "Best premium set",
+      "verdictLevel": "good",
+      "note": "Green finish. Amazon price refreshed every morning."
+    }
+  ]
+}

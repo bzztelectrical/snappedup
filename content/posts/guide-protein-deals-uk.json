@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "slug": "protein-deals-uk",
+  "tags": [
+    "health"
+  ],
+  "title": "Protein powder and bar deals UK: today's best prices compared",
+  "seoTitle": "Protein powder and bar Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Protein powder and bar deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): Optimum Nutrition Gold Standard whey, 900g, is {{p:B000GISTZ4}} and the 2.26kg tub is {{p:B000QSNYGI}}. Myprotein Impact Whey, 30 servings, is {{p:B0GRHP47MF}}, and 12 Grenade OREO bars are {{p:B0BS49D1G5}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best known powder:** Optimum Nutrition Gold Standard whey, 900g ({{p:B000GISTZ4}}).\n- **Best big tub:** Optimum Nutrition Gold Standard whey, 2.26kg ({{p:B000QSNYGI}}).\n- **Best simple whey:** Myprotein Impact Whey, 30 servings ({{p:B0GRHP47MF}}).\n- **Best if you don't like milky shakes:** Myprotein Clear Whey, 20 servings ({{p:B0CK5TJD95}}).\n- **Best bars:** Grenade OREO protein bars, 12 ({{p:B0BS49D1G5}}).\n- **Best vegan option:** Huel Black Edition powder, 17 meals ({{p:B0CTXB1TPJ}}).\n\n### Do I need protein powder?\n\nMost people get enough from food. Powder is just a handy way to get more if you train a lot. The [NHS](https://www.nhs.uk/live-well/eat-well/) has advice on a balanced diet.\n\n### How do I compare protein prices?\n\nWork out the cost per serving, and check how much protein is in each one. A bigger tub isn't always cheaper.\n\n### Is whey suitable for vegans?\n\nNo, whey comes from milk. Look for pea, soy or rice protein.\n\nSee also: [Best protein powder](/guides/best-protein-powder-uk/), [Vitamin deals](/guides/vitamin-deals-uk/), [Blender deals](/guides/blender-deals-uk/).",
+  "deals": [
+    {
+      "name": "Optimum Nutrition Gold Standard whey, 900g",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B000GISTZ4",
+      "verdict": "Best known powder",
+      "verdictLevel": "great",
+      "note": "24g of protein a serving as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Optimum Nutrition Gold Standard whey, 2.26kg",
+      "retailer": "Amazon",
+      "price": 78.19,
+      "url": "https://www.amazon.co.uk/dp/B000QSNYGI",
+      "verdict": "Best big tub",
+      "verdictLevel": "great",
+      "note": "Double Rich Chocolate. A better size if you train most days. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Myprotein Impact Whey, 30 servings",
+      "retailer": "Amazon",
+      "price": 34.47,
+      "url": "https://www.amazon.co.uk/dp/B0GRHP47MF",
+      "verdict": "Best simple whey",
+      "verdictLevel": "great",
+      "note": "Up to 23g of protein a serving as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Myprotein Clear Whey, 20 servings",
+      "retailer": "Amazon",
+      "price": 29.24,
+      "url": "https://www.amazon.co.uk/dp/B0CK5TJD95",
+      "verdict": "Best if you don't like milky shakes",
+      "verdictLevel": "good",
+      "note": "Vimto flavour, more like squash. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Grenade OREO protein bars, 12",
+      "retailer": "Amazon",
+      "price": 18.7,
+      "url": "https://www.amazon.co.uk/dp/B0BS49D1G5",
+      "verdict": "Best bars",
+      "verdictLevel": "great",
+      "note": "Over 21g of protein a bar as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Huel Black Edition powder, 17 meals",
+      "retailer": "Amazon",
+      "price": 35.6,
+      "url": "https://www.amazon.co.uk/dp/B0CTXB1TPJ",
+      "verdict": "Best vegan option",
+      "verdictLevel": "good",
+      "note": "A meal replacement with 40g of protein a serving as listed. Amazon price refreshed every morning."
+    }
+  ]
+}
