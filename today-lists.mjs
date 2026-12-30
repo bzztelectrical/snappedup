@@ -62,7 +62,14 @@ export const TODAY = [
   ["blender", "blender|nutribullet|smoothie maker", "\\bcups?\\b|blade|toy|bottle", 20, ["blender-deals-uk"]],
   ["Wi-Fi router", "\\brouter\\b|mesh wi-?fi|\\bdeco\\b", "chair|wood|extender|router bit|palm", 30, ["wifi-router-deals-uk", "best-wifi-router-uk"]],
   ["cordless drill", "\\bdrill\\b|combi drill|impact driver", "drill bit|bit set|toy|kids|sds|drill press", 35, ["cordless-drill-deals-uk", "best-cordless-drill-uk"]],
-].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router/.test(label) ? (/drill|router/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
+  ["skincare", "moisturi[sz]er|moisturi[sz]ing factors|face cream|hydro boost|\\bserum\\b|mucin|cleanser", "hair|hand cream|foot|body mist|device", 5, ["skincare-deals-uk", "best-moisturiser-uk"]],
+  ["shampoo", "shampoo", "dog|carpet|\\bpet\\b|dry shampoo|upholstery", 4, ["shampoo-deals-uk", "best-shampoo-uk"]],
+  ["men's jacket", "\\bmen.{0,60}(jacket|coat)\\b", "kids|girls|boys|dog|gilet|hi.?vis|noth face", 25, ["mens-jacket-deals-uk"]],
+  ["vitamin and supplement", "vitamin|magnesium|omega-?3|collagen peptides", "shampoo|cream|\\bdog\\b|\\bcat\\b|face|lotion|light therapy|bath flakes|gift set|electrolyte", 5, ["vitamin-deals-uk"]],
+  ["slipper", "slippers?\\b", "sock|girls|boys|kids", 10, ["best-slippers-uk"]],
+  ["running shoe", "running (shoe|trainer)", "sock|kids", 30, ["best-running-shoes-uk"]],
+  ["smartwatch", "smart ?watch|galaxy watch|pixel watch|forerunner|venu", "kids|charger|for smartwatch|scale", 30, ["smartwatch-deals-uk"]],
+].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router|skincare/.test(label) ? (/drill|router|skincare/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|, (?=[A-Z0-9])|,(?=[A-Z])|\s*[\[(:]|\. | with /)[0].replace(/[™®\u200b-\u200f\ufeff]/g, "").replace(/(Supersonic|Ball|Konical|Dok|Fluffycones|PencilVac)TM\b/g, "$1").replace(/\s+/g, " ").trim().slice(0, 62).replace(/\s+\S{0,3}$/, (m, i, s) => s.length >= 60 ? "" : m).replace(/[ ,-]+$/, "");

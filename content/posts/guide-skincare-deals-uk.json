@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "skincare-deals-uk",
+  "tags": [
+    "beauty"
+  ],
+  "title": "Skincare deals UK: today's best prices compared",
+  "seoTitle": "Skincare Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Skincare deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): for dry skin, CeraVe moisturising cream 454g is {{p:B07CHPWFXK}}. For oily skin, Neutrogena Hydro Boost gel is {{p:B01LZUCVV5}}, and the COSRX snail mucin essence is {{p:B00PBX3L7K}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for dry skin:** CeraVe moisturising cream, 454g ({{p:B07CHPWFXK}}).\n- **Best for oily skin:** Neutrogena Hydro Boost Water Gel, 50ml ({{p:B01LZUCVV5}}).\n- **Best for sensitive skin:** Aveeno Calm + Restore Oat Gel, 50ml ({{p:B0C6Y5DYN1}}).\n- **Best Korean pick:** COSRX Snail 96 Mucin Essence, 100ml ({{p:B00PBX3L7K}}).\n- **Best simple everyday cream:** The Ordinary Natural Moisturizing Factors + HA ({{p:B07N74F8NP}}).\n- **Best for very dry patches:** Weleda Skin Food ({{p:B000ORV3NC}}).\n\n### Which moisturiser suits my skin?\n\nCreams suit dry skin and gels suit oily skin. If yours stings easily, choose one without perfume and test a little on your arm first.\n\n### How do I avoid fake skincare on Amazon?\n\nChoose listings sold by Amazon or by the brand itself, and check the seller's name under the price before you buy.\n\n### When is skincare cheapest?\n\nBlack Friday, Prime Day and Boxing Day. Basics like CeraVe also drop often through the year.\n\nSee also: [Best moisturiser](/guides/best-moisturiser-uk/), [Shampoo deals](/guides/shampoo-deals-uk/), [Perfume deals](/guides/perfume-deals-uk/).",
+  "deals": [
+    {
+      "name": "CeraVe moisturising cream, 454g",
+      "retailer": "Amazon",
+      "price": 13.13,
+      "url": "https://www.amazon.co.uk/dp/B07CHPWFXK",
+      "verdict": "Best for dry skin",
+      "verdictLevel": "great",
+      "note": "A big tub for face and body. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Neutrogena Hydro Boost Water Gel, 50ml",
+      "retailer": "Amazon",
+      "price": 8.96,
+      "url": "https://www.amazon.co.uk/dp/B01LZUCVV5",
+      "verdict": "Best for oily skin",
+      "verdictLevel": "great",
+      "note": "Light and oil-free as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Aveeno Calm + Restore Oat Gel, 50ml",
+      "retailer": "Amazon",
+      "price": 10.39,
+      "url": "https://www.amazon.co.uk/dp/B0C6Y5DYN1",
+      "verdict": "Best for sensitive skin",
+      "verdictLevel": "great",
+      "note": "A light gel moisturiser. Amazon price refreshed every morning."
+    },
+    {
+      "name": "COSRX Snail 96 Mucin Essence, 100ml",
+      "retailer": "Amazon",
+      "price": 11.84,
+      "url": "https://www.amazon.co.uk/dp/B00PBX3L7K",
+      "verdict": "Best Korean pick",
+      "verdictLevel": "great",
+      "note": "Goes on before moisturiser. Sold by COSRX. Amazon price refreshed every morning."
+    },
+    {
+      "name": "The Ordinary Natural Moisturizing Factors + HA",
+      "retailer": "Amazon",
+      "price": 11.4,
+      "url": "https://www.amazon.co.uk/dp/B07N74F8NP",
+      "verdict": "Best simple everyday cream",
+      "verdictLevel": "good",
+      "note": "Check the size before you compare prices. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Weleda Skin Food",
+      "retailer": "Amazon",
+      "price": 6.6,
+      "url": "https://www.amazon.co.uk/dp/B000ORV3NC",
+      "verdict": "Best for very dry patches",
+      "verdictLevel": "great",
+      "note": "Thick and rich, so a little goes a long way. Amazon price refreshed every morning."
+    }
+  ]
+}

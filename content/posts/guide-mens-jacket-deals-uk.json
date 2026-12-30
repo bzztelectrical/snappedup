@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "mens-jacket-deals-uk",
+  "tags": [
+    "fashion"
+  ],
+  "title": "Men's jacket deals UK: today's best prices compared",
+  "seoTitle": "Men's jacket Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Men's jacket deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Columbia Rugged Ridge fleece is {{p:B0DK4MMJJ6}}. For rain, the Columbia Pouring Adventure III is {{p:B0CPGL6F86}} and The North Face Antora {{p:B0CNBPT6DG}}. For the cold, the Columbia Powder Lite II hooded jacket is {{p:B0CN3XNQ36}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best fleece:** Columbia Rugged Ridge fleece ({{p:B0DK4MMJJ6}}).\n- **Best cheap waterproof:** Columbia Pouring Adventure III ({{p:B0CPGL6F86}}).\n- **Best everyday waterproof:** The North Face Antora ({{p:B0CNBPT6DG}}).\n- **Best for cold days:** Columbia Powder Lite II hooded ({{p:B0CN3XNQ36}}).\n- **Best for walking:** Berghaus Deluge Pro 2.0 ({{p:B0CRBFPJ18}}).\n\n### Why does the price change when I pick a size?\n\nAmazon prices each size and colour on its own. Tap your size first, then try the other colours, because one is often much cheaper.\n\n### Waterproof or water resistant?\n\nWaterproof jackets keep out steady rain. Water-resistant ones, including most padded jackets, only cope with a shower.\n\n### When are coats cheapest?\n\nJanuary, when shops clear winter stock. The best sizes go first.\n\nSee also: [Best winter jacket](/guides/best-winter-jacket-uk/), [Best waterproof jacket](/guides/best-waterproof-jacket-uk/), [Best walking boots](/guides/best-walking-boots-uk/).",
+  "deals": [
+    {
+      "name": "Columbia Rugged Ridge fleece",
+      "retailer": "Amazon",
+      "price": 44.99,
+      "url": "https://www.amazon.co.uk/dp/B0DK4MMJJ6",
+      "verdict": "Best fleece",
+      "verdictLevel": "great",
+      "note": "Full zip, thick pile. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Columbia Pouring Adventure III",
+      "retailer": "Amazon",
+      "price": 54.49,
+      "url": "https://www.amazon.co.uk/dp/B0CPGL6F86",
+      "verdict": "Best cheap waterproof",
+      "verdictLevel": "great",
+      "note": "A light rain jacket. Amazon price refreshed every morning."
+    },
+    {
+      "name": "The North Face Antora",
+      "retailer": "Amazon",
+      "price": 68.99,
+      "url": "https://www.amazon.co.uk/dp/B0CNBPT6DG",
+      "verdict": "Best everyday waterproof",
+      "verdictLevel": "good",
+      "note": "Waterproof and windproof as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Columbia Powder Lite II hooded",
+      "retailer": "Amazon",
+      "price": 78.2,
+      "url": "https://www.amazon.co.uk/dp/B0CN3XNQ36",
+      "verdict": "Best for cold days",
+      "verdictLevel": "great",
+      "note": "Padded and light. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Berghaus Deluge Pro 2.0",
+      "retailer": "Amazon",
+      "price": 83.83,
+      "url": "https://www.amazon.co.uk/dp/B0CRBFPJ18",
+      "verdict": "Best for walking",
+      "verdictLevel": "great",
+      "note": "A waterproof shell to wear over a fleece. Amazon price refreshed every morning."
+    }
+  ]
+}

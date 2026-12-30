@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "vitamin-deals-uk",
+  "tags": [
+    "health"
+  ],
+  "title": "Vitamin deals UK: today's best prices compared",
+  "seoTitle": "Vitamin Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Vitamin deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): a year's supply of Nutrition Geeks vitamin D (365 tablets) is {{p:B08F5GBD9X}}. Vitabiotics Ultra omega-3 is {{p:B001FFLPS0}}, and Solgar magnesium glycinate, 60 capsules, is {{p:B0GR9QVPDX}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best value vitamin D:** Nutrition Geeks vitamin D 1000iu, 365 tablets ({{p:B08F5GBD9X}}).\n- **Best omega-3 brand:** Vitabiotics Ultra omega-3 ({{p:B001FFLPS0}}).\n- **Best value omega-3:** Natures Aid omega-3 1000mg, 120 softgels ({{p:B07PKQQGRM}}).\n- **Best magnesium here:** Solgar magnesium glycinate, 60 capsules ({{p:B0GR9QVPDX}}).\n- **Best collagen powder:** Vital Proteins collagen, 587g ({{p:B0CKMN49WQ}}).\n\n### Should I take vitamin D?\n\nThe [NHS](https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/) says everyone in the UK should consider a daily 10 microgram supplement in autumn and winter. 10 micrograms is 400 IU.\n\n### Can vitamins clash with medicines?\n\nYes, some can. If you take medicine, are pregnant or have a health condition, ask a pharmacist before you start.\n\n### How do I compare prices?\n\nWork out the cost per day, not per pot. Check how many tablets make up one dose, as it's often two or three.\n\nSee also: [Best vitamin D](/guides/best-vitamin-d-uk/), [Best protein powder](/guides/best-protein-powder-uk/).",
+  "deals": [
+    {
+      "name": "Nutrition Geeks vitamin D 1000iu, 365 tablets",
+      "retailer": "Amazon",
+      "price": 6.99,
+      "url": "https://www.amazon.co.uk/dp/B08F5GBD9X",
+      "verdict": "Best value vitamin D",
+      "verdictLevel": "great",
+      "note": "A year's supply at one a day. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Vitabiotics Ultra omega-3",
+      "retailer": "Amazon",
+      "price": 7,
+      "url": "https://www.amazon.co.uk/dp/B001FFLPS0",
+      "verdict": "Best omega-3 brand",
+      "verdictLevel": "great",
+      "note": "Fish oil, so not for vegetarians. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Natures Aid omega-3 1000mg, 120 softgels",
+      "retailer": "Amazon",
+      "price": 6.91,
+      "url": "https://www.amazon.co.uk/dp/B07PKQQGRM",
+      "verdict": "Best value omega-3",
+      "verdictLevel": "great",
+      "note": "Fish oil. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Solgar magnesium glycinate, 60 capsules",
+      "retailer": "Amazon",
+      "price": 9.6,
+      "url": "https://www.amazon.co.uk/dp/B0GR9QVPDX",
+      "verdict": "Best magnesium here",
+      "verdictLevel": "good",
+      "note": "Vegetable capsules. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Vital Proteins collagen, 587g",
+      "retailer": "Amazon",
+      "price": 36,
+      "url": "https://www.amazon.co.uk/dp/B0CKMN49WQ",
+      "verdict": "Best collagen powder",
+      "verdictLevel": "good",
+      "note": "Made from beef collagen. Amazon price refreshed every morning."
+    }
+  ]
+}

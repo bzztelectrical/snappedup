@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "slug": "shampoo-deals-uk",
+  "tags": [
+    "beauty"
+  ],
+  "title": "Shampoo deals UK: today's best prices compared",
+  "seoTitle": "Shampoo Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Shampoo deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): for dry hair, Aussie Miracle Moist 600ml is {{p:B0GS3DXW8J}}. For dandruff, Head & Shoulders Classic Clean 750ml is {{p:B0CXDDWRK2}} and Nizoral 100ml is {{p:B0DQV8G9HR}}. For coloured or bleached hair, OLAPLEX No.4 is {{p:B07D37PQGL}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for dry hair:** Aussie Miracle Moist, 600ml ({{p:B0GS3DXW8J}}).\n- **Best for everyday dandruff:** Head & Shoulders Classic Clean, 750ml ({{p:B0CXDDWRK2}}).\n- **Best for frizz:** OGX Argan Oil of Morocco, 577ml ({{p:B09DDM36MW}}).\n- **Best when dandruff won't shift:** Nizoral Anti-Dandruff, 100ml ({{p:B0DQV8G9HR}}).\n- **Best for bleached hair:** OLAPLEX No.4, 250ml ({{p:B07D37PQGL}}).\n- **Best salon brand:** Redken All Soft ({{p:B08ZT9HCPS}}).\n\n### Are big bottles better value?\n\nUsually, but not always. Compare the price per 100ml on the Amazon page, because offers can make two small bottles cheaper.\n\n### What helps dandruff?\n\nStart with an ordinary anti-dandruff shampoo for a few weeks. If it doesn't help, a pharmacist can suggest a medicated one.\n\n### Is Subscribe & Save worth it?\n\nIt takes a bit more off things you buy regularly, and you can cancel. Check the price before each delivery, as it can change.\n\nSee also: [Best shampoo](/guides/best-shampoo-uk/), [Hair dryer deals](/guides/hair-dryer-deals-uk/), [Skincare deals](/guides/skincare-deals-uk/).",
+  "deals": [
+    {
+      "name": "Aussie Miracle Moist, 600ml",
+      "retailer": "Amazon",
+      "price": 6.66,
+      "url": "https://www.amazon.co.uk/dp/B0GS3DXW8J",
+      "verdict": "Best for dry hair",
+      "verdictLevel": "great",
+      "note": "A big bottle. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Head & Shoulders Classic Clean, 750ml",
+      "retailer": "Amazon",
+      "price": 5.89,
+      "url": "https://www.amazon.co.uk/dp/B0CXDDWRK2",
+      "verdict": "Best for everyday dandruff",
+      "verdictLevel": "great",
+      "note": "Biggest bottle here. Amazon price refreshed every morning."
+    },
+    {
+      "name": "OGX Argan Oil of Morocco, 577ml",
+      "retailer": "Amazon",
+      "price": 6.62,
+      "url": "https://www.amazon.co.uk/dp/B09DDM36MW",
+      "verdict": "Best for frizz",
+      "verdictLevel": "great",
+      "note": "Sulphate-free as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nizoral Anti-Dandruff, 100ml",
+      "retailer": "Amazon",
+      "price": 12.93,
+      "url": "https://www.amazon.co.uk/dp/B0DQV8G9HR",
+      "verdict": "Best when dandruff won't shift",
+      "verdictLevel": "good",
+      "note": "A medicated shampoo, so read the leaflet. Amazon price refreshed every morning."
+    },
+    {
+      "name": "OLAPLEX No.4, 250ml",
+      "retailer": "Amazon",
+      "price": 22.32,
+      "url": "https://www.amazon.co.uk/dp/B07D37PQGL",
+      "verdict": "Best for bleached hair",
+      "verdictLevel": "good",
+      "note": "Small bottle, dearest per wash here. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Redken All Soft",
+      "retailer": "Amazon",
+      "price": 21.09,
+      "url": "https://www.amazon.co.uk/dp/B08ZT9HCPS",
+      "verdict": "Best salon brand",
+      "verdictLevel": "good",
+      "note": "For dry hair, with argan oil. Amazon price refreshed every morning."
+    }
+  ]
+}
