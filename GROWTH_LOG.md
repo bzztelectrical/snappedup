@@ -1405,3 +1405,66 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **CORRECTION, mirror 64.2K:** the word "mirror" is almost certainly mostly people looking for the newspaper, so that size is not demand for mirrors. RULE: before trusting a one-word size, ask what else the word means, and size "<product> deals" or a two-word form.
 - **PATTERN in today's 10 rival searches (one run each):** we were linked for blender and robot vacuum; for running shoes, perfume, mirrors, smart TVs, laptops ChatGPT mostly sent people to shops' own sale pages. Working idea, not proven: we do best in home/kitchen electricals with many brands on Amazon, and worst in fashion, fragrance and decor. NEXT BUILDS: electricals and kitchen first; no more fashion/decor pages until one of today's wins a link.
 - Bing 13 sent, 80 of 100 used. Press inbox: nothing.
+
+## 30 Dec 2026: evening growth run (20:13, no browser)
+- **Not done:** no browser in this session and the shell can't reach snappedupdeals.co.uk, Google or Bing, so no Bing URL submission, no GSC indexing, no Cloudflare/Bing numbers, no autocomplete, no live /api/amz. Every price is from data/amz-prices.json dated 29-30 Dec (asserted in the scripts). "Hot" = Amazon's own best-seller rank (`rk`) in today's feed, plus product lines with no page yet. Following the 16:31 finding: electricals and kitchen first, no fashion/decor.
+- **Families (model_pages.py): 42 new pages.** Generic "<product> deals UK" categories we had no page for: food-processor (6), stand-mixer (14), microwave (6), dishwasher (5), washing-machine (5), fridge-freezer (5), tumble-dryer (4), multi-cooker (10), ice-cream-maker (3), coffee-grinder (5), oil-filled-radiator (10), smart-plug (8), video-doorbell (14), baby-monitor (6), bathroom-scales (9), beard-trimmer (11), ipl-hair-removal (3), external-hard-drive (9), graphics-card (6), gaming-mouse (8), gaming-chair (8), office-chair (6), record-player (5), exercise-bike (6), dumbbells (8), pressure-washer (7), sewing-machine (5), hot-tub (7). Brands/lines: kenwood (12), henry-hoover (7), flymo (8), pro-breeze (5), black-and-decker (5), einhell (5), dell-monitor (5), govee (3), ooni-pizza-oven (4), victorinox (3), comfee (4). Plus clothes-steamer and xbox-controller, which reached 3 products today. link_model_pages.py: 45 links; every new page has 2+ inbound links.
+  - Tightened after reading each list: Kenwood/stand mixers were silently dropped because "stand" is in the accessory filter → OVR for both; a MAM bottle steriliser out of microwaves; gaming chairs out of office chairs; Blink camera bundles out of doorbells; a Braun shaver out of beard trimmers; lb-weight single dumbbells out; a generic "Kenwood Stand Mixer" reseller listing out. New DROP set in model_pages.py for 7 listings (reseller Samsung T7 copy, duplicate Braun IPL, Amazon Global imports: MARCY bike, TIMEMORE grinder, Denon turntable; BowFlex 552 single). DAB radio (1 product) and electric scooter (2) didn't reach 3: queries queued.
+- **Hand-built model pages (tools/new_pages_1230e.py), all #1 in their Amazon category today, each with a comparison table:** roborock-qrevo (S5V £349.99, S Pro £549.99, Curv 2 Pro £569.98, Qrevo 2 Pro £649.99, Q7 M5 £199.99), jackery-explorer-240 (£199 vs Anker SOLIX C300X £209, EcoFlow DELTA 3 Classic £499), yamaha-p-145 (£332 vs Casio CDP-S110 £245, Roland FP-40 £625), samsung-galaxy-a17 (£195 sold by Amazon vs A37 £299, A57 £339), amazon-eero (6+ 3-pack £299.99, Pro 6E £449.99, up from £349.99 on 29 Dec; vs Deco X50 £189), ninja-blast (£39.99, Max £69.99 vs nutribullet Portable £29), fitbit-air (£84.99 vs Amazfit Helio Strap £99.90, WHOOP One £169, Xiaomi Band 10 £36.39). 12 parent links. Left out: a £319.99 Qrevo S Pro and a £159 Galaxy A17 with no named seller (official/Amazon listings are £549.99 and £195), Renewed S8 MaxV Ultra.
+- **Landers refreshed (slugs and titles unchanged, tools/lander_fix_1230e.py):** airpods-black-friday-deals-2026 (**Pro 3 rose £179 → £189 today**; the AirPods 5 wireless-case fell £129 → £119 on 28 Dec, so the page's "worth it only at £99-£109" was wrong; AirPods 4 ANC £169. Short answer switches back by itself if the Pro 3 drops under £180; 4 new FAQs: price right now, on sale after Christmas, is the wireless case worth it, best value in 2027). pokemon-tcg-black-friday-deals-2026 (Ascended Heroes no longer the cheapest ETB, all Amazon ETBs £44.99; Mega Clefable tin card was now a £37.36 marketplace listing → moved to "prices to avoid"; Delta Reign ETB £44.99 card added; Christmas-morning and posting-date copy replaced; 3 new FAQs: January sales, next set (Flowing Fists, 5 Feb 2027), what to buy with Christmas money).
+- **Tracking:** +242 queries and +3 ASINs (2,601 queries + 780 ASINs = 3,381 keys, under 3,500): variants for every new family (Bosch/Hotpoint/Hisense appliances, RTX 50-series, Ooni/Gozney, Henry Xtra/Micro, Roberts/Pure DAB, Segway/Pure scooters…) and the hot models' siblings.
+- **Build:** 1,137 posts, check "No errors", Cloudflare Pages check passed (b0ea57d).
+- **Judge by:** /src/chatgpt/ page views/day and Amazon clicks per visit; the 49 new pages by AI-crawler reads in 7 days and landing visits by 6 Jan (appliances are dearer at 3-5%, so also orders per click: this tests the 30 Dec review's "dearer home/kitchen" idea from the supply side); AirPods and Pokémon landing visits 31 Dec-2 Jan vs 27-29 Dec.
+- **3 new ideas (IDEAS PIPELINE):** (1) ChatGPT: "#1 best seller on Amazon UK today" as a line on any card whose product has `rk` 1-3 in our feed: a dated fact ChatGPT can't get from shops' own pages, and it explains why a product leads (tonight's 7 model pages are all built on it); (2) Google + AI: one dated "January 2027 white goods prices" page joining the new washing machine, fridge freezer, tumble dryer and dishwasher pages, with our own price history; January is when people replace appliances and Copilot cites dated pages; (3) Everywhere else: Pinterest pin set for "home office set-up" from the new office chair, Dell monitor, gaming mouse and external drive pages (New Year desk refresh saves).
+- **BING LIST for the morning run (49 new + 2 refreshed; 20 of today's 100 were left at 16:31):**
+  - https://snappedupdeals.co.uk/guides/airpods-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/pokemon-tcg-black-friday-deals-2026/
+  - https://snappedupdeals.co.uk/guides/roborock-qrevo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/jackery-explorer-240-deals-uk/
+  - https://snappedupdeals.co.uk/guides/yamaha-p-145-deals-uk/
+  - https://snappedupdeals.co.uk/guides/samsung-galaxy-a17-deals-uk/
+  - https://snappedupdeals.co.uk/guides/amazon-eero-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ninja-blast-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fitbit-air-deals-uk/
+  - https://snappedupdeals.co.uk/guides/baby-monitor-deals-uk/
+  - https://snappedupdeals.co.uk/guides/bathroom-scales-deals-uk/
+  - https://snappedupdeals.co.uk/guides/beard-trimmer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/black-and-decker-deals-uk/
+  - https://snappedupdeals.co.uk/guides/clothes-steamer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/coffee-grinder-deals-uk/
+  - https://snappedupdeals.co.uk/guides/comfee-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dell-monitor-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dishwasher-deals-uk/
+  - https://snappedupdeals.co.uk/guides/dumbbells-deals-uk/
+  - https://snappedupdeals.co.uk/guides/einhell-deals-uk/
+  - https://snappedupdeals.co.uk/guides/exercise-bike-deals-uk/
+  - https://snappedupdeals.co.uk/guides/external-hard-drive-deals-uk/
+  - https://snappedupdeals.co.uk/guides/flymo-deals-uk/
+  - https://snappedupdeals.co.uk/guides/food-processor-deals-uk/
+  - https://snappedupdeals.co.uk/guides/fridge-freezer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/gaming-chair-deals-uk/
+  - https://snappedupdeals.co.uk/guides/gaming-mouse-deals-uk/
+  - https://snappedupdeals.co.uk/guides/govee-deals-uk/
+  - https://snappedupdeals.co.uk/guides/graphics-card-deals-uk/
+  - https://snappedupdeals.co.uk/guides/henry-hoover-deals-uk/
+  - https://snappedupdeals.co.uk/guides/hot-tub-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ice-cream-maker-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ipl-hair-removal-deals-uk/
+  - https://snappedupdeals.co.uk/guides/kenwood-deals-uk/
+  - https://snappedupdeals.co.uk/guides/microwave-deals-uk/
+  - https://snappedupdeals.co.uk/guides/multi-cooker-deals-uk/
+  - https://snappedupdeals.co.uk/guides/office-chair-deals-uk/
+  - https://snappedupdeals.co.uk/guides/oil-filled-radiator-deals-uk/
+  - https://snappedupdeals.co.uk/guides/ooni-pizza-oven-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pressure-washer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/pro-breeze-deals-uk/
+  - https://snappedupdeals.co.uk/guides/record-player-deals-uk/
+  - https://snappedupdeals.co.uk/guides/sewing-machine-deals-uk/
+  - https://snappedupdeals.co.uk/guides/smart-plug-deals-uk/
+  - https://snappedupdeals.co.uk/guides/stand-mixer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/tumble-dryer-deals-uk/
+  - https://snappedupdeals.co.uk/guides/victorinox-deals-uk/
+  - https://snappedupdeals.co.uk/guides/video-doorbell-deals-uk/
+  - https://snappedupdeals.co.uk/guides/washing-machine-deals-uk/
+  - https://snappedupdeals.co.uk/guides/xbox-controller-deals-uk/
+- **GOOGLE INDEXING (5):** washing-machine-deals-uk, henry-hoover-deals-uk, roborock-qrevo-deals-uk, fridge-freezer-deals-uk, stand-mixer-deals-uk.
