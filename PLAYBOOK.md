@@ -18,6 +18,19 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 3. Staying ahead (below): new pages and updates for what people are starting to search for.
 4. Bing and Copilot: sale-date pages kept right to the day. Google: links and fresh dated answers.
 
+## Every avenue, every day
+Owner, 31 Dec 17:49: work on all of them at the same time; don't wait for one to fail. ChatGPT gets the most time, but each line below gets at least one real action a day, and the 21:31 report says what it was.
+| Avenue | Daily action | Run |
+|---|---|---|
+| ChatGPT | 8 searches a check; rewrite at least one page we lost on | every check |
+| Bing and Copilot | improve one page Bing shows in 1st to 10th place without clicks; submit new and rewritten pages | 06:30 |
+| Google | 5 indexing requests; rewrite one guide from data/google-skip.json or under 40% own wording | 06:30 |
+| Perplexity, Claude, Gemini | submit 5 best pages to Brave; ask one of them 3 of our searches where it works signed out | 12:31 |
+| Pinterest, TikTok, Instagram, YouTube | the scheduled posts went out; make the next batch from what is trending | 19:00 |
+| Press | answer replies; one checked pitch when there is a real story (limits above) | 12:31 |
+| Awin shops | add one approved shop's offer to a page where it beats or fills a gap in Amazon's | 16:31 |
+| More from each visitor | one fix to a busy page that gets visits but few clicks; site-wide changes still one at a time | 16:31 |
+
 ## Staying ahead of what's trending
 The owner's priority (31 Dec): know what is trending and be there first. Our wins come from having the right page live before a search peaks, since new pages need days to be found.
 - Look three ways: rising today, rising this week, and what rose in the coming fortnight last year. Google Trends Shopping UK for all three, Bing volumes for size, ChatGPT for who gets linked, plus Amazon best sellers and new launches from the news.
@@ -56,6 +69,6 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 | 14 Jan | Google pages indexed (44 on 28 Dec), after the 31 Dec clean-up of sitemaps and 119 weak pages | above 44 and rising; no loss of clicks |
 | 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
 | 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |
-| 21 Jan | 30 fixed searches | 6+ links to us, or ChatGPT stops being the main plan |
+| 21 Jan | 30 fixed searches | 6+ links to us, or more of the daily time moves to whichever avenue is growing fastest |
 
 Weekly click targets (a day): 142 to 3 Jan, 207 to 10 Jan, 303 to 17 Jan, 443 to 24 Jan, 650 to 31 Jan.
