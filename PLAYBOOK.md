@@ -1,5 +1,5 @@
-# Snapped Up playbook (PROPOSED 31 Dec 2026, not in force)
-Would replace STRATEGY.md and DAILY_TASK.md as the only instructions. The old files would move to archive/ as history.
+# Snapped Up playbook
+In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says what to do; HOWTO.md says how. Notes, logs and archive/ are history. When a rule changes, edit the rule here instead of adding another one.
 
 ## Goal
 £1,000 a week by 1 February 2027: about 650 Amazon clicks a day at December's 22p a click. Report the real number and the gap; never promise it. Two numbers matter: people arriving, and the share who click through to Amazon.
@@ -32,4 +32,18 @@ One site-wide change at a time, three full days, then keep it or undo it on the 
 Done means: build and checks pass, answers.py is clean, the live page has been looked at, results logged.
 
 ## Reporting
-Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the trend chart, clicks against target. Mistakes said plainly.
+Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the trend chart, clicks against target. Mistakes said plainly. Say "one run" when it was one run.
+
+## Tests running (each gets a verdict on its date, then leaves this list)
+| Date | What | Keep if |
+|---|---|---|
+| 1 Jan | First count of the 10 fixed searches, 3 runs each; December's final Amazon total before the month resets | baseline only |
+| 3 Jan | Amazon clicks per ChatGPT visit since the new page layout | better than 0.68 |
+| 4 Jan | Answer-first opening: winners and fixed searches, 3 runs each. Until then leave the openings of those pages alone unless something is wrong on them | more links to us than 1 Jan |
+| 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
+| 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |
+| 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
+| 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |
+| 21 Jan | 30 fixed searches | 6+ links to us, or ChatGPT stops being the main plan |
+
+Weekly click targets (a day): 142 to 3 Jan, 207 to 10 Jan, 303 to 17 Jan, 443 to 24 Jan, 650 to 31 Jan.

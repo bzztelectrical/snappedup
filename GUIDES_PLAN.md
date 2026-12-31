@@ -1,3 +1,5 @@
+**History only from 31 Dec 2026: PLAYBOOK.md decides what gets built.**
+
 ## CHATGPT QUEUE (5 Dec 2026; rebuild 4 a day in the ChatGPT-ready format, STRATEGY.md → CHATGPT PLAN)
 - [x] nintendo-switch-2-black-friday-deals-2026 (5 Dec)
 - [x] ps5-black-friday-deals-2026 (5 Dec)

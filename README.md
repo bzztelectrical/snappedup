@@ -6,7 +6,7 @@ Your deals site is ready. Here's what you need to do once (about an hour), then 
 
 - **This folder** is the whole website. Posts are small JSON files in `content/posts/`.
 - **GitHub** stores it. **Cloudflare Pages** turns it into the live site, free, and redeploys every time a new post is pushed.
-- **Claude** runs a scheduled task every morning that researches deals, writes the post and pushes it (see `DAILY_TASK.md`).
+- **Claude** runs a scheduled task every morning that researches deals, writes the post and pushes it (see `PLAYBOOK.md`).
 - **Affiliate IDs** live in `site.json`. Fill them in once and every link on the site, old and new, earns commission.
 
 ## Step 1: Buy the domain (5 min, ~£10/year)

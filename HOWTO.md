@@ -1,0 +1,28 @@
+# How to run Snapped Up (reference; PLAYBOOK.md decides what to do)
+
+## Publish
+`git pull --rebase origin main` → edit → `python3 tools/og.py` (new pages) → `node build.mjs` → `node check.mjs` (exit code 0) → `python3 tools/answers.py` (missing openings, raw code) → `python3 tools/stale_claims.py` (ended cuts) → commit → pull --rebase → push → Cloudflare Pages check says success → look at the live page. Commit messages for notes only start with `[CF-Pages-Skip]`; Pages allows about 500 builds a month. Commit before browser work, which can stall.
+
+## Pages
+- One JSON file per page in content/posts/guide-<slug>.json: type, date, updated, slug, tags, title, seoTitle (60 characters, search words first), description, intro (starts "**Short answer (checked {{checked}}):**"), body (3-5 `### Question?` FAQs, "See also:" links), deals (name, retailer, price, url, verdict, verdictLevel great/good/wait, note). Use /dp/ASIN links; the builder adds the tag.
+- Before a new page: `ls content/posts` for the slug. Pattern: tools/new_pages_1231_1231.py. Add its category to CATS in today-lists.mjs and link it from 2 or more related pages.
+- Prices only through tokens: `{{p:ASIN}}`, `{{checked}}`, `{{until:DATE|a|b}}`, `{{below:ASIN:LIMIT|a|b}}`. `{{d:N}}` goes by card order, so prefer `{{p:}}`. `{{range:}}` is retired. Read full product titles: no renewed, used, Amazon Resale or accessory items passed off as new.
+- Useful facts: a page that compares gets clicks, a page that states one price gets repeated by ChatGPT without a visit. Amazon pays about 5% on home and kitchen, 3-4% on tech and health, 1% on games.
+- Merged pages: MERGE and KEEP_BD in build.mjs. 1 January year changes happen automatically.
+
+## Prices
+Price robot: `gh api -X POST repos/bzztelectrical/snappedup/actions/workflows/prices.yml/dispatches -f ref=main -f 'inputs[max_search]=1'` (about 13 minutes; 60 to look up new search terms). GitHub's own schedule runs hours late. Don't write to data/amz-prices.json while it runs. New products: data/track.json. About 1 in 10 products has no Amazon price at any time; that is normal.
+
+## Numbers
+- ChatGPT visits: Cloudflare Web Analytics, path /src/chatgpt/, exact times that are not in the future. Ranges over 3 days are a 10% sample. Real people: country=GB, bots excluded. Other sources: /src/<name>/ and referers. AI crawlers: AI Crawl Control → Metrics.
+- Amazon: Associates home, month to date minus the last SCORECARD row; it resets on the 1st. Earnings arrive on dispatch, days after orders.
+- Finished days go in data/daily-trend.json. Chart: last 7 days plus today, labelled part day; compare part days with the same time yesterday.
+- Demand: data/demand.json; Google Trends Shopping UK (24 hours, 7 days, same fortnight last year); Bing Keyword Research, one term every 6 seconds. No bulk Google autocomplete: Google blocked it on 23 Dec.
+- ChatGPT check: signed out, chatgpt.com/?q=<words>+deals+uk, wait 30 seconds, count links by site.
+- Bing: URL Submission, 100 a day. Google Search Console (/u/1/): 5 indexing requests per rolling 24 hours. Mondays: queries at positions 5-30, tools/google_queries_1227_0845.py, save to data/gsc-pages.json.
+
+## Browser and accounts
+One tab, closed after. Never open amazon.co.uk pages. If a site is signed out, say so and carry on. Gmail /u/1/ is the business inbox (hello@); /u/0/ is personal and stays unread. Sign as "Kyle, founder of Snapped Up", no surname.
+
+## Other notes
+OUTREACH.md press, AWIN_PROGRAMMES.md shops, INSTAGRAM.md TIKTOK.md PINTEREST.md social, SCORECARD.md numbers, GROWTH_LOG.md what was tried, GUIDES_PLAN.md old ideas list (its volume targets are cancelled).
