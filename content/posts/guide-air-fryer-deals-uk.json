@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-28",
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "slug": "air-fryer-deals-uk",
   "tags": [
     "air-fryers",
@@ -21,7 +21,7 @@
       "url": "https://www.amazon.co.uk/dp/B08CN3G4N9",
       "verdict": "Best for most families",
       "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £200. Two drawers that finish together. Amazon price refreshed every morning."
+      "note": "Two drawers that finish together. Amazon price refreshed every morning."
     },
     {
       "name": "Ninja CRISPi 3.8L glass air fryer (Cyberspace Blue)",
@@ -30,7 +30,7 @@
       "url": "https://www.amazon.co.uk/dp/B0DK253CM2",
       "verdict": "Best for one or two people",
       "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £130. The colours are the same air fryer, so buy whichever is cheaper. Amazon price refreshed every morning."
+      "note": "The colours are the same air fryer, so buy whichever is cheaper. Amazon price refreshed every morning."
     },
     {
       "name": "Ninja Double Stack 7.6L air fryer (SL300UK)",
@@ -39,7 +39,7 @@
       "url": "https://www.amazon.co.uk/dp/B0D3V52R7T",
       "verdict": "Best for small kitchens",
       "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £229. Stacked drawers take up less worktop. Amazon price refreshed every morning."
+      "note": "Stacked drawers take up less worktop. Amazon price refreshed every morning."
     },
     {
       "name": "Ninja Double Stack XL 9.5L air fryer (SL400UK)",
@@ -48,7 +48,7 @@
       "url": "https://www.amazon.co.uk/dp/B0CXTPK12L",
       "verdict": "Best for big meals",
       "verdictLevel": "good",
-      "note": "Our December checks: £226.99 to £229. Amazon price refreshed every morning."
+      "note": "9.5L in two stacked drawers with racks, so four layers at once; Ninja says 30% slimmer than the AF400. Amazon price refreshed every morning."
     },
     {
       "name": "Ninja Foodi MAX Dual Zone 9.5L air fryer (AF400UK)",
@@ -57,8 +57,80 @@
       "url": "https://www.amazon.co.uk/dp/B09BZR9JFG",
       "verdict": "Biggest side-by-side drawers",
       "verdictLevel": "good",
-      "note": "Our December checks: £235.74 to £239.99. Amazon price refreshed every morning."
+      "note": "Two 4.75L side-by-side drawers that can cook two foods and finish together; six functions. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tower Vortx Vizion 8L dual basket air fryer",
+      "retailer": "Amazon",
+      "price": 71.1,
+      "url": "https://www.amazon.co.uk/dp/B0CTRYW44C",
+      "verdict": "Cheapest family dual basket",
+      "verdictLevel": "great",
+      "note": "Two 4L baskets with viewing windows and a digital panel; sold by Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Salter Dual Air Fryer 8.2L",
+      "retailer": "Amazon",
+      "price": 77.23,
+      "url": "https://www.amazon.co.uk/dp/B09DDFDJKR",
+      "verdict": "Budget dual drawer",
+      "verdictLevel": "good",
+      "note": "Two drawers with sync and match-cook so both finish together; 60-minute timer. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Air Fryer 3000 Series Dual Basket 9L",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "url": "https://www.amazon.co.uk/dp/B0CPGN7VH4",
+      "verdict": "Big dual basket",
+      "verdictLevel": "good",
+      "note": "9L across two baskets, breakfast kit included. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tefal Easy Fry Dual Zone 8.3L",
+      "retailer": "Amazon",
+      "price": 99.99,
+      "url": "https://www.amazon.co.uk/dp/B0CGJQSBQ7",
+      "verdict": "Uneven drawers",
+      "verdictLevel": "good",
+      "note": "One 5.2L and one 3.1L drawer, so the small one suits a single portion. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Instant Vortex Dual 8L",
+      "retailer": "Amazon",
+      "price": 109.99,
+      "url": "https://www.amazon.co.uk/dp/B0DMDZW5BJ",
+      "verdict": "Eight functions",
+      "verdictLevel": "good",
+      "note": "Twin 4L baskets with Sync Cook and Sync Finish; air fry, roast, grill, bake, reheat and dehydrate. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Cosori Double Stack 8.6L",
+      "retailer": "Amazon",
+      "price": 149.99,
+      "url": "https://www.amazon.co.uk/dp/B0GMWCC8M6",
+      "verdict": "Stacked, non-Ninja",
+      "verdictLevel": "good",
+      "note": "Stacked baskets with top heat and a motor each; Cosori says 37.5% less worktop than side-by-side. PFAS-free ceramic coating. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Cosori Clear Window 6.2L",
+      "retailer": "Amazon",
+      "price": 56.52,
+      "url": "https://www.amazon.co.uk/dp/B0G2JTDL6C",
+      "verdict": "Single drawer with window",
+      "verdictLevel": "good",
+      "note": "One 6.2L drawer with a window, 11 presets and 1,700W. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tower Vortx Vizion 4L digital air fryer",
+      "retailer": "Amazon",
+      "price": 49,
+      "url": "https://www.amazon.co.uk/dp/B0G6DVTV89",
+      "verdict": "Cheapest small",
+      "verdictLevel": "good",
+      "note": "A 4L single drawer for one or two people, 6 presets. Amazon price refreshed every morning."
     }
   ],
-  "body": "## Which air fryer should I buy?\n\n- **One or two people:** Ninja Crispi 3.8L, £95.04.\n- **Family on a budget:** Tower Vortx 9L dual basket, £124.99.\n- **Biggest capacity:** Tefal Easy Fry XXL 11L, £159.99.\n- **Best Ninja for a family:** Double Stack XL 9.5L, {{p:B0CXTPK12L}}.\n- **Wait:** Ninja AF300UK at £200 (it was £119.99 on Black Friday).\n\n**Size guide:** around 4L for one or two people, 7L to 9L for a family of four, and 9L or more to cook a whole chicken.\n\n## Frequently asked questions\n\n### What is the best air fryer deal right now?\n\nOn Sunday 6 December 2026, the Ninja Crispi at £95.04 on Amazon UK, and the Tower Vortx 9L dual basket at £124.99 for families.\n\n### Will air fryers be cheaper in the January sales?\n\nNinja and Tower air fryers are usually cut again in the Boxing Day and January sales, so the AF300UK could well drop back towards £120 to £150.\n\n### Is a Ninja air fryer worth it?\n\nYes, if you'll use it most days: Ninja's dual-zone models cook evenly and are easy to clean. But a Tower dual basket does most of the same for £75 less.\n\n**On a budget?** See [air fryers under £100](/guides/air-fryers-under-100-uk/).\n\nSee also: [Ninja air fryer deals](/guides/air-fryer-black-friday-deals-2026/), [Ninja Double Stack prices](/guides/ninja-double-stack-deals-uk/), [all Ninja deals](/guides/ninja-black-friday-deals-2026/) and [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/), [Ninja vs Cosori air fryer](/guides/ninja-vs-cosori-air-fryer-uk/), [Ninja CRISPi deals](/guides/ninja-crispi-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Ninja air fryer deals](/guides/ninja-air-fryer-deals-uk/), [Russell Hobbs deals](/guides/russell-hobbs-deals-uk/), [Tower air fryer deals](/guides/tower-air-fryer-deals-uk/), [COSORI air fryer deals](/guides/cosori-air-fryer-deals-uk/), [Instant Pot deals](/guides/instant-pot-deals-uk/), [Tefal air fryer deals](/guides/tefal-air-fryer-deals-uk/), [Ninja Dual Zone deals](/guides/ninja-dual-zone-air-fryer-deals-uk/), [Best Slow Cookers UK](/guides/best-slow-cooker-uk/), [Best Frying Pans UK](/guides/best-frying-pan-uk/), [Philips Airfryer deals](/guides/philips-airfryer-deals-uk/), [Best Built-In Ovens UK](/guides/best-built-in-oven-uk/), [Ninja deals UK](/guides/ninja-deals-uk/), [Blender deals UK](/guides/blender-deals-uk/), [Slow cooker deals UK](/guides/slow-cooker-deals-uk/)."
+  "body": "## Which air fryer should I buy?\n\n| Air fryer | Amazon today | Capacity | Drawers | Best for |\n|---|---|---|---|---|\n| Tower Vortx Vizion 4L | {{p:B0G6DVTV89}} | 4L | 1 | One or two, cheapest |\n| Ninja CRISPi 3.8L | {{p:B0DK253CM2}} | 3.8L glass | 1 | One or two, oven-to-table glass |\n| Cosori Clear Window 6.2L | {{p:B0G2JTDL6C}} | 6.2L | 1 | Couples, watching food cook |\n| Tower Vortx Vizion 8L | {{p:B0CTRYW44C}} | 2 x 4L | 2 | Family on a budget |\n| Salter Dual 8.2L | {{p:B09DDFDJKR}} | 8.2L | 2 | Family on a budget |\n| Tefal Easy Fry Dual Zone 8.3L | {{p:B0CGJQSBQ7}} | 5.2L + 3.1L | 2 | Main plus a side |\n| Philips 3000 Dual Basket 9L | {{p:B0CPGN7VH4}} | 9L | 2 | Bigger families |\n| Instant Vortex Dual 8L | {{p:B0DMDZW5BJ}} | 2 x 4L | 2 | More cooking modes |\n| Ninja Foodi Dual Zone 7.6L (AF300UK) | {{p:B08CN3G4N9}} | 2 x 3.8L | 2 | Most families |\n| Ninja Double Stack 7.6L (SL300UK) | {{p:B0D3V52R7T}} | 7.6L stacked | 2 | Small kitchens |\n| Cosori Double Stack 8.6L | {{p:B0GMWCC8M6}} | 8.6L stacked | 2 | Small kitchens, non-Ninja |\n| Ninja Double Stack XL 9.5L (SL400UK) | {{p:B0CXTPK12L}} | 9.5L stacked | 2 | Big meals |\n| Ninja Foodi MAX Dual Zone 9.5L (AF400UK) | {{p:B09BZR9JFG}} | 2 x 4.75L | 2 | Biggest side-by-side |\n\nCapacities are the makers' figures on Amazon.\n\n- **One or two people:** Tower Vortx Vizion 4L, {{p:B0G6DVTV89}}, or the Ninja CRISPi, {{p:B0DK253CM2}}.\n- **Family on a budget:** Tower Vortx Vizion 8L dual basket, {{p:B0CTRYW44C}}.\n- **Best Ninja for a family:** Foodi Dual Zone 7.6L, {{p:B08CN3G4N9}}.\n- **Short of worktop:** a stacked model, the Ninja Double Stack ({{p:B0D3V52R7T}}) or Cosori Double Stack ({{p:B0GMWCC8M6}}).\n- **Biggest capacity:** Ninja Double Stack XL 9.5L, {{p:B0CXTPK12L}}.\n\n**Size guide:** around 4L for one or two people, 7L to 9L for a family of four, and 9L or more to cook a whole chicken.\n\n## Frequently asked questions\n\n### What is the best air fryer deal right now?\n\nFor a family, the Ninja Foodi Dual Zone 7.6L at {{p:B08CN3G4N9}} if you want a Ninja, or the Tower Vortx Vizion 8L dual basket at {{p:B0CTRYW44C}} for the least money (checked {{checked}}). For one or two people, the Tower Vortx Vizion 4L at {{p:B0G6DVTV89}}.\n\n### Will air fryers be cheaper in the January sales?\n\nNinja and Tower air fryers are often in the Boxing Day and January sales, but amazon doesn't announce its cuts in advance, so nobody can say for sure. The prices here are today's, and a card shows Amazon's own \"was\" price when Amazon lists one.\n\n### Dual zone or double stack?\n\nDual-zone models put two drawers side by side, so they're wide but easy to load. Double-stack models put one drawer above the other and take up less worktop; Cosori says its stacked 8.6L needs 37.5% less space than a side-by-side model. Both can cook two foods and finish them together.\n\n### Is a Ninja air fryer worth it?\n\nYes, if you'll use it most days: Ninja's dual-zone models cook evenly and are easy to clean. But a Tower dual basket does most of the same for less: today it's {{p:B0CTRYW44C}} against {{p:B08CN3G4N9}} for the Ninja AF300UK.\n\n**On a budget?** See [air fryers under £100](/guides/air-fryers-under-100-uk/).\n\nSee also: [Ninja air fryer deals](/guides/air-fryer-black-friday-deals-2026/), [Ninja Double Stack prices](/guides/ninja-double-stack-deals-uk/), [all Ninja deals](/guides/ninja-black-friday-deals-2026/) and [gifts for people who love cooking](/guides/gifts-for-people-who-love-cooking-uk/), [Ninja vs Cosori air fryer](/guides/ninja-vs-cosori-air-fryer-uk/), [Ninja CRISPi deals](/guides/ninja-crispi-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Ninja air fryer deals](/guides/ninja-air-fryer-deals-uk/), [Russell Hobbs deals](/guides/russell-hobbs-deals-uk/), [Tower air fryer deals](/guides/tower-air-fryer-deals-uk/), [COSORI air fryer deals](/guides/cosori-air-fryer-deals-uk/), [Instant Pot deals](/guides/instant-pot-deals-uk/), [Tefal air fryer deals](/guides/tefal-air-fryer-deals-uk/), [Ninja Dual Zone deals](/guides/ninja-dual-zone-air-fryer-deals-uk/), [Best Slow Cookers UK](/guides/best-slow-cooker-uk/), [Best Frying Pans UK](/guides/best-frying-pan-uk/), [Philips Airfryer deals](/guides/philips-airfryer-deals-uk/), [Best Built-In Ovens UK](/guides/best-built-in-oven-uk/), [Ninja deals UK](/guides/ninja-deals-uk/), [Blender deals UK](/guides/blender-deals-uk/), [Slow cooker deals UK](/guides/slow-cooker-deals-uk/)."
 }

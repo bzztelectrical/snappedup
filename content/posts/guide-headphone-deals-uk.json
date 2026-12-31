@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "slug": "headphone-deals-uk",
   "tags": [
     "tech"
@@ -10,7 +10,7 @@
   "seoTitle": "Headphone Deals UK Today: Prices Compared (Checked {{checked}})",
   "description": "Headphone deals on Amazon UK today, compared by price and % off.",
   "intro": "**Short answer (checked {{checked}}): the Beats Studio Pro at {{p:B0C95J98LV}} are our pick for over-ear noise cancelling. On a budget, the Soundcore Q20i are {{p:B0C3HCD34R}} and the Sony WF-C510 earbuds {{p:B0DBLN4C47}}**\n\nAmazon prices on each card refresh every morning.",
-  "body": "## Which to buy\n\n- **Best over-ear pick:** Beats Studio Pro ({{p:B0C95J98LV}}).\n- **Cheapest here:** Sony WF-C510 ({{p:B0DBLN4C47}}).\n- **Best cheap over-ear:** Soundcore Q20i ({{p:B0C3HCD34R}}).\n- **Best value noise-cancelling earbuds:** Soundcore Liberty 4 NC ({{p:B0BZV8HLX3}}).\n- **Best for running:** Shokz OpenRun Pro 2 ({{p:B0D2HKCMBP}}).\n- **Best for the gym:** Beats Powerbeats Pro 2 ({{p:B0DT4W6GGL}}).\n\n### Over-ear or earbuds?\n\nOver-ear pairs are more comfortable for long flights and usually last longer on a charge. Earbuds are easier to carry and better for exercise.\n\n### Is noise cancelling worth paying for?\n\nFor trains, planes and offices, yes. At home in a quiet room you'll notice it less.\n\n### When are headphones cheapest?\n\nBlack Friday, Boxing Day and Prime Day. The table shows the lowest price we've recorded for each pair.\n\n**On a budget?** See [headphones under £50](/guides/headphones-under-50-uk/) and [headphones under £100](/guides/headphones-under-100-uk/).\n\nSee also: [Best headphones](/guides/best-headphones-uk/), [Noise-cancelling headphone deals](/guides/noise-cancelling-headphones-deals-uk/), [Sony headphone deals](/guides/sony-headphones-deals-uk/), [AirPods Pro deals](/guides/airpods-pro-deals-uk/), [Microphone deals UK](/guides/microphone-deals-uk/).",
+  "body": "## Which to buy\n\n- **Best over-ear pick:** Beats Studio Pro ({{p:B0C95J98LV}}).\n- **Cheapest here:** Sony WF-C510 ({{p:B0DBLN4C47}}).\n- **Best cheap over-ear:** Soundcore Q20i ({{p:B0C3HCD34R}}).\n- **Best value noise-cancelling earbuds:** Soundcore Liberty 4 NC ({{p:B0BZV8HLX3}}).\n- **Best for running:** Shokz OpenRun Pro 2 ({{p:B0D2HKCMBP}}).\n- **Best for the gym:** Beats Powerbeats Pro 2 ({{p:B0DT4W6GGL}}).\n- **Best noise cancelling for the money:** Sony WH-1000XM5 ({{p:B09Y2MYL5C}}).\n- **Newest flagship:** Sony WH-1000XM6 ({{p:B0F2TT8Q7M}}) or Bose QuietComfort Ultra 2nd Gen ({{p:B0FDKPFLFP}}).\n- **Cheap noise cancelling over-ear:** Sony WH-CH720N ({{p:B0BTDX26B2}}).\n\n## Noise-cancelling over-ears compared\n\n| Headphones | Amazon today | What stands out (maker's listing) |\n|---|---|---|\n| Sony WH-CH720N | {{p:B0BTDX26B2}} | Same V1 processor as the XM5 |\n| Sony ULT Wear | {{p:B0CX1TJXKV}} | Extra-bass button |\n| Beats Studio Pro | {{p:B0C95J98LV}} | USB-C audio, quick iPhone pairing |\n| Bose QuietComfort | {{p:B0CCZ26B5V}} | Comfort, Quiet and Aware modes |\n| Sennheiser Momentum 4 | {{p:B0CQ56P6W5}} | 42mm drivers, aptX Adaptive |\n| Sony WH-1000XM5 | {{p:B09Y2MYL5C}} | Four mics per earcup |\n| Bose QC Ultra (2nd Gen) | {{p:B0FDKPFLFP}} | Spatial audio, Cinema mode |\n| Sony WH-1000XM6 | {{p:B0F2TT8Q7M}} | 12 mics, QN3 processor |\n\n### Over-ear or earbuds?\n\nOver-ear pairs are more comfortable for long flights and usually last longer on a charge. Earbuds are easier to carry and better for exercise.\n\n### Sony WH-1000XM5 or XM6?\n\nThe XM6 is the newer model, with 12 microphones and Sony's QN3 processor. The XM5 is still excellent at noise cancelling and costs less: {{p:B09Y2MYL5C}} against {{p:B0F2TT8Q7M}} today. Buy the XM5 unless you want the newest.\n\n### Sony or Bose?\n\nBoth make class-leading noise cancelling. Bose's QuietComfort models are known for comfort; Sony's 1000X models for app features and sound tuning. Try them on if you can, as fit matters most on long trips.\n\n### Is noise cancelling worth paying for?\n\nFor trains, planes and offices, yes. At home in a quiet room you'll notice it less.\n\n### When are headphones cheapest?\n\nBlack Friday, Boxing Day and Prime Day.\n\n**On a budget?** See [headphones under £50](/guides/headphones-under-50-uk/) and [headphones under £100](/guides/headphones-under-100-uk/).\n\nSee also: [Best headphones](/guides/best-headphones-uk/), [Noise-cancelling headphone deals](/guides/noise-cancelling-headphones-deals-uk/), [Sony headphone deals](/guides/sony-headphones-deals-uk/), [AirPods Pro deals](/guides/airpods-pro-deals-uk/), [Microphone deals UK](/guides/microphone-deals-uk/).",
   "deals": [
     {
       "name": "Beats Studio Pro",
@@ -65,6 +65,69 @@
       "verdict": "Best for the gym",
       "verdictLevel": "good",
       "note": "Ear hooks keep them in place. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony WH-1000XM5",
+      "retailer": "Amazon",
+      "price": 199,
+      "url": "https://www.amazon.co.uk/dp/B09Y2MYL5C",
+      "verdict": "Best noise cancelling for the money",
+      "verdictLevel": "great",
+      "note": "Four mics on each earcup for noise cancelling; the previous flagship, now cheaper than the XM6. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony WH-1000XM6",
+      "retailer": "Amazon",
+      "price": 298,
+      "url": "https://www.amazon.co.uk/dp/B0F2TT8Q7M",
+      "verdict": "Sony's newest flagship",
+      "verdictLevel": "good",
+      "note": "12 mics and Sony's QN3 processor; the one to get if you want the newest. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bose QuietComfort Headphones",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0CCZ26B5V",
+      "verdict": "Comfort on long trips",
+      "verdictLevel": "good",
+      "note": "Plush cushions, Quiet and Aware modes. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+      "retailer": "Amazon",
+      "price": 290.56,
+      "url": "https://www.amazon.co.uk/dp/B0FDKPFLFP",
+      "verdict": "Bose's best",
+      "verdictLevel": "good",
+      "note": "Bose's strongest noise cancelling plus spatial audio and a Cinema mode. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sennheiser Momentum 4 Wireless",
+      "retailer": "Amazon",
+      "price": 179,
+      "url": "https://www.amazon.co.uk/dp/B0CQ56P6W5",
+      "verdict": "Best for sound",
+      "verdictLevel": "good",
+      "note": "42mm drivers, aptX Adaptive and an app EQ; noise cancelling too. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony WH-CH720N",
+      "retailer": "Amazon",
+      "price": 62.99,
+      "url": "https://www.amazon.co.uk/dp/B0BTDX26B2",
+      "verdict": "Cheap noise cancelling",
+      "verdictLevel": "good",
+      "note": "Over-ear noise cancelling using the XM5's V1 processor, for much less. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sony ULT Wear",
+      "retailer": "Amazon",
+      "price": 91,
+      "url": "https://www.amazon.co.uk/dp/B0CX1TJXKV",
+      "verdict": "For bass",
+      "verdictLevel": "good",
+      "note": "Noise cancelling with a button for extra bass. Amazon price refreshed every morning."
     }
   ]
 }
