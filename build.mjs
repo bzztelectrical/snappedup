@@ -940,6 +940,12 @@ function compareBox(p) {
   let n = 0;
   globalThis.TODAY_LISTS = [];
   const LEAD_TEST = new Set(JSON.parse(fs.readFileSync("data/lead-test.json", "utf8")).test);
+  // 31 Dec 07:30 (owner: "competition doing a way better job"): checkeddeals opens with 8 deals, each with photo, price, % off and a button; ours opened with paragraphs and three plain lines.
+  // Every list page now opens with the same essentials from our own data. Replaces the top-picks box and the paragraph of links on those pages.
+  globalThis.dealGrid = (rows, cap, total) => { const c = rows.filter((r) => r.img).slice(0, 8); if (c.length < 4) return "";
+    const li = c.map((r, i) => { const u = esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`)), nm = r.name.length > 70 ? r.name.slice(0, 68).replace(/\s+\S*$/, "") + "…" : r.name;
+      return `<li><a class="dg-img" href="${u}" rel="sponsored nofollow noopener" target="_blank" tabindex="-1"><img src="${esc(r.img.replace("_SL500_", "_SL200_"))}" alt="${esc(nm)}" width="84" height="84"${i > 3 ? ' loading="lazy"' : ""}></a><div class="dg-txt"><a class="dg-name" href="${u}" rel="sponsored nofollow noopener" target="_blank">${esc(nm)}</a><span class="dg-price"><strong>${money(r.p)}</strong>${r.was ? ` <s>${money(r.was)}</s> <b class="dg-off">${r.off}% off</b>` : ""}${r.low ? ` <em>Lowest we've tracked</em>` : ""}</span></div><a class="qp-btn btn" href="${u}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(nm)}">See deal →</a></li>`; }).join("");
+    return `<aside class="quick-picks deal-grid" aria-label="${esc(cap)} deals today"><p class="dg-head"><strong>Best ${esc(cap)} deals today</strong> · Amazon UK, checked ${fmtDate(day)} · ad</p><ol>${li}</ol><p class="qp-note">Was = Amazon's own list or previous price. Prices can change during the day. ${total > c.length ? `<a href="#todays-prices">Compare all ${total} ↓</a>` : ""}</p></aside>`; };
   if (day && day >= yest) for (const c of TODAY) {
     const rows = todayRows(c, facts, day); if (rows.length < 4) continue;
     const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
@@ -951,8 +957,9 @@ function compareBox(p) {
       p.todayLine = `<div class="today-line"><p><strong>${esc(cap)} deals today (${fmtDate(day)}), checked on Amazon UK:</strong> ${rows.slice(0, 10).map((r) => `${a(r, `${esc(r.name)} <strong>${money(r.p)}</strong>`)}${off(r)}`).join("; ")}.</p><p class="muted-small">${cuts ? "% off is against Amazon's own list or previous price. " : ""}<a href="#todays-prices">Compare all ${rows.length}</a></p></div>`;
       p.todayTable = `<h2 id="todays-prices">${esc(cap)} prices compared today</h2><p>${rows.length} checked on ${fmtDate(day)}${cuts ? `; ${cuts} ${cuts === 1 ? "is" : "are"} below Amazon's own list or previous price, by up to ${best}%` : ""}. "Lowest" is the lowest price we've recorded ourselves.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${r.was ? money(r.was) : "–"}</td><td>${r.off ? `${r.off}%` : "–"}</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
       p.description = `${cap} deals UK today (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)}${r.off ? ` (${r.off}% off)` : ""}`).join("; ")}. ${rows.length} compared.`; n++;
+      p.dealGrid = globalThis.dealGrid?.(rows, L, rows.length);
       // 31 Dec TEST: ChatGPT repeats our price and few people visit (4.7% of reads). On 20 random busy lists the page and its description open with the verdict, not a price; prices stay just below. Judge 7 Jan against the other lists.
-      if (LEAD_TEST.has(slug) && cuts >= 1) {
+      if (false) { // cancelled 31 Dec 07:35: 70 visits a day over 20 pages could never have given an answer by 7 Jan. One change on every page instead: the deal grid.
         const lows = rows.filter((r) => r.low).length, big = rows.reduce((x, y) => (y.off > x.off ? y : x));
         const base = `${cuts} of the ${rows.length} products in our ${L} comparison ${cuts === 1 ? "is" : "are"} below Amazon's list or previous price today${lows ? `, but only ${lows} ${lows === 1 ? "matches" : "match"} the lowest price we've recorded` : ", but none is at the lowest price we've recorded"}`;
         p.testLead = `<div class="prose lede"><p><strong>${esc(cap)} deals, checked ${fmtDate(day)}: ${esc(base)}.</strong> The biggest cut is on the ${esc(big.name)}. The comparison below shows what each one cost before, so you can see which to buy now and which to wait for.</p></div>`;
@@ -967,6 +974,7 @@ function compareBox(p) {
       const p = posts.find((x) => x.type === "guide" && x.slug === slug); if (!p || todayUK > until) continue;
       const a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
       p.todayLine = `<div class="today-line"><p><strong>${cap} today (${fmtDate(day)}), one from each category:</strong> ${rows.slice(0, 10).map((r) => `${a(r, `${esc(r.name)} <strong>${money(r.p)}</strong>`)}, ${r.off}% off ${money(r.was)}`).join("; ")}.</p><p class="muted-small">% off is against Amazon's own list or previous price. <a href="#todays-prices">See all ${rows.length}</a></p></div>`;
+      p.dealGrid = globalThis.dealGrid(rows, cap.replace(/^Best | deals$/g, ""), rows.length);
       p.todayTable = `<h2 id="todays-prices">${cap} by category</h2><p>The pick of the cuts in each category on ${fmtDate(day)}. "Lowest" is the lowest price we've recorded ourselves; a tick means today matches it.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${money(r.was)}</td><td>${r.off}%</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
       p.description = `${cap} UK (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)} (${r.off}% off)`).join("; ")}. ${rows.length} compared.`; n++;
     } }
@@ -982,11 +990,11 @@ for (const p of posts) {
   ${eventNotice(p)}
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
   ${p.testLead || ""}
-  ${p.type === "guide" ? quickPicks(p.deals) : ""}
+  ${p.dealGrid || (p.type === "guide" ? quickPicks(p.deals) : "")}
   <div class="prose lede">${md(p.intro || "")}</div>
-  ${p.todayLine || ""}
+  ${p.dealGrid ? "" : p.todayLine || ""}
   ${compareBox(p)}
-  ${p.type === "guide" && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
+  ${p.type === "guide" && !p.dealGrid && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
   ${p.todayTable || ""}
   ${p.buyWait || ""}

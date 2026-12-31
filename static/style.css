@@ -510,3 +510,17 @@ article.deal{cursor:pointer}
 
 #buy-or-wait,#compare{scroll-margin-top:calc(var(--hd-h,60px) + 90px)}
 .su-tip { font-size: .85rem; color: var(--muted, #555); background: var(--good-soft, #f3f6f4); border-radius: 8px; padding: .5rem .75rem; margin: .5rem 0 1rem; }
+
+/* 31 Dec: deal grid at the top of every list page (photo, price, % off, button) */
+.deal-grid { max-width: 980px; padding: 12px 14px 8px; }
+.dg-head { margin: 0 0 4px; font-size: .92rem; color: var(--muted); } .dg-head strong { color: var(--ink); font-size: 1.05rem; }
+.deal-grid ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; }
+.quick-picks.deal-grid li { display: grid; grid-template-columns: 84px 1fr auto; gap: 4px 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.dg-img { display: block; width: 84px; height: 84px; background: #fff; border-radius: 8px; } .dg-img img { width: 84px; height: 84px; object-fit: contain; mix-blend-mode: multiply; }
+.dg-name { display: block; font-weight: 700; line-height: 1.25; color: var(--ink); text-decoration: none; font-size: .95rem; } .dg-name::before { content: none; }
+.dg-price { display: block; margin-top: 4px; } .dg-price strong { font-size: 1.12rem; } .dg-price s { color: var(--muted); font-size: .9rem; } .dg-off { color: #b3261e; } .dg-price em { display: block; font-style: normal; font-size: .82rem; color: #1b6e3c; font-weight: 600; }
+.deal-grid .qp-btn { grid-column: 3; grid-row: 1; padding: 12px 14px; }
+@media (max-width: 760px) { .deal-grid { padding: 10px 12px 6px; } .deal-grid ol { grid-template-columns: 1fr; } .quick-picks.deal-grid li { grid-template-columns: 68px 1fr auto; gap: 4px 10px; } .dg-img, .dg-img img { width: 68px; height: 68px; } .deal-grid .qp-btn { padding: 12px 10px; font-size: .85rem; } }
+.dg-img { overflow: hidden; font-size: 0; }
+body:has(.deal-grid) .top-banner, body:has(.deal-grid) .browse-bar, body:has(.deal-grid) .prices-checked { display: none; }
+@media (max-width: 760px) { body:has(.deal-grid) .site-head nav { display: none; } .deal-grid .dg-price { white-space: normal; } .dg-off { white-space: nowrap; } }
