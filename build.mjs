@@ -532,7 +532,7 @@ ${todayUK >= "2026-12-25" && todayUK <= "2027-01-31" ? (todayUK <= "2026-12-30" 
 <script>(function(){var e=document.querySelector('.xmas-prime .xd');if(!e)return;var n=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5);e.textContent=n>0&&n<60?n+' day'+(n===1?'':'s')+' to Christmas ·':'';})();</script>
 ${NO_SIGNUP.includes(pathname) ? "" : browseBar}
 <main class="wrap">
-${body.includes("<!--ad-->") ? "" : pageAds(pathname, body).top}
+${body.includes("<!--ad-->") || body.includes("<!--HOME-->") ? "" : pageAds(pathname, body).top}
 ${body.replace("<!--ad-->", pageAds(pathname, body.replace("<!--ad-->", "")).top)}
 ${whatnotPoster(pathname)}
 ${pageAds(pathname, body).bottom}
@@ -595,7 +595,7 @@ var p=document.createElement('p');p.id='su-tip';p.className='su-tip';p.textConte
 var host=b.closest('aside.quick-picks,article.deal,.buybox')||b.parentNode;host.parentNode.insertBefore(p,host.nextSibling);
 if(!sessionStorage.getItem('su_tip')){sessionStorage.setItem('su_tip','1');var f=document.createElement('iframe');f.src='/src/tip-ios/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;document.body.appendChild(f);}}catch(e){}})();
 </script>
-${body.includes('class="sticky-amz"') ? "" : stickyAmazon(null)}
+${body.includes('class="sticky-amz"') || body.includes("<!--HOME-->") ? "" : stickyAmazon(null)}
 </body>
 </html>`;
 }
@@ -1122,79 +1122,7 @@ write("index.html", layout({
   jsonld: { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", name: site.name, url: site.url + "/", description: site.description, inLanguage: "en-GB" },
     { "@type": "Organization", name: site.name, url: site.url + "/", logo: `${site.url}/og.png`, email: site.contactEmail } ] },
-  body: `${XMAS ? `<section class="hero xmas">
-  <p class="hero-chips"><span class="chip chip-red" id="xmas-count">Christmas is coming</span><span class="chip">${todayUK <= "2026-12-18" ? "Last 2nd class post: Fri 18 Dec" : todayUK <= "2026-12-21" ? "Last 1st class post: Mon 21 Dec" : "Too late to post? Gifts by email"}</span></p>
-  <h1>UK deals, <span class="hl">actually checked.</span></h1>
-  <p>Real Amazon prices, checked every day. No fake "was" prices.</p>
-  <script>(function(){var n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-n)/864e5);var el=document.getElementById('xmas-count');if(el&&d>0&&d<60)el.textContent=d+' day'+(d===1?'':'s')+' to Christmas';})();</script>
-</section>` : `<section class="hero xmas">
-  <p class="hero-chips"><span class="chip chip-red">Prices checked every morning</span>${todayUK <= "2027-01-31" ? `<a class="chip" href="/guides/${todayUK <= "2027-01-02" ? "boxing-day-sales-2026-uk" : "january-sales-2027-uk"}/">Sales now on →</a>` : ""}</p>
-  <h1>UK deals, <span class="hl">actually checked.</span></h1>
-  <p>Real Amazon prices on the things people buy all year, from vacuums to cat litter. No fake "was" prices.</p>
-</section>`}
-${videoStrip()}
-<!--TOPTABLE-->
-${(() => {
-  const seen = new Set(), hot = [];
-  for (const [, a] of TOP_ASKED) { // most-asked products first, not whatever was updated last
-    const d = posts.filter((q) => !q.archived).flatMap((q) => q.deals || []).find((d) => amzAttr(d) && JSON.stringify(d).includes("/dp/" + a) && !d.soldOut && ["great", "good"].includes(d.verdictLevel));
-    if (d && hot.length < 10) { hot.push(d); seen.add(d.name.toLowerCase().split(" ").slice(0, 3).join(" ")); }
-  }
-  for (const p of [...posts].filter((q) => (q.updated || q.date) >= yesterdayUK).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)))
-    for (const d of p.deals || []) {
-      if (hot.length >= 10 || d.soldOut || !amzAttr(d) || !["great", "good"].includes(d.verdictLevel) || d.ticker === false) continue;
-      const k = d.name.toLowerCase().split(" ").slice(0, 3).join(" "); if (seen.has(k)) continue; seen.add(k); hot.push(d);
-    }
-  return hot.length >= 3 ? `<section class="hot"><div class="section-head"><h2>Hot right now</h2><span class="muted-small">Swipe →</span></div><div class="hot-row deals">${hot.map(dealCard).join("")}</div></section>` : "";
-})()}
-<section class="cats" aria-label="Shop by person or budget">
-${(XMAS ? [
-  ["🎁", "For her", "/guides/christmas-gifts-for-her-under-50/", "c1"],
-  ["🎁", "For him", "/guides/christmas-gifts-for-him-under-50/", "c2"],
-  ["🧸", "For kids", "/guides/christmas-gifts-for-kids-under-20/", "c3"],
-  ["🎮", "Gamers", "/guides/gifts-for-gamers-uk/", "c4"],
-  ["🧦", "Stocking fillers", "/guides/stocking-fillers-for-adults-uk/", "c5"],
-  ["💷", "Under £20", "/guides/christmas-gifts-under-20-uk/", "c6"],
-  ["🎅", "Secret Santa", "/guides/secret-santa-gifts-under-10/", "c7"],
-  ["📱", "Tech", "/guides/tech-gifts-under-50-uk/", "c8"],
-  ["👵", "Grandparents", "/guides/christmas-gifts-for-grandparents-uk/", "c9"],
-  ["💐", "Mum", "/guides/christmas-gifts-for-mum-2026/", "c10"],
-  ["🍺", "Dad", "/guides/christmas-gifts-for-dad-2026/", "c11"],
-  ["🧺", "Hampers", "/guides/christmas-hampers-2026/", "c12"],
-] : [
-  ["🧹", "Vacuums", "/guides/best-hoover-uk/", "c1"],
-  ["🍳", "Air fryers", "/guides/air-fryer-deals-uk/", "c2"],
-  ["🛏️", "Mattresses", "/guides/best-mattress-uk/", "c3"],
-  ["🤖", "Robot vacuums", "/guides/robot-vacuum-deals-uk/", "c4"],
-  ["📺", "TVs", "/guides/best-tv-uk/", "c5"],
-  ["📱", "Apple", "/guides/apple-deals-uk/", "c6"],
-  ["🏋️", "Home gym", "/guides/home-gym-equipment-deals-uk/", "c7"],
-  ["💻", "Laptops", "/guides/laptop-deals-uk/", "c8"],
-  ["🧺", "Household", "/guides/household-essentials-deals-uk/", "c9"],
-  ["🛋️", "Sofas", "/guides/best-sofa-uk/", "c10"],
-  ["🐶", "Pets", "/guides/best-dog-bed-uk/", "c11"],
-  ["🏷️", "All products", "/guides/product-deals-uk/", "c12"],
-]).filter(([, , u]) => posts.some((p) => postUrl(p) === u)).map(([i, l, u, c]) => `  <a class="cat ${c}" href="${u}"><span class="cat-l">${esc(l)}</span><span class="cat-a" aria-hidden="true">→</span></a>`).join("\n")}
-</section>
-<!--ad-->
-${latestSpot ? `<a class="spot-banner" href="${postUrl(latestSpot)}">
-  <span class="spot-label">This week's spotlight</span>
-  <span class="spot-title">${esc(latestSpot.title)}</span>
-  <span class="spot-cta">Read the guide →</span>
-</a>` : ""}
-<!--lows-->
-${posts.some((p) => p.type === "guide") ? `<section class="more">
-  <div class="section-head"><h2>Buying guides</h2><a href="/guides/">All guides →</a></div>
-  <div class="teasers">${posts.filter((p) => p.type === "guide").sort((x, y) => (y.updated || y.date).localeCompare(x.updated || x.date)).slice(0, 8).map(postTeaser).join("")}</div>
-</section>` : ""}
-${latestDaily ? `<section class="today">
-  <div class="section-head"><h2>Today's picks</h2><a href="${postUrl(latestDaily)}">${esc(shortDate(latestDaily.date))} · full post →</a></div>
-  ${deals((latestDaily.deals || []).slice(0, 6))}
-</section>` : ""}
-<section class="more">
-  <div class="section-head"><h2>Latest</h2><a href="/deals/">All daily deals →</a></div>
-  <div class="teasers">${posts.slice(0, 8).map(postTeaser).join("")}</div>
-</section>`,
+  body: `<!--HOME-->`,
 }));
 
 // Archives
@@ -1720,10 +1648,38 @@ var q0=new URLSearchParams(location.search).get('q');if(q0){Q.value=q0.slice(0,3
   write(path.join("amazon-price-checker", "index.html"), layout({ title: "Amazon UK price checker", seoTitle: "Amazon Price Checker UK: Today's Price on Any Product", description: `Paste an Amazon UK link or type a product to see today's price. Free, no account.`, pathname: "/amazon-price-checker/", body, jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebApplication", name: "Amazon UK price checker", url: `${site.url}/amazon-price-checker/`, applicationCategory: "ShoppingApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" } }, { "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] } }));
 }
 // llms.txt (4 Dec): ChatGPT is our biggest source of visitors; give AI assistants a clean map of our best pages.
-{ // fill the homepage table once today's prices are loaded
-  const f = path.join(OUT, "index.html"), rows = TOP_ASKED.map(([n, a, g]) => { const pp = PRICE_PAGES.find((x) => x.asin === a); return pp && pp.at >= yesterdayUK ? [n, a, g, pp] : null; }).filter(Boolean);
-  const latest = rows.map((x) => x[3].at).sort().pop();
-  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? (globalThis.MIX_HTML || "") : `<form class="pc-form pc-home" action="/amazon-price-checker/" method="get"><label for="pc-home-q">Check today's price: paste an Amazon link or type a product</label><div><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></div></form><section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal</a></li>`).join("")}</ol></section>${globalThis.MIX_HTML || ""}`));
+{ // 31 Dec 15:33 (owner: "make the home page look more like a website or just looks like a list of crap"): a shop front with photos. Every shelf fills itself from today's prices.
+  const IMG = {}; for (const [k, v] of Object.entries(PX())) if (v && v.asin && v.img && (!IMG[v.asin] || k.startsWith("asin="))) IMG[v.asin] = v.img;
+  const LISTS = globalThis.TODAY_LISTS || [], MIXR = (globalThis.TODAY_MIX?.rows || []).filter((r) => IMG[r.asin]), day = LISTS[0]?.day || todayUK;
+  const amz = (a) => esc(affiliate(`https://www.amazon.co.uk/dp/${a}`)), REL = 'rel="sponsored nofollow noopener" target="_blank"';
+  const pic = (a, n, w, eager) => `<img src="${esc(IMG[a].replace("_SL500_", `_SL${w}_`))}" alt="${esc(n)}" width="${w}" height="${w}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
+  const cut = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s, has = (s) => posts.some((p) => p.type === "guide" && p.slug === s && !p.archived);
+  const card = (r) => `<li class="h-card"><a class="h-pic" href="${amz(r.asin)}" ${REL} tabindex="-1" aria-hidden="true">${pic(r.asin, "", 300)}${r.off ? `<b class="h-off">${r.off}% off</b>` : ""}</a><div class="h-txt"><a class="h-name" href="${r.guide ? `/guides/${r.guide}/` : amz(r.asin)}"${r.guide ? "" : ` ${REL}`}>${esc(cut(r.name, 62))}</a><p class="h-price"><strong>${gbp(r.p)}</strong>${r.was ? ` <s>${gbp(r.was)}</s>` : ""}</p><a class="qp-btn" href="${amz(r.asin)}" ${REL} aria-label="See deal: ${esc(r.name)} at Amazon">See deal</a></div></li>`;
+  const KNOWN = /shark|dyson|ninja|philips|tineco|sage|samsung|bose|sony|braun|de.?longhi|bissell|kenwood|roborock|lg|beats/i;
+  const star = [...MIXR].filter((r) => r.was && r.p >= 80 && r.p <= 500 && r.off >= 25 && r.off <= 65 && KNOWN.test(r.name)).sort((x, y) => (y.was - y.p) - (x.was - x.p))[0] || MIXR[0];
+  const cuts = MIXR.filter((r) => r !== star && r.off <= 70).slice(0, 8);
+  const wanted = TOP_ASKED.map(([n, a, g]) => { const pp = PRICE_PAGES.find((x) => x.asin === a); return pp && !pp.np && pp.at >= yesterdayUK && IMG[a] ? { name: n, asin: a, guide: has(g) ? g : "", p: pp.p } : null; }).filter(Boolean).slice(0, 8);
+  const row = (cap) => LISTS.find((l) => l.cap.toLowerCase() === cap.toLowerCase()), used = new Set([star?.asin, ...cuts.map((r) => r.asin)]);
+  const first = (cap) => { const l = row(cap), r = l && (l.rows.find((r) => IMG[r.asin] && !used.has(r.asin)) || l.rows.find((r) => IMG[r.asin])); if (r) used.add(r.asin); return r; };
+  const depts = [["Vacuums", "cordless vacuum"], ["Air fryers", "air fryer"], ["Coffee machines", "coffee machine"], ["Apple", "iPad", "apple-deals-uk"], ["TVs", "TV"], ["Headphones", "headphone"], ["Laptops", "laptop"], ["Hair", "hair dryer"], ["Fitness", "treadmill", "home-gym-equipment-deals-uk"], ["Kitchen", "stand mixer", "product-deals-uk"], ["Smart home", "security camera"], ["LEGO", "LEGO"]]
+    .map(([n, cap, g]) => { const r = first(cap), l = row(cap); return r && { n, r, g: g && has(g) ? g : l.slug }; }).filter(Boolean);
+  // rising searches this week: update from the trend look (PLAYBOOK, staying ahead)
+  const TREND = [["Running shoes for women", "Lots of people start running in January", "best-running-shoes-for-women-uk", "women's running shoes"], ["Garmin watches", "Which one to buy, by budget", "garmin-deals-uk", "Garmin watch"], ["Dehumidifiers", "Pick by room size", "dehumidifier-deals-uk", "dehumidifier"]]
+    .map(([n, s, g, cap]) => { const r = first(cap); return r && has(g) && { n, s, g, r }; }).filter(Boolean);
+  const reads = [["january-sales-2027-uk", "January sales: when each shop's ends"], ["what-to-buy-with-50-amazon-gift-card-uk", "What to buy with a £50 Amazon gift card"], ["ninja-air-fryer-deals-uk", "Which Ninja air fryer should you buy?"], ["ipad-deals-uk", "Which iPad should you buy?"], ["best-hoover-uk", "The best hoover for your home"], ["cheapest-way-to-keep-warm-uk", "The cheapest way to keep warm"]].filter(([g]) => has(g));
+  const shelf = (id, h, sub, rows, link) => rows.length < 4 ? "" : `<section class="h-sec" aria-labelledby="${id}"><div class="h-head"><h2 id="${id}">${h}</h2>${link ? `<a href="${link[1]}">${link[0]}</a>` : ""}</div>${sub ? `<p class="h-sub">${sub}</p>` : ""}<ul class="h-shelf">${rows.map(card).join("")}</ul></section>`;
+  const html = `<div class="home">
+<section class="h-hero"><div class="h-lead"><h1>UK deals, actually checked</h1><p>Today's Amazon prices on the things you're thinking of buying, and which one to get.</p><div class="h-go"><a class="qp-btn" href="#cuts">See today's deals</a><a class="h-ghost" href="/guides/">Buying guides</a></div><p class="h-note">Prices checked ${fmtDate(day)}. We may earn commission if you buy through our links.</p></div>
+${star ? `<a class="h-star" href="${amz(star.asin)}" ${REL}><span class="h-star-pic">${pic(star.asin, star.name, 500, true)}</span><span class="h-star-txt"><span class="h-star-tag">Deal of the day, ${star.off}% off</span><span class="h-star-name">${esc(cut(star.name, 70))}</span><span class="h-star-price"><strong>${gbp(star.p)}</strong> <s>${gbp(star.was)}</s></span><span class="qp-btn">See deal</span></span></a>` : ""}</section>
+<nav class="h-depts" aria-label="Shop by department">${depts.map((d) => `<a href="/guides/${d.g}/"><span>${pic(d.r.asin, "", 200)}</span>${esc(d.n)}</a>`).join("")}</nav>
+${shelf("cuts", "Today's biggest price cuts", "The best one in each category. The crossed-out price is Amazon's own.", cuts, ["All departments", "/guides/product-deals-uk/"])}
+${TREND.length >= 2 ? `<section class="h-sec"><div class="h-head"><h2>Popular this week</h2></div><div class="h-trend">${TREND.map((x) => `<a href="/guides/${x.g}/"><span class="h-t-pic">${pic(x.r.asin, "", 300)}</span><span class="h-t-txt"><strong>${esc(x.n)}</strong><span>${esc(x.s)}</span></span></a>`).join("")}</div></section>` : ""}
+${shelf("wanted", "What people ask us about most", "", wanted, ["All prices", "/prices/"])}
+<section class="h-check"><div><h2>Seen something on Amazon?</h2><p>Paste the link or type its name to get today's price.</p></div><form class="pc-form" action="/amazon-price-checker/" method="get"><label class="visually-hidden" for="pc-home-q">Amazon link or product name</label><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></form></section>
+<section class="h-sec"><div class="h-head"><h2>Help me choose</h2><a href="/guides/">All guides</a></div><ul class="h-reads">${reads.map(([g, n]) => `<li><a href="/guides/${g}/">${esc(n)}</a></li>`).join("")}</ul></section>
+</div>`;
+  const f = path.join(OUT, "index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--HOME-->", () => html.replace(/\s*→(?=<)/g, "")));
+  console.log(`home: star ${star?.name}, ${depts.length} departments, ${cuts.length} cuts, ${wanted.length} wanted, ${TREND.length} trending`);
 }
 write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.
