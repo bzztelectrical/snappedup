@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "slug": "slow-cooker-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Slow cooker deals UK: today's best prices compared",
+  "seoTitle": "Slow cooker Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Slow cooker deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Tower Cavaletto 6.5L is {{p:B0BHW94BCC}} for a family, and the Tower Sear & Stew 3.5L is {{p:B0H7RWSFZD}} for one or two. The Crock-Pot TimeSelect, which you can set in advance, is {{p:B0891SGRKG}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for families:** Tower Cavaletto slow cooker, 6.5L ({{p:B0BHW94BCC}}).\n- **Best for one or two:** Tower Sear & Stew slow cooker, 3.5L ({{p:B0H7RWSFZD}}).\n- **Best with a timer:** Crock-Pot TimeSelect, 5.6L ({{p:B0891SGRKG}}).\n- **Best big pot for the hob:** Morphy Richards Sear and Stew, 6.5L ({{p:B087GSDDQF}}).\n- **Best do-it-all:** Ninja Speedi 12-in-1 ({{p:B0FLYMMYQR}}).\n\n### What size slow cooker do I need?\n\nAbout 3.5 litres for one or two people, and 5 to 6.5 litres for a family of four or for batch cooking.\n\n### Can I put raw meat in a slow cooker?\n\nYes, but defrost it fully first, follow the timings in the manual and check it's steaming hot all the way through before you eat it.\n\n### Is a slow cooker cheap to run?\n\nMost use far less power than an oven, though they're on for longer. Check the watts on the listing.\n\nSee also: [Best slow cookers](/guides/best-slow-cooker-uk/), [Multi cooker deals](/guides/multi-cooker-deals-uk/), [Air fryer deals](/guides/air-fryer-deals-uk/), [Rice cooker deals UK](/guides/rice-cooker-deals-uk/).",
+  "deals": [
+    {
+      "name": "Tower Cavaletto slow cooker, 6.5L",
+      "retailer": "Amazon",
+      "price": 34.95,
+      "url": "https://www.amazon.co.uk/dp/B0BHW94BCC",
+      "verdict": "Best for families",
+      "verdictLevel": "great",
+      "note": "Three heat settings, and the pot can go in the dishwasher. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tower Sear & Stew slow cooker, 3.5L",
+      "retailer": "Amazon",
+      "price": 23.99,
+      "url": "https://www.amazon.co.uk/dp/B0H7RWSFZD",
+      "verdict": "Best for one or two",
+      "verdictLevel": "great",
+      "note": "Brown the meat on the hob in the same pot. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Crock-Pot TimeSelect, 5.6L",
+      "retailer": "Amazon",
+      "price": 64.99,
+      "url": "https://www.amazon.co.uk/dp/B0891SGRKG",
+      "verdict": "Best with a timer",
+      "verdictLevel": "great",
+      "note": "Set it up to 12 hours ahead as listed. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Morphy Richards Sear and Stew, 6.5L",
+      "retailer": "Amazon",
+      "price": 53.99,
+      "url": "https://www.amazon.co.uk/dp/B087GSDDQF",
+      "verdict": "Best big pot for the hob",
+      "verdictLevel": "great",
+      "note": "Light aluminium pot that won't shatter if you drop it. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Speedi 12-in-1",
+      "retailer": "Amazon",
+      "price": 160,
+      "url": "https://www.amazon.co.uk/dp/B0FLYMMYQR",
+      "verdict": "Best do-it-all",
+      "verdictLevel": "good",
+      "note": "An air fryer, steamer and slow cooker in one. Up to four portions. Amazon price refreshed every morning."
+    }
+  ]
+}

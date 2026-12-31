@@ -1,0 +1,61 @@
+{
+  "type": "guide",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "slug": "epilator-deals-uk",
+  "tags": [
+    "beauty"
+  ],
+  "title": "Epilator deals UK: today's best prices compared",
+  "seoTitle": "Epilator Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Epilator deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Braun Silk-épil 7 is {{p:B0G4CNQBVG}}, the Philips Series 8000 is {{p:B0GK1ZYPFF}} and the Braun Silk-épil 9 SkinSpa is {{p:B0G4CSZGBC}}. If you'd rather shave, the Philips Lady Shaver 8000 is {{p:B0FJFS513J}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best for most people:** Philips Epilator Series 8000 ({{p:B0GK1ZYPFF}}).\n- **Best cheaper one:** Braun Silk-épil 7 ({{p:B0G4CNQBVG}}).\n- **Best with extras:** Braun Silk-épil 9 SkinSpa ({{p:B0G4CSZGBC}}).\n- **Best for awkward spots:** Braun Silk-épil 9 Flex ({{p:B0FZW4VMMJ}}).\n- **Best painless option:** Philips Lady Shaver Series 8000 ({{p:B0FJFS513J}}).\n\n### Does epilating hurt?\n\nThe first few times, yes. It gets easier. Try it after a warm bath, and pull the skin tight.\n\n### How long does it last?\n\nBraun and Philips both say up to four weeks, against a day or two for shaving.\n\n### Epilator or IPL?\n\nAn epilator pulls the hair out and costs less. IPL slows regrowth over months, costs more and doesn't work on every skin tone or hair colour.\n\nSee also: [Best epilators](/guides/best-epilator-uk/), [IPL hair removal deals](/guides/ipl-hair-removal-deals-uk/), [Hair straightener deals](/guides/hair-straightener-deals-uk/).",
+  "deals": [
+    {
+      "name": "Philips Epilator Series 8000",
+      "retailer": "Amazon",
+      "price": 71.99,
+      "url": "https://www.amazon.co.uk/dp/B0GK1ZYPFF",
+      "verdict": "Best for most people",
+      "verdictLevel": "great",
+      "note": "Wet and dry, with a shaving head too. Sold by Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Braun Silk-épil 7",
+      "retailer": "Amazon",
+      "price": 59.93,
+      "url": "https://www.amazon.co.uk/dp/B0G4CNQBVG",
+      "verdict": "Best cheaper one",
+      "verdictLevel": "great",
+      "note": "A wide head, so it covers legs faster. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Braun Silk-épil 9 SkinSpa",
+      "retailer": "Amazon",
+      "price": 99.98,
+      "url": "https://www.amazon.co.uk/dp/B0G4CSZGBC",
+      "verdict": "Best with extras",
+      "verdictLevel": "great",
+      "note": "Comes with exfoliating heads. Sold by Amazon. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Braun Silk-épil 9 Flex",
+      "retailer": "Amazon",
+      "price": 188.37,
+      "url": "https://www.amazon.co.uk/dp/B0FZW4VMMJ",
+      "verdict": "Best for awkward spots",
+      "verdictLevel": "good",
+      "note": "The head bends right round. It has a 2-pin bathroom plug. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Philips Lady Shaver Series 8000",
+      "retailer": "Amazon",
+      "price": 54.49,
+      "url": "https://www.amazon.co.uk/dp/B0FJFS513J",
+      "verdict": "Best painless option",
+      "verdictLevel": "great",
+      "note": "A shaver, not an epilator, so hair grows back sooner. Amazon price refreshed every morning."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "type": "guide",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "slug": "rice-cooker-deals-uk",
+  "tags": [
+    "home"
+  ],
+  "title": "Rice cooker deals UK: today's best prices compared",
+  "seoTitle": "Rice cooker Deals UK Today: Prices Compared (Checked {{checked}})",
+  "description": "Rice cooker deals on Amazon UK today, compared by price and % off.",
+  "intro": "**Short answer (checked {{checked}}): the Tower 1L is {{p:B0H4HH9HJV}} and the Tefal Cool Touch 1.8L is {{p:B00843M2TW}}. For better rice every time, the Yum Asia Panda Mini is {{p:B07PQRBT5N}}**\n\nAmazon prices on each card refresh every morning.",
+  "body": "## Which to buy\n\n- **Best cheap one:** Tower electric rice cooker, 1L ({{p:B0H4HH9HJV}}).\n- **Best for families:** Tefal Cool Touch rice cooker, 1.8L ({{p:B00843M2TW}}).\n- **Best for perfect rice:** Yum Asia Panda Mini ({{p:B07PQRBT5N}}).\n- **Best if you want more than rice:** Instant Pot Duo, 5.7L ({{p:B00OP26T4K}}).\n- **Best one-pot cooker:** Ninja Foodi PossibleCooker, 6L ({{p:B0DDQJXKTM}}).\n- **Best premium small cooker:** CUCKOO CR-0375FW ({{p:B0B4MYBLZQ}}).\n\n### Is a rice cooker worth it?\n\nIf you eat rice every week, yes. It switches itself to keep warm, so it won't burn while you cook the rest.\n\n### What does fuzzy logic mean?\n\nThe cooker senses the temperature and changes the heat and time itself. It helps most with brown, sushi and jasmine rice.\n\n### How long can I keep cooked rice?\n\nOne day in the fridge at most, and only if you cooled it fast, ideally within an hour. Take it out of the cooker so it cools quicker. See [Food Standards Scotland's rice advice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice).\n\nSee also: [Best rice cookers](/guides/best-rice-cooker-uk/), [Slow cooker deals](/guides/slow-cooker-deals-uk/), [Multi cooker deals](/guides/multi-cooker-deals-uk/).",
+  "deals": [
+    {
+      "name": "Tower electric rice cooker, 1L",
+      "retailer": "Amazon",
+      "price": 21.99,
+      "url": "https://www.amazon.co.uk/dp/B0H4HH9HJV",
+      "verdict": "Best cheap one",
+      "verdictLevel": "great",
+      "note": "One button, and a steamer basket for vegetables. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Tefal Cool Touch rice cooker, 1.8L",
+      "retailer": "Amazon",
+      "price": 35.99,
+      "url": "https://www.amazon.co.uk/dp/B00843M2TW",
+      "verdict": "Best for families",
+      "verdictLevel": "great",
+      "note": "The outside stays cool, and the bowl goes in the dishwasher. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Yum Asia Panda Mini",
+      "retailer": "Amazon",
+      "price": 99.9,
+      "url": "https://www.amazon.co.uk/dp/B07PQRBT5N",
+      "verdict": "Best for perfect rice",
+      "verdictLevel": "great",
+      "note": "Adjusts the heat as it cooks. Small, at 3.5 cups. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Instant Pot Duo, 5.7L",
+      "retailer": "Amazon",
+      "price": 77.02,
+      "url": "https://www.amazon.co.uk/dp/B00OP26T4K",
+      "verdict": "Best if you want more than rice",
+      "verdictLevel": "great",
+      "note": "A pressure cooker and slow cooker too. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Ninja Foodi PossibleCooker, 6L",
+      "retailer": "Amazon",
+      "price": 114.99,
+      "url": "https://www.amazon.co.uk/dp/B0DDQJXKTM",
+      "verdict": "Best one-pot cooker",
+      "verdictLevel": "good",
+      "note": "Slow cooks, steams and cooks rice. Amazon price refreshed every morning."
+    },
+    {
+      "name": "CUCKOO CR-0375FW",
+      "retailer": "Amazon",
+      "price": 153.1,
+      "url": "https://www.amazon.co.uk/dp/B0B4MYBLZQ",
+      "verdict": "Best premium small cooker",
+      "verdictLevel": "good",
+      "note": "A well-known Korean brand. Amazon price refreshed every morning."
+    }
+  ]
+}
