@@ -939,6 +939,7 @@ function compareBox(p) {
   const day = Object.keys(cnt).filter((d) => cnt[d] >= 1000).sort().pop(), yest = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
   let n = 0;
   globalThis.TODAY_LISTS = [];
+  const LEAD_TEST = new Set(JSON.parse(fs.readFileSync("data/lead-test.json", "utf8")).test);
   if (day && day >= yest) for (const c of TODAY) {
     const rows = todayRows(c, facts, day); if (rows.length < 4) continue;
     const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
@@ -950,6 +951,13 @@ function compareBox(p) {
       p.todayLine = `<div class="today-line"><p><strong>${esc(cap)} deals today (${fmtDate(day)}), checked on Amazon UK:</strong> ${rows.slice(0, 10).map((r) => `${a(r, `${esc(r.name)} <strong>${money(r.p)}</strong>`)}${off(r)}`).join("; ")}.</p><p class="muted-small">${cuts ? "% off is against Amazon's own list or previous price. " : ""}<a href="#todays-prices">Compare all ${rows.length}</a></p></div>`;
       p.todayTable = `<h2 id="todays-prices">${esc(cap)} prices compared today</h2><p>${rows.length} checked on ${fmtDate(day)}${cuts ? `; ${cuts} ${cuts === 1 ? "is" : "are"} below Amazon's own list or previous price, by up to ${best}%` : ""}. "Lowest" is the lowest price we've recorded ourselves.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${r.was ? money(r.was) : "–"}</td><td>${r.off ? `${r.off}%` : "–"}</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
       p.description = `${cap} deals UK today (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)}${r.off ? ` (${r.off}% off)` : ""}`).join("; ")}. ${rows.length} compared.`; n++;
+      // 31 Dec TEST: ChatGPT repeats our price and few people visit (4.7% of reads). On 20 random busy lists the page and its description open with the verdict, not a price; prices stay just below. Judge 7 Jan against the other lists.
+      if (LEAD_TEST.has(slug) && cuts >= 1) {
+        const lows = rows.filter((r) => r.low).length, big = rows.reduce((x, y) => (y.off > x.off ? y : x));
+        const base = `${cuts} of the ${rows.length} products in our ${L} comparison ${cuts === 1 ? "is" : "are"} below Amazon's list or previous price today${lows ? `, but only ${lows} ${lows === 1 ? "matches" : "match"} the lowest price we've recorded` : ", but none is at the lowest price we've recorded"}`;
+        p.testLead = `<div class="prose lede"><p><strong>${esc(cap)} deals, checked ${fmtDate(day)}: ${esc(base)}.</strong> The biggest cut is on the ${esc(big.name)}. The comparison below shows what each one cost before, so you can see which to buy now and which to wait for.</p></div>`;
+        p.description = `Buy now or wait? ${base}. Checked ${fmtDate(day)}.`;
+      }
     }
   }
   // 29 Dec: the most searched rising terms are "best boxing day sales / deals": one genuine cut from each category on the two sales pages
@@ -973,6 +981,7 @@ for (const p of posts) {
   <h1>${esc(p.title)}</h1>
   ${eventNotice(p)}
   ${p.type === "guide" && p.pricesChecked && p.pricesChecked > (p.updated || p.date) ? `<p class="prices-checked">✓ Amazon prices on this page checked ${fmtDate(p.pricesChecked)}</p>` : ""}
+  ${p.testLead || ""}
   ${p.type === "guide" ? quickPicks(p.deals) : ""}
   <div class="prose lede">${md(p.intro || "")}</div>
   ${p.todayLine || ""}
