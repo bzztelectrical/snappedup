@@ -2,23 +2,23 @@
 // rival's category summary (product, price, % off, one link each) and copies it. These lists put the same, from Amazon's own figures plus our price history, on our category guides.
 // [label, include, exclude, minimum price, guide slugs]
 const acc = "case|cover|liner|filter|charger|cable|strap|band|protector|replacement|accessor|spare|battery for|stand for|mount|bag for|pods|capsules|descal|cleaning (solution|tablet)|compatible with|brush head|refill|mat for|sleeve|adapter|kit for|remote control for|skin|holder";
-export const TODAY = [
+const CATS = [
   ["robot vacuum", "robot(ic)? vacuum|vacuum robot", "lawn|window", 90, ["robot-vacuum-deals-uk", "boxing-day-robot-vacuum-deals-uk"]],
   ["cordless vacuum", "cordless.{0,40}vacuum|vacuum.{0,60}cordless", "robot|handheld vacuum|car vac|floor one|wet|mattress|wash", 60, ["cordless-vacuum-deals-uk", "best-hoover-uk", "boxing-day-vacuum-deals-uk"]],
-  ["air fryer", "air fryer", "oven liner|cookbook|paper|toaster", 35, ["air-fryer-deals-uk", "boxing-day-air-fryer-deals-uk"]],
+  ["air fryer", "air fryer", "microwave|oven liner|cookbook|paper|toaster", 35, ["air-fryer-deals-uk", "boxing-day-air-fryer-deals-uk"]],
   ["coffee machine", "coffee (machine|maker)|espresso machine|bean to cup|barista (express|pro|touch)|nespresso (vertuo|original|essenza)", "grinder only|milk frother|mug|beans", 35, ["coffee-machine-deals-uk", "boxing-day-coffee-machine-deals-uk"]],
   ["bean to cup coffee machine", "bean.to.cup|magnifica|rivelia|eletta|barista (express|pro|touch)|specialista|lattego|luxe caf", "milk frother|mug", 150, ["bean-to-cup-coffee-machine-deals-uk"]],
   ["Apple Watch", "^apple watch", "pencil", 100, ["apple-watch-deals-uk", "boxing-day-apple-watch-deals-uk"]],
   ["iPad", "apple.{0,12}ipad", "keyboard|pencil|folio|stylus", 150, ["ipad-deals-uk", "boxing-day-ipad-deals-uk"]],
   ["AirPods", "apple airpods", "", 60, ["airpods-pro-deals-uk", "airpods-4-deals-uk", "airpods-5-deals-uk", "boxing-day-airpods-deals-uk"]],
-  ["headphone", "headphones|earbuds", "kids|children|swim", 25, ["headphone-deals-uk", "best-headphones-uk", "boxing-day-headphones-deals-uk"]],
+  ["headphone", "headphones|earbuds", "kids|children|junior|swim|piano|keyboard", 25, ["headphone-deals-uk", "best-headphones-uk", "boxing-day-headphones-deals-uk"]],
   ["TV", "\\b(4k|oled|qled|smart|mini.led)\\b.{0,60}\\btv\\b|\\btv\\b.{0,60}\\b(4k|oled|qled)\\b", "soundbar|stick|cube|box|projector|bracket|antenna|aerial|light", 120, ["tv-deals-uk", "best-tv-uk", "boxing-day-tv-deals-uk"]],
   ["Samsung TV", "samsung.{0,80}\\btv\\b|samsung.{0,40}\\b(oled|qled|neo)\\b", "soundbar|monitor|bracket|remote|frame bezel|odyssey", 120, ["samsung-tv-deals-uk"]],
   ["laptop", "laptop|macbook|chromebook|notebook pc", "backpack|rucksack|cooler|desk|tray|lock|table|kids|vtech|docking|hub|bag", 150, ["laptop-deals-uk", "best-budget-laptop-uk", "boxing-day-laptop-deals-uk"]],
   ["tablet", "\\btablet\\b|ipad|galaxy tab|fire hd|fire max", "graphic|drawing|vitamin|dishwasher|keyboard|pencil|pen |stylus|pillow", 60, ["tablet-deals-uk", "best-tablet-uk"]],
   ["Kindle", "kindle", "unlimited|cable", 60, ["kindle-deals-uk", "boxing-day-kindle-deals-uk"]],
   ["Echo", "echo (dot|show|pop|spot|studio|auto|hub)", "", 15, ["amazon-echo-deals-uk", "boxing-day-echo-deals-uk"]],
-  ["electric toothbrush", "electric toothbrush|oral-b (io|pro|vitality)|sonicare", "heads|kids|paste", 18, ["electric-toothbrush-deals-uk"]],
+  ["electric toothbrush", "electric toothbrush|oral-b (io|pro|vitality)|sonicare", "heads|kids|paste|flosser", 18, ["electric-toothbrush-deals-uk"]],
   ["hair dryer", "hair ?dryer|supersonic", "brush only|diffuser only|holder", 20, ["hair-dryer-deals-uk"]],
   ["Garmin watch", "garmin", "scale|edge|index|dash|hrm|inreach|tacx", 70, ["garmin-deals-uk", "boxing-day-garmin-deals-uk"]],
   ["dehumidifier", "dehumidifier", "moisture absorber|crystals|sachet", 35, ["dehumidifier-deals-uk"]],
@@ -59,7 +59,7 @@ export const TODAY = [
   ["washing machine", "washing machine|washer dryer", "clean|tablet|pod|ball|stand|toy|bag|descal|salt|hose", 150, ["washing-machine-deals-uk", "best-washing-machine-uk"]],
   ["fridge freezer", "fridge|freezer", "magnet|thermometer|organi|toy|bag|lunch|car ", 90, ["fridge-freezer-deals-uk", "best-fridge-uk", "best-freezer-uk"]],
   ["printer", "\\bprinters?\\b", "printer ink|ink cartridge|paper|3d|label|instant camera|instax|cartridge|toner|link 3", 35, ["printer-deals-uk", "best-printer-for-home-uk"]],
-  ["blender", "blender|nutribullet|smoothie maker", "\\bcups?\\b|blade|toy|bottle", 20, ["blender-deals-uk"]],
+  ["blender", "blender|nutribullet|smoothie maker", "\\bcups?\\b|blade|toy|bottle|food processor and", 20, ["blender-deals-uk"]],
   ["Wi-Fi router", "\\brouter\\b|mesh wi-?fi|\\bdeco\\b", "chair|wood|extender|router bit|palm", 30, ["wifi-router-deals-uk", "best-wifi-router-uk"]],
   ["cordless drill", "\\bdrill\\b|combi drill|impact driver", "drill bit|bit set|toy|kids|sds|drill press", 35, ["cordless-drill-deals-uk", "best-cordless-drill-uk"]],
   ["skincare", "moisturi[sz]er|moisturi[sz]ing factors|face cream|hydro boost|\\bserum\\b|mucin|cleanser", "hair|hand cream|foot|body mist|device", 5, ["skincare-deals-uk", "best-moisturiser-uk"]],
@@ -101,7 +101,12 @@ export const TODAY = [
   ["slipper", "slippers?\\b", "sock|girls|boys|kids", 10, ["best-slippers-uk"]],
   ["running shoe", "running (shoe|trainer)", "sock|kids", 30, ["best-running-shoes-uk"]],
   ["smartwatch", "smart ?watch|galaxy watch|pixel watch|forerunner|venu", "kids|charger|for smartwatch|scale", 30, ["smartwatch-deals-uk"]],
-].map(([label, inc, exc, min, slugs]) => ({ label, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router|skincare/.test(label) ? (/drill|router|skincare/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
+];
+// The 10 searches we fight rivals for (STRATEGY.md): up to 48 products each, and pages by price range built from the same rows.
+const LONG = new Set(["robot vacuum", "air fryer", "cordless vacuum", "coffee machine", "blender", "dehumidifier", "monitor", "video doorbell", "headphone", "electric toothbrush"]);
+const BANDS = [["robot vacuum", 300, "robot-vacuums-under-300-uk"], ["air fryer", 100, "air-fryers-under-100-uk"], ["cordless vacuum", 200, "cordless-vacuums-under-200-uk"], ["coffee machine", 100, "coffee-machines-under-100-uk"], ["coffee machine", 200, "coffee-machines-under-200-uk"], ["blender", 100, "blenders-under-100-uk"], ["dehumidifier", 150, "dehumidifiers-under-150-uk"], ["monitor", 200, "monitors-under-200-uk"], ["video doorbell", 100, "video-doorbells-under-100-uk"], ["headphone", 50, "headphones-under-50-uk"], ["headphone", 100, "headphones-under-100-uk"], ["electric toothbrush", 100, "electric-toothbrushes-under-100-uk"]];
+for (const [l, max, slug] of BANDS) { const c = CATS.find((x) => x[0] === l); CATS.push([`${l === "headphone" ? "headphones" : l} under £${max}`, c[1], c[2], c[3], [slug], max]); }
+export const TODAY = CATS.map(([label, inc, exc, min, slugs, max]) => ({ label, max: max || 0, cap: max || LONG.has(label) ? 48 : 30, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router|skincare/.test(label) ? (/drill|router|skincare/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|, (?=[A-Z0-9])|,(?=[A-Z])|\s*[\[(:]|\. | with /)[0].replace(/[™®\u200b-\u200f\ufeff]/g, "").replace(/(Supersonic|Ball|Konical|Dok|Fluffycones|PencilVac)TM\b/g, "$1").replace(/\s+/g, " ").trim().slice(0, 62).replace(/\s+\S{0,3}$/, (m, i, s) => s.length >= 60 ? "" : m).replace(/[ ,-]+$/, "");
@@ -115,15 +120,17 @@ const named = (v) => {
 export function todayRows(cat, facts, day) {
   const out = [];
   for (const v of facts) {
-    if (!v.asin || !(v.p >= cat.min) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at)) continue;
+    if (!v.asin || !(v.p >= cat.min) || (cat.max && v.p > cat.max) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at)) continue;
     const head = String(v.title).normalize("NFKC").slice(0, 110); if (!cat.inc.test(head) || cat.exc.test(head)) continue;
     const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own);
     const off = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0;
     out.push({ asin: v.asin, name: named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, img: v.img || "", lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
   }
+  // a price far above the rest is a marketplace mistake (31 Dec: an air fryer at £8,358)
+  const ps = out.map((r) => r.p).sort((a, b) => a - b), mid = ps[ps.length >> 1] || 0; for (let i = out.length - 1; i >= 0; i--) if (out.length > 7 && out[i].p > mid * 12) out.splice(i, 1);
   // popular products with a real cut first, then other cuts, then the rest; the same product in another colour is listed once
   const score = (r) => (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
   const seen = new Set(), key = (r) => r.name.toLowerCase().replace(/\b(black|white|blue|pink|green|grey|gray|silver|gold|starlight|midnight|purple|red|navy|charcoal|teal|copper|nickel|aluminium|graphite|matte|cream|beige|rose|stone|sand|in)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 30);
+  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, cat.cap || 30);
 }
 export const money = g;

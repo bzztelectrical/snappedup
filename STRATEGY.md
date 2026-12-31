@@ -11,10 +11,11 @@
 1. **Verdict: KEEP, FIX or KILL** for every live change that has reached its date. Better than before = roll it out everywhere the same day. Flat or worse = undo it the same day. "Wait and see" is allowed once per change, never twice.
 2. **Did the last check do what it promised?** Anything promised and not done gets named and done first.
 3. **Target line:** Amazon clicks yesterday against the clicks needed for that week. If we're behind, name the ONE biggest reason and what is changing today.
-4. **Take one search off a rival at each 06:30 review.** Pick one of the 10 fixed searches where a rival is linked and we aren't. Compare the two pages (products, price range, freshness, title, speed, detail), fix every gap on ours that day, retest at the Mon/Thu check. No gain after two checks = change the approach for that search. Beat them with a better page only: never copy, never knock them.
+4. **Go after ALL 10 fixed searches at once (owner 31 Dec 10:18: "not just one search… number one choice").** Every check: find the weakest of the 10 pages on product count, price freshness, price bands and title, and fix it. Every 06:30 review: all 10 pages looked at, not one. Retest Mon/Thu, 3 runs each. When we lead a search, add the next one from the biggest UK "deals" searches. Beat rivals with a better page only: never copy, never knock them.
 5. **Fact check before anything goes live:** every figure and claim traced to a source. Read the button's row again before each click in a shared list.
-Page fixes for step 4 can happen daily. Template changes still go one at a time with 3 clean days, or we can't tell what worked.
+Page fixes for step 4 happen at every check. Template changes still go one at a time with 3 clean days, or we can't tell what worked.
 **AWIN:** check approvals Mon and Thu; link a new shop the day it says yes (AWIN_PROGRAMMES.md). Judge Awin clicks 14 Jan.
+**DONE 31 Dec 10:45 (brought forward):** 12 price-range pages (tools/price_bands_1231.py; BANDS in today-lists.mjs), lists up to 48 on the 10 fixed searches, 133 more products tracked in the thin ones. So 12:31 = check the new products priced and are the right items (junk filter in today-lists.mjs), then compare the 10 pages with the rivals ChatGPT links; 16:31 = fix what that finds.
 **ORDER OF WORK:** 31 Dec 12:31 price-band pages (6 to 8, electricals, 6+ priced products each) | 16:31 list length 30 → 48 and more tracked products for the 10 fixed categories | 1 Jan first 10 x 3 baseline | 3 Jan verdict on clicks per visit | 4 Jan press pitch.
 
 ## GOOGLE QUERY MATCHING (owner 27 Dec 08:34, from a reel: "Can you do this to move Google traffic faster")
