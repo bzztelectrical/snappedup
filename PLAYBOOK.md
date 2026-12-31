@@ -51,6 +51,7 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 | 3 Jan | Amazon clicks per ChatGPT visit on 1-3 Jan, new page layout plus the 31 Dec restyle (DESIGN.md) | better than 0.68 |
 | 4 Jan | Answer-first opening: winners and fixed searches, 3 runs each. Until then leave the openings of those pages alone unless something is wrong on them | more links to us than 1 Jan |
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
+| 7 Jan | New homepage (31 Dec) | more visitors go on to a guide or Amazon than 24-31 Dec |
 | 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |
 | 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
 | 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |
