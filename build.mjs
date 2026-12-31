@@ -369,6 +369,30 @@ function noTrack(t) {
   for (let i = out.length - 1; i >= 0; i--) { const rest = out.slice(i + 1).find((x) => x.trim()), h = out[i].match(/^(#+)\s/), h2 = rest && rest.match(/^(#+)\s/); if ((h && (!rest || (h2 && h2[1].length <= h[1].length) || /^(See also|Next|More guides|\*\*More guides)/.test(rest))) || (/^\s*\|[\s:|-]+\|\s*$/.test(out[i]) && !/^\s*\|/.test(rest || ""))) { if (/^\s*\|/.test(out[i])) { out.splice(i - 1, 2); i--; } else out.splice(i, 1); } }
   return out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
 }
+// 31 Dec 12:31: noTrack was deleting the whole short answer on ~275 guides because it said "we track". Say it without tracking, and name today's real cheapest card.
+const CHEAP_BY = (() => { const o = {}, day = new Date(Date.now() - 36 * 36e5).toISOString(); for (const [k, v] of Object.entries(PX())) if (v && v.asin && v.p && v.at > day && !(v.np && v.np > v.at) && !/renewed|refurb/i.test(v.title || "") && !/resale|warehouse/i.test(v.sl || "")) { if (!o[v.asin] || k.startsWith("asin=")) o[v.asin] = v; } return o; })();
+const FRESH_ANY = (() => { const day = new Date(Date.now() - 36 * 36e5).toISOString(); return new Set(Object.values(PX()).filter((v) => v && v.asin && v.p && v.at > day).map((v) => v.asin)); })();
+let cheapSwaps = 0, cheapKept = 0;
+function keepAnswer(p) {
+  const re = /\bthe cheapest ([^.{}|]{2,60}?) (?:that )?we track on Amazon UK(?: today)? (is|are) (?:the )?([^{}|]{3,140}?) (at|from) \{\{p:([A-Z0-9]{10})\}\}/i;
+  if (typeof p.intro !== "string") return p; const m = p.intro.match(re);
+  if (m) {
+    const stem = (w) => w.toLowerCase().replace(/s$/, ""), words = m[1].split(/\s+/).map(stem).filter((w) => w.length > 2 && stem(m[3]).includes(w));
+    const c = (p.deals || []).map((d) => ({ n: d.name, a: ((d.url || "").match(/\/dp\/([A-Z0-9]{10})/) || [])[1] })).filter((d) => d.a && CHEAP_BY[d.a] && words.every((w) => d.n.toLowerCase().includes(w))).sort((x, y) => CHEAP_BY[x.a].p - CHEAP_BY[y.a].p)[0];
+    let name = m[3], a = m[5]; if (c && c.a !== a && (!CHEAP_BY[a] || CHEAP_BY[c.a].p < CHEAP_BY[a].p)) { name = c.n; a = c.a; cheapSwaps++; }
+    p.intro = p.intro.replace(m[0], `the cheapest ${m[1]} we found on Amazon UK today ${m[2]} the ${name} ${m[4]} {{p:${a}}}`);
+    if (a !== m[5]) for (const f of ["seoTitle", "description"]) if (typeof p[f] === "string") p[f] = p[f].split(`{{p:${m[5]}}}`).join(`{{p:${a}}}`);
+    cheapKept++;
+  }
+  // cut only the tracking clause or the missing price, not the whole answer around it
+  const BELOW = /(\{\{(?:below|until):(?:[^{}]|\{\{[^{}]*\}\})*\}\})/; // never edit inside a condition
+  for (const f of ["intro", "description"]) if (typeof p[f] === "string") p[f] = p[f].split(BELOW).map((s, i) => i % 2 ? s.replace(/^ ?\{\{below:[A-Z0-9]{10}:[\d.]+\|,?\|,?\}\}$/, "") : s
+    .replace(/, the lowest price we['’]ve tracked,/gi, "").replace(/[;,] (?:and )?the lowest we['’]ve tracked is £[\d.,]*\d[^.;*]*/gi, "")
+    .replace(/, (?:cut|down|reduced) from £[\d.,]*\d(?: on (?:\d+ [A-Z][a-z]+|[A-Z][a-z]+day))(?=[,.;*|}])/g, "").replace(/, and it was £[\d.,]*\d [^.;|*]*/g, "")).join("");
+  if (typeof p.intro === "string") p.intro = p.intro.replace(/ (?:\(\{\{p:([A-Z0-9]{10})\}\}\)|at \{\{p:([A-Z0-9]{10})\}\})/g, (m, x, y) => FRESH_ANY.has(x || y) ? m : "");
+  for (const f of ["intro", "description", "body"]) if (typeof p[f] === "string") p[f] = p[f].replace(/\bwe track on Amazon/gi, "on Amazon").replace(/\b(products|models|prices|deals|sets|ones) we track\b/gi, "$1 we compare");
+  return p;
+}
 const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h2><p>Every Amazon price on this page comes from Amazon UK's own product data and is refreshed through the day (the date on each card shows when). "Was" prices are Amazon's own list or previous prices. Prices and availability can change at any time, and the price shown on Amazon when you buy is the one that applies. We don't accept payment to include a product. Snapped Up is run by <a href="/about/">Kyle</a>, with software and AI helping to research and write the guides.</p></aside>`;
 // 23 Dec (owner: "all time low… fix this now"): buying intent shifts from physical gifts to delivery-by-Christmas and instant gifts.
 const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="lastmin"><strong>Need it for Christmas?</strong> Prime members can often still get one-day delivery: check the delivery date on Amazon before you order. <span class="lm-links">Too late for delivery? <a href="/guides/digital-christmas-gifts-uk/">Digital gifts that arrive instantly →</a> · <a href="/guides/gift-cards-christmas-uk/">Gift cards →</a> · <a class="lm-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank">Prime free trial for faster delivery →</a></span></aside>`;
@@ -381,7 +405,7 @@ const HOME_STRIP = (() => {
   const all = PX(), min = new Date(Date.now() - 36 * 36e5).toISOString();
   const ok = HOME_PICKS.map(([n, a, lim, was]) => [n, a, all["asin=" + a], lim, was]).filter(([, , v, lim]) => v && v.p > 0 && v.p < lim && v.at > min && !(v.np && v.np >= v.at.slice(0, 10)));
   if (!ok.length) return "";
-  console.log("home picks strip: " + ok.length); HOME_CUTS = ok.slice(0, 3).map(([n, , v]) => `${n} £${v.p.toFixed(2).replace(/\.00$/, "")}`).join(", ");
+  console.log(`short answers kept: ${cheapKept}, cheapest product corrected on ${cheapSwaps}`); console.log("home picks strip: " + ok.length); HOME_CUTS = ok.slice(0, 3).map(([n, , v]) => `${n} £${v.p.toFixed(2).replace(/\.00$/, "")}`).join(", ");
   return `<aside class="lastmin"><strong>Popular for the home today</strong> ${ok.map(([n, a, v, , was]) => `<a href="${esc(affiliate("https://www.amazon.co.uk/dp/" + a))}" rel="sponsored nofollow noopener" target="_blank">${esc(n)} £${v.p.toFixed(2).replace(/\.00$/, "")} →</a>`).join(" · ")}</aside>`;
 })();
 const BDPC_STRIP = "";
@@ -590,7 +614,7 @@ const readJsonDir = (dir) =>
 const KEEP_BD = new Set(["boxing-day-ipad-deals-uk", "boxing-day-apple-deals-uk", "boxing-day-apple-watch-deals-uk"]);
 const MERGE = Object.fromEntries(fs.readdirSync(path.join(ROOT, "content/posts")).map((f) => (f.match(/^guide-(boxing-day-.+)\.json$/) || [])[1]).filter(Boolean).filter((s) => !KEEP_BD.has(s)).map((s) => { const k = s.replace(/^boxing-day-/, ""), alt = { "airpods-deals-uk": "airpods-pro-deals-uk", "echo-deals-uk": "amazon-echo-deals-uk", "nintendo-switch-2-deals-uk": "nintendo-switch-2-black-friday-deals-2026", "oral-b-deals-uk": "oral-b-black-friday-deals-2026", "headphones-deals-uk": "headphone-deals-uk", "meta-quest-deals-uk": "meta-quest-3s-deals-uk", "pokemon-deals-uk": "pokemon-tcg-black-friday-deals-2026", "ps5-deals-uk": "ps5-black-friday-deals-2026", "vacuum-deals-uk": "vacuum-cleaner-deals-uk", "samsung-tablet-deals-uk": "samsung-galaxy-tab-deals-uk", "lego-deals-uk": "best-lego-sets-uk" }[k] || k; return [s, alt]; }).filter(([, t]) => fs.existsSync(path.join(ROOT, "content/posts", `guide-${t}.json`))));
 const mergeLinks = (o) => JSON.parse(JSON.stringify(o).replace(/\/guides\/(boxing-day-[a-z0-9-]+)\//g, (m, s) => (MERGE[s] ? `/guides/${MERGE[s]}/` : m)));
-const posts = readJsonDir(path.join(ROOT, "content/posts")).filter((p) => !MERGE[p.slug]).map(mergeLinks).filter((p) => !["amazon-christmas-price-changes-2026-study", "boxing-day-vs-black-friday-prices-uk"].includes(p.slug)).map((p) => { for (const f of ["title", "seoTitle", "description", "intro", "body"]) { const o = p[f]; p[f] = noTrack(o); if (typeof o === "string" && !p[f]) p[f] = f === "intro" ? "Compare today's Amazon UK prices below." : f === "description" ? `${p.title}: today's Amazon UK prices compared.` : f === "body" ? "" : o.replace(/,? ?(\+|&|and) price history/i, ""); } for (const d of p.deals || []) { for (const f of ["note", "verdict"]) if (d[f] && TRACK_RE.test(d[f])) d[f] = f === "verdict" ? "Good pick" : noTrack(d[f]); } return p; })
+const posts = readJsonDir(path.join(ROOT, "content/posts")).filter((p) => !MERGE[p.slug]).map(mergeLinks).map(keepAnswer).filter((p) => !["amazon-christmas-price-changes-2026-study", "boxing-day-vs-black-friday-prices-uk"].includes(p.slug)).map((p) => { for (const f of ["title", "seoTitle", "description", "intro", "body"]) { const o = p[f]; p[f] = noTrack(o); if (typeof o === "string" && !p[f]) p[f] = f === "intro" ? "Compare today's Amazon UK prices below." : f === "description" ? `${p.title}: today's Amazon UK prices compared.` : f === "body" ? "" : o.replace(/,? ?(\+|&|and) price history/i, ""); } for (const d of p.deals || []) { for (const f of ["note", "verdict"]) if (d[f] && TRACK_RE.test(d[f])) d[f] = f === "verdict" ? "Good pick" : noTrack(d[f]); } return p; })
   .filter((p) => !p.draft)
   .map((p) => ({ ...p, slug: p.slug || p.file.replace(/\.json$/, ""), type: p.type || "daily" }))
   .sort((a, b) => (b.date + (b.order || 0)).localeCompare(a.date + (a.order || 0)));

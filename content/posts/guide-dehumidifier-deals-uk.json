@@ -3,32 +3,77 @@
   "date": "2026-11-12",
   "updated": "2026-12-16",
   "slug": "dehumidifier-deals-uk",
-  "seoTitle": "Dehumidifier Deals UK: Best Prices & Running Costs 2027",
+  "seoTitle": "Dehumidifier Deals UK: From {{p:B07V6MB1HS}} Today, by Room Size (Checked {{checked}})",
   "title": "Dehumidifier deals UK: best prices today and what each costs to run",
   "description": "Dehumidifier deals UK: Meaco and Pro Breeze prices on Amazon today, what size you need and the cost per hour at the new January 2027 price cap.",
   "tags": [
     "home",
     "winter"
   ],
-  "intro": "**Short answer (checked {{checked}}): the cheapest good dehumidifier on Amazon is the Pro Breeze 12L at {{p:B073XNK45P}}, and the quiet MeacoDry ABC 10L is {{p:B07DFPFZDF}}. Either suits a flat or a two-bed house.**\n\nA 150W model costs about 4p an hour to run now and about 5p from 1 January 2027, when electricity rises to 32.69p per kWh.",
+  "intro": "**Short answer (checked {{checked}}):** the best dehumidifier for a flat or small house is the MeacoDry ABC 10L at {{p:B07DFPFZDF}} on Amazon UK. For a damp three-bed house or drying washing, the Pro Breeze 20L (a Which? Best Buy, as listed) is {{p:B0C62J7S74}}. For a cold garage or unheated room, the EcoAir DD1 Simple desiccant model is {{p:B00474K8SY}}.\n\nA 150W model costs about 4p an hour to run now and about 5p from 1 January 2027, when electricity rises to 32.69p per kWh.",
   "deals": [
-    {
-      "name": "Pro Breeze 12L dehumidifier with humidity sensor",
-      "retailer": "Amazon",
-      "price": 97.99,
-      "url": "https://www.amazon.co.uk/dp/B073XNK45P",
-      "verdict": "Best value",
-      "verdictLevel": "great",
-      "note": "Removes more water a day than the Meaco ABC for about the same money, and switches off at the humidity you set. Amazon price refreshed every morning."
-    },
     {
       "name": "MeacoDry ABC 10L dehumidifier, silver",
       "retailer": "Amazon",
       "price": 99.99,
       "url": "https://www.amazon.co.uk/dp/B07DFPFZDF",
-      "verdict": "Quietest",
+      "verdict": "Best for flats and small homes",
       "verdictLevel": "great",
       "note": "Small and quiet enough for a bedroom, with a laundry mode. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pro Breeze 20L dehumidifier",
+      "retailer": "Amazon",
+      "price": 119.99,
+      "url": "https://www.amazon.co.uk/dp/B0C62J7S74",
+      "verdict": "Best for bigger homes and laundry",
+      "verdictLevel": "great",
+      "note": "A big 5.5L tank, so you empty it less often. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Russell Hobbs RHDH1001 10L dehumidifier",
+      "retailer": "Amazon",
+      "price": 84,
+      "url": "https://www.amazon.co.uk/dp/B07V6MB1HS",
+      "verdict": "Best cheap one",
+      "verdictLevel": "good",
+      "note": "A basic 10L model for a small room. Amazon price refreshed every morning."
+    },
+    {
+      "name": "EcoAir DD1 Simple desiccant dehumidifier",
+      "retailer": "Amazon",
+      "price": 199.99,
+      "url": "https://www.amazon.co.uk/dp/B00474K8SY",
+      "verdict": "Best for cold rooms",
+      "verdictLevel": "good",
+      "note": "Keeps working in cold garages and unheated rooms. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pro Breeze OmniDry 20L smart dehumidifier",
+      "retailer": "Amazon",
+      "price": 179.99,
+      "url": "https://www.amazon.co.uk/dp/B0CYZYR3NC",
+      "verdict": "Best with an app",
+      "verdictLevel": "good",
+      "note": "Control it from your phone. Amazon price refreshed every morning."
+    },
+    {
+      "name": "MeacoDry Arete One 20L",
+      "retailer": "Amazon",
+      "price": 259.99,
+      "url": "https://www.amazon.co.uk/dp/B093TK2M7F",
+      "verdict": "Best quiet big one",
+      "verdictLevel": "good",
+      "note": "Also cleans the air with a HEPA filter. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Pro Breeze 12L dehumidifier with humidity sensor",
+      "retailer": "Amazon",
+      "price": 97.99,
+      "url": "https://www.amazon.co.uk/dp/B073XNK45P",
+      "verdict": "Quiet 12L",
+      "verdictLevel": "great",
+      "note": "Quiet, and switches off at the humidity you set. Amazon price refreshed every morning."
     },
     {
       "name": "MeacoDry ABC 10L dehumidifier, black",

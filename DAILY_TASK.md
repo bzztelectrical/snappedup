@@ -185,3 +185,5 @@ Finish with a 4-line summary: daily post title, guide written and guides refresh
 - `"pricedOn": "YYYY-MM-DD"` on a card dates a price you didn't re-check when you bump `updated`. `"archived": "<date>"` noindexes an expired page.
 - seoTitle: 60 characters or fewer, search phrase first. The builder trims longer ones, but write them short.
 - 18 Dec: check the Audible pages switched to the free-trial wording. 25 Dec: check the homepage switched to the sales.
+
+After every build also run `python3 tools/answers.py` (31 Dec): it lists guides whose short answer went missing or shows raw code. Fix them before pushing; whisky-gifts and christmas-gifts-under-10 are ended Christmas pages and can stay.

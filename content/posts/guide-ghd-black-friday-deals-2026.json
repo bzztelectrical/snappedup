@@ -10,7 +10,7 @@
     "black-friday",
     "christmas"
   ],
-  "intro": "**Short answer (checked {{checked}}): the best ghd deal on Amazon UK is the Gold straightener at {{p:B0CFFTMVJN}}, its lowest price this December and down from £199. The Platinum+ is {{p:B0CFFXF7WB}} (it was £186.99 in mid-December) and the Original is the cheapest at {{p:B0CCW5862B}}**\n\nAmazon prices on each card refresh every morning.",
+  "intro": "**Short answer (checked {{checked}}):** the ghd Gold straightener is {{p:B0CFFTMVJN}} on Amazon UK today. The Platinum+ is {{p:B0CFFXF7WB}}, and the Original is {{p:B0CCW5862B}}.\n\nAmazon prices on each card refresh every morning.",
   "deals": [
     {
       "name": "ghd Gold straightener",
