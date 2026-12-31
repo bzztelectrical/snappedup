@@ -2,6 +2,15 @@
 
 Publisher ID: 3134901 (in `site.json`). Requests were sent on 26 Oct 2026. When a programme moves to **Joined**, add its domain and merchant ID to `site.json` → `affiliate.awinMerchants`. Links to that retailer then earn commission automatically. Don't add IDs for programmes that are still pending.
 
+## Update, 31 Dec 2026 10:00 (newest; owner's yes at 09:24: "do what you need to do also look and apply for others too")
+
+- **Joined today:** Now Extras 131801, Lush Lobster 130141, brickzonehub 121692; approved on the spot: Fitness Options 899 (up to 8%), AirCraft Home 19769, TuffSpot 86713. All six are in site.json and linked from pages.
+- **Zenvy 132324:** accepted by mistake (list moved between clicks), left straight away. Click one invite at a time and reload the list in between.
+- **Applied today, pending (25):** Simba 6878, SharkNinja 8059, Ecovacs 30761, Anker 36326, Gtech 4315, Sony 34013, Hoover 18546, JTX Fitness 5606, WalkingPad 119125, Loch Electronics 56203, Beds.co.uk 32987 (10% for content sites), Cornish Bed Company 21949, Blueair 122208, Heybike 115763, Hyundai Power 17213, JCB Tools 47665, Holidaycottages.co.uk 5796, Feather Down 29111, Momcozy 82545, Unistellar 62307, Le Toy Van 79930, Desktronic 107055, Pure Pet Food 28012, Spotlight Oral Care 24739, JetPay Parking 123602.
+- **Rules we agreed to:** no brand bidding; only codes the shop gives affiliates; Simba: never mention its payment methods.
+- **Not applied:** finance, insurance, medical, CBD; Appliance Superstore (must approve copy), Devon Hideaways (payment warning).
+- **Check the joined list on Mon and Thu.** For each new yes: add domain and ID to site.json, link it from its matching page the same day. Ask for higher rates only after sales.
+
 ## Account check, 31 Dec 2026 (this section wins where the table below differs)
 
 Awin total so far: £0.00, 16 clicks in December.

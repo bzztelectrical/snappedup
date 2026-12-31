@@ -1497,3 +1497,4 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - Read the Awin account: 6 joined, 7 invites, 24 pending, 30 rejected, £0 earned. Details in AWIN_PROGRAMMES.md.
 - Two new guides (Away Resorts, STEM subscription boxes), linked from January sales and STEM gifts; Rocket Espresso linked from three coffee machine pages. Every retailer fact was checked against its source before going live.
 - Outside the ONE PLAN test: no template used by Amazon pages changed. Judge on Awin clicks, 14 Jan.
+- 09:24-10:00: owner said yes to the three invites and to more applications. 28 applications, 3 approved at once, 25 pending. New guides: airport-parking-deals-uk, lego-display-case-uk, personalised-cards-uk. Six new shops linked. Check Awin approvals Mon and Thu.
