@@ -1,0 +1,685 @@
+{
+ "_note": "100 buying searches scored in rotation. tools/questions.py picks the next ones, records results and prints the score.",
+ "questions": [
+  {
+   "q": "iPad deals uk",
+   "page": "ipad-deals-uk",
+   "group": "winner",
+   "runs": []
+  },
+  {
+   "q": "Apple Watch deals uk",
+   "page": "apple-watch-deals-uk",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 4,
+     "who": "John Lewis, Apple"
+    }
+   ]
+  },
+  {
+   "q": "AirPods deals uk",
+   "page": "airpods-black-friday-deals-2026",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 4,
+     "links": 9,
+     "who": "us first; Argos, John Lewis, Currys, Amazon"
+    }
+   ]
+  },
+  {
+   "q": "AirPods Pro deals uk",
+   "page": "airpods-pro-deals-uk",
+   "group": "winner",
+   "runs": []
+  },
+  {
+   "q": "Pokemon TCG deals uk",
+   "page": "pokemon-tcg-black-friday-deals-2026",
+   "group": "winner",
+   "runs": []
+  },
+  {
+   "q": "PS5 deals uk",
+   "page": "ps5-black-friday-deals-2026",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 8,
+     "who": "Currys, Argos, Radio Times, EE, Which?"
+    }
+   ]
+  },
+  {
+   "q": "Nintendo Switch 2 deals uk",
+   "page": "nintendo-switch-2-black-friday-deals-2026",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 7,
+     "who": "Currys, Smyths, Argos, EE, Game"
+    }
+   ]
+  },
+  {
+   "q": "Meta Quest 3S deals uk",
+   "page": "meta-quest-3s-deals-uk",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "Idealo, Currys, Argos"
+    }
+   ]
+  },
+  {
+   "q": "Fire TV Stick deals uk",
+   "page": "fire-tv-stick-deals-uk",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "checkeddeals"
+    }
+   ]
+  },
+  {
+   "q": "Kindle deals uk",
+   "page": "kindle-deals-uk",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "checkeddeals x4"
+    }
+   ]
+  },
+  {
+   "q": "Oral-B deals uk",
+   "page": "oral-b-black-friday-deals-2026",
+   "group": "winner",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "Oral-B, Boots, Amazon, Argos"
+    }
+   ]
+  },
+  {
+   "q": "AirTag deals uk",
+   "page": "airtag-deals-uk",
+   "group": "winner",
+   "runs": []
+  },
+  {
+   "q": "Garmin deals uk",
+   "page": "garmin-deals-uk",
+   "group": "winner",
+   "runs": []
+  },
+  {
+   "q": "robot vacuum deals uk",
+   "page": "robot-vacuum-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "air fryer deals uk",
+   "page": "air-fryer-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "cordless vacuum deals uk",
+   "page": "cordless-vacuum-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "coffee machine deals uk",
+   "page": "coffee-machine-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "blender deals uk",
+   "page": "blender-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "dehumidifier deals uk",
+   "page": "dehumidifier-deals-uk",
+   "group": "fixed",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "Appliances Direct, Argos, Which?"
+    }
+   ]
+  },
+  {
+   "q": "monitor deals uk",
+   "page": "monitor-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "video doorbell deals uk",
+   "page": "video-doorbell-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "headphones deals uk",
+   "page": "headphone-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "electric toothbrush deals uk",
+   "page": "electric-toothbrush-deals-uk",
+   "group": "fixed",
+   "runs": []
+  },
+  {
+   "q": "ninja air fryer deals uk",
+   "page": "ninja-air-fryer-deals-uk",
+   "group": "wider",
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 7,
+     "who": "checkeddeals, SharkNinja, Currys, Tesco, Independent"
+    }
+   ]
+  },
+  {
+   "q": "walking pad deals uk",
+   "page": "walking-pad-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "running shoes deals uk",
+   "page": "best-running-shoes-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "running shoes for women deals uk",
+   "page": "best-running-shoes-for-women-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "walking boots deals uk",
+   "page": "best-walking-boots-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "lego botanicals deals uk",
+   "page": "lego-botanicals-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "heated airer deals uk",
+   "page": "heated-clothes-airer-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "air purifier deals uk",
+   "page": "air-purifier-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "laptop deals uk",
+   "page": "laptop-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "snow boots deals uk",
+   "page": "snow-boots-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "winter gloves deals uk",
+   "page": "winter-gloves-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "action camera deals uk",
+   "page": "action-camera-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "mattress deals uk",
+   "page": "mattress-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "electric heater deals uk",
+   "page": "electric-heater-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "tv deals uk",
+   "page": "tv-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "mini projector deals uk",
+   "page": "mini-projector-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "macbook air deals uk",
+   "page": "macbook-air-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "macbook neo deals uk",
+   "page": "macbook-neo-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "ring doorbell deals uk",
+   "page": "ring-doorbell-black-friday-deals-2026",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "gopro deals uk",
+   "page": "gopro-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "camera deals uk",
+   "page": "camera-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "printer deals uk",
+   "page": "printer-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "slow cooker deals uk",
+   "page": "slow-cooker-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "rice cooker deals uk",
+   "page": "rice-cooker-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "carpet cleaner deals uk",
+   "page": "carpet-cleaner-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "epilator deals uk",
+   "page": "epilator-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "kettle deals uk",
+   "page": "kettle-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "toaster deals uk",
+   "page": "toaster-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "microwave deals uk",
+   "page": "microwave-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "washing machine deals uk",
+   "page": "washing-machine-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "fridge freezer deals uk",
+   "page": "fridge-freezer-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "stand mixer deals uk",
+   "page": "stand-mixer-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "multi cooker deals uk",
+   "page": "multi-cooker-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "food processor deals uk",
+   "page": "food-processor-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "treadmill deals uk",
+   "page": "treadmill-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "exercise bike deals uk",
+   "page": "exercise-bike-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "massage gun deals uk",
+   "page": "massage-gun-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "smartwatch deals uk",
+   "page": "smartwatch-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "fitness tracker deals uk",
+   "page": "fitness-tracker-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "fitbit deals uk",
+   "page": "fitbit-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "wireless earbuds deals uk",
+   "page": "wireless-earbuds-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "noise cancelling headphones deals uk",
+   "page": "noise-cancelling-headphones-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "bluetooth speaker deals uk",
+   "page": "bluetooth-speaker-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "soundbar deals uk",
+   "page": "soundbar-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "power bank deals uk",
+   "page": "power-bank-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "security camera deals uk",
+   "page": "security-camera-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "dash cam deals uk",
+   "page": "dash-cam-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "amazon echo deals uk",
+   "page": "amazon-echo-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "echo show deals uk",
+   "page": "echo-show-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "samsung galaxy tab deals uk",
+   "page": "samsung-galaxy-tab-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "electric shaver deals uk",
+   "page": "electric-shaver-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "hair dryer deals uk",
+   "page": "hair-dryer-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "hair straightener deals uk",
+   "page": "hair-straightener-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "dyson airwrap deals uk",
+   "page": "dyson-airwrap-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "shark flexstyle deals uk",
+   "page": "shark-flexstyle-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "dyson deals uk",
+   "page": "dyson-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "shark vacuum deals uk",
+   "page": "shark-cordless-vacuum-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "ninja deals uk",
+   "page": "ninja-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "tineco deals uk",
+   "page": "tineco-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "roborock deals uk",
+   "page": "roborock-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "wet and dry vacuum deals uk",
+   "page": "wet-dry-vacuum-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "steam mop deals uk",
+   "page": "best-steam-mop-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "henry hoover deals uk",
+   "page": "henry-hoover-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "instant pot deals uk",
+   "page": "instant-pot-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "ninja creami deals uk",
+   "page": "ninja-creami-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "nespresso deals uk",
+   "page": "nespresso-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "sage coffee machine deals uk",
+   "page": "sage-coffee-machine-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "bean to cup coffee machine deals uk",
+   "page": "bean-to-cup-coffee-machine-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "ipl hair removal deals uk",
+   "page": "ipl-hair-removal-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "led face mask deals uk",
+   "page": "led-face-mask-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "electric scooter deals uk",
+   "page": "",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "office chair deals uk",
+   "page": "office-chair-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "keyboard deals uk",
+   "page": "keyboard-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "gaming headset deals uk",
+   "page": "gaming-headset-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "suitcase deals uk",
+   "page": "suitcase-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "bedding deals uk",
+   "page": "bedding-deals-uk",
+   "group": "wider",
+   "runs": []
+  },
+  {
+   "q": "january sales end dates",
+   "page": "january-sales-2027-uk",
+   "group": "wider",
+   "runs": []
+  }
+ ]
+}

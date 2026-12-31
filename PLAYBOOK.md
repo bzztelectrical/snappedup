@@ -24,6 +24,7 @@ The owner's priority (31 Dec): know what is trending and be there first. Our win
 - When: full look at 06:30; a quick look at today and this week at 12:31 and 16:31, acting the same day on anything rising that we don't answer well.
 - Act on searches where people are about to buy something Amazon sells and pays for. For each: improve our page if we have one, build it if we don't. Track missing products first; a page needs 6 or more good ones with today's price.
 - Usually 1 to 3 new pages a day, each for a search with evidence written in data/demand.json. More is fine on a day with more real demand. No families of near-identical pages: 48 went up on 30 Dec without that evidence.
+- **At least 100 searches scored a day** (owner, 31 Dec), free, no paid tools. Live: 8 ChatGPT questions at each of the five checks (about 40 a day), taken in turn from the 100 in data/questions.json. The rest: every search Bing and Google report us for (about 170 on 31 Dec), read once a day at 06:30. After each batch, improve at least one page we lost on. If ChatGPT slows down, limits us or asks for a check, stop that batch and carry on with the reports; don't work around it.
 - After 7 days, check which of these pages got visits or links. Do more like the winners; fix or fold the rest.
 
 ## A good page

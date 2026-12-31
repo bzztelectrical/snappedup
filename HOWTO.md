@@ -18,6 +18,8 @@ Price robot: `gh api -X POST repos/bzztelectrical/snappedup/actions/workflows/pr
 - Amazon: Associates home, month to date minus the last SCORECARD row; it resets on the 1st. Earnings arrive on dispatch, days after orders.
 - Finished days go in data/daily-trend.json. Chart: last 7 days plus today, labelled part day; compare part days with the same time yesterday.
 - Demand: data/demand.json; Google Trends Shopping UK (24 hours, 7 days, same fortnight last year); Bing Keyword Research, one term every 6 seconds. No bulk Google autocomplete: Google blocked it on 23 Dec.
+- The 100 searches: `python3 tools/questions.py next 8`, ask them, `add` each result, then `score`. A search counts as ours when we're linked in more than half of the last 3 runs.
+- Reports: Bing Webmaster → Search Performance → 7 D → Keywords (all pages of the table); Search Console → Performance → 28 days → Queries. Look for searches where we sit 1st to 10th without clicks.
 - ChatGPT check: signed out, chatgpt.com/?q=<words>+deals+uk, wait 30 seconds, count links by site.
 - Bing: URL Submission, 100 a day. Google Search Console (/u/1/): 5 indexing requests per rolling 24 hours. Mondays: queries at positions 5-30, tools/google_queries_1227_0845.py, save to data/gsc-pages.json.
 
