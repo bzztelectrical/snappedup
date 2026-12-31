@@ -30,7 +30,8 @@ let ok = 0, fail = 0;
 // saved nothing). Now: least-recently-refreshed keys first, a time budget (PRICE_BUDGET_MIN, default 60) and a save
 // every 100 answers, so a long run still commits what it fetched and the next run carries on where it stopped.
 const deadline = Date.now() + (Number(process.env.PRICE_BUDGET_MIN) || 60) * 60e3;
-const save = () => { fs.mkdirSync("data", { recursive: true }); fs.writeFileSync("data/amz-prices.json", JSON.stringify(out, null, 0)); };
+const save = () => { for (const v of Object.values(out)) if (v) delete v.h; // 31 Dec 2026 compliance: latest price only, never a history (Amazon policy 6y)
+  fs.mkdirSync("data", { recursive: true }); fs.writeFileSync("data/amz-prices.json", JSON.stringify(out, null, 0)); };
 const today = () => new Date().toISOString().slice(0, 10);
 const last = (k) => { const h = out[k] && out[k].h; return h && h.length ? h[h.length - 1][0] : ""; };
 const UA = { headers: { "User-Agent": "Mozilla/5.0 (price refresh)" } };
@@ -45,9 +46,7 @@ function shortTitle(t) {
 const prevFacts = new Map(Object.values(out).filter((v) => v && v.asin && v.f).map((v) => [v.asin, { f: v.f, br: v.br }]));
 function record(k, j, asin, searched) {
   const day = today();
-  const h = ((out[k] && out[k].h) || []).filter((x) => x[0] !== day);
-  h.push([day, j.price, j.asin || asin]);
-  out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined, h: h.slice(-30) };
+  out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined };
   // 29 Dec: Amazon's own list price and facts for the product pages (batch calls only; was/off always belong to this same check).
   const o = out[k];
   if (j.was > j.price) { o.was = j.was; o.wl = j.wasLabel; if (j.off) o.off = j.off; }

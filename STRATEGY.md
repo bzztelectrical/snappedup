@@ -1,5 +1,18 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## AMAZON RULE THAT BEATS EVERY OTHER LINE HERE (31 Dec 2026)
+Amazon UK Associates policies, participation requirement 6(y): "Unless otherwise agreed by Amazon, your Site must not have price tracking and/or price alerting functionality." Product data may be kept 24 hours. (affiliate-program.amazon.co.uk/help/operating/policiesoct1, checked by us 31 Dec.)
+So: today's price and Amazon's own "was" price only. NO price history, "lowest we've tracked", "price drops", "up/down from £X", "it was £X on 24 December", price studies built from our Amazon data, or price alerts, on the site, in email, social or press. No Amazon price older than a day. build.mjs strips it (PX, noTrack, noOld), refresh_prices.mjs no longer stores it, check.mjs fails the build if it returns. Any older line below that says to use price history is cancelled. Only Amazon's written yes changes this.
+
+## INDEPENDENT REVIEW 31 DEC (owner 10:24: "get an agent… to review what you're doing and be brutally honest"). ACCEPTED:
+1. We build pages instead of an audience: 405 posts on 16 Dec, 1,159 now, visits down. **NO NEW GUIDES until 21 Jan** unless a newly approved shop needs one.
+2. We break our own rules: changes stacked before the last was judged. **NO layout or list change until the 3 Jan verdict.** Today's removal of price tracking resets that baseline: judge 3 Jan on numbers from 1 Jan, and say so.
+3. One-day numbers were treated as findings. Use 3-day averages or more.
+4. No outside links and nothing a rival can't copy. That needs a person: the owner's channel, own photos, press answers.
+**The 10 fixed pages are the whole site job until 21 Jan:** first line after the title = top product, price, reason (move "Amazon prices on this page checked…" below it, once, after 3 Jan). KILL: fewer than 6 links to us across 30 fixed searches on 21 Jan = ChatGPT-first is over as the main plan.
+**12:31, 16:31 and 21:31 are health checks only:** site up, prices fresh, links work, fix faults. No new ideas or pages. The 06:30 run is the only one that decides.
+**Honest target:** reviewer's likely range by 1 Feb is £60 to £200 a week. £1,000 stays the owner's goal; report the gap plainly, never promise it.
+
 ## ONE PLAN, 31 DEC 2026 to 1 FEB (owner 31 Dec 07:28: "everything you're doing seems to not work and you're making a lot of mistakes… come up with a strategy… Start making things happen"). THIS OVERRIDES EVERYTHING BELOW AND ANY SCHEDULED MESSAGE.
 **The sum:** December paid 22p an Amazon click (£615.69 / 2,797). £1,000 a week = £143 a day = about 650 clicks a day. We had 48 on 30 Dec. Three multipliers, worked in this order:
 1. **MORE CLICKS FROM EACH VISIT** (0.68 now, target 1.5). Shipped 31 Dec 07:45: 8 deals with photo, price, % off and button at the top of 809 guides, clutter above removed. Judge 3 Jan, then 7 Jan.

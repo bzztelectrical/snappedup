@@ -89,6 +89,9 @@ for (const f of htmlFiles) {
 const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 for (const m of sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)) { const u = m[1].replace(site.url, "") || "/"; if (!exists(u)) err("sitemap.xml", `lists missing page ${u}`); }
 
+// 31 Dec 2026 COMPLIANCE: Amazon Associates policy 6(y) bans price tracking and price alerts on our site. This stops it coming back. Don't remove it without Amazon's written OK.
+{ const BAN = /price[- ]history|amazon price tracker|we['’]ve tracked|lowest (?:amazon uk )?price we|lowest we['’]ve|lowest tracked|recent high|price drops? today|price alert|(?:up|down) from £[\d.,]+ when we|\(last seen \d/i;
+  for (const f of htmlFiles) { const rel = path.relative(DIST, f); if (/^(deals|spotlight)\//.test(rel)) continue; const m = fs.readFileSync(f, "utf8").replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").match(BAN); if (m) err(rel, `price-tracking wording is banned (Amazon policy 6y): "${m[0]}"`); } }
 fs.writeFileSync("data/stale-cards.json", JSON.stringify(STALE.sort((a, b) => a.updated.localeCompare(b.updated)), null, 1));
 console.log(`Checked ${posts.length} posts, ${htmlFiles.length} pages. Stale non-Amazon cards: ${STALE.reduce((n, x) => n + x.cards.length, 0)} on ${STALE.length} guides (data/stale-cards.json).`);
 if (warnings.length) console.log(`\nWARNINGS (${warnings.length}):\n- ` + warnings.join("\n- "));

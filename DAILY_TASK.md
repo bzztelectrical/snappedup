@@ -1,3 +1,5 @@
+**READ FIRST: STRATEGY.md, "AMAZON RULE THAT BEATS EVERY OTHER LINE" and "INDEPENDENT REVIEW 31 DEC". No price history or tracking claims anywhere. No new guides until 21 January.**
+
 # Snapped Up — daily publishing instructions
 
 **EVERY REVIEW AND PULSE: do the RIVAL CHECK (STRATEGY.md) and report "ChatGPT picks: us X, rivals Y" with what was fixed.**
