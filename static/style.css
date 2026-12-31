@@ -637,3 +637,9 @@ body:has(.home) .top-banner, body:has(.home) .browse-bar, body:has(.home) .ba-bo
   .home .h-reads { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-color-scheme: dark) { .h-star .qp-btn { color: #0f1111 !important; } }
+
+.home .qp-btn { grid-column: auto; grid-row: auto; }
+.h-pic, .h-t-pic, .h-star-pic, .h-depts a > span { position: relative; overflow: hidden; }
+.h-pic img, .h-t-pic img, .h-star-pic img, .h-depts img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 14px; box-sizing: border-box; object-fit: contain; }
+.h-t-pic img, .h-depts img { padding: 9px; } .h-pic { flex: none; } .h-off { z-index: 1; }
+@media (max-width: 760px) { .h-star .qp-btn { width: 100%; } }

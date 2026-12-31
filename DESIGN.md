@@ -14,3 +14,6 @@ Purpose: someone on a phone decides what to buy and taps through. Order: title, 
 - **Photos:** Amazon's own, through their API only.
 
 Before shipping a style change: `python3 tools/look.py` (light and dark, phone size, contrast below 4.2, sideways scroll) and look at the pictures.
+
+## Homepage (31 Dec, owner: "looks like a list of crap")
+A shop front: headline and today's top deal with a big photo, picture tiles for 12 departments, 8 price cuts, 3 popular topics, 8 most-asked products, price checker, short guide list, footer. Photos carry it, never text tables. Every shelf fills itself from today's prices, so nothing on it can go stale. The three popular topics (TREND in build.mjs) are updated from the trend look; the guide list (reads) by hand. No adverts above the products, no sticky bar.
