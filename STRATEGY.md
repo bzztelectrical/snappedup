@@ -7,6 +7,14 @@
    FIXED LIST: robot vacuum, air fryer, cordless vacuum, coffee machine, blender, dehumidifier, monitor, video doorbell, headphones, electric toothbrush (each + " deals uk").
 3. **MORE £ PER CLICK** (7p on 30 Dec against 22p for the month): dear home/kitchen first in every grid.
 **RULES: (a) one change to the template at a time, left alone 3 days, then kept or undone on the numbers. (b) no new page batches outside electricals/tech; no gift, fashion, perfume, decor pages. (c) pulses at 12:31, 16:31 and 21:31 work on the current step only: no hunting for new ideas. (d) check a claim twice before telling the owner; no wins from one run. (e) updates to him: what moved, what's next, under 150 words plus the chart.**
+**BRUTAL CHECKS (owner 31 Dec 10:16: "be brutal with the checks and adaptations… improving expediently and taking out the competition"). Every review, in this order:**
+1. **Verdict: KEEP, FIX or KILL** for every live change that has reached its date. Better than before = roll it out everywhere the same day. Flat or worse = undo it the same day. "Wait and see" is allowed once per change, never twice.
+2. **Did the last check do what it promised?** Anything promised and not done gets named and done first.
+3. **Target line:** Amazon clicks yesterday against the clicks needed for that week. If we're behind, name the ONE biggest reason and what is changing today.
+4. **Take one search off a rival at each 06:30 review.** Pick one of the 10 fixed searches where a rival is linked and we aren't. Compare the two pages (products, price range, freshness, title, speed, detail), fix every gap on ours that day, retest at the Mon/Thu check. No gain after two checks = change the approach for that search. Beat them with a better page only: never copy, never knock them.
+5. **Fact check before anything goes live:** every figure and claim traced to a source. Read the button's row again before each click in a shared list.
+Page fixes for step 4 can happen daily. Template changes still go one at a time with 3 clean days, or we can't tell what worked.
+**AWIN:** check approvals Mon and Thu; link a new shop the day it says yes (AWIN_PROGRAMMES.md). Judge Awin clicks 14 Jan.
 **ORDER OF WORK:** 31 Dec 12:31 price-band pages (6 to 8, electricals, 6+ priced products each) | 16:31 list length 30 → 48 and more tracked products for the 10 fixed categories | 1 Jan first 10 x 3 baseline | 3 Jan verdict on clicks per visit | 4 Jan press pitch.
 
 ## GOOGLE QUERY MATCHING (owner 27 Dec 08:34, from a reel: "Can you do this to move Google traffic faster")
