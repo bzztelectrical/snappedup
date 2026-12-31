@@ -40,3 +40,10 @@ One tab, closed after. Never open amazon.co.uk pages. If a site is signed out, s
 
 ## Other notes
 OUTREACH.md press, AWIN_PROGRAMMES.md shops, INSTAGRAM.md TIKTOK.md PINTEREST.md social, SCORECARD.md numbers, GROWTH_LOG.md what was tried, GUIDES_PLAN.md old ideas list (its volume targets are cancelled).
+
+## Google health (from claude-seo, 31 Dec)
+- `python3 tools/seo_health.py` after a build shows sitemap faults and how much of each guide is its own wording. Weekly, and after any batch of new pages. Aim: at least 40% own wording; under 30% is a fault.
+- A new page needs its own facts: real differences between the products, who each suits, what to avoid. Swapping the product name in a shared paragraph does not count.
+- Sitemap dates are the last real edit, never a price refresh. Do not add price pages to sitemap.xml.
+- `data/google-skip.json` lists weak guides hidden from Google only. People, Bing and ChatGPT still get them. Rewrite one, run with `--skip`, and it comes back. Never add a page Google already shows to people.
+- HELD: `STOCK_CUT` in build.mjs removes four stock answers from ~275 guides and the second email box. Turn on after the 3 Jan layout verdict, then leave 3 days.

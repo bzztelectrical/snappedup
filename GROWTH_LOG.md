@@ -1514,3 +1514,9 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **31 Dec 14:39, owner: no paid tools, "check more like 100 a day not 10".** 100-search scoreboard started (data/questions.json, tools/questions.py). First eight, one run each: AirPods 4 of 9 links and listed first, Apple Watch 1 of 4; PS5, Switch 2, Quest 3S, Kindle, Oral-B, Fire TV Stick 0 (shops, and checkeddeals for Kindle and Fire TV). Bing, 7 days: 48 searches, 451 impressions, 4 clicks; January sales questions at positions 1-7, so two were answered better on that page. Google, 28 days: 128 searches, 377 impressions, 11 clicks, and impressions fell to almost nothing from about 20 December. That follows the 130 pages added on 17 December; cause not proven. Look at it in the 1 January review.
 
 - **31 Dec 15:33, owner: "make the home page look more like a website or just looks like a list of crap".** Homepage rebuilt as a shop front (DESIGN.md). It had "Today's picks" from 4 December and a Christmas spotlight on it. Phone length 14,444 to about 6,400 px. Removed from home: video links (still on /ig and /tt), black deals ticker, Amazon bar, sticky bar, first advert. Judge 7 Jan: Amazon clicks and guide visits from /, against 24-31 Dec.
+
+## 31 Dec 16:00 Google clean-up (owner sent claude-seo; read, nothing installed)
+Found: 44 pages indexed of ~2,180. The main sitemap listed 7,088 pages, 5,752 of them price pages robots.txt blocks Google from. 1,072 of 1,336 guide dates said "today" because of price refreshes. On the middle guide about half the wording is its own; 245 of 1,076 are under 40%.
+Changed: sitemap.xml has no price pages; dates are real edit dates; sitemap-top cut 251 to 151; 119 weakest guides carry googlebot noindex (none is among the 34 pages Google showed in 28 days). Bing and ChatGPT unaffected by design.
+Held: cutting stock answers (STOCK_CUT) until after the 3 Jan verdict. Cause of Google's drop is not proven. Verdict 14 Jan.
+

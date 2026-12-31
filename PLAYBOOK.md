@@ -53,6 +53,7 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
 | 7 Jan | New homepage (31 Dec) | more visitors go on to a guide or Amazon than 24-31 Dec |
 | 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |
+| 14 Jan | Google pages indexed (44 on 28 Dec), after the 31 Dec clean-up of sitemaps and 119 weak pages | above 44 and rising; no loss of clicks |
 | 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
 | 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |
 | 21 Jan | 30 fixed searches | 6+ links to us, or ChatGPT stops being the main plan |

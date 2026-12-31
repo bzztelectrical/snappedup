@@ -372,9 +372,16 @@ function noTrack(t) {
 // 31 Dec 12:31: noTrack was deleting the whole short answer on ~275 guides because it said "we track". Say it without tracking, and name today's real cheapest card.
 const CHEAP_BY = (() => { const o = {}, day = new Date(Date.now() - 36 * 36e5).toISOString(); for (const [k, v] of Object.entries(PX())) if (v && v.asin && v.p && v.at > day && !(v.np && v.np > v.at) && !/renewed|refurb/i.test(v.title || "") && !/resale|warehouse/i.test(v.sl || "")) { if (!o[v.asin] || k.startsWith("asin=")) o[v.asin] = v; } return o; })();
 const FRESH_ANY = (() => { const day = new Date(Date.now() - 36 * 36e5).toISOString(); return new Set(Object.values(PX()).filter((v) => v && v.asin && v.p && v.at > day && !(v.np && v.np > v.at)).map((v) => v.asin)); })();
+// 31 Dec 15:44: the same four stock answers (and a plain list repeating the cards) closed ~275 guides, and "the cheapest is…" disagreed with the top of the page. Google wants each page to say something of its own.
+const STOCK_CUT = false; // HELD until the 3 Jan layout verdict (one site-wide change at a time); then set true and test 3 days
+const STOCK = /^(?:#{2,3} (?:What's the cheapest .+ in the UK today\?|Is it safe to buy .+ on Amazon\?|How do you check these prices\?|When are .+ prices lowest\?|.+ prices on Amazon UK today))\s*$/;
+function dropStock(b) { if (!STOCK_CUT || typeof b !== "string") return b; const out = []; let skip = false; for (const l of b.split("\n")) { if (STOCK.test(l)) { skip = true; continue; } if (skip && (/^#{2,3} /.test(l) || /^(?:\*\*)?See also/.test(l) || /^\*\*[^*]+\*\* (?:See|Read)/.test(l))) skip = false; if (!skip) out.push(l); } return out.join("\n").replace(/\n{3,}/g, "\n\n").trim(); }
+// pages with little of their own to say stay open to people, Bing and ChatGPT, but Google is asked to skip them so its few visits go to the strong ones (data/google-skip.json, made by tools/seo_health.py --skip)
+const GOOGLE_SKIP = new Set(fs.existsSync(path.join(ROOT, "data/google-skip.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "data/google-skip.json"), "utf8")).slugs : []);
 let cheapSwaps = 0, cheapKept = 0;
 function keepAnswer(p) {
   const re = /\bthe cheapest ([^.{}|]{2,60}?) (?:that )?we track on Amazon UK(?: today)? (is|are) (?:the )?([^{}|]{3,140}?) (at|from) \{\{p:([A-Z0-9]{10})\}\}/i;
+  p.body = dropStock(p.body);
   if (typeof p.intro !== "string") return p; const m = p.intro.match(re);
   if (m) {
     const stem = (w) => w.toLowerCase().replace(/s$/, ""), words = m[1].split(/\s+/).map(stem).filter((w) => w.length > 2 && stem(m[3]).includes(w));
@@ -1078,7 +1085,7 @@ for (const p of posts) {
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
   ${stickyAmazon(p.type === "guide" ? p : null)}
-  ${p.type === "guide" ? signupBox("post") : ""}
+  ${p.type === "guide" && !STOCK_CUT ? signupBox("post") : ""}
   ${p.body ? `<div class="prose">${md(p.body)}</div>` : ""}
   ${p.__ads.bottom}
   ${p.type === "guide" ? howWeCheck : ""}
@@ -1109,7 +1116,7 @@ for (const p of posts) {
       ...(faqs(p.body).length ? [{ "@type": "FAQPage", mainEntity: faqs(p.body).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
     ] },
   });
-  write(path.join(postUrl(p), "index.html"), staleDaily ? html.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">') : html);
+  write(path.join(postUrl(p), "index.html"), p.type === "guide" && GOOGLE_SKIP.has(p.slug) ? html.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">\n<meta name="googlebot" content="noindex, follow">') : staleDaily ? html.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">') : html);
 }
 
 // Home. 16 Dec: from Christmas Day the homepage, footer and gift pages switch to the sales by themselves (the 25 Dec traffic cliff).
@@ -1565,12 +1572,12 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
 
 // Sitemap, robots, RSS
 const urls = ["/", ...(PRICE_PAGES.length ? ["/amazon-price-checker/"] : []), ...(dropsLive ? [DROPS_PATH] : []), ...(PRICE_PAGES.length ? ["/prices/", ...PRICE_PAGES.map((pp) => `/price/${pp.slug}/`)] : []), ...(globalThis.BRAND_URLS || []), ...(site.hubs || []).map((h) => `/${h.slug}/`), "/deals/", "/guides/", "/spotlight/", ...pages.map((p) => `/${p.slug || p.file.replace(/\.json$/, "")}/`), ...posts.filter((p) => !p.archived && !(p.type === "daily" && p.date < new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10))).map(postUrl)];
-write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.filter((u) => !u.startsWith("/price/") && !GOOGLE_SKIP.has(u.split("/")[2])).map((u) => { const p = posts.find((q) => postUrl(q) === u); return `<url><loc>${site.url}${u}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
 // 12 Dec: split sitemaps so Search Console shows index rates per page type (Google had only read the 5 Dec sitemap: 151 URLs).
 {
   const sm = (list) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.join("\n")}\n</urlset>\n`;
-  const lm = (u) => { const p = posts.find((q) => postUrl(q) === u); return p ? `<lastmod>${[p.updated || p.date, p.pricesChecked || ""].sort().pop()}</lastmod>` : ""; };
-  const guideUrls = urls.filter((u) => !u.startsWith("/price/"));
+  const lm = (u) => { const p = posts.find((q) => postUrl(q) === u); return p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""; };
+  const guideUrls = urls.filter((u) => !u.startsWith("/price/") && !GOOGLE_SKIP.has(u.split("/")[2]));
   // 17 Dec: Pinterest auto-publish RSS feed (owner approved connecting it). Newest guides with a pin image (static/pins) or
   // OG image; skips slugs already scheduled through a bulk CSV so nothing is pinned twice. Pinterest reads it daily.
   {
@@ -1588,12 +1595,14 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   // 22 Dec SEO: Google crawls ~10-15 URLs a day and left 1,758 "discovered - not indexed". sitemap-top.xml lists only our
   // strongest guides (freshest, most products, longest answers + proven landers) so Google spends its few crawls on them.
   {
-    const PROVEN = ["ipad-deals-uk", "apple-watch-deals-uk", "airpods-pro-deals-uk", "airpods-4-deals-uk", "pokemon-tcg-deals-uk", "ps5-black-friday-deals-2026", "oral-b-black-friday-deals-2026", "airtag-deals-uk", "meta-quest-3s-deals-uk", "fire-tv-stick-deals-uk", "instant-pot-deals-uk", "garmin-deals-uk", "robot-vacuum-deals-uk", "boxing-day-vs-black-friday-prices-uk", "amazon-boxing-day-sale-2026", "boxing-day-sales-2026-uk", "january-sales-2027-uk", "amazon-christmas-price-changes-2026-study"];
+    const PROVEN = ["ipad-deals-uk", "apple-watch-deals-uk", "airpods-pro-deals-uk", "airpods-4-deals-uk", "pokemon-tcg-deals-uk", "ps5-black-friday-deals-2026", "oral-b-black-friday-deals-2026", "airtag-deals-uk", "meta-quest-3s-deals-uk", "fire-tv-stick-deals-uk", "instant-pot-deals-uk", "garmin-deals-uk", "robot-vacuum-deals-uk", "january-sales-2027-uk", "best-running-shoes-for-women-uk", "ninja-air-fryer-deals-uk", "dehumidifier-deals-uk"];
     const score = (q) => (PROVEN.includes(q.slug) ? 1e6 : 0) + Math.min((q.deals || []).length, 12) * 100 + Math.min(String(q.body || "").length, 6000) / 20 + (String(q.updated || q.date) >= "2026-12-15" ? 500 : 0);
-    const top = posts.filter((q) => q.type === "guide" && (q.deals || []).length >= 3).sort((a, b) => score(b) - score(a)).slice(0, 250);
-    write("sitemap-top.xml", sm([`<url><loc>${site.url}/amazon-price-checker/</loc><lastmod>${todayUK}</lastmod></url>`, ...(globalThis.BDPC ? [`<url><loc>${site.url}/boxing-day-price-check-2026/</loc><lastmod>${todayUK}</lastmod></url>`] : []), ...top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)]));
+    const top = posts.filter((q) => q.type === "guide" && !q.archived && !GOOGLE_SKIP.has(q.slug) && (q.deals || []).length >= 3).sort((a, b) => score(b) - score(a)).slice(0, 150);
+    write("sitemap-top.xml", sm([`<url><loc>${site.url}/amazon-price-checker/</loc></url>`, ...(globalThis.BDPC ? [`<url><loc>${site.url}/boxing-day-price-check-2026/</loc><lastmod>${todayUK}</lastmod></url>`] : []), ...top.map((q) => `<url><loc>${site.url}${postUrl(q)}</loc>${lm(postUrl(q))}</url>`)]));
   }
   write("sitemap-guides.xml", sm(guideUrls.map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
+  // for Bing and other engines: the guides Google is asked to skip
+  write("sitemap-more.xml", sm(urls.filter((u) => GOOGLE_SKIP.has(u.split("/")[2])).map((u) => `<url><loc>${site.url}${u}</loc>${lm(u)}</url>`)));
   write("sitemap-prices.xml", sm(PRICE_PAGES.map((pp) => `<url><loc>${site.url}/price/${pp.slug}/</loc><lastmod>${pp.at}</lastmod></url>`)));
 }
 // 24 Dec: price checker. ChatGPT reads our prices but fewer people click through (13% → 9%), because it can repeat them. This is
@@ -1695,7 +1704,7 @@ globalThis.PRICE_REDIRECTS = [...Object.entries(MERGE).map(([s, t]) => `/guides/
 if (globalThis.PRICE_REDIRECTS.length) write("_redirects", globalThis.PRICE_REDIRECTS.slice(0, 1900).join("\n") + "\n");
 // 26 Dec: Google fetches ~10-25 of our URLs a day, has indexed 48 and left ~1,750 "discovered". Googlebot only: skip the 4,500 near-identical /price/ pages so the crawl goes to guides.
 // Bing, ChatGPT, Perplexity and the rest still get /price/. Judge by GSC indexed guides on 9 Jan; remove the Googlebot group if there is no gain.
-write("robots.txt", `User-agent: Googlebot\nAllow: /\nDisallow: /price/\nDisallow: /src/\nDisallow: /api/\n\nUser-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /api/\nSitemap: ${site.url}/sitemap-top.xml\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\n`);
+write("robots.txt", `User-agent: Googlebot\nAllow: /\nDisallow: /price/\nDisallow: /src/\nDisallow: /api/\n\nUser-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /api/\nSitemap: ${site.url}/sitemap-top.xml\nSitemap: ${site.url}/sitemap.xml\nSitemap: ${site.url}/sitemap-guides.xml\nSitemap: ${site.url}/sitemap-prices.xml\nSitemap: ${site.url}/sitemap-more.xml\n`);
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).
