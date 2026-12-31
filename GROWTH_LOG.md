@@ -1525,3 +1525,6 @@ Held: cutting stock answers (STOCK_CUT) until after the 3 Jan verdict. Cause of 
 Trends 24h: best trail running shoes for men +110%, steam iron +90%, PS5 deals +60%, laptop deals uk +50%, electric toothbrush +50%, OLED TV +40%, GoPro +140%. Built mens-trail-running-shoes-uk (7 shoes, sourced facts). Others already have pages.
 Cordless vacuum guide body rewritten: comparison of 7, honest V8 vs V10 answer (opening untouched, under test to 4-7 Jan). Lost this search 0 of 13; CheckedDeals has 7. Retest 2 Jan.
 Old "record low" quotes stripped from guides at build (LOW_RE); tools/history_claims.py checks. tools/seo_health.py: 6 guides left under 30% own wording.
+
+## 31 Dec 17:45 robot vacuum guide (owner: improvements every day)
+CheckedDeals had 6 of 6 links at 16:40. Body rewritten by budget, 9 models compared, 4 new sale picks (Tapo RV30 Max Plus Gen2, eufy C10, eufy C28, Qrevo S5V), old December price talk removed. Opening untouched (test to 4 Jan). Retest 2 Jan.
