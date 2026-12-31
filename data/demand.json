@@ -38,7 +38,8 @@
    "why": "all year",
    "page": "ninja-air-fryer-deals-uk",
    "chatgpt_links": "Peter Rhodes, RedPrice, Appliances Direct",
-   "status": "WEAK"
+   "status": "MISS 31 Dec 12:31 (0 links), page rewritten; retest 1 Jan",
+   "chatgpt": "checkeddeals, SharkNinja, Currys"
   },
   {
    "term": "dehumidifiers for home",
@@ -46,7 +47,8 @@
    "why": "winter peak",
    "page": "dehumidifier-deals-uk",
    "chatgpt_links": "Appliances Direct, Very",
-   "status": "WEAK"
+   "status": "MISS 31 Dec 12:31 (0 links), page rewritten; retest 1 Jan",
+   "chatgpt": "Appliances Direct, Argos, Which?"
   },
   {
    "term": "walking pad",

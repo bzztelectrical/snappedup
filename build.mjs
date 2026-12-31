@@ -930,7 +930,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const noOld = (h) => h.replace(/\b(is|are|was) ((?:<[^>]+>|\[|\*\*)*)£[\d.,]+(?:<\/[^>]+>)* \((?:last seen|price from) \d+ \w+\)/g, "$1 $2not priced today").replace(/(?:\b(?:at|for|from) )?((?:<[^>]+>|\[|\*\*)*)£[\d.,]+(?:<\/[^>]+>)* \((?:last seen|price from) \d+ \w+\)/g, "$1(no price today)");
 const write = (rel, content) => {
-  if (typeof content === "string" && /\((?:last seen|price from) \d/.test(content)) content = noOld(content).replace(/\(\((?:<[^>]+>)*no price today(?:<[^>]+>)*\)(?:, )?([^()<]*)\)/g, (m, x) => x.trim() ? `(${x.trim()})` : "").replace(/\b(is|are) not priced today( refurbished| in [a-z ]{3,20}?)?( on Amazon(?: UK)?)?( today)?\b/g, (m, v, x, on) => `${v === "is" ? "has" : "have"} no price${x || ""}${on || " on Amazon"} today`).replace(/\bonly \(no price today\)/g, "also worth a look");
+  if (typeof content === "string" && /\((?:last seen|price from) \d/.test(content)) content = noOld(content).replace(/\(((?:<[^>]+>)*)\(no price today\)((?:<\/[^>]+>)*)(?:, )?([^()<]*)\)/g, (m, o, c, x) => x.trim() ? `(${x.trim()})` : "").replace(/(not priced today(?:<\/[^>]+>)*) on Amazon(?: UK)? today/g, "$1").replace(/\bonly ((?:<[^>]+>)*)\(no price today\)/g, "worth a look too $1(no price today)");
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, content);
