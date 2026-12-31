@@ -132,9 +132,9 @@
    "term": "snow boots",
    "uk_volume_3m": 1900,
    "why": "rose 200% last January",
-   "page": "",
+   "page": "snow-boots-deals-uk",
    "chatgpt_links": null,
-   "status": "MISS"
+   "status": "TO TEST"
   },
   {
    "term": "mattress sale",
@@ -196,17 +196,17 @@
    "term": "winter gloves",
    "uk_volume_3m": 479,
    "why": "rose 200% last January",
-   "page": "",
+   "page": "winter-gloves-deals-uk",
    "chatgpt_links": null,
-   "status": "MISS"
+   "status": "TO TEST"
   },
   {
    "term": "action camera",
    "uk_volume_3m": 397,
    "why": "rose 300% last January",
-   "page": "",
+   "page": "action-camera-deals-uk",
    "chatgpt_links": null,
-   "status": "MISS"
+   "status": "TO TEST"
   },
   {
    "term": "apple watch deals",

@@ -3,6 +3,9 @@
 // [label, include, exclude, minimum price, guide slugs]
 const acc = "case|cover|liner|filter|charger|cable|strap|band|protector|replacement|accessor|spare|battery for|stand for|mount|bag for|pods|capsules|descal|cleaning (solution|tablet)|compatible with|brush head|refill|mat for|sleeve|adapter|kit for|remote control for|skin|holder";
 const CATS = [
+  ["action camera", "gopro hero|osmo action|osmo nano|insta360|action cam|akaso", "mount|battery|\\bcase\\b|strap|selfie|charger|sd card|protector|housing|accessor|\\bgrip\\b|pole|gimbal|tripod|webcam|kids|filter", 45, ["action-camera-deals-uk"]],
+  ["winter gloves", "(winter|thermal|ski|waterproof|heated|touch ?screen|etip|insulated).{0,50}\\b(gloves?|mitts?)\\b|\\b(gloves?|mitts?)\\b.{0,40}(thermal|winter|insulated)", "boxing|oven|garden|\\bwork\\b|dish|rubber|nitrile|exfoli|weight|scraper|cricket|goalkeeper|hat and|scarf", 7, ["winter-gloves-deals-uk"]],
+  ["snow boots", "snow ?boots?|winter boots?|sorel.{0,40}boot|bugaboot|arctic sport", "liner|sock|dryer|\\bbag\\b|safety", 15, ["snow-boots-deals-uk"]],
   ["robot vacuum", "robot(ic)? vacuum|vacuum robot", "lawn|window", 90, ["robot-vacuum-deals-uk", "boxing-day-robot-vacuum-deals-uk"]],
   ["cordless vacuum", "cordless.{0,40}vacuum|vacuum.{0,60}cordless", "robot|handheld vacuum|car vac|floor one|wet|mattress|wash", 60, ["cordless-vacuum-deals-uk", "best-hoover-uk", "boxing-day-vacuum-deals-uk"]],
   ["air fryer", "air fryer", "microwave|oven liner|cookbook|paper|toaster", 35, ["air-fryer-deals-uk", "boxing-day-air-fryer-deals-uk"]],
