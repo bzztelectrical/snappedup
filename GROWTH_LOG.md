@@ -1488,3 +1488,7 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 - **Amazon app links ("Deeplinking"):** Amazon's how-to page is on amazon.co.uk, which the browser tools can't read (don't retry; it leaves a tab that can't be closed). Third-party link services do it but need an account: not used.
 - iPhone sign-in tip (live 30 Dec 11:39): shown 39 times in 24h. Orders per click 23% on 30 Dec against 7% on 29 Dec: promising, one day only. Judge 6 Jan as planned.
 - Bing: 56 sent, 44 left today. Press inbox: nothing. Google requests: next after 23:10.
+
+## 31 Dec 07:30 owner: "we just seem to be going nowhere" → ONE PLAN (top of STRATEGY.md)
+- **Side by side with checkeddeals (blenders):** theirs opens with 8 deals (photo, price, % off, button), 48 in all, prices with a time; 17,687 products re-checked in 24h, its own price studies, sister sites across Europe. Ours opened with an ad ticker, a banner, paragraphs and three plain lines.
+- **Shipped:** deal grid on 157 list pages + 652 other guides; ticker, banner, menu row and gift strip removed above it on those pages. 07:00 lead test cancelled (too little traffic to ever answer).

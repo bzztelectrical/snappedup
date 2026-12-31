@@ -978,6 +978,15 @@ function compareBox(p) {
       p.todayTable = `<h2 id="todays-prices">${cap} by category</h2><p>The pick of the cuts in each category on ${fmtDate(day)}. "Lowest" is the lowest price we've recorded ourselves; a tick means today matches it.</p><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th><th>Lowest</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${a(r, esc(r.name))}</td><td><strong>${money(r.p)}</strong></td><td>${money(r.was)}</td><td>${r.off}%</td><td>${money(r.lo)}${r.low ? " ✓" : ""}</td></tr>`).join("")}</tbody></table></div>`;
       p.description = `${cap} UK (${fmtDate(day)}): ${rows.slice(0, 3).map((r) => `${r.name} ${money(r.p)} (${r.off}% off)`).join("; ")}. ${rows.length} compared.`; n++;
     } }
+  // Same grid on every other guide with 4+ of its own picks on sale at Amazon today (ring doorbell, Pokémon, DualSense and the like are where visitors land).
+  let g = 0; const NEW_ONLY = /renewed|refurb|pre-?owned|\bused\b/i;
+  if (day && day >= yest) for (const p of posts) { if (p.type !== "guide" || p.archived || p.dealGrid || !(p.deals || []).length) continue; const seen = new Set(), rows = [];
+    for (const d of p.deals) { const m = String(d.url || "").match(/amazon\.co\.uk\/(?:[^/]+\/)?dp\/([A-Z0-9]{10})/); const v = m && factBy[m[1]]; if (!v || seen.has(v.asin) || d.soldOut || !v.img || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at) || NEW_ONLY.test(v.title || "")) continue; seen.add(v.asin);
+      const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own), off = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0;
+      rows.push({ asin: v.asin, name: d.name, p: v.p, was: off ? v.was : 0, off, img: v.img, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 }); }
+    if (rows.length < 4) continue; const html = globalThis.dealGrid(rows, "@@", rows.length); if (!html) continue;
+    p.dealGrid = html.replace("Best @@ deals today", "Our picks at today's prices").replace("@@ deals today", "Our picks at today's prices").replace("#todays-prices", "#deals"); g++; }
+  console.log(`deal grid on ${g} more guides`);
   console.log(`today's deals line and table: ${n} guides`);
 }
 

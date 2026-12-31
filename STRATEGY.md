@@ -1,5 +1,14 @@
 # Snapped Up strategy (29 Nov 2026) — read before every daily and weekly review
 
+## ONE PLAN, 31 DEC 2026 to 1 FEB (owner 31 Dec 07:28: "everything you're doing seems to not work and you're making a lot of mistakes… come up with a strategy… Start making things happen"). THIS OVERRIDES EVERYTHING BELOW AND ANY SCHEDULED MESSAGE.
+**The sum:** December paid 22p an Amazon click (£615.69 / 2,797). £1,000 a week = £143 a day = about 650 clicks a day. We had 48 on 30 Dec. Three multipliers, worked in this order:
+1. **MORE CLICKS FROM EACH VISIT** (0.68 now, target 1.5). Shipped 31 Dec 07:45: 8 deals with photo, price, % off and button at the top of 809 guides, clutter above removed. Judge 3 Jan, then 7 Jan.
+2. **MORE CHATGPT LINKS** (us 2 of about 80 links over 20 searches on 30-31 Dec). Only home and kitchen electricals and tech with many brands on Amazon. Add what checkeddeals has and we lack: price-band pages ("monitors under £150"), more products per category (they show 48, we show up to 30), prices re-checked through the day. Judge by the SAME 10 searches, 3 runs each, twice a week (Mon, Thu): never single runs, never new terms each time.
+   FIXED LIST: robot vacuum, air fryer, cordless vacuum, coffee machine, blender, dehumidifier, monitor, video doorbell, headphones, electric toothbrush (each + " deals uk").
+3. **MORE £ PER CLICK** (7p on 30 Dec against 22p for the month): dear home/kitchen first in every grid.
+**RULES: (a) one change to the template at a time, left alone 3 days, then kept or undone on the numbers. (b) no new page batches outside electricals/tech; no gift, fashion, perfume, decor pages. (c) pulses at 12:31, 16:31 and 21:31 work on the current step only: no hunting for new ideas. (d) check a claim twice before telling the owner; no wins from one run. (e) updates to him: what moved, what's next, under 150 words plus the chart.**
+**ORDER OF WORK:** 31 Dec 12:31 price-band pages (6 to 8, electricals, 6+ priced products each) | 16:31 list length 30 → 48 and more tracked products for the 10 fixed categories | 1 Jan first 10 x 3 baseline | 3 Jan verdict on clicks per visit | 4 Jan press pitch.
+
 ## GOOGLE QUERY MATCHING (owner 27 Dec 08:34, from a reel: "Can you do this to move Google traffic faster")
 
 Every Monday in the 06:30 review (first: 4 Jan): Search Console → Performance → 28 days → Queries and Pages, 500 rows, with average position. For pages in positions 5-30, answer the real searches on the page: title, short answer, one plain question each. Copy tools/google_queries_1227_0845.py. Write for a reader: no word repeated just for Google, no page per phrase.
