@@ -6,6 +6,7 @@ So: today's price and Amazon's own "was" price only. NO price history, "lowest w
 
 ## INDEPENDENT REVIEW 31 DEC (owner 10:24: "get an agent… to review what you're doing and be brutally honest"). ACCEPTED:
 1. We build pages instead of an audience: 405 posts on 16 Dec, 1,159 now, visits down. **NO NEW GUIDES until 21 Jan** unless a newly approved shop needs one.
+   This includes the 20:13 evening run: skip its steps 1 and 3 (new families, new model pages) and its lander refresh in step 4, whatever its saved text says. On 30 Dec it added 48 pages in one evening. It may fix faults and add missing products to existing List A and List B pages.
 2. We break our own rules: changes stacked before the last was judged. **NO layout or list change until the 3 Jan verdict.** Today's removal of price tracking resets that baseline: judge 3 Jan on numbers from 1 Jan, and say so.
 3. One-day numbers were treated as findings. Use 3-day averages or more.
 4. No outside links and nothing a rival can't copy. The owner has ruled out a channel; press and page quality remain.
