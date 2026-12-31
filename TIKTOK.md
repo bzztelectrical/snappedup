@@ -164,5 +164,6 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 28 Dec 2026 19:51 | Video | 28-mon-1930-giftcard, Your brand disclosure (browser stalled about 23 min after the upload) | posted (under review); 27 Dec Amazon devices: 229 views, 26 Dec real deal: 232 |
 | 29 Dec 2026 22:52 | Video | 02-sat-1930-offseason (SWAPPED IN: the homecuts reel says some Dyson prices are down since Boxing Day, and the V8 Cyclone had sold out), Your brand disclosure; browser stalled about 70 min after the upload | posted (under review); 28 Dec gift card: 217 views, 12 likes |
 | 30 Dec 2026 19:39 | Video | 30-wed-1930-returns, Your brand disclosure (upload took about 4 min) | posted (under review); 29 Dec summer things: 213 views, 4 likes; 28 Dec gift card: 225 views, 12 likes |
+| 31 Dec 2026 19:55 | Video | 31-thu-1930-declutter, Your brand disclosure (browser stalled about 20 min after the upload) | posted (under review); 30 Dec returns: 189 views, 29 Dec summer things: 214, 28 Dec gift card: 230, 12 likes |
 
 ## Week 28 Dec - 3 Jan: same 7 topics as INSTAGRAM.md, files tiktok/carousel/w1228/reels/*.tt.mp4, captions in w1228/captions.json, Your brand disclosure on.
