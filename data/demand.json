@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-31",
+ "title_test": {
+  "slugs": [
+   "air-fryer-deals-uk",
+   "air-purifier-deals-uk",
+   "apple-watch-deals-uk",
+   "best-running-shoes-uk",
+   "dehumidifier-deals-uk",
+   "electric-heater-deals-uk",
+   "heated-clothes-airer-deals-uk",
+   "kindle-deals-uk",
+   "laptop-deals-uk",
+   "lego-botanicals-deals-uk",
+   "macbook-air-deals-uk",
+   "mattress-deals-uk",
+   "mini-projector-deals-uk",
+   "ninja-air-fryer-deals-uk",
+   "tv-deals-uk",
+   "walking-pad-deals-uk"
+  ],
+  "format": "X Deals UK: From £N Today (Checked D Mon)",
+  "why": "iPad and Garmin pages ChatGPT linked on 31 Dec both had it",
+  "judge": "2027-01-07"
+ },
+ "terms": [
+  {
+   "term": "air fryer",
+   "uk_volume_3m": 12000,
+   "why": "all year",
+   "page": "air-fryer-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "ninja air fryer",
+   "uk_volume_3m": 17300,
+   "why": "all year",
+   "page": "ninja-air-fryer-deals-uk",
+   "chatgpt_links": "Peter Rhodes, RedPrice, Appliances Direct",
+   "status": "WEAK"
+  },
+  {
+   "term": "dehumidifiers for home",
+   "uk_volume_3m": 9400,
+   "why": "winter peak",
+   "page": "dehumidifier-deals-uk",
+   "chatgpt_links": "Appliances Direct, Very",
+   "status": "WEAK"
+  },
+  {
+   "term": "walking pad",
+   "uk_volume_3m": 7200,
+   "why": "New Year fitness",
+   "page": "walking-pad-deals-uk",
+   "chatgpt_links": "WalkingPad",
+   "status": "WEAK"
+  },
+  {
+   "term": "airpods pro 3",
+   "uk_volume_3m": 6000,
+   "why": "all year",
+   "page": "airpods-pro-deals-uk",
+   "chatgpt_links": "John Lewis, Currys, Apple",
+   "status": "WEAK"
+  },
+  {
+   "term": "running shoes",
+   "uk_volume_3m": 4500,
+   "why": "rising this week and last January",
+   "page": "best-running-shoes-uk",
+   "chatgpt_links": "RunShoeIndex, SportsShoes, Decathlon, CheckedDeals",
+   "status": "WEAK"
+  },
+  {
+   "term": "garmin watch",
+   "uk_volume_3m": 3400,
+   "why": "rising this week",
+   "page": "garmin-deals-uk",
+   "chatgpt_links": "US first, then CheckedDeals x4",
+   "status": "HIT"
+  },
+  {
+   "term": "walking boots",
+   "uk_volume_3m": 2800,
+   "why": "rose last January",
+   "page": "best-walking-boots-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "lego botanicals",
+   "uk_volume_3m": 2800,
+   "why": "Valentine's and Mother's Day next",
+   "page": "lego-botanicals-deals-uk",
+   "chatgpt_links": "BrickShopper, BrickCompare, John Lewis, Currys",
+   "status": "WEAK"
+  },
+  {
+   "term": "heated airer",
+   "uk_volume_3m": 2600,
+   "why": "winter peak",
+   "page": "heated-clothes-airer-deals-uk",
+   "chatgpt_links": "Robert Dyas",
+   "status": "WEAK"
+  },
+  {
+   "term": "2027 diary",
+   "uk_volume_3m": 2300,
+   "why": "now",
+   "page": "2027-diary-and-planner-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "air purifier",
+   "uk_volume_3m": 2000,
+   "why": "rose 2,500% last January",
+   "page": "air-purifier-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "laptop deals",
+   "uk_volume_3m": 2000,
+   "why": "January sales",
+   "page": "laptop-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "snow boots",
+   "uk_volume_3m": 1900,
+   "why": "rose 200% last January",
+   "page": "",
+   "chatgpt_links": null,
+   "status": "MISS"
+  },
+  {
+   "term": "mattress sale",
+   "uk_volume_3m": 1800,
+   "why": "January sales",
+   "page": "mattress-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "ipad deals",
+   "uk_volume_3m": 1400,
+   "why": "all year",
+   "page": "ipad-deals-uk",
+   "chatgpt_links": "US x5 (Boxing Day iPad page), John Lewis, Argos",
+   "status": "HIT"
+  },
+  {
+   "term": "electric heater",
+   "uk_volume_3m": 1300,
+   "why": "winter peak",
+   "page": "electric-heater-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "tv deals",
+   "uk_volume_3m": 1300,
+   "why": "January sales",
+   "page": "tv-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "robot vacuum",
+   "uk_volume_3m": 907,
+   "why": "all year",
+   "page": "robot-vacuum-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "mini projector",
+   "uk_volume_3m": 563,
+   "why": "rose last January",
+   "page": "mini-projector-deals-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "gym shoes",
+   "uk_volume_3m": 510,
+   "why": "New Year fitness",
+   "page": "best-trainers-uk",
+   "chatgpt_links": null,
+   "status": "TO TEST"
+  },
+  {
+   "term": "winter gloves",
+   "uk_volume_3m": 479,
+   "why": "rose 200% last January",
+   "page": "",
+   "chatgpt_links": null,
+   "status": "MISS"
+  },
+  {
+   "term": "action camera",
+   "uk_volume_3m": 397,
+   "why": "rose 300% last January",
+   "page": "",
+   "chatgpt_links": null,
+   "status": "MISS"
+  },
+  {
+   "term": "apple watch deals",
+   "uk_volume_3m": 356,
+   "why": "all year",
+   "page": "apple-watch-deals-uk",
+   "chatgpt_links": "TechRadar, Independent",
+   "status": "WEAK"
+  },
+  {
+   "term": "macbook air deals",
+   "uk_volume_3m": null,
+   "why": "January sales",
+   "page": "macbook-air-deals-uk",
+   "chatgpt_links": "BuyMacBook, AO, Which?",
+   "status": "WEAK"
+  }
+ ]
+}

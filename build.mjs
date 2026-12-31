@@ -1015,6 +1015,13 @@ function compareBox(p) {
       rows.push({ asin: v.asin, name: d.name, p: v.p, was: off ? v.was : 0, off, img: v.img, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 }); }
     if (rows.length < 4) continue; const html = globalThis.dealGrid(pickFirst(p, rows), "@@", rows.length); if (!html) continue;
     p.dealGrid = html.replace("Best @@ deals today", "Our picks at today's prices").replace("@@ deals today", "Our picks at today's prices").replace("#todays-prices", "#deals"); g++; }
+  // 31 Dec TITLE TEST (data/demand.json; judge 7 Jan): the iPad and Garmin pages ChatGPT links to both say when prices were checked, in the title. Same form on the in-demand pages that weren't linked.
+  { const tt = (JSON.parse(fs.readFileSync("data/demand.json", "utf8")).title_test || {}).slugs || []; let k = 0; const d1 = new Date(day + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+    for (const p of posts) { if (!tt.includes(p.slug) || p.archived) continue; const L = (globalThis.TODAY_LISTS || []).find((x) => x.slug === p.slug);
+      const ps = L ? L.rows.map((r) => r.p) : (p.deals || []).map((x) => { const m = String(x.url || "").match(/\/dp\/([A-Z0-9]{10})/), v = m && factBy[m[1]]; return v && (v.at || "").slice(0, 10) === day && !(v.np && v.np > v.at) && !/case|cover|strap|charger|pencil/i.test(x.name) ? v.p : 0; }).filter(Boolean);
+      if (ps.length < 2) continue; const nm = p.slug.replace(/^best-/, "").replace(/(-deals)?-uk$/, "").split("-").map((w) => ({ tv: "TV", lego: "LEGO", macbook: "MacBook" }[w] || w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
+      p.seoTitle = `${nm.replace("Shoes", "Shoe")} Deals UK: From ${money(Math.min(...ps))} Today (Checked ${d1})`; k++; }
+    console.log(`title test: ${k} pages`); }
   console.log(`deal grid on ${g} more guides`);
   console.log(`today's deals line and table: ${n} guides`);
 }
@@ -1369,7 +1376,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: (cuts.length >= 2 ? [cuts[0].
   }
   if (BRANDS.size) {
     const items = [...BRANDS].sort((x, y) => y[1].length - x[1].length).map(([b, l]) => `<li><a href="/brand/${brandSlug(b)}/">${esc(b)}</a> <span>${l.length} products</span></li>`).join("");
-    write(path.join("brands", "index.html"), layout({ title: "Brands we track on Amazon UK", seoTitle: `Amazon UK Deals by Brand: ${BRANDS.size} Brands, Prices Checked Daily`, description: `Today's Amazon UK prices for ${BRANDS.size} brands, from Apple and LEGO to Ninja and Dyson, checked every morning.`, pathname: "/brands/", body: `<section class="page-head"><h1>Deals by brand</h1><p>${BRANDS.size} brands with today's Amazon UK prices.</p></section><div class="prose"><ul class="price-index">${items}</ul></div>${stickyAmazon(null)}` }));
+    write(path.join("brands", "index.html"), layout({ title: "Brands we compare on Amazon UK", seoTitle: `Amazon UK Deals by Brand: ${BRANDS.size} Brands, Prices Checked Daily`, description: `Today's Amazon UK prices for ${BRANDS.size} brands, from Apple and LEGO to Ninja and Dyson, checked every morning.`, pathname: "/brands/", body: `<section class="page-head"><h1>Deals by brand</h1><p>${BRANDS.size} brands with today's Amazon UK prices.</p></section><div class="prose"><ul class="price-index">${items}</ul></div>${stickyAmazon(null)}` }));
     globalThis.BRAND_URLS.unshift("/brands/");
     console.log(`brand pages: ${BRANDS.size}, ${globalThis.BRANDS_CUT || 0} lead with today's cuts`);
   }
@@ -1401,7 +1408,7 @@ ${pp.brandUrl ? `<p><a href="${pp.brandUrl}">All ${esc(pp.brand)} prices today â
 ${pp.guides.length ? `<h2>In our guides</h2><ul>${pp.guides.slice(0, 5).map((g) => `<li><a href="${postUrl(g)}">${esc(g.title)}</a></li>`).join("")}</ul>` : ""}
 ${amazonMore({ slug: "x", amazonQuery: pp.name.split(" ").slice(0, 4).join(" ") })}
 ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, price: pp.p, verdictLevel: "good" }] })}`;
-      write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK`, seoTitle: `${pp.name} Price UK: Last Seen at ${gbp(pp.p)} on Amazon (${fmtDate(pp.at)})`.slice(0, 120), description: `${pp.name}: no Amazon UK price when checked on ${fmtDate(pp.np)}. Last seen at ${gbp(pp.p)} (${fmtDate(pp.at)}).${sim.length ? " Plus similar products with a price now." : ""}`, pathname: `/price/${pp.slug}/`, body }));
+      write(path.join("price", pp.slug, "index.html"), layout({ title: `${pp.name} price UK`, seoTitle: `${pp.name} Price UK: Is It in Stock on Amazon?`.slice(0, 120), description: `${pp.name}: no Amazon UK price when checked on ${fmtDate(pp.np)}..${sim.length ? " Plus similar products with a price now." : ""}`, pathname: `/price/${pp.slug}/`, body }));
       continue;
     }
     const rel = pp.guides.flatMap((g) => (g.deals || []).map((d) => ((String(d.url).match(/\/dp\/([A-Z0-9]{10})/) || [])[1]))).filter((a) => a && a !== pp.asin);

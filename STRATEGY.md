@@ -11,7 +11,7 @@ So: today's price and Amazon's own "was" price only. NO price history, "lowest w
 4. No outside links and nothing a rival can't copy. The owner has ruled out a channel; press and page quality remain.
 **WINNERS FIRST (owner 31 Dec 11:08: "it was working before… look at the old figures… I'm not starting stupid channels"; NO channel, NO community ideas again).** Evidence (Cloudflare UK page views): 14-17 Dec peak = iPad 170, Pokémon TCG 110, Apple Watch 50 in 4 days, one page per product. 24-31 Dec = iPad 25 + a Boxing Day copy 28 in 7 days. So:
 - LIST A (first, every day): iPad, Apple Watch, AirPods, Pokémon TCG, PS5, Switch 2, Quest 3S, Fire TV Stick, Kindle, Oral-B, AirTag, Garmin. Hand-written pick + reason at the top, prices by token, checked every 06:30. LIST B (second): the 10 fixed searches.
-- ONE page per product. 24 Boxing Day copies now redirect to the original (MERGE in build.mjs). Never build a second page for the same product or season.
+- ONE page per product. 21 Boxing Day copies redirect to the original (MERGE in build.mjs); iPad, Apple and Apple Watch copies kept because ChatGPT links to them. Never build a second page for the same product or season.
 - Bing + Copilot run on sale-date pages: january-sales-2027-uk = 54 of 119 Copilot citations in 7 days and position 5 on Bing. Re-check every shop's end date at 06:30 daily until 31 Jan. Next pages of this kind, on existing slugs only: Valentine's, Mother's Day (7 March), Easter, Prime Day.
 - Copilot citations 27-29 Dec: 26, 21, 35 (record). Report this line daily.
 - Page opening (all guides, live 31 Dec): title, one-paragraph answer, then products. FROZEN until judged 4 Jan against 1-3 Jan. Test on 4 Jan: List A + List B, 3 runs each.
@@ -19,6 +19,18 @@ So: today's price and Amazon's own "was" price only. NO price history, "lowest w
 **The 10 fixed pages are the whole site job until 21 Jan:** first line after the title = top product, price, reason (move "Amazon prices on this page checked…" below it, once, after 3 Jan). KILL: fewer than 6 links to us across 30 fixed searches on 21 Jan = ChatGPT-first is over as the main plan.
 **12:31, 16:31 and 21:31 are health checks only:** site up, prices fresh, links work, fix faults. No new ideas or pages. The 06:30 run is the only one that decides.
 **Honest target:** reviewer's likely range by 1 Feb is £60 to £200 a week. £1,000 stays the owner's goal; report the gap plainly, never promise it.
+
+## DEMAND BOARD (owner 31 Dec 11:29: "what's trending every day… this week… what search terms people will be using and how do we win those searches every time"). Part of EVERY 06:30 review, before anything else. File: data/demand.json.
+1. **TODAY:** trends.google.com/trending?geo=GB&hours=24&category=16. Note anything buyable.
+2. **THIS WEEK:** trends explore, date=now 7-d, geo=GB, cat=18, for q=best and q=deals. Related queries, Rising, all pages ("Next").
+3. **NEXT TWO WEEKS (Mondays):** same, with last year's dates for the coming fortnight (date=2026-01-01%202026-01-14). It showed air purifier +2,500%, action cameras +300%, snow boots, gloves and budget running shoes +200% for early January. Build or refresh a page BEFORE its rise, not after.
+4. **VOLUME:** Bing Keyword Research, UK, up to 27 terms, one every 6 seconds.
+5. **WHO WINS:** ChatGPT signed out, "<term> deals uk", 6 terms a day in rotation, 3 runs a week each before calling it. Log links to us and each rival.
+6. **ACT, same run:** MISS with proven demand = one page. WEAK = close the gap with the page that won. HIT = don't touch it. Biggest volume first.
+7. **REPORT:** three lines: today, this week, next; plus "searches won: X of Y".
+**First board, 31 Dec (one run each):** 11 searches answered, 47 links, 6 to us (iPad 5 of 7, Garmin 1 of 5). For home goods ChatGPT linked to shops' own SALE pages (Appliances Direct, Robert Dyas, Very), not to deal sites. For Apple, Garmin and LEGO it links to comparison sites, which is where we can win. CheckedDeals wins with one page per product. LEGO goes to BrickShopper/BrickCompare: one table per theme, every set, was/now, % off.
+**RULE FROM TODAY'S MISTAKE:** I merged the Boxing Day iPad page at 11:17 and found at 11:50 that ChatGPT gave it 5 of 7 links. Restored. NEVER merge, move or retitle a page without first checking its visits and who ChatGPT links to for its search.
+**NO-NEW-GUIDES RULE:** one exception, a MISS on this board with proven demand, at most 2 a day. First: winter gloves, snow boots, action cameras (products being tracked since 11:55; build at 12:31 if 6+ are priced).
 
 ## ONE PLAN, 31 DEC 2026 to 1 FEB (owner 31 Dec 07:28: "everything you're doing seems to not work and you're making a lot of mistakes… come up with a strategy… Start making things happen"). THIS OVERRIDES EVERYTHING BELOW AND ANY SCHEDULED MESSAGE.
 **The sum:** December paid 22p an Amazon click (£615.69 / 2,797). £1,000 a week = £143 a day = about 650 clicks a day. We had 48 on 30 Dec. Three multipliers, worked in this order:
