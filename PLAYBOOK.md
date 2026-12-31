@@ -15,8 +15,16 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 ## What we work on, in order
 1. The 12 winners: iPad, Apple Watch, AirPods, Pokémon TCG, PS5, Switch 2, Quest 3S, Fire TV Stick, Kindle, Oral-B, AirTag, Garmin.
 2. The 10 fixed searches: robot vacuum, air fryer, cordless vacuum, coffee machine, blender, dehumidifier, monitor, video doorbell, headphones, electric toothbrush.
-3. The demand board: searches with proven demand that we lose. At most 2 new pages a day, only from here.
+3. Staying ahead (below): new pages and updates for what people are starting to search for.
 4. Bing and Copilot: sale-date pages kept right to the day. Google: links and fresh dated answers.
+
+## Staying ahead of what's trending
+The owner's priority (31 Dec): know what is trending and be there first. Our wins come from having the right page live before a search peaks, since new pages need days to be found.
+- Look three ways: rising today, rising this week, and what rose in the coming fortnight last year. Google Trends Shopping UK for all three, Bing volumes for size, ChatGPT for who gets linked, plus Amazon best sellers and new launches from the news.
+- When: full look at 06:30; a quick look at today and this week at 12:31 and 16:31, acting the same day on anything rising that we don't answer well.
+- Act on searches where people are about to buy something Amazon sells and pays for. For each: improve our page if we have one, build it if we don't. Track missing products first; a page needs 6 or more good ones with today's price.
+- Usually 1 to 3 new pages a day, each for a search with evidence written in data/demand.json. More is fine on a day with more real demand. No families of near-identical pages: 48 went up on 30 Dec without that evidence.
+- After 7 days, check which of these pages got visits or links. Do more like the winners; fix or fold the rest.
 
 ## A good page
 One page per product. The first line names the product, today's price, exact model and who it suits. Products come straight after. Facts have a source.
@@ -26,9 +34,10 @@ One site-wide change at a time, three full days, then keep it or undo it on the 
 
 ## The day
 - 05:45 today's prices are in and live.
-- 06:30 the one deciding run: demand board, verdicts due, today's one improvement, yesterday's figures.
-- 12:31, 16:31, 21:31 the site works: prices fresh, openings intact, deploy green. Fix faults, change nothing else.
-- 20:13 fix and deepen existing pages from the lists above. No page batches.
+- 06:30 the main run: trends and demand board, verdicts due, today's one improvement, yesterday's figures.
+- 12:31 and 16:31 the site works (prices fresh, openings intact, deploy green), then the quick trend look and anything it calls for.
+- 21:31 the site works, and the day's trend pages are live, linked and submitted.
+- 20:13 improve existing pages from the lists above and anything on the demand board marked weak. No new pages.
 Done means: build and checks pass, answers.py is clean, the live page has been looked at, results logged.
 
 ## Reporting
