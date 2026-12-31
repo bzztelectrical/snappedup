@@ -5,7 +5,15 @@
    "q": "iPad deals uk",
    "page": "ipad-deals-uk",
    "group": "winner",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 3,
+     "who": "Apple, Macworld"
+    }
+   ]
   },
   {
    "q": "Apple Watch deals uk",
@@ -39,13 +47,29 @@
    "q": "AirPods Pro deals uk",
    "page": "airpods-pro-deals-uk",
    "group": "winner",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 2,
+     "who": "John Lewis"
+    }
+   ]
   },
   {
    "q": "Pokemon TCG deals uk",
    "page": "pokemon-tcg-black-friday-deals-2026",
    "group": "winner",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 3,
+     "who": "DexCompare x2"
+    }
+   ]
   },
   {
    "q": "PS5 deals uk",
@@ -135,31 +159,71 @@
    "q": "AirTag deals uk",
    "page": "airtag-deals-uk",
    "group": "winner",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 3,
+     "who": "Idealo x2"
+    }
+   ]
   },
   {
    "q": "Garmin deals uk",
    "page": "garmin-deals-uk",
    "group": "winner",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 9,
+     "who": "First Class Watches x4, Sigma Sports x3, F Hinds, Very"
+    }
+   ]
   },
   {
    "q": "robot vacuum deals uk",
    "page": "robot-vacuum-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 6,
+     "who": "checkeddeals x6"
+    }
+   ]
   },
   {
    "q": "air fryer deals uk",
    "page": "air-fryer-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 3,
+     "who": "checkeddeals, Which?"
+    }
+   ]
   },
   {
    "q": "cordless vacuum deals uk",
    "page": "cordless-vacuum-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 13,
+     "who": "checkeddeals x7, John Lewis, Dyson, AO, The Sun"
+    }
+   ]
   },
   {
    "q": "coffee machine deals uk",

@@ -1520,3 +1520,8 @@ Found: 44 pages indexed of ~2,180. The main sitemap listed 7,088 pages, 5,752 of
 Changed: sitemap.xml has no price pages; dates are real edit dates; sitemap-top cut 251 to 151; 119 weakest guides carry googlebot noindex (none is among the 34 pages Google showed in 28 days). Bing and ChatGPT unaffected by design.
 Held: cutting stock answers (STOCK_CUT) until after the 3 Jan verdict. Cause of Google's drop is not proven. Verdict 14 Jan.
 
+
+## 31 Dec 17:05 check (16:31)
+Trends 24h: best trail running shoes for men +110%, steam iron +90%, PS5 deals +60%, laptop deals uk +50%, electric toothbrush +50%, OLED TV +40%, GoPro +140%. Built mens-trail-running-shoes-uk (7 shoes, sourced facts). Others already have pages.
+Cordless vacuum guide body rewritten: comparison of 7, honest V8 vs V10 answer (opening untouched, under test to 4-7 Jan). Lost this search 0 of 13; CheckedDeals has 7. Retest 2 Jan.
+Old "record low" quotes stripped from guides at build (LOW_RE); tools/history_claims.py checks. tools/seo_health.py: 6 guides left under 30% own wording.

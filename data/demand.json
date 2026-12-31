@@ -237,6 +237,18 @@
    "why": "Trends 7 days +450%, 31 Dec 14:00",
    "page": "january-sales-2027-uk",
    "status": "question added 31 Dec, TO TEST"
+  },
+  {
+   "term": "trail running shoes for men",
+   "why": "Trends 24h +110% (best trail running shoes for men), 31 Dec 16:35",
+   "page": "mens-trail-running-shoes-uk",
+   "status": "NEW 31 Dec, TO TEST"
+  },
+  {
+   "term": "steam iron",
+   "why": "Trends 24h +90% (best steam iron), 31 Dec 16:35",
+   "page": "steam-iron-deals-uk",
+   "status": "page exists, TO TEST"
   }
  ]
 }
