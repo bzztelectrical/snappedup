@@ -47,7 +47,7 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 | Date | What | Keep if |
 |---|---|---|
 | 1 Jan | First count of the 10 fixed searches, 3 runs each; December's final Amazon total before the month resets | baseline only |
-| 3 Jan | Amazon clicks per ChatGPT visit since the new page layout | better than 0.68 |
+| 3 Jan | Amazon clicks per ChatGPT visit on 1-3 Jan, new page layout plus the 31 Dec restyle (DESIGN.md) | better than 0.68 |
 | 4 Jan | Answer-first opening: winners and fixed searches, 3 runs each. Until then leave the openings of those pages alone unless something is wrong on them | more links to us than 1 Jan |
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
 | 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |

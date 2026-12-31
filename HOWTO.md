@@ -21,6 +21,18 @@ Price robot: `gh api -X POST repos/bzztelectrical/snappedup/actions/workflows/pr
 - ChatGPT check: signed out, chatgpt.com/?q=<words>+deals+uk, wait 30 seconds, count links by site.
 - Bing: URL Submission, 100 a day. Google Search Console (/u/1/): 5 indexing requests per rolling 24 hours. Mondays: queries at positions 5-30, tools/google_queries_1227_0845.py, save to data/gsc-pages.json.
 
+## Being picked by AI search
+Checked against the ai-seo skill in coreyhaines31/marketingskills (MIT, 29 Dec 2026). Its figures come mostly from companies selling AI-tracking tools, so treat them as leads.
+- Each assistant reads a different index: ChatGPT a Bing-based one plus its own crawler, Copilot Bing, Google's AI Google, Claude Brave. A page missing from the index can't be picked. On 31 Dec Brave showed only 2 of our pages (search.brave.com, site:snappedupdeals.co.uk). Check Bing and Brave weekly.
+- In August 2026 ChatGPT reportedly halved links to "best X" lists and cut "X vs Y" pages by a third, in favour of first-hand sources. So prefer "<product> deals uk" pages with live prices over more "best" and "vs" pages; those still help Google and Perplexity.
+- What helps a page get picked: the direct answer first, sections that make sense alone, a table for anything compared, named sources with links, a true "checked" date.
+- Links from other sites are the strongest pattern in the studies, which is our weakest area. Press corrections and pitches matter.
+- Run each question 3 to 5 times before calling it a win or a loss.
+- FAQ markup no longer earns anything in Google (stopped May 2026); keep questions because people ask them.
+
+## Look
+DESIGN.md has the rules; `python3 tools/look.py` checks them.
+
 ## Browser and accounts
 One tab, closed after. Never open amazon.co.uk pages. If a site is signed out, say so and carry on. Gmail /u/1/ is the business inbox (hello@); /u/0/ is personal and stays unread. Sign as "Kyle, founder of Snapped Up", no surname.
 

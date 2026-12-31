@@ -185,7 +185,7 @@ function dealCard(d) {
   </div>
   <h3 class="deal-name"><a href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${esc(d.name)}</a></h3>
   ${d.liveNote ? `<p class="deal-live">${esc(d.liveNote)}</p>` : d.checked ? `<p class="deal-live ok">✓ Amazon price checked ${esc(d.checked)}</p>` : ""}
-  ${d.note ? `<p class="deal-note">${inline(d.note)}</p>` : ""}
+  ${noteText(d) ? `<p class="deal-note">${inline(noteText(d))}</p>` : ""}
   ${(() => { const m = amzAttr(d).match(/data-asin="([A-Z0-9]{10})"/); return m ? `<!--PH:${m[1]}-->` : ""; })()}
   <div class="deal-bottom">
     <div class="tag" aria-label="Price">
@@ -393,6 +393,8 @@ function keepAnswer(p) {
   for (const f of ["intro", "description", "body"]) if (typeof p[f] === "string") p[f] = p[f].replace(/\bwe track on Amazon/gi, "on Amazon").replace(/\b(products|models|prices|deals|sets|ones) we track\b/gi, "$1 we compare");
   return p;
 }
+// the same "refreshed every morning" line sat on every card; the tick above it already says when the price was checked
+const noteText = (d) => String(d.note || "").replace(/\s*Amazon price refreshed every morning\.?/gi, "").trim();
 const howWeCheck = `<aside class="how-we-check"><h2>How we check these prices</h2><p>Every Amazon price on this page comes from Amazon UK's own product data and is refreshed through the day (the date on each card shows when). "Was" prices are Amazon's own list or previous prices. Prices and availability can change at any time, and the price shown on Amazon when you buy is the one that applies. We don't accept payment to include a product. Snapped Up is run by <a href="/about/">Kyle</a>, with software and AI helping to research and write the guides.</p></aside>`;
 // 23 Dec (owner: "all time low… fix this now"): buying intent shifts from physical gifts to delivery-by-Christmas and instant gifts.
 const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="lastmin"><strong>Need it for Christmas?</strong> Prime members can often still get one-day delivery: check the delivery date on Amazon before you order. <span class="lm-links">Too late for delivery? <a href="/guides/digital-christmas-gifts-uk/">Digital gifts that arrive instantly →</a> · <a href="/guides/gift-cards-christmas-uk/">Gift cards →</a> · <a class="lm-prime" href="${esc(affiliate("https://www.amazon.co.uk/amazonprime"))}" rel="sponsored nofollow noopener" target="_blank">Prime free trial for faster delivery →</a></span></aside>`;
@@ -422,7 +424,7 @@ const VIDEO_LINKS = [
 const videoStrip = () => {
   const t = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10), from = new Date(Date.parse(t) - 6 * 864e5).toISOString().slice(0, 10);
   const on = VIDEO_LINKS.filter(([d]) => d <= t && d >= from).reverse().flatMap(([, l]) => l).filter(([, g]) => fs.existsSync(path.join(ROOT, "content/posts", `guide-${g}.json`)));
-  return on.length ? `<aside class="lastmin"><strong>Seen our video?</strong> <span class="lm-links">${on.map(([n, g]) => `<a href="/guides/${g}/">${n} →</a>`).join(" ")}</span></aside>` : "";
+  return on.length ? `<aside class="lastmin chips"><strong>Seen our video?</strong> <span class="lm-links">${on.map(([n, g]) => `<a href="/guides/${g}/">${n} →</a>`).join(" ")}</span></aside>` : "";
 };
 const giftCardStrip = `<aside class="lastmin"><strong>Got an Amazon gift card for Christmas?</strong> <a href="/guides/how-to-redeem-amazon-gift-card-uk/">Add it to your account →</a> <span class="lm-links">What to buy with <a href="/guides/what-to-buy-with-25-amazon-gift-card-uk/">£25 →</a> · <a href="/guides/what-to-buy-with-50-amazon-gift-card-uk/">£50 →</a> · <a href="/guides/what-to-buy-with-100-amazon-gift-card-uk/">£100 →</a> · <a href="/amazon-price-checker/">Check any Amazon price →</a></span></aside>`;
 const disclosureNote = `<aside class="disclosure">Prices were correct when we published and can change at any time. If you buy through our links we may earn a small commission, at no extra cost to you. It never decides what we pick. <a href="/disclosure/">How we make money</a>.</aside>`;
@@ -496,6 +498,8 @@ ${/m\.media-amazon/.test(ogImage) ? "" : `<meta property="og:image:width" conten
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="/feed.xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://m.media-amazon.com">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v=${cssVersion}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
@@ -508,7 +512,7 @@ ${topBanner}
     <nav>
       <a href="/deals/">Daily deals</a>
 ${(site.hubs || []).filter((h) => h.nav && (!h.navUntil || h.navUntil >= todayUK)).map((h) => `      <a href="/${h.slug}/">${esc(h.navLabel || h.title)}</a>`).join("\n")}
-${todayUK >= "2026-12-25" && todayUK <= "2027-01-31" ? (todayUK <= "2027-01-02" ? `      <a href="/guides/amazon-boxing-day-sale-2026/">Boxing Day</a>` : `      <a href="/guides/january-sales-2027-uk/">January sales</a>`) : ""}
+${todayUK >= "2026-12-25" && todayUK <= "2027-01-31" ? (todayUK <= "2026-12-30" ? `      <a href="/guides/amazon-boxing-day-sale-2026/">Boxing Day</a>` : `      <a href="/guides/january-sales-2027-uk/">January sales</a>`) : ""}
       <a href="/guides/">Guides</a>
       <a href="/amazon-price-checker/">Price checker</a>
       <a href="/prices/">Today's prices</a>
@@ -930,6 +934,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const noOld = (h) => h.replace(/\b(is|are|was) ((?:<[^>]+>|\[|\*\*)*)£[\d.,]+(?:<\/[^>]+>)* \((?:last seen|price from) \d+ \w+\)/g, "$1 $2not priced today").replace(/(?:\b(?:at|for|from) )?((?:<[^>]+>|\[|\*\*)*)£[\d.,]+(?:<\/[^>]+>)* \((?:last seen|price from) \d+ \w+\)/g, "$1(no price today)");
 const write = (rel, content) => {
+  if (/\.html$/.test(rel) && typeof content === "string") content = content.replace(/(?:\s|&nbsp;)*→(?=\s*<\/(?:a|button|span|strong)>)/g, "");
   if (typeof content === "string" && /\((?:last seen|price from) \d/.test(content)) content = noOld(content).replace(/\(((?:<[^>]+>)*)\(no price today\)((?:<\/[^>]+>)*)(?:, )?([^()<]*)\)/g, (m, o, c, x) => x.trim() ? `(${x.trim()})` : "").replace(/(not priced today(?:<\/[^>]+>)*) on Amazon(?: UK)? today/g, "$1").replace(/\bonly ((?:<[^>]+>)*)\(no price today\)/g, "worth a look too $1(no price today)");
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
@@ -945,7 +950,7 @@ function postTeaser(p) {
   const btns = go ? `<div class="teaser-btns"><a class="btn btn-amz" href="${esc(affiliate(go.url))}" rel="sponsored nofollow noopener" target="_blank">Take me to the deal →</a><a class="btn btn-read" href="${postUrl(p)}">Read the ${p.type === "guide" ? "guide" : "article"}</a></div>` : "";
   return `<div class="teaser-wrap${go ? " has-btns" : ""}"><a class="teaser ${p.type}${pic ? " has-pic" : ""}" href="${postUrl(p)}"${pic ? amzAttr(pic) : ""}>
   ${pic ? `<span class="teaser-img" aria-hidden="true"></span>` : ""}
-  <span class="teaser-meta">${LABEL[p.type] || "Daily deals"} · ${p.type === "guide" ? "Updated " + shortDate(p.updated || p.date) : shortDate(p.date)}${n ? ` · ${n} picks` : ""}</span>
+  <span class="teaser-meta">${p.type === "guide" ? "Updated " + shortDate(p.updated || p.date) : (LABEL[p.type] || "Daily deals") + ", " + shortDate(p.date)}${n ? `, ${n} picks` : ""}</span>
   <span class="teaser-title">${esc(p.title)}</span>
   <span class="teaser-desc">${esc(p.description)}</span>
 </a>${btns}</div>`;
@@ -994,8 +999,8 @@ function compareBox(p) {
   const pickFirst = (p, rows) => { const order = [...String(p.intro || "").split(/\n\s*\n/)[0].matchAll(/\/dp\/([A-Z0-9]{10})/g)].map((m) => m[1]), at = (r) => { const i = order.indexOf(r.asin); return i < 0 ? 99 : i; }; return order.length ? [...rows].sort((x, y) => at(x) - at(y)) : rows; };
   globalThis.dealGrid = (rows, cap, total) => { const c = rows.filter((r) => r.img).slice(0, 8); if (c.length < 4) return "";
     const li = c.map((r, i) => { const u = esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`)), nm = r.name.length > 70 ? r.name.slice(0, 68).replace(/\s+\S*$/, "") + "…" : r.name;
-      return `<li><a class="dg-img" href="${u}" rel="sponsored nofollow noopener" target="_blank" tabindex="-1"><img src="${esc(r.img.replace("_SL500_", "_SL200_"))}" alt="${esc(nm)}" width="84" height="84"${i > 3 ? ' loading="lazy"' : ""}></a><div class="dg-txt"><a class="dg-name" href="${u}" rel="sponsored nofollow noopener" target="_blank">${esc(nm)}</a><span class="dg-price"><strong>${money(r.p)}</strong>${r.was ? ` <s>${money(r.was)}</s> <b class="dg-off">${r.off}% off</b>` : ""}${r.low ? ` <em>Lowest we've tracked</em>` : ""}</span></div><a class="qp-btn btn" href="${u}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(nm)}">See deal →</a></li>`; }).join("");
-    return `<aside class="quick-picks deal-grid" aria-label="${esc(cap)} deals today"><p class="dg-head"><strong>Best ${esc(cap)} deals today</strong> · Amazon UK, checked ${fmtDate(day)} · ad</p><ol>${li}</ol><p class="qp-note">Was = Amazon's own list or previous price. Prices can change during the day. ${total > c.length ? `<a href="#todays-prices">Compare all ${total} ↓</a>` : ""}</p></aside>`; };
+      return `<li><a class="dg-img" href="${u}" rel="sponsored nofollow noopener" target="_blank" tabindex="-1"><img src="${esc(r.img.replace("_SL500_", "_SL200_"))}" alt="${esc(nm)}" width="84" height="84"${i > 3 ? ' loading="lazy"' : ""}></a><div class="dg-txt"><a class="dg-name" href="${u}" rel="sponsored nofollow noopener" target="_blank">${esc(nm)}</a><span class="dg-price"><strong>${money(r.p)}</strong>${r.was ? ` <s>${money(r.was)}</s> <b class="dg-off">${r.off}% off</b>` : ""}${r.low ? ` <em>Lowest we've tracked</em>` : ""}</span></div><a class="qp-btn btn" href="${u}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(nm)}">See deal</a></li>`; }).join("");
+    return `<aside class="quick-picks deal-grid" aria-label="${esc(cap)} deals today"><p class="dg-head"><strong>Best ${esc(cap)} deals today</strong> Amazon UK prices, checked ${fmtDate(day)} (ad)</p><ol>${li}</ol><p class="qp-note">Was = Amazon's own list or previous price. Prices can change during the day. ${total > c.length ? `<a href="#todays-prices">Compare all ${total} ↓</a>` : ""}</p></aside>`; };
   if (day && day >= yest) for (const c of TODAY) {
     const rows = todayRows(c, facts, day); if (rows.length < 4) continue;
     const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
@@ -1054,7 +1059,7 @@ function compareBox(p) {
 for (const p of posts) {
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/${SECTION[p.type] || "deals"}/">${p.type === "guide" ? "Buying guides" : p.type === "spotlight" ? "Spotlights" : "Daily deals"}</a></nav>
 <article class="post">
-  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? ((p.pricesChecked || "") > (p.updated || p.date) ? "Buying guide · Prices checked" : "Buying guide · Updated") : "Daily deals"} · <time datetime="${p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date}">${fmtDate(p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date)}</time>${p.type === "guide" ? ` · By <a href="/about/">Snapped Up</a>` : ""}</p>
+  <p class="kicker">${p.type === "spotlight" ? "This week's spotlight" : p.type === "guide" ? ((p.pricesChecked || "") > (p.updated || p.date) ? "Prices checked" : "Updated") : "Daily deals"} <time datetime="${p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date}">${fmtDate(p.type === "guide" ? [p.updated || p.date, p.pricesChecked || ""].sort().pop() : p.updated || p.date)}</time>${p.type === "guide" ? ` · By <a href="/about/">Snapped Up</a>` : ""}</p>
   <h1>${esc(p.title)}</h1>
   ${eventNotice(p)}
   ${p.testLead || ""}
@@ -1292,7 +1297,7 @@ let dropsLive = false;
   if (drops.length >= 6) {
     dropsLive = true;
     const list = drops.slice(0, 40);
-    const body = `<article class="post"><p class="kicker">Updated every morning · <time datetime="${today}">${fmtDate(today)}</time></p>
+    const body = `<article class="post"><p class="kicker">Updated every morning. Last checked <time datetime="${today}">${fmtDate(today)}</time></p>
 <h1>Amazon UK price drops today</h1>
 <div class="prose lede"><p><strong>${list.length} products we track are cheaper on Amazon today than at any point in the last two weeks, by up to ${list[0].off}%.</strong> We check the Amazon UK price of every product on this site each morning, so these are real drops, not "was" prices.</p></div>
 <div class="deals" id="deals">${list.map((d) => dealCard({ name: d.title, retailer: "Amazon", price: d.now, was: d.hi, url: `https://www.amazon.co.uk/dp/${d.asin}`, verdict: `${d.off}% below 2-week high`, verdictLevel: "great", checked: fmtDate(d.day) })).join("\n")}</div>
@@ -1381,11 +1386,11 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     // 30 Dec 16:31: brand pages are among ChatGPT-User's most-read (apple 26, samsung 24, lenovo 24 a day) but named no real deal. Lead with today's cuts: price, Amazon's own list/previous price, % off, one link each.
     const cuts = sorted.filter((pp) => !last(pp) && pp.at >= yesterdayUK && pp.p >= 8).map((pp) => { const F = FACTS[pp.asin] || {}; return (F.at || "").slice(0, 10) === pp.at && Math.abs((F.p || 0) - pp.p) < 0.01 && F.was > pp.p * 1.05 && F.was < pp.p * 3.4 && !(pp.p > 200 && F.sl && !/^amazon( eu)?$/i.test(F.sl) && F.was > pp.p * 1.25) ? { pp, was: F.was, off: Math.round((1 - pp.p / F.was) * 100) } : null; }).filter(Boolean).sort((x, y) => y.off * Math.sqrt(y.pp.p) - x.off * Math.sqrt(x.pp.p)).slice(0, 6);
     const cutHtml = cuts.length < 2 ? "" : `<div class="prose"><h2>Best ${esc(b)} deals today</h2><div class="tbl"><table class="price-hist cmp"><thead><tr><th>Product</th><th>Today</th><th>Was</th><th>Off</th></tr></thead><tbody>${cuts.map((c) => `<tr><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${c.pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${esc(cleanName(c.pp.name))}</a></td><td><strong>${gbp(c.pp.p)}</strong></td><td><s>${gbp(c.was)}</s></td><td>${c.off}%</td></tr>`).join("")}</tbody></table></div><p class="lw-note">Checked ${fmtDate(day)}. Was = Amazon's own list or previous price.</p></div>`;
-    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td>${pp.np ? "–" : `<strong>${gbp(pp.p)}</strong>`}</td><td>${pp.np ? "No Amazon price today: check stock" : "In stock at last check"}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></td></tr>`).join("");
+    const rows = sorted.map((pp) => `<tr><td><a href="/price/${pp.slug}/">${esc(pp.name)}</a></td><td>${pp.np ? "–" : `<strong>${gbp(pp.p)}</strong>`}</td><td>${pp.np ? "No Amazon price today: check stock" : "In stock at last check"}</td><td><a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal</a></td></tr>`).join("");
     const lede = `${cuts.length < 2 ? "" : `<p><strong>Best ${esc(b)} deal on Amazon UK today (${fmtDate(day)}): ${esc(cleanName(cuts[0].pp.name))} at ${gbp(cuts[0].pp.p)}, ${cuts[0].off}% off ${gbp(cuts[0].was)}.</strong> Next: ${cuts.slice(1, 3).map((c) => `${esc(cleanName(c.pp.name))} at ${gbp(c.pp.p)} (${c.off}% off)`).join("; ")}.</p>`}<p><strong>We compare ${list.length} ${esc(b)} products on Amazon UK (prices last checked ${fmtDate(day)}).</strong> ${cuts.length >= 2 ? "" : drops.length ? `Biggest drops below their recent high right now: ${drops.map((pp) => `${esc(pp.name)} at ${gbp(pp.p)} (was up to ${gbp(pp.hi)})`).join("; ")}.` : `Amazon shows few ${esc(b)} cuts right now.`}</p>`;
     const faq = [[`Are there any ${b} deals on Amazon UK today?`, cuts.length >= 2 ? `Yes: ${cuts.slice(0, 3).map((c) => `${cleanName(c.pp.name)} is ${gbp(c.pp.p)}, ${c.off}% off Amazon's list or previous price of ${gbp(c.was)}`).join("; ")} (checked ${fmtDate(day)}).` : drops.length ? `Yes: ${drops.map((pp) => `${pp.name} is ${gbp(pp.p)}, below its recent high of ${gbp(pp.hi)}`).join("; ")} (checked ${fmtDate(day)}).` : `Few: Amazon shows no big cuts on the ${list.length} ${b} products we compare (checked ${fmtDate(day)}).`], [`When are ${b} products cheapest?`, `Usually Black Friday and Prime Day, then the Boxing Day and January sales.`]];
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a> › <a href="/brands/">Brands</a></nav>
-<p class="kicker">Amazon UK prices · checked ${fmtDate(day)}</p><h1>${esc(b)} deals UK today</h1>
+<p class="kicker">Amazon UK prices, checked ${fmtDate(day)}</p><h1>${esc(b)} deals UK today</h1>
 <div class="prose lede">${lede}</div>${cutHtml}
 <div class="prose">${cutHtml ? `<h2>All ${esc(b)} prices</h2>` : ""}<table class="price-hist brand-table"><thead><tr><th>Product</th><th>Today</th><th>Status</th><th></th></tr></thead><tbody>${rows}</tbody></table>
 <!--ad-->
@@ -1422,7 +1427,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: (cuts.length >= 2 ? [cuts[0].
       noPricePages++;
       const amz = `https://www.amazon.co.uk/dp/${pp.asin}`, sim = similar(pp.name, pp.asin, pp.p);
       const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a></nav>
-<p class="kicker">Amazon UK price · checked ${fmtDate(pp.np)}</p>
+<p class="kicker">Amazon UK price, checked ${fmtDate(pp.np)}</p>
 <h1>${esc(pp.name)} price UK</h1>
 <p class="cta-row"><a class="qp-btn btn" href="${esc(affiliate(amz))}" rel="sponsored nofollow noopener" target="_blank">See today's price on Amazon →</a></p>
 <div class="prose lede"><p><strong>Amazon UK showed no price for the ${esc(pp.name)} when we checked on ${fmtDate(pp.np)}, so it may be out of stock.</strong> Tap above to see if it's back.</p></div>
@@ -1459,7 +1464,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, p
     pfaq.forEach((x) => { x[0] = cleanName(x[0]); });
     const pfaqHtml = `<h2>${esc(nm)} price: quick answers</h2>${pfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}`;
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a></nav>
-<p class="kicker">Amazon UK price · checked ${fmtDate(pp.at)}</p>
+<p class="kicker">Amazon UK price, checked ${fmtDate(pp.at)}</p>
 <h1>${esc(nm)} price UK today</h1>
 ${buyBox(pp.name, pp.p, `https://www.amazon.co.uk/dp/${pp.asin}`, `checked ${fmtDate(pp.at)}`)}
 <div class="prose lede"><p><strong>The ${esc(nm)} is ${gbp(pp.p)} on Amazon UK today (${fmtDate(pp.at)}).${wasLine}</strong> Amazon can change it at any time.${cmpLine}</p></div>
@@ -1493,7 +1498,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: `https
       const day = String(r.last.at || "").slice(0, 10); const amz = `https://www.amazon.co.uk/dp/${asin}`;
       const guides = posts.filter((p) => p.type === "guide" && !p.archived && (p.deals || []).some((d) => String(d.url || "").includes(asin))).slice(0, 5);
       const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a></nav>
-<p class="kicker">Amazon UK price · last checked ${day ? fmtDate(day) : "recently"}</p>
+<p class="kicker">Amazon UK price, last checked ${day ? fmtDate(day) : "recently"}</p>
 <h1>${esc(name)} price UK</h1>
 <p class="cta-row"><a class="qp-btn btn" href="${esc(affiliate(amz))}" rel="sponsored nofollow noopener" target="_blank">See today's price on Amazon →</a></p>
 <div class="prose lede"><p><strong>We don't have a price for the ${esc(name)} today.</strong> It may be out of stock. Tap above to check on Amazon UK.</p></div>
@@ -1540,7 +1545,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name, url: amz, price: r.l
     for (const k of pxKeys) pxBy[k].sort((x, y) => x.name.localeCompare(y.name));
     const body = `<section class="page-head"><h1>Amazon UK prices today</h1><p><a href="/brands/">Browse by brand →</a></p><p>${PRICE_PAGES.length} products, with today's Amazon UK price for each.</p></section>
 ${mixHtml}
-${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6 && pp.at >= yesterdayUK).sort((x, y) => (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi).slice(0, 12); return l.length < 3 ? "" : `<section class="more lows"><div class="section-head"><h2>At their lowest price now</h2><a href="/lowest-prices-today/">See all →</a></div><p class="lw-note">Struck-through price = highest we've seen recently.</p><ol class="lows-list">${l.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal →</a></li>`).join("")}</ol></section>`; })()}
+${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 && pp.hi < pp.lo * 1.6 && pp.at >= yesterdayUK).sort((x, y) => (y.hi - y.p) / y.hi - (x.hi - x.p) / x.hi).slice(0, 12); return l.length < 3 ? "" : `<section class="more lows"><div class="section-head"><h2>At their lowest price now</h2><a href="/lowest-prices-today/">See all →</a></div><p class="lw-note">Struck-through price = highest we've seen recently.</p><ol class="lows-list">${l.map((pp) => `<li><a class="lw-name" href="/price/${pp.slug}/">${esc(pp.name)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong> <s>${gbp(pp.hi)}</s></span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${pp.asin}`))}" rel="sponsored nofollow noopener" target="_blank">See deal</a></li>`).join("")}</ol></section>`; })()}
 <!--ad-->
 <div class="prose"><h2>Prices people look up most</h2>${pxList(pxTop)}<h2>All products A to Z</h2><p>${pxKeys.map((k) => `<a href="/prices/${k}/">${k === "0-9" ? k : k.toUpperCase()} (${pxBy[k].length})</a>`).join(" · ")}</p></div>${stickyAmazon(null)}`;
     for (const k of pxKeys) write(path.join("prices", k, "index.html"), layout({ title: `Amazon UK prices: ${k.toUpperCase()}`, seoTitle: `Amazon UK Prices Today: Products Starting With ${k.toUpperCase()}`, description: `Today's Amazon UK price for ${pxBy[k].length} products starting with ${k.toUpperCase()}, checked every morning.`, pathname: `/prices/${k}/`, body: `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a></nav><h1>Amazon UK prices today: ${k.toUpperCase()}</h1><div class="prose">${pxList(pxBy[k])}</div>${disclosureNote}</article>` }).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex, follow">'));
@@ -1593,7 +1598,7 @@ ${(() => { const l = PRICE_PAGES.filter((pp) => pp.hist.length >= 3 && pp.p <= p
         ["How do you know a Boxing Day price is genuine?", "Compare it with the product's own recent prices, not the 'was' price. Every product here links to its price page, which shows each daily check."],
         ["How was this checked?", "Our tracker records the Amazon UK price of every product once each morning. A product is included if we priced it on at least 8 days between 1 and 24 December; big jumps that look like Amazon swapping the listing are left out, and one-day dips are ignored because they can be used or returned items."]];
       const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
-      const body = `<article class="post"><h1>Boxing Day 2026 price check: which Amazon deals are real</h1><p class="kicker">Updated every morning · <time datetime="${todayUK}">${day}</time></p><div class="prose lede"><p><strong>${esc(lede)}</strong></p><p>Below: the biggest genuine cuts (struck-through price = the lowest we saw on at least two days from 1 to 24 December), then the "sale" prices that were lower before Christmas. Prices move during the day, so tap through for the live price.</p></div>${below.length ? `<h2>Cheaper than their lowest December price</h2><ol class="lows-list">${below.slice(0, 60).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}${above.length ? `<h2>Dearer now than earlier in December</h2><p class="lw-note">Worth waiting for: these were cheaper before Christmas (struck-through price = December low).</p><ol class="lows-list">${above.slice(0, 20).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}<!--ad--><div class="prose"><h2>FAQs</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}<p>See also: <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales 2026</a> · <a href="/guides/january-sales-2027-uk/">January sales 2027</a> · <a href="/lowest-prices-today/">at their lowest price today</a> · <a href="/guides/amazon-christmas-price-changes-2026-study/">our Christmas price study</a>.</p></div>${howWeCheck}${disclosureNote}</article><script type="application/ld+json">${JSON.stringify(jsonld)}</script>`;
+      const body = `<article class="post"><h1>Boxing Day 2026 price check: which Amazon deals are real</h1><p class="kicker">Updated every morning. Last checked <time datetime="${todayUK}">${day}</time></p><div class="prose lede"><p><strong>${esc(lede)}</strong></p><p>Below: the biggest genuine cuts (struck-through price = the lowest we saw on at least two days from 1 to 24 December), then the "sale" prices that were lower before Christmas. Prices move during the day, so tap through for the live price.</p></div>${below.length ? `<h2>Cheaper than their lowest December price</h2><ol class="lows-list">${below.slice(0, 60).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}${above.length ? `<h2>Dearer now than earlier in December</h2><p class="lw-note">Worth waiting for: these were cheaper before Christmas (struck-through price = December low).</p><ol class="lows-list">${above.slice(0, 20).map((r) => row(r.pp, r.dl)).join("")}</ol>` : ""}<!--ad--><div class="prose"><h2>FAQs</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}<p>See also: <a href="/guides/boxing-day-sales-2026-uk/">Boxing Day sales 2026</a> · <a href="/guides/january-sales-2027-uk/">January sales 2027</a> · <a href="/lowest-prices-today/">at their lowest price today</a> · <a href="/guides/amazon-christmas-price-changes-2026-study/">our Christmas price study</a>.</p></div>${howWeCheck}${disclosureNote}</article><script type="application/ld+json">${JSON.stringify(jsonld)}</script>`;
       write(path.join("boxing-day-price-check-2026", "index.html"), layout({ title: "Boxing Day 2026 price check", seoTitle: `Boxing Day 2026 Price Check: ${pc(below.length, R.length)}% of ${R.length} Amazon Deals Beat December`, description: `Which Amazon UK Boxing Day deals are real? ${R.length} products checked against their own December prices, updated every morning.`, pathname: "/boxing-day-price-check-2026/", body }));
       globalThis.BDPC = true;
       console.log(`boxing-day-price-check: ${R.length} products, ${below.length} below Dec low, ${above.length} above`);
@@ -1718,7 +1723,7 @@ var q0=new URLSearchParams(location.search).get('q');if(q0){Q.value=q0.slice(0,3
 { // fill the homepage table once today's prices are loaded
   const f = path.join(OUT, "index.html"), rows = TOP_ASKED.map(([n, a, g]) => { const pp = PRICE_PAGES.find((x) => x.asin === a); return pp && pp.at >= yesterdayUK ? [n, a, g, pp] : null; }).filter(Boolean);
   const latest = rows.map((x) => x[3].at).sort().pop();
-  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? (globalThis.MIX_HTML || "") : `<form class="pc-form pc-home" action="/amazon-price-checker/" method="get"><label for="pc-home-q">Check today's price: paste an Amazon link or type a product</label><div><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></div></form><section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal →</a></li>`).join("")}</ol></section>${globalThis.MIX_HTML || ""}`));
+  fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--TOPTABLE-->", rows.length < 6 ? (globalThis.MIX_HTML || "") : `<form class="pc-form pc-home" action="/amazon-price-checker/" method="get"><label for="pc-home-q">Check today's price: paste an Amazon link or type a product</label><div><input id="pc-home-q" type="text" name="q" autocomplete="off" placeholder="Try: AirPods Pro 3" required><button type="submit">Check the price</button></div></form><section class="more lows top-asked"><div class="section-head"><h2>Today's Amazon UK prices on what people ask for most</h2><a href="/prices/">All prices →</a></div><p class="lw-note">Checked ${fmtDate(latest)}. Prices change during the day.</p><ol class="lows-list">${rows.map(([n, a, g, pp]) => `<li><a class="lw-name" href="/guides/${g}/">${esc(n)}</a><span class="lw-price"><strong>${gbp(pp.p)}</strong>${pp.hist.length >= 3 && pp.p <= pp.lo + 0.005 && pp.hi > pp.lo * 1.03 ? ` <em>lowest we've tracked</em>` : ""}</span><a class="lw-btn" href="${esc(affiliate(`https://www.amazon.co.uk/dp/${a}`))}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(n)} at Amazon">See deal</a></li>`).join("")}</ol></section>${globalThis.MIX_HTML || ""}`));
 }
 write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.

@@ -525,3 +525,55 @@ article.deal{cursor:pointer}
 body:has(.deal-grid) .top-banner, body:has(.deal-grid) .browse-bar, body:has(.deal-grid) .prices-checked { display: none; }
 @media (max-width: 760px) { body:has(.deal-grid) .site-head nav { display: none; } .deal-grid .dg-price { white-space: normal; } .dg-off { white-space: nowrap; } }
 .cta-row { margin: 4px 0 20px; } .cta-row .qp-btn { display: inline-block; padding: 14px 20px; font-size: 1rem; }
+
+/* 31 Dec 2026: design pass (rules in DESIGN.md). Same order on the page; one button, one box style, fewer text sizes, bigger tap targets. */
+.quick-picks, .deal-grid, .teaser.spotlight { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 2px 10px rgba(23,20,15,.05); }
+.prose blockquote { border: 1px solid var(--line); border-radius: 10px; }
+.retailer { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.kicker, .teaser-meta, .qp-title, .spot-label { text-transform: none; letter-spacing: 0; }
+.qp-btn, .btn-amz, .lw-btn, .pc-form button, .lows-list .lw-btn, .ba-btn, .sticky-amz .sa-btn { background: #ffd814; color: #0f1111 !important; border: 0; border-radius: 10px; font-weight: 700; box-shadow: none; }
+.qp-btn:hover, .btn-amz:hover, .lw-btn:hover, .lows-list .lw-btn:hover, .pc-form button:hover, .ba-btn:hover { background: #f7ca00; opacity: 1; }
+.deal-grid .qp-btn, .lows-list .lw-btn, .deal .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; font-size: .95rem; }
+.dg-name, .deal-note, .dg-price s, .teaser-desc { font-size: 1rem; }
+.dg-price strong { font-size: 1.15rem; }
+.dg-head, .qp-note, .deal-top, .teaser-meta, .crumbs, .small, .tb-note { font-size: .85rem; }
+.dg-price, .price, .lows-list strong, .sa-price { font-variant-numeric: tabular-nums; }
+.prose { max-width: 68ch; } .prose h2, .prose h3 { text-wrap: balance; } h1 { text-wrap: balance; }
+.prose h2 { margin: 1.9em 0 .5em; } .prose h3 { margin: 1.6em 0 .4em; }
+.lastmin { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.chips .lm-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.chips .lm-links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); font-weight: 600; font-size: .95rem; text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--pine); outline-offset: 2px; }
+::selection { background: #ffe58a; color: #17140f; }
+.xmas-prime { display: inline-flex; align-items: center; min-height: 32px; }
+@media (max-width: 760px) { nav a { min-height: 40px; display: inline-flex; align-items: center; } body { padding-bottom: 84px; } .tb-note { font-size: .75rem; } .quick-picks.deal-grid li { gap: 4px 12px; padding: 12px 0; } .deal-grid .qp-btn { padding: 0 12px; font-size: .9rem; } }
+
+/* Hallmark (Together AI, MIT) restyle, layout kept: own heading face, no tracked capitals, no accented word, no sideways scroll. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("/fonts/bricolage.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+:root { --display: "Bricolage Grotesque", var(--sans); }
+html, body { overflow-x: clip; }
+h1, h2, h3, .logo, .foot-brand, .teaser-title, .spot-title { font-family: var(--display); overflow-wrap: break-word; }
+h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.08; } h2, h3 { font-weight: 700; letter-spacing: -.012em; line-height: 1.18; }
+.hl { color: inherit; font-style: normal; }
+.tb-ad, .pb-ad, .browse-ad, .wn-ad, .wn-kicker, .spot-label, .kicker, .teaser-meta, .qp-title { text-transform: none; letter-spacing: 0; }
+.tb-ad, .pb-ad, .browse-ad, .wn-ad { font-size: .75rem; }
+.kicker { color: var(--muted); font-weight: 500; }
+.quick-picks.deal-grid li { grid-template-columns: 84px minmax(0, 1fr) auto; } .deal-grid ol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 760px) { .deal-grid ol { grid-template-columns: minmax(0, 1fr); } .quick-picks.deal-grid li { grid-template-columns: 68px minmax(0, 1fr) auto; } }
+.cat:hover, .deal:hover, .teaser:hover { transform: none; }
+.qp-btn:active, .btn:active, .btn-amz:active, .lw-btn:active, .pc-form button:active { background: #f0c000; }
+
+/* Dark phones: these sat on fixed light boxes with light text (1.1 to 2.8 contrast), or were too dim. */
+.pc-form input, .search-bar input, input[type="search"], input[type="text"] { color: #17140f; caret-color: #17140f; } .pc-form input::placeholder { color: #625a4f; opacity: 1; }
+.ba-brand { color: #0f1111 !important; }
+@media (prefers-color-scheme: dark) {
+  .head-inner > nav a, .chip { background: var(--card); color: var(--ink); border-color: var(--line); }
+  .deal-live { color: #6fd3a0 !important; } .dg-off { color: #ff9b85; } .dg-price em { color: #6fd3a0; }
+  .deal-badge, .chip-red { background: #b3261e; color: #fff !important; }
+  .amz-more, .amz-more * { color: #0f1111; } .amz-more a.qp-btn, .amz-more a.btn { color: #0f1111 !important; }
+  .pc-good { color: #6fd3a0; } .pc-wait-v, .pc-v.pc-wait { color: #f1c063; } .pc-card { color: var(--ink); }
+  .dg-img { background: #fff; }
+}
+
+.amz-more a.btn-amz-alt { color: #fff !important; }
+@media (max-width: 760px) { .chips .lm-links { flex-wrap: nowrap; overflow-x: auto; margin: 8px -14px 0; padding: 0 14px 4px; scrollbar-width: none; } .chips .lm-links a { flex: none; } .chips .lm-links::-webkit-scrollbar { display: none; } }
