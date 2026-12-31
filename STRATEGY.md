@@ -8,7 +8,14 @@ So: today's price and Amazon's own "was" price only. NO price history, "lowest w
 1. We build pages instead of an audience: 405 posts on 16 Dec, 1,159 now, visits down. **NO NEW GUIDES until 21 Jan** unless a newly approved shop needs one.
 2. We break our own rules: changes stacked before the last was judged. **NO layout or list change until the 3 Jan verdict.** Today's removal of price tracking resets that baseline: judge 3 Jan on numbers from 1 Jan, and say so.
 3. One-day numbers were treated as findings. Use 3-day averages or more.
-4. No outside links and nothing a rival can't copy. That needs a person: the owner's channel, own photos, press answers.
+4. No outside links and nothing a rival can't copy. The owner has ruled out a channel; press and page quality remain.
+**WINNERS FIRST (owner 31 Dec 11:08: "it was working before… look at the old figures… I'm not starting stupid channels"; NO channel, NO community ideas again).** Evidence (Cloudflare UK page views): 14-17 Dec peak = iPad 170, Pokémon TCG 110, Apple Watch 50 in 4 days, one page per product. 24-31 Dec = iPad 25 + a Boxing Day copy 28 in 7 days. So:
+- LIST A (first, every day): iPad, Apple Watch, AirPods, Pokémon TCG, PS5, Switch 2, Quest 3S, Fire TV Stick, Kindle, Oral-B, AirTag, Garmin. Hand-written pick + reason at the top, prices by token, checked every 06:30. LIST B (second): the 10 fixed searches.
+- ONE page per product. 24 Boxing Day copies now redirect to the original (MERGE in build.mjs). Never build a second page for the same product or season.
+- Bing + Copilot run on sale-date pages: january-sales-2027-uk = 54 of 119 Copilot citations in 7 days and position 5 on Bing. Re-check every shop's end date at 06:30 daily until 31 Jan. Next pages of this kind, on existing slugs only: Valentine's, Mother's Day (7 March), Easter, Prime Day.
+- Copilot citations 27-29 Dec: 26, 21, 35 (record). Report this line daily.
+- Page opening (all guides, live 31 Dec): title, one-paragraph answer, then products. FROZEN until judged 4 Jan against 1-3 Jan. Test on 4 Jan: List A + List B, 3 runs each.
+- KILL/KEEP: List A visits from ChatGPT must beat 24-31 Dec's daily average by 50% on 7-13 Jan, or the opening goes back.
 **The 10 fixed pages are the whole site job until 21 Jan:** first line after the title = top product, price, reason (move "Amazon prices on this page checked…" below it, once, after 3 Jan). KILL: fewer than 6 links to us across 30 fixed searches on 21 Jan = ChatGPT-first is over as the main plan.
 **12:31, 16:31 and 21:31 are health checks only:** site up, prices fresh, links work, fix faults. No new ideas or pages. The 06:30 run is the only one that decides.
 **Honest target:** reviewer's likely range by 1 Feb is £60 to £200 a week. £1,000 stays the owner's goal; report the gap plainly, never promise it.

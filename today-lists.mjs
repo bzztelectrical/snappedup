@@ -113,6 +113,7 @@ export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|
 const named = (v) => {
   let n = cleanShort(v.title); const t = String(v.title).normalize("NFKC");
   if (n.length < 12) n = cleanShort(t.replace(/[,:|]/, " ").replace(/\s+-\s+/, " ")); 
+  if (/apple watch|galaxy watch|garmin/i.test(n)) n = n.replace(/\s+(?:GPS )?Smart ?watch\b.*$/i, (m) => (/GPS/.test(m) ? " GPS" : "")); // 'Apple Watch Series 12 GPS 42mm', not the whole listing title
   if (v.br && v.br.length < 18 && !t.slice(0, 40).toLowerCase().includes(v.br.toLowerCase().split(" ")[0]) && !/generic/i.test(v.br)) n = `${v.br} ${n}`;
   if (/ipad|macbook|galaxy|pixel|iphone|kindle|tablet/i.test(n)) { const g = (t.match(/\b((?:32|64|128|256|512)\s?GB|[12]\s?TB)\b(?! ?RAM| LPDDR| Unified)/i) || [])[1]; if (g && !n.includes(g)) n += ` ${g.replace(/\s/, "")}`; if (/ipad/i.test(n)) { const c = (t.match(/\b(A\d{2}(?: Pro)?|M\d)\b/) || [])[1]; if (c && !n.includes(c)) n += ` (${c})`; } }
   return n;
