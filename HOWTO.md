@@ -47,3 +47,4 @@ OUTREACH.md press, AWIN_PROGRAMMES.md shops, INSTAGRAM.md TIKTOK.md PINTEREST.md
 - Sitemap dates are the last real edit, never a price refresh. Do not add price pages to sitemap.xml.
 - `data/google-skip.json` lists weak guides hidden from Google only. People, Bing and ChatGPT still get them. Rewrite one, run with `--skip`, and it comes back. Never add a page Google already shows to people.
 - HELD: `STOCK_CUT` in build.mjs removes four stock answers from ~275 guides and the second email box. Turn on after the 3 Jan layout verdict, then leave 3 days.
+- Product pages (/price/) are what ChatGPT links for many "<x> deals uk" searches. After a price-code change, check that products with an Amazon "was" price show it (tracked cuts with a page vs titles containing "Deal UK"). To win a search, track the actual models on sale, not only the category.

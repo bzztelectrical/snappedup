@@ -229,13 +229,29 @@
    "q": "coffee machine deals uk",
    "page": "coffee-machine-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "Expert Reviews, Independent"
+    }
+   ]
   },
   {
    "q": "blender deals uk",
    "page": "blender-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals x2 (product pages)"
+    }
+   ]
   },
   {
    "q": "dehumidifier deals uk",
@@ -255,25 +271,57 @@
    "q": "monitor deals uk",
    "page": "monitor-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals x5 (product pages)"
+    }
+   ]
   },
   {
    "q": "video doorbell deals uk",
    "page": "video-doorbell-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "checkeddeals x3, Argos"
+    }
+   ]
   },
   {
    "q": "headphones deals uk",
    "page": "headphone-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals, PriceSpy"
+    }
+   ]
   },
   {
    "q": "electric toothbrush deals uk",
    "page": "electric-toothbrush-deals-uk",
    "group": "fixed",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals x2 (product pages), Boots, John Lewis, Argos"
+    }
+   ]
   },
   {
    "q": "ninja air fryer deals uk",
@@ -293,13 +341,29 @@
    "q": "walking pad deals uk",
    "page": "walking-pad-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "WalkingPad"
+    }
+   ]
   },
   {
    "q": "running shoes deals uk",
    "page": "best-running-shoes-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2026-12-31",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals x2 (product pages)"
+    }
+   ]
   },
   {
    "q": "running shoes for women deals uk",
