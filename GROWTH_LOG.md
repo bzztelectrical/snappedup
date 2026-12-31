@@ -1492,3 +1492,8 @@ User: "keep most things in amazon as any sales result in revenue… no going bac
 ## 31 Dec 07:30 owner: "we just seem to be going nowhere" → ONE PLAN (top of STRATEGY.md)
 - **Side by side with checkeddeals (blenders):** theirs opens with 8 deals (photo, price, % off, button), 48 in all, prices with a time; 17,687 products re-checked in 24h, its own price studies, sister sites across Europe. Ours opened with an ad ticker, a banner, paragraphs and three plain lines.
 - **Shipped:** deal grid on 157 list pages + 652 other guides; ticker, banner, menu row and gift strip removed above it on those pages. 07:00 lead test cancelled (too little traffic to ever answer).
+
+## 31 Dec 2026 (owner: "run through the awin stuff")
+- Read the Awin account: 6 joined, 7 invites, 24 pending, 30 rejected, £0 earned. Details in AWIN_PROGRAMMES.md.
+- Two new guides (Away Resorts, STEM subscription boxes), linked from January sales and STEM gifts; Rocket Espresso linked from three coffee machine pages. Every retailer fact was checked against its source before going live.
+- Outside the ONE PLAN test: no template used by Amazon pages changed. Judge on Awin clicks, 14 Jan.

@@ -524,3 +524,4 @@ article.deal{cursor:pointer}
 .dg-img { overflow: hidden; font-size: 0; }
 body:has(.deal-grid) .top-banner, body:has(.deal-grid) .browse-bar, body:has(.deal-grid) .prices-checked { display: none; }
 @media (max-width: 760px) { body:has(.deal-grid) .site-head nav { display: none; } .deal-grid .dg-price { white-space: normal; } .dg-off { white-space: nowrap; } }
+.cta-row { margin: 4px 0 20px; } .cta-row .qp-btn { display: inline-block; padding: 14px 20px; font-size: 1rem; }

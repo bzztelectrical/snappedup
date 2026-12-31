@@ -2,12 +2,29 @@
 
 Publisher ID: 3134901 (in `site.json`). Requests were sent on 26 Oct 2026. When a programme moves to **Joined**, add its domain and merchant ID to `site.json` → `affiliate.awinMerchants`. Links to that retailer then earn commission automatically. Don't add IDs for programmes that are still pending.
 
+## Account check, 31 Dec 2026 (this section wins where the table below differs)
+
+Awin total so far: £0.00, 16 clicks in December.
+
+**Joined (6), Awin's average £ a click:** Away Resorts 8099 £3.16 (joined 1 Dec, only linked from 31 Dec; 2.5% off-peak, 1% peak; 30-day cookie; slow to pay; don't print voucher codes, no brand ads), Rocket Espresso 38418 £3.03, Tinkerer 118721 £2.66, Willow Parking £1.06 (only 7.69% of sales approved, so not used), Compare Parking Prices 118401 £0.10, Hamleys 1205 £0.03. Arc Parking is gone.
+
+**Invites (7), none accepted. Accepting = agreeing to terms, so wait for the owner's yes or his click.**
+- Accept: Now Extras 131801 (5% airport parking, hotels, lounges), Lush Lobster 130141 (10% cards, gifts, flowers), brickzonehub 121692 (LEGO cases, £0.53 a click).
+- Maybe: Rit Concept 131305 (sofas; rate not found).
+- Skip: Key4Games 131686 (game accounts and keys), IT-Supplies 132332 (1.5%), Zenvy 132324 (unknown child-tracking app).
+
+**Pending (24, list only part read), worth most:** Urevo £3.22, Feather & down £1.79, Archers Sleepcentre £1.76, Fine Food Specialist £1.29, WaterRower £1.18, Lookfantastic £0.35, KitchenAid £0.28, ghd £0.24, Laptops Direct £0.15.
+
+**Rejected (30, list only part read):** can reapply after 30 days where Awin allows it. Simplisafe said "profile incomplete".
+
+**Pages:** /guides/away-resorts-deals-uk/ (offer ends 7 Feb 2027: rewrite then), /guides/stem-subscription-box-uk/, Rocket review linked from three coffee deal pages. `cta` in a guide's JSON gives it a top button and sticky bar for that shop.
+
 | Advertiser | Awin merchant ID | Domain(s) | Status |
 |---|---|---|---|
 | Currys | 1599 | currys.co.uk | rejected (5 Nov) |
 | very.co.uk | 3090 | very.co.uk | rejected 27 Oct (needs 200+ sales/month across Awin; reapply later) |
 | AO.com | 19526 | ao.com | pending |
-| Boots.com | 2041 | boots.com | pending |
+| Boots.com | 2041 | boots.com | rejected (seen 31 Dec) |
 | Marks and Spencer UK | 1402 | marksandspencer.com | rejected (31 Oct) |
 | LOOKFANTASTIC UK | 2082 | lookfantastic.com | pending |
 | Space NK - UK | 59805 | spacenk.com | rejected (31 Oct) |
@@ -26,16 +43,16 @@ Publisher ID: 3134901 (in `site.json`). Requests were sent on 26 Oct 2026. When 
 | Laptops Direct | 74730 | laptopsdirect.co.uk | pending |
 | Sky | 11005 | sky.com | pending |
 | NOW Powered By Sky | 70762 | nowtv.com | pending |
-| Virgin Media | 6399 | virginmedia.com | pending |
+| Virgin Media | 6399 | virginmedia.com | rejected (seen 31 Dec) |
 | giffgaff | 3599 | giffgaff.com | rejected 26 Oct (couldn't reach site; www fixed); reapplied 26 Oct |
 | giffgaff Broadband | 125076 | giffgaff.com (broadband pages) | pending |
 | Vodafone Ltd | 1257 | vodafone.co.uk | pending |
 | Vodafone eSim UK | 123860 | vodafone.co.uk (eSIM) | rejected (31 Oct) |
 | EE Home Broadband | 3516 | ee.co.uk (broadband) | rejected (31 Oct) |
 | EE Pay As You Go | 118459 | ee.co.uk (PAYG) | rejected (5 Nov) |
-| Three | 10210 | three.co.uk | pending |
+| Three | 10210 | three.co.uk | rejected (seen 31 Dec) |
 | Smarty | 10933 | smarty.co.uk | rejected 27 Oct ("URL irrelevant to brand") |
-| iD Mobile | 6366 | idmobile.co.uk | pending |
+| iD Mobile | 6366 | idmobile.co.uk | rejected (seen 31 Dec) |
 | Plusnet Broadband | 2973 | plus.net | pending |
 | TalkTalk Phone and Broadband | 3674 | talktalk.co.uk | pending |
 | Rocket Espresso | 38418 | rocket-espresso.co.uk | **joined (live)** |
@@ -44,10 +61,10 @@ Publisher ID: 3134901 (in `site.json`). Requests were sent on 26 Oct 2026. When 
 | Hyperoptic B2C | 5737 | hyperoptic.com | rejected (3 Nov) |
 | Gigaclear | 11269 | gigaclear.com | pending |
 | Hey Broadband | 51115 | heybroadband.co.uk | pending |
-| Lightning Fibre | 119853 | lightningfibre.co.uk | pending |
+| Lightning Fibre | 119853 | lightningfibre.co.uk | rejected (seen 31 Dec) |
 | SMEG | 74372 | smeguk.com | rejected (3 Nov) |
 | Kuvings | 121398 | (check domain on approval) | pending |
-| Simplisafe | 27387 | simplisafe.co.uk | pending |
+| Simplisafe | 27387 | simplisafe.co.uk | rejected (seen 31 Dec) |
 | Ergo Flex | 17254 | ergoflex.co.uk | pending |
 | Archers Sleepcentre | 26711 | archerssleepcentre.co.uk | pending |
 | Feather & down | 81459 | featheranddown.co.uk | pending |

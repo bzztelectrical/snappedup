@@ -395,6 +395,7 @@ function topAmazonPick(list = []) {
 // Buy box straight under the H1; the advert goes after the product.
 const buyBox = (name, price, url, note) => `<aside class="buy-box"><p class="bb-price"><strong>${gbp(price)}</strong> <span>at Amazon · ${esc(note)}</span></p><a class="bb-btn" href="${esc(affiliate(url))}" rel="sponsored nofollow noopener" target="_blank" aria-label="Take me to the deal: ${esc(name)} at Amazon">Take me to the deal →</a></aside>`;
 function stickyAmazon(p) {
+  if (p && p.cta) return `<a class="sticky-amz" href="${esc(affiliate(p.cta.url))}" rel="sponsored nofollow noopener" target="_blank"><span class="sa-name">${esc(p.cta.name)}</span><span class="sa-btn">See offers →</span></a>`;
   const t = p && topAmazonPick(p.deals);
   const href = t ? affiliate(t.url) : AMZ_DEALS;
   const label = t ? `<span class="sa-name">Top pick: ${esc(t.name)}</span><span class="sa-price">${gbp(t.price)}</span>` : `<span class="sa-name">Today's best deals</span>`;
@@ -1001,6 +1002,7 @@ for (const p of posts) {
   ${p.testLead || ""}
   ${p.dealGrid || (p.type === "guide" ? quickPicks(p.deals) : "")}
   <div class="prose lede">${md(p.intro || "")}</div>
+  ${p.cta ? `<p class="cta-row"><a class="qp-btn btn" href="${esc(affiliate(p.cta.url))}" rel="sponsored nofollow noopener" target="_blank">${esc(p.cta.text)}</a></p>` : ""}
   ${p.dealGrid ? "" : p.todayLine || ""}
   ${compareBox(p)}
   ${p.type === "guide" && !p.dealGrid && todayUK >= "2026-12-25" && todayUK <= "2027-01-06" ? giftCardStrip : ""}${todayUK >= "2026-12-26" && todayUK <= "2027-01-10" && /boxing-day|january-sales/.test(p.slug) ? BDPC_STRIP : ""}
