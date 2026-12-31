@@ -225,6 +225,18 @@
    "page": "macbook-air-deals-uk",
    "chatgpt_links": "BuyMacBook, AO, Which?",
    "status": "WEAK"
+  },
+  {
+   "term": "running shoes for women",
+   "why": "Trends 7 days +100% (best running shoes for women), 31 Dec 14:00",
+   "page": "best-running-shoes-for-women-uk",
+   "status": "NEW 31 Dec, TO TEST"
+  },
+  {
+   "term": "best sales right now",
+   "why": "Trends 7 days +450%, 31 Dec 14:00",
+   "page": "january-sales-2027-uk",
+   "status": "question added 31 Dec, TO TEST"
   }
  ]
 }
