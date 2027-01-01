@@ -1,5 +1,7 @@
 # TikTok (@snappeddeals): what we've learned
 
+**Music (1 Jan, owner: December's track still sounded like Christmas).** Every reel gets its own track from `python3 tiktok/reel_music.py <in.mp4> <out.mp4> <style 0-6>`: no bells, chimes or sleigh sounds, a different style each day, never one track for the whole week. Run it as the last step for both the .ig and .tt files. The w1228 copies on the Desktop still have the old track: if 2 or 3 Jan has to be staged from there, run the script on it before posting (Sat style 1, Sun style 2). Change anything seasonal (music, colours, words) the day after the season ends.
+
 ## Results so far (checked 6 Nov 2026)
 | Video | Posted | Views | Likes | Comments |
 |---|---|---|---|---|

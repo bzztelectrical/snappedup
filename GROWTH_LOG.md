@@ -1554,3 +1554,6 @@ Tracking: 26 monitors, blenders, running shoes, walking pads and doorbells added
 
 ## 1 Jan 09:00 clicks per page
 Owner sent a reel of 5 connectors (Perplexity, Playwright, Composio, Firecrawl, PostHog). None installed. PostHog pointed at a real gap: we could not see which page sends clicks to Amazon. Built our own counter: /src/go-<page>/ in Cloudflare paths, no cookies, no new account.
+
+## 1 Jan 09:25 reel music (owner)
+Every reel since December shared one soundtrack that sounded like Christmas. New tool tiktok/reel_music.py writes a different track for each; 1, 2 and 3 Jan reels redone. Posted reels can't have their music changed.

@@ -19,6 +19,9 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 3. Staying ahead (below): new pages and updates for what people are starting to search for.
 4. Bing and Copilot: sale-date pages kept right to the day. Google: links and fresh dated answers.
 
+## To fix (delete when done)
+- Instagram and TikTok posts from 26 and 28 December tell people to check "price history" (28 Dec also offers ours, free). We no longer show it and Amazon's rules don't allow it. Edit those captions, or take the posts down if the app won't let us edit. (12:31 run, 1 Jan)
+
 ## Every avenue, every day
 Owner, 31 Dec 17:49: work on all of them at the same time; don't wait for one to fail. ChatGPT gets the most time, but each line below gets at least one real action a day, and the 21:31 report says what it was.
 | Avenue | Daily action | Run |

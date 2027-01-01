@@ -1,5 +1,7 @@
 # Instagram (@snappedupdeals)
 
+**Music (1 Jan, owner: December's track still sounded like Christmas).** Every reel gets its own track from `python3 tiktok/reel_music.py <in.mp4> <out.mp4> <style 0-6>`: no bells, chimes or sleigh sounds, a different style each day, never one track for the whole week. Run it as the last step for both the .ig and .tt files. The w1228 copies on the Desktop still have the old track: if 2 or 3 Jan has to be staged from there, run the script on it before posting (Sat style 1, Sun style 2). Change anything seasonal (music, colours, words) the day after the season ends.
+
 Set up 19 Nov 2026 (user: "instagram is logged in set it up").
 - Profile: username snappedupdeals, name "Snapped Up", logo = pinterest/snappedup-logo.png, category Shopping & retail (shown), public, Creator (professional) account so posts can be scheduled and insights seen. Not linked to Facebook yet (no Facebook Page exists; never link the user's personal Facebook).
 - Bio: "UK deals actually worth having. Prices checked daily. / Black Friday + Christmas gift guides. / All deals: snappedupdeals.co.uk (affiliate links)".
