@@ -1,61 +1,97 @@
 {
-  "type": "guide",
-  "date": "2026-12-16",
-  "updated": "2026-12-16",
-  "slug": "air-purifier-deals-uk",
-  "tags": [
-    "home"
-  ],
-  "title": "Air purifier deals UK: Levoit, Philips and Dyson prices",
-  "seoTitle": "Air Purifier Deals UK: Levoit, Philips & Dyson Prices Today",
-  "description": "Air purifier prices on Amazon UK today: Levoit Core Mini, Philips 600 and 900, Dyson HushJet. Which suits your room and which to wait for.",
-  "intro": "**Short answer (checked {{checked}}): for a small bedroom, buy the Levoit Core Mini at {{p:B0CG1N11DV}} on Amazon. For a living room, wait on the Philips 600 Series: it's {{p:B0CCF2KFHR}} today but was £69.99 earlier this week.**\n\nAir purifiers catch dust, pollen and pet dander. They don't remove damp, so for condensation or mould you need a dehumidifier.",
-  "deals": [
-    {
-      "name": "Levoit Core Mini air purifier",
-      "retailer": "Amazon",
-      "price": 37.99,
-      "url": "https://www.amazon.co.uk/dp/B0CG1N11DV",
-      "verdict": "Small bedroom",
-      "verdictLevel": "great",
-      "note": "Small, quiet and cheap. Too small for a living room. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Philips Air Purifier 600 Series",
-      "retailer": "Amazon",
-      "price": 108.99,
-      "url": "https://www.amazon.co.uk/dp/B0CCF2KFHR",
-      "verdict": "Wait for it to drop",
-      "verdictLevel": "wait",
-      "note": "Made for rooms up to 44m². It has been about £40 cheaper this week. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Philips Air Purifier 900 Series",
-      "retailer": "Amazon",
-      "price": 159.95,
-      "url": "https://www.amazon.co.uk/dp/B0DJPL8V7K",
-      "verdict": "Large rooms",
-      "verdictLevel": "wait",
-      "note": "For rooms up to 65m². We recorded it at £99.99 on 14 December. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Dyson HushJet Purifier Compact",
-      "retailer": "Amazon",
-      "price": 349,
-      "url": "https://www.amazon.co.uk/dp/B0G3X45QNJ",
-      "verdict": "Quiet and compact",
-      "verdictLevel": "good",
-      "note": "Looks smart and runs quietly, but you pay for the name. Amazon price refreshed every morning."
-    },
-    {
-      "name": "MeacoDry Arete One 20L dehumidifier and purifier",
-      "retailer": "Amazon",
-      "price": 261,
-      "url": "https://www.amazon.co.uk/dp/B093TK2M7F",
-      "verdict": "Damp and dust together",
-      "verdictLevel": "good",
-      "note": "A dehumidifier with a HEPA filter, for homes with condensation. Amazon price refreshed every morning."
-    }
-  ],
-  "body": "## Which to buy\n\n- **Small bedroom:** Levoit Core Mini air purifier ({{p:B0CG1N11DV}}).\n- **Wait for it to drop:** Philips Air Purifier 600 Series ({{p:B0CCF2KFHR}}).\n- **Large rooms:** Philips Air Purifier 900 Series ({{p:B0DJPL8V7K}}).\n- **Quiet and compact:** Dyson HushJet Purifier Compact ({{p:B0G3X45QNJ}}).\n- **Damp and dust together:** MeacoDry Arete One 20L dehumidifier and purifier ({{p:B093TK2M7F}}).\n\n## What they've cost on our daily checks\n\n- **Levoit Core Mini:** {{range:B0CG1N11DV}}\n- **Philips 600 Series:** {{range:B0CCF2KFHR}}\n- **Dyson HushJet Compact:** {{range:B0G3X45QNJ}}\n\n## How to choose\n\n1. **Match the room.** The room size on the box is usually a best case. Buy one rated for more than your room so it can run on a quieter setting.\n2. **Compare CADR.** The clean air delivery rate tells you how fast it cleans. Higher is faster.\n3. **Look for real HEPA.** \"HEPA-type\" and \"HEPA-style\" don't promise the same standard.\n4. **Add up the filters.** Check the price of a replacement filter and how often you need one. A cheap purifier with dear filters isn't cheap.\n\nWhich? puts electricity at about £6 to £45 a year, based on 12 hours a day on the highest setting.\n\n## FAQs\n\n### Do air purifiers help with allergies?\n\nWhich? says a HEPA purifier may ease allergy symptoms, especially if you also vacuum regularly and keep pets out of the bedroom.\n\n### Do air purifiers get rid of mould?\n\nThey can catch spores in the air, but they don't fix the cause. Deal with the damp first: a dehumidifier and better ventilation help more.\n\n### Where should I put an air purifier?\n\nIn the room where you spend most time, usually the bedroom, with space around it so air can flow.\n\n### What is a good price for a Philips 600 Series air purifier?\n\nAbout £69.99. That's the lowest we've recorded this December.\n\nSee also: [dehumidifier deals](/guides/dehumidifier-deals-uk/), [cheapest way to keep warm](/guides/cheapest-way-to-keep-warm-uk/), [robot vacuum deals](/guides/robot-vacuum-deals-uk/), [gifts for new homeowners](/guides/gifts-for-new-homeowners-uk/), [Philips air purifier deals](/guides/philips-air-purifier-deals-uk/), [Levoit air purifier deals](/guides/levoit-air-purifier-deals-uk/), [Best Fans UK](/guides/best-fan-uk/)."
+ "type": "guide",
+ "date": "2026-12-16",
+ "updated": "2027-01-01",
+ "slug": "air-purifier-deals-uk",
+ "tags": [
+  "home"
+ ],
+ "title": "Air purifier deals UK: Levoit, Philips, Blueair, Shark and Dyson",
+ "seoTitle": "Air Purifier Deals UK: Levoit, Philips, Blueair & Shark",
+ "description": "Today's Amazon UK air purifier deals compared by room size and airflow: Levoit Vital 100S, Blueair 511i Max, Shark NeverChange5, Philips 600 and more.",
+ "intro": "**Short answer (checked {{checked}}): the best air purifier deal for most rooms is the Levoit Vital 100S at {{p:B0CLY1ZG1F}} on Amazon UK. For a bedroom, the Philips 600 Series is {{p:B0CCF2KFHR}}. For a big living room, the Levoit Core 400S is {{p:B0GZ3DG4LR}}.**\n\nAir purifiers catch dust, pollen and pet dander. They don't remove damp, so for condensation or mould you need a [dehumidifier](/guides/dehumidifier-deals-uk/).",
+ "deals": [
+  {
+   "name": "Levoit Vital 100S air purifier",
+   "retailer": "Amazon",
+   "price": 116.61,
+   "url": "https://www.amazon.co.uk/dp/B0CLY1ZG1F",
+   "verdict": "Best for most rooms",
+   "verdictLevel": "great",
+   "note": "Moves 243m³ of clean air an hour. The washable pre-filter catches pet hair, and it has auto and sleep modes."
+  },
+  {
+   "name": "Philips Air Purifier 600 Series",
+   "retailer": "Amazon",
+   "price": 89.99,
+   "url": "https://www.amazon.co.uk/dp/B0CCF2KFHR",
+   "verdict": "Best for bedrooms",
+   "verdictLevel": "great",
+   "note": "Moves 170m³ an hour, with an air quality sensor and app control. Original Philips filters are made to last up to 12 months."
+  },
+  {
+   "name": "Blueair Blue 511i Max air purifier",
+   "retailer": "Amazon",
+   "price": 96.02,
+   "url": "https://www.amazon.co.uk/dp/B08KQHR2KR",
+   "verdict": "Small rooms, with an app",
+   "verdictLevel": "good",
+   "note": "Smart app control and a two-stage HEPASilent filter. Made for smaller rooms such as a bedroom or home office."
+  },
+  {
+   "name": "Shark NeverChange5 air purifier (HP072UK)",
+   "retailer": "Amazon",
+   "price": 99,
+   "url": "https://www.amazon.co.uk/dp/B0DTGZ819V",
+   "verdict": "No yearly filters",
+   "verdictLevel": "good",
+   "note": "Shark says the filter lasts up to five years, so there is less to buy later."
+  },
+  {
+   "name": "Levoit Core 400S air purifier (180m²)",
+   "retailer": "Amazon",
+   "price": 166.99,
+   "url": "https://www.amazon.co.uk/dp/B0GZ3DG4LR",
+   "verdict": "Best for living rooms",
+   "verdictLevel": "great",
+   "note": "Moves 433m³ an hour and works with Alexa. The one to pick for an open-plan room."
+  },
+  {
+   "name": "Levoit Core 600S air purifier (294m²)",
+   "retailer": "Amazon",
+   "price": 239.99,
+   "url": "https://www.amazon.co.uk/dp/B0HCVJ5T1B",
+   "verdict": "Very large rooms",
+   "verdictLevel": "good",
+   "note": "Moves 697m³ an hour, the most here. Too much machine for a bedroom."
+  },
+  {
+   "name": "Philips Air Purifier 3200 Series",
+   "retailer": "Amazon",
+   "price": 226.14,
+   "url": "https://www.amazon.co.uk/dp/B0D9FM7FMT",
+   "verdict": "Large rooms",
+   "verdictLevel": "good",
+   "note": "Moves 520m³ an hour. Certified for allergy sufferers by ECARF, the European allergy foundation."
+  },
+  {
+   "name": "Levoit Core Mini air purifier",
+   "retailer": "Amazon",
+   "price": 49.99,
+   "url": "https://www.amazon.co.uk/dp/B0CG1N11DV",
+   "verdict": "Cheapest",
+   "verdictLevel": "good",
+   "note": "Small and quiet, and rated at just 7W. For a desk or a small bedroom only."
+  },
+  {
+   "name": "Dyson HushJet Purifier Compact (HJ10)",
+   "retailer": "Amazon",
+   "price": 399.99,
+   "url": "https://www.amazon.co.uk/dp/B0HPCYN57S",
+   "verdict": "Quiet, but dear",
+   "verdictLevel": "wait",
+   "note": "Runs quietly and looks smart, but the Levoit Core 400S costs far less."
+  }
+ ],
+ "body": "## Which air purifier for which room?\n\nWhat matters is how much clean air it moves, called CADR. The room sizes on the box often assume the air is cleaned only about once an hour. This table shows how many times an hour each one cleans a 20m² room with a normal 2.5m ceiling. We worked it out from the CADR on each Amazon listing.\n\n| Air purifier | Price today | Clean air an hour | Times an hour in a 20m² room |\n|---|---|---|---|\n| Philips 600 Series | {{p:B0CCF2KFHR}} | 170m³ | 3.4 |\n| Levoit Vital 100S | {{p:B0CLY1ZG1F}} | 243m³ | 4.9 |\n| Levoit Core 400S | {{p:B0GZ3DG4LR}} | 433m³ | 8.7 |\n| Philips 3200 Series | {{p:B0D9FM7FMT}} | 520m³ | 10.4 |\n| Levoit Core 600S | {{p:B0HCVJ5T1B}} | 697m³ | 13.9 |\n\nFour or five times an hour is a good target if you have allergies. A faster machine can also run on a lower, quieter setting. The Blueair, Shark, Core Mini and Dyson aren't in the table because the information we get from Amazon doesn't give their CADR.\n\n## How do I work it out for my own room?\n\nMultiply the floor area by the ceiling height to get the volume, then divide the CADR by it. A 12m² bedroom with a 2.5m ceiling is 30m³, so the Philips 600 cleans it 5.7 times an hour. An open-plan 35m² room is 87.5m³, where the same machine manages only 1.9.\n\n## Which costs least to keep?\n\n- **Filters:** the original Philips 600 filter is {{p:B0BX741G4P}} and lasts up to a year. Shark says the NeverChange5 filter lasts up to five years.\n- **Electricity:** Which? [found](https://www.which.co.uk/reviews/air-purifiers/winix/brand) a year's electricity costs from about £6 to £45, depending on the model.\n- **Pre-filter:** the Vital 100S has one you can wash, which helps if you have a cat or dog.\n\n## FAQs\n\n### Is Levoit or Philips better?\n\nLevoit moves more air for the money: the Vital 100S shifts 243m³ an hour and the Philips 600 shifts 170m³. Choose the Philips if you want the lower price and only need it for a bedroom.\n\n### Do air purifiers help with allergies?\n\nThey can catch pollen, dust and pet dander from the air. They work best alongside regular vacuuming and keeping pets out of the bedroom.\n\n### Do air purifiers get rid of mould?\n\nThey can catch spores in the air, but they don't fix the cause. Deal with the damp first with a dehumidifier and better ventilation.\n\n### Where should I put an air purifier?\n\nIn the room where you spend most time, usually the bedroom, with space around it so air can flow.\n\nSee also: [Levoit air purifier deals](/guides/levoit-air-purifier-deals-uk/), [Philips air purifier deals](/guides/philips-air-purifier-deals-uk/), [dehumidifier deals](/guides/dehumidifier-deals-uk/), [robot vacuum deals](/guides/robot-vacuum-deals-uk/), [January sales](/guides/january-sales-2027-uk/)."
 }
