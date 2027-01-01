@@ -23,7 +23,7 @@ const CATS = [
   ["laptop", "laptop|macbook|chromebook|notebook pc", "backpack|rucksack|cooler|desk|tray|lock|table|kids|vtech|docking|hub|bag", 150, ["laptop-deals-uk", "best-budget-laptop-uk", "boxing-day-laptop-deals-uk"]],
   ["tablet", "\\btablet\\b|ipad|galaxy tab|fire hd|fire max", "graphic|drawing|vitamin|dishwasher|keyboard|pencil|pen |stylus|pillow|mouse|trackpad", 60, ["tablet-deals-uk", "best-tablet-uk"]],
   ["Kindle", "kindle", "unlimited|cable", 60, ["kindle-deals-uk", "boxing-day-kindle-deals-uk"]],
-  ["Echo", "echo (dot|show|pop|spot|studio|auto|hub)", "", 15, ["amazon-echo-deals-uk", "boxing-day-echo-deals-uk"]],
+  ["Echo", "echo (dot|show|pop|spot|studio|auto|hub)", "smart plug|works with|compatible", 15, ["amazon-echo-deals-uk", "boxing-day-echo-deals-uk"]],
   ["electric toothbrush", "electric toothbrush|oral-b (io|pro|vitality)|sonicare", "heads|kids|paste|flosser", 18, ["electric-toothbrush-deals-uk"]],
   ["hair dryer", "hair ?dryer|supersonic", "brush only|diffuser only|holder", 20, ["hair-dryer-deals-uk"]],
   ["Garmin watch", "garmin", "scale|edge|index|dash|hrm|inreach|tacx", 70, ["garmin-deals-uk", "boxing-day-garmin-deals-uk"]],
@@ -172,7 +172,7 @@ export const money = g;
 // 1 Jan: 469 "-deals-uk" guides had no live table. Each gets one from its own address: every word must be in the product's title.
 const SYN = { headphones: "headphones?|earbuds?|headset", headphone: "headphones?|earbuds?", tv: "tv|television", tvs: "tv|television", laptop: "laptops?|notebook|chromebook|macbook", vacuum: "vacuums?|hoover|vac", smartwatch: "smart ?watch", watch: "watch", trainers: "trainers?|shoes?|sneakers?", perfume: "parfum|perfume|toilette", speaker: "speakers?|soundbar", echo: "echo", ps5: "ps5|playstation ?5", playstation: "playstation|ps5", switch: "switch", lego: "lego", coffee: "coffee|espresso" };
 const rx = (w) => SYN[w] || (w.length > 3 && /s$/.test(w) && !/ss$/.test(w) ? `${w.replace(/(ies|es|s)$/, "")}\\w*` : w.length > 3 ? `${w}s?` : w);
-const AUTO_EXC = { bosch: /taschen|hieronymus|paperback|hardcover|garden of earthly/i, "printer-ink": /ink tank printer|photo printer|all-in-one|multifunction/i, microphone: /amplifier|megaphone|stand only/i };
+const AUTO_EXC = { "ugg-slippers": /citycomfort|ugg[- ]?style/i, aftershave: /\bstand\b|organi[sz]er/i, thermos: /thermometer|boots?\b|walking|jacket|sock|glove/i, tonies: /slipper|football|perfume|cologne|jo malone|nike|adidas|puma|shoe|boot/i, crocs: /crock-?pot|slow cooker/i, drone: /landing pad|propeller|battery only/i, "macbook-pro": /macbook (neo|air)|for macbook/i, gin: /vodka|rum\b|whisk/i, "polar-watch": /chest|heart rate sensor|h10|h9|verity/i, "hisense-tv": /freezer|fridge|washing|dishwasher|soundbar/i, "dreamland-electric-blanket": /car\b|toy/i, "levoit-air-purifier": /filter/i, "meaco-dehumidifier": /\bfan\b/i, "philips-baristina": /frother/i, "hot-water-bottle": /cover only|replacement cover/i, "xbox-game-pass": /gift card/i, bosch: /taschen|hieronymus|paperback|hardcover|garden of earthly/i, "printer-ink": /ink tank printer|photo printer|all-in-one|multifunction/i, microphone: /amplifier|megaphone|stand only/i };
 export function autoCats(guides, pricesOf) {
   const have = new Set(TODAY.flatMap((c) => [...c.slugs])), out = [];
   for (const p of guides) {

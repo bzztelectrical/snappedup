@@ -1,5 +1,13 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 2 Jan 2027, 00:10: why the money fell, and false openings out
+- **Amazon fees report, 2 to 31 Dec:** before Christmas (2 to 24 Dec) 1,978 clicks, 428 items, 21.6% bought, £526.06, 27p a click. 25 to 31 Dec: 804 clicks, 67 items, 8.3% bought, £69.90, 9p a click. Fees count on dispatch, so a little of the last week may still land; the buying rate doesn't depend on that.
+- **Pay per click by type, 30 days (small numbers, and a category's sales can come from clicks on something else):** Health and Personal Care £1.19 (65 clicks), Home 51p (52), Kitchen 37p (153), Video Games 28p, Computers 20p, Phones and trackers 16p (221), Electronics 15p (268), Toys 10p (192).
+- So at 27p a click £1,000 a week needs about 530 clicks a day; at 9p, about 1,600. The 650 target assumed 22p. Best seven days so far: about £280 (15 to 21 Dec).
+- **Next thing to scale:** kitchen, home and health pages (5%, 5%, 4%) ahead of Apple (3%), judged on pay per click as well as visits.
+- **Done:** 153 openings named a "cheapest" their own table beat. Now written from the table or reworded (build.mjs, non-Apple tables); out-of-stock openings with a table rewritten too (67 without a table remain). Wrong products ruled out of 15 tables (today-lists.mjs AUTO_EXC).
+- Still open from the audit: old prices in cards, top-picks boxes, daily posts and spotlights (order 1).
+
 ## 1 Jan 2027, 23:50: top-pick research done (TOPPICK.md), first fixes live
 - Every guide opened with about 284 words before its heading, mostly unrelated products listed twice. The strip now holds the page's own products; 64 guides with under 3 priced products have no list.
 - The strip stays printed twice because removing the copy took own links to 54,295, under the lock's 60,000. Lock not touched.

@@ -1025,7 +1025,7 @@ function compareBox(p) {
   const cnt = {}; for (const v of facts) if (v.p) cnt[(v.at || "").slice(0, 10)] = (cnt[(v.at || "").slice(0, 10)] || 0) + 1;
   const day = Object.keys(cnt).filter((d) => cnt[d] >= 1000).sort().pop(), yest = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
   let n = 0;
-  globalThis.TODAY_LISTS = [];
+  globalThis.TODAY_LISTS = []; process.on("exit", () => console.log(`openings made true: ${globalThis.LEADFIX || 0}, rewritten from the table: ${globalThis.LEADS || 0}`));
   const LEAD_TEST = new Set(JSON.parse(fs.readFileSync("data/lead-test.json", "utf8")).test);
   // 31 Dec 07:30 (owner: "competition doing a way better job"): checkeddeals opens with 8 deals, each with photo, price, % off and a button; ours opened with paragraphs and three plain lines.
   // Every list page now opens with the same essentials from our own data. Replaces the top-picks box and the paragraph of links on those pages.
@@ -1049,6 +1049,15 @@ function compareBox(p) {
         const v = facts.find((x) => x.asin === id); if (!v || !(v.p > 0) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at) || (c.max && v.p > c.max)) return rowsAll;
         const o = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0; return [{ asin: id, name: d0.name, p: v.p, was: o ? v.was : 0, off: o, rk: v.rk || 101, img: v.img || "", lo: v.p, hi: v.p, low: false }, ...rowsAll]; })();
       p.tick = rows.slice(0, 10);
+      if (!c.v) { // 1 Jan audit: 153 openings named a "cheapest" that the table under them beat, and 96 led with something out of stock. True by construction now.
+        const ps = String(p.intro || "").split(/\n\s*\n/), P0 = ps[0] || "", min = Math.min(...rows.map((r) => r.p)), ci = P0.search(/\bcheapest\b/i), pv = ci >= 0 ? (P0.slice(ci).match(/£([\d,]+(?:\.\d+)?)/) || [])[1] : null, v = pv ? Number(pv.replace(/,/g, "")) : 0;
+        const tpl = /the cheapest [^.]*? (?:we found )?on Amazon UK today (?:is|are) /i.test(P0), gone = /last seen|price from \d|no price today|not priced today|out of stock/i.test(P0), named = (P0.match(/\/dp\/([A-Z0-9]{10})/) || [])[1], wrong = ci >= 0 && (v > min * 1.005 || !v || (tpl && named && !rows.some((r) => r.asin === named)));
+        if (/^\**Short answer/.test(P0) && ((tpl && wrong) || gone)) {
+          const top = rows.slice(0, 3), lk = (r) => `[${r.name}](https://www.amazon.co.uk/dp/${r.asin})`, one = (r) => `${lk(r)} at ${money(r.p)}${r.off >= 5 ? `, ${r.off}% off` : ""}`;
+          ps[0] = `**Short answer (checked ${fmtDate(day)}): we compared ${rows.length} ${L} deals on Amazon UK today, and the first we'd look at is the ${one(top[0])}.** Next are the ${one(top[1])}, and the ${one(top[2])}.`.replace(/\bthe \[The /g, "[The "); globalThis.LEADS = (globalThis.LEADS || 0) + 1;
+        } else if (wrong) ps[0] = P0.replace(/\b(is|are) the cheapest(?= (?:here|one|at|and|by)|[,.;:)])/gi, "$1 a cheaper one").replace(/\b(is|are) (?:the|one of the) cheapest (?=\w)/gi, "$1 a cheaper ").replace(/\bthe cheapest here (is|are)/gi, (m, x) => `${m[0] === "T" ? "A" : "a"} cheaper one here ${x}`).replace(/\band the cheapest here/gi, "and one of the cheaper ones here").replace(/\b(t)he cheapest ([^.;:]*? (?:is|are|at) )/gi, (m, t, x) => `${t === "T" ? "A" : "a"} cheaper ${x}`).replace(/\bone of the cheapest\b/gi, "one of the cheaper").replace(/\bcheapest\b/gi, "cheaper");
+        if (ps[0] !== P0) { p.intro = ps.join("\n\n"); globalThis.LEADFIX = (globalThis.LEADFIX || 0) + 1; }
+      }
       if (c.v) { // the opening is written from the table, so the two can never disagree
         const base = (r) => r.name.replace(/, [^,]+$/, ""), colour = (r) => (r.name.match(/, ([^,]+)$/) || [])[1], link = (r, t) => `[${t}](https://www.amazon.co.uk/dp/${r.asin})`, seenB = new Set([base(rows[0])]), next = rows.filter((r) => { const k = base(r); if (seenB.has(k)) return false; seenB.add(k); return true; }).slice(0, 3);
         const lead = `**Short answer (checked ${fmtDate(day)}): the cheapest new ${L} on Amazon UK today is the ${link(rows[0], `${base(rows[0])}${colour(rows[0]) ? ` in ${colour(rows[0])}` : ""}`)} at ${money(rows[0].p)}${rows[0].off >= 3 ? `, ${rows[0].off}% below Amazon's ${money(rows[0].was)}` : ""}.${next.length ? ` Other versions: ${next.map((r) => `${link(r, base(r))} from ${money(r.p)}`).join(", ")}.` : ""}** ${c.tip}`;
