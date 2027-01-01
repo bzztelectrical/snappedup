@@ -662,7 +662,15 @@
    "q": "macbook neo deals uk",
    "page": "macbook-neo-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 8,
+     "who": "buymacbook.co x3,shops"
+    }
+   ]
   },
   {
    "q": "ring doorbell deals uk",
@@ -1022,29 +1030,133 @@
    "q": "iPad Air deals uk",
    "group": "winner",
    "page": "ipad-air-deals-uk",
-   "runs": [],
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 4,
+     "who": "argos,johnlewis,apple",
+     "ours": "/guides/ipad-air-deals-uk/"
+    }
+   ],
    "compare": true
   },
   {
    "q": "AirPods 4 deals uk",
    "group": "winner",
    "page": "airpods-4-deals-uk",
-   "runs": [],
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 3,
+     "who": "goalie.fyi,wonderprice,currys"
+    }
+   ],
    "compare": true
   },
   {
    "q": "Apple Watch Series 11 deals uk",
    "group": "winner",
    "page": "apple-watch-series-11-deals-uk",
-   "runs": [],
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "johnlewis"
+    }
+   ],
    "compare": true
   },
   {
    "q": "Pokemon Elite Trainer Box deals uk",
    "group": "winner",
    "page": "pokemon-elite-trainer-box-deals-uk",
-   "runs": [],
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 2,
+     "links": 8,
+     "who": "argos x3,checkeddeals,pokeowl,dexcompare",
+     "ours": "/guides/pokemon-elite-trainer-box-deals-uk/"
+    }
+   ],
    "compare": true
+  },
+  {
+   "q": "iPad Pro deals uk",
+   "group": "wider",
+   "page": "ipad-pro-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 7,
+     "who": "macworld x4,apple x2,johnlewis"
+    }
+   ]
+  },
+  {
+   "q": "AirPods 5 deals uk",
+   "group": "wider",
+   "page": "airpods-5-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "apple,argos,currys,checkeddeals"
+    }
+   ]
+  },
+  {
+   "q": "Apple Watch SE 3 deals uk",
+   "group": "wider",
+   "page": "apple-watch-se-3-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "johnlewis x2,argos,costco"
+    }
+   ]
+  },
+  {
+   "q": "AirPods Max deals uk",
+   "group": "wider",
+   "page": "airpods-max-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals,apple,costco,currys,argos"
+    }
+   ]
+  },
+  {
+   "q": "iPad mini deals uk",
+   "group": "wider",
+   "page": null,
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "costco,apple"
+    }
+   ]
   }
  ]
 }
