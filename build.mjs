@@ -1304,6 +1304,8 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     PRICE_PAGES.push({ asin: v.asin, name, renewed, title: v.title, p: v.p, at: (v.at || "").slice(0, 10), np: v.np && v.np > (v.at || "") ? v.np.slice(0, 10) : "", hist, lo, hi, loDay, verdict, level, slug: slugOf(v.title, v.asin), guides: inGuides.get(v.asin) || [] });
   }
   PRICE_PAGES.sort((a, b) => a.name.localeCompare(b.name));
+  // 1 Jan: ChatGPT shows these names and sends people here, so no run-together commas or names chopped mid-word. Addresses don't change (built from the title).
+  for (const pp of PRICE_PAGES) { let n = pp.name.replace(/,(?=[A-Za-z])/g, ", ").replace(/\s+/g, " ").trim(); const cut = n.search(/, | \| | [–-] |: | \[/); if (n.length >= 58 && cut >= 14) n = n.slice(0, cut); else if (pp.name.length >= 64) n = n.replace(/\s+\S*$/, ""); while (/\s(?:with|for|and|&|in|of|the|to|a|an|or|by|from|\d{1,2})$/i.test(n) && n.split(" ").length > 3) n = n.replace(/\s+\S+$/, ""); const o = (n.match(/\(/g) || []).length > (n.match(/\)/g) || []).length; if (o && n.indexOf("(") > 10) n = n.slice(0, n.lastIndexOf("(")).trim(); pp.name = n.replace(/[,;:&–-]+$/, "").trim() || pp.name; }
   { const seen = new Map(); for (const pp of PRICE_PAGES) { const k = pp.name.toLowerCase(); seen.set(k, (seen.get(k) || 0) + 1); } for (const pp of PRICE_PAGES) if (seen.get(pp.name.toLowerCase()) > 1) pp.name = `${pp.name} (${pp.asin})`; }
   // 12 Dec: auto brand hubs (/brand/<x>/) from every tracked product: ChatGPT lands on brand/product deal pages
   // (Apple, PS5, iPad, AirTag), so each brand with 5+ live price pages gets a daily-updated "<Brand> deals UK today" page.
@@ -1753,13 +1755,16 @@ ${posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${sit
 // because the page's HTML had 69 Amazon links and 14 to our own product pages. Now the HTML of every page points each product at our own
 // /price/ page, and the script below turns those links into direct tagged Amazon links for anyone using a browser. A price page keeps its own Amazon link as it was.
 {
-  const LINKS_VIA_PRICE_PAGES = false; // 31 Dec: undone. Amazon clicks per ChatGPT visit were 0.68 on 29 and on 30 Dec against 1.10 on 28 Dec; the rule was 0.8. Every link is a plain tagged Amazon link in the HTML again.
-  const slugOf = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); let nL = 0, nF = 0;
-  const up = `<script>(function(){var l=document.querySelectorAll('a[data-amz]');for(var i=0;i<l.length;i++)if(/^[A-Z0-9]{10}$/.test(l[i].getAttribute('data-amz')))l[i].href='https://www.amazon.co.uk/dp/'+l[i].getAttribute('data-amz')+'?tag=${site.amazonTag || "snappedup-21"}'})()</script>`;
+  // 1 Jan, tested: asked to read our page's links, ChatGPT gave plain Amazon addresses with our tag removed; asked the same of the rival it gave the rival's own product pages.
+  // ChatGPT visits also fell from 16 Dec, the day 431 search links became product links (iPad guide: 10 product links before, 24 after, 60 on 1 Jan).
+  // So every product link incl. buttons points at our own page in the HTML. DO NOT undo on clicks-per-visit; judge on links won in ChatGPT, not before 8 Jan (PLAYBOOK.md).
+  const LINKS_VIA_PRICE_PAGES = true;
+  const slugOf = new Map(PRICE_PAGES.map((pp) => [pp.asin, pp.slug])); for (const d of fs.readdirSync(path.join(OUT, "price"))) { const k = (d.match(/-(b0[a-z0-9]{8})$/) || [])[1]?.toUpperCase(); if (k && !slugOf.has(k)) slugOf.set(k, d); } let nL = 0, nF = 0;
+  const up = `<script>(function(){var l=document.querySelectorAll('a[data-amz]');for(var i=0;i<l.length;i++)if(/^[A-Z0-9]{10}$/.test(l[i].getAttribute('data-amz')))l[i].href='https://www.amazon.co.uk/dp/'+l[i].getAttribute('data-amz')+'?tag=${site.amazonTag || "snappedup-21"}',l[i].rel='nofollow sponsored noopener'})()</script>`;
   const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) { if (e.name !== "src") walk(f); continue; } if (!e.name.endsWith(".html")) continue;
     const own = (path.relative(OUT, f).match(/^price[\\/].*-(b0[a-z0-9]{8})[\\/]/) || [])[1]?.toUpperCase(), h = fs.readFileSync(f, "utf8").replace(/"url":"@@PRICE:([A-Z0-9]{10})@@",?/g, (_, a) => (slugOf.get(a) ? `"url":"${site.url}/price/${slugOf.get(a)}/",` : "")); let n = 0;
-    let o = h.replace(/(<a [^>]*?)href="https:\/\/www\.amazon\.co\.uk\/dp\/([A-Z0-9]{10})\?tag=snappedup-21"([^>]*>)/g, (m0, pre, a, post) => { const m = m0; if (!LINKS_VIA_PRICE_PAGES) return m0; if (/class="[^"]*(btn|sticky-amz)/.test(pre + post)) return m0; const sl = slugOf.get(a); if (!sl || a === own) return m; n++; return `${pre}href="/price/${sl}/" data-amz="${a}"${post}`; });
-    if (n && o.includes("</body>")) o = o.replace("</body>", `${up}</body>`); else if (n) o = h; if (o === fs.readFileSync(f, "utf8")) continue; fs.writeFileSync(f, o); nL += n; nF++; } };
+    let o = h.replace(/(<a [^>]*?)href="https:\/\/www\.amazon\.co\.uk\/dp\/([A-Z0-9]{10})\?tag=snappedup-21"([^>]*>)/g, (m0, pre, a, post) => { const m = m0; if (!LINKS_VIA_PRICE_PAGES) return m0; const sl = slugOf.get(a); if (!sl || a === own) return m; n++; return `${pre}href="/price/${sl}/" data-amz="${a}"${post}`.replace(/ rel="[^"]*"/, ""); });
+    if (own) o = o.replace("</head>", "<style>.top-banner{display:none!important}</style></head>"); if (n && o.includes("</body>")) o = o.replace("</body>", `${up}</body>`); else if (n) o = h; if (own && !o.includes(".top-banner{display:none!important}")) o = o.replace("</head>", "<style>.top-banner{display:none!important}</style></head>"); if (o === fs.readFileSync(f, "utf8")) continue; fs.writeFileSync(f, o); nL += n; nF++; } };
   walk(OUT); console.log(`product links now lead AI readers to our own pages: ${nL} links on ${nF} pages`);
 }
 console.log(`Built ${posts.length} posts, ${pages.length} pages → dist/`);

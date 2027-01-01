@@ -1,5 +1,12 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 14:00: why the rival gets picked (owner: "stop going in circles")
+- **Test, one run each:** asked ChatGPT to open each robot vacuum page and list the product links. CheckedDeals: its own /d/ page for each of 6 products. Ours: a plain amazon.co.uk address for each of 6, our tag removed.
+- **When it began:** rebuilt old versions. iPad guide product links to Amazon: 10 until 16 Dec 11:00, 24 after the 11:51 "fix broken Amazon clicks" change that day, 60 on 1 Jan. Most were Amazon search links before, which can't be used as a product link. ChatGPT visits: 369 on 16 Dec, 122 on 18 Dec, 64 on 31 Dec. Fits the owner's date (growth stopped 16-17 Dec). Not proof: guides also went 326 to 483 in the same two days, and Christmas deliveries closed.
+- **Our mistake:** found on 29 Dec, changed, partly undone on 30 Dec and fully on 31 Dec because clicks per visit were 0.68 on two days of about 80 visits.
+- **Now:** LINKS_VIA_PRICE_PAGES on for every link including buttons (277,600 links); nofollow/sponsored set in the browser with the Amazon address; product pages got clean names and lost the top ticker. Page freeze until 8 Jan.
+- Same-day runs: robot vacuum us 3 of 5, then 0 of 5 and 0 of 5 (CheckedDeals all, product pages); cordless 0 of 2; air purifier 0 of 5.
+
 ## 1 Jan 2027, 12:31
 Kindle book deals guide built (kindle monthly and daily deal both Breakout on Trends). Air purifier deals rewritten after ChatGPT gave CheckedDeals 4 of 5 links: 9 products, our own air-changes table. Remaining old-price wording (about 45 lines on 33 pages) filtered in build.mjs. 5 pages sent to Brave. No press replies and no pitch: no real story.
 

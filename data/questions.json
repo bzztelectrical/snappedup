@@ -201,6 +201,20 @@
      "us": 0,
      "links": 7,
      "who": "checkeddeals x6, AO"
+    },
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 3,
+     "links": 5,
+     "who": "checkeddeals 2"
+    },
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals 5"
     }
    ]
   },
@@ -243,6 +257,13 @@
      "us": 0,
      "links": 8,
      "who": "checkeddeals x6, John Lewis, Appliances Direct"
+    },
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals 2"
     }
    ]
   },
@@ -502,6 +523,13 @@
      "us": 0,
      "links": 5,
      "who": "checkeddeals 4, Blueair"
+    },
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals 5"
     }
    ]
   },
