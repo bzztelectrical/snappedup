@@ -1,5 +1,10 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 18:00: Amazon promo codes (owner's idea, for social posts)
+- Not in our UK Associates menus (Promotions & Bounties, Tools); /home/promohub/promocodes is page not found. The Creator University tile on the home page (bottom) goes to amazon.co.uk/b?node=59323385031, a shopping-site page, so not opened in the browser; owner asked to send a screenshot of it.
+- Amazon's US guides put the list at Promotions > Amazon Promo Codes; creatorcodes.com (third party, unconfirmed) says Amazon is retiring that page.
+- NEXT CHECK (21:31): look in Awin for voucher codes our joined shops give to affiliates, with end dates; try on a few social posts first. Never codes copied from voucher sites; remove the day they end.
+
 ## 1 Jan 2027, 16:10 to 17:25: owner says scale up, don't accept defeat
 - **Found:** each Amazon search returned 5 products and we kept 1, and never asked for sale items. Built the deal harvester (functions/api/amz.js ?deals=, tools/refresh_prices.mjs step 3, data/harvest.json). First full run: 719 calls, 4,329 sale items seen, 2,896 held.
 - Live tables on 438 guides (116 before), made from each guide's own address (autoCats).
