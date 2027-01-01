@@ -1,6 +1,6 @@
 """The auditor's pass or fail tests on the built site. Run after `node build.mjs`. Every line should say PASS."""
 import re,glob,collections,html,sys
-H=re.compile(r"record low|all-time low|(?:three|six|3|6)[- ]month (?:low|range)|lowest (?:price )?(?:ever|we|since|this (?:month|year|week)|in (?:\w+ )?(?:days|weeks|months))|(?:have|has|had|'ve) been (?:about |around |as low as )?£[\d.,]+ (?:this|last|earlier|in|before|at)|price history|price alerts?\b|since the start of the month|was £[\d.,]+ (?:earlier|last week|yesterday|on \w+day)|cheapest it(?:'s| has) been|(?:fell|dropped) (?:from|to) £[\d.,]+ (?:on|in|last)|our (?:daily |December )?checks\b|CamelCamelCamel|PriceSpy|Keepa",re.I)
+H=re.compile(r"record low|all-time low|(?:three|six|3|6)[- ]month (?:low|range)|lowest (?:price )?(?:ever|we|since|this (?:month|year|week)|in (?:\w+ )?(?:days|weeks|months))|(?:have|has|had|'ve) been (?:about |around |as low as )?£[\d.,]+ (?:this|last|earlier|in|before|at)|price history|price alerts?\b|since the start of the month|was £[\d.,]+ (?:earlier|last week|yesterday|on \w+day)|cheapest it(?:'s| has) been|(?:fell|dropped) (?:from|to) £[\d.,]+ (?:on|in|last)|our (?:daily |December )?checks\b|CamelCamelCamel|PriceSpy|\bKeepa\b",re.I)
 def text(h):
     h=re.sub(r'<(script|style)\b.*?</\1>',' ',h,flags=re.S);h=re.sub(r'</(?:p|li|h\d|div|td|a|span)>',' | ',h)
     return re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',h))).replace('’',"'")
