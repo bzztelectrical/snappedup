@@ -1769,3 +1769,4 @@ ${posts.slice(0, 30).map((p) => `<item><title>${esc(p.title)}</title><link>${sit
   walk(OUT); console.log(`product links now lead AI readers to our own pages: ${nL} links on ${nF} pages`);
 }
 console.log(`Built ${posts.length} posts, ${pages.length} pages → dist/`);
+{ const { gate } = await import("./gate.mjs"); gate(ROOT, OUT, { ownLinks: /const LINKS_VIA_PRICE_PAGES = true;/.test(fs.readFileSync(path.join(ROOT, "build.mjs"), "utf8")) }); } // owner, 1 Jan: stop the same mistakes

@@ -1,0 +1,32 @@
+{
+ "_note": "Owner, 1 Jan 14:50: keep Claude on track. Don't loosen a lock before its date without his yes, quoted in 'why'.",
+ "ownLinks": {
+  "until": "2027-01-08",
+  "min": 60000,
+  "maxAmazon": 200,
+  "why": "Changed 29 Dec, undone 31 Dec too early. ChatGPT was handed Amazon's address instead of ours."
+ },
+ "pageFreeze": {
+  "from": "2027-01-01",
+  "until": "2027-01-08",
+  "guides": 1114,
+  "perDay": 1,
+  "why": "326 guides on 15 Dec, over 1,000 by 30 Dec; visits fell."
+ },
+ "answers": {
+  "min": 1000,
+  "why": "31 Dec: a filter wiped the opening from about 275 guides for two hours."
+ },
+ "untagged": {
+  "max": 0,
+  "why": "Untagged links earn nothing."
+ },
+ "history": {
+  "max": 0,
+  "why": "Amazon Associates policy 6(y). Could cost the account."
+ },
+ "pricePages": {
+  "min": 5000,
+  "why": "A damaged price file would empty the site."
+ }
+}
