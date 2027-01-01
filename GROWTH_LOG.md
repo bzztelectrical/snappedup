@@ -1,5 +1,12 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 20:30 to 21:40: owner says make it happen; Apple model pages rebuilt
+- **Ten model searches, one run each:** linked on iPad Air (1 of 4) and Pokemon Elite Trainer Box (2 of 8); nothing on AirPods 4, AirPods 5, AirPods Max, iPad Pro, iPad mini, Watch Series 11, Watch SE 3, MacBook Neo. So it is not 'all Apple'. iPad Air's page dates from 17 Dec: new pages can win (SEARCHES.md said 0 of 27).
+- **Found:** we held one colour of each model, so most of these pages had three products and no table, and the 'cheapest' price could be wrong (iPad Pro £1,299 shown, silver one £1,163.02).
+- **Done:** 152 searches added to data/track.json for every colour and size; MODELS in today-lists.mjs: 8 pages with every new version, cheapest first, where the opening, title, first card and Which to buy are all written from the same rows. Renewed and non-Amazon sellers left out.
+- **Known gap:** iPad mini has no page (freeze to 10 Jan). First page to make on 11 Jan; prices already held.
+- Re-ask these ten on 3 to 10 Jan (six are in the comparison group). Keep the format if 3 of the 8 losers get a link; changed before the test starts, so the comparison group now includes changed pages: read it with that in mind.
+
 ## 1 Jan 2027, 19:45: search research done (SEARCHES.md)
 - Owner asked for one agent on how we get all the searches. Report in SEARCHES.md. Done from it tonight: harvest put back to 907 calls (the robot's own limit was 900 anyway, so the 1,457 told to the owner would never have run), 12 comparison searches added, our linked address now recorded.
 

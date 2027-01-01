@@ -124,21 +124,48 @@ const named = (v) => {
   if (/ipad|macbook|galaxy|pixel|iphone|kindle|tablet/i.test(n)) { const g = (t.match(/\b((?:32|64|128|256|512)\s?GB|[12]\s?TB)\b(?! ?RAM| LPDDR| Unified)/i) || [])[1]; if (g && !n.includes(g)) n += ` ${g.replace(/\s/, "")}`; if (/ipad/i.test(n)) { const c = (t.match(/\b(A\d{2}(?: Pro)?|M\d)\b/) || [])[1]; if (c && !n.includes(c)) n += ` (${c})`; } }
   return n;
 };
+// 1 Jan 2027: one page per Apple model, every size and colour, new and sold by Amazon where the seller is known, cheapest first.
+const COLOURS = "Space Black|Space Grey|Space Gray|Jet Black|Light Gold|Rose Gold|Radiant Gold|Dark Bronze|Natural Titanium|Black Titanium|Slate Titanium|Sky Blue|Starlight|Midnight|Silver|Blue|Purple|Orange|Pink|Yellow|Indigo|Blush|Citrus|Black|Slate|Gold";
+const variant = (v) => {
+  const s = String(v.tl || v.title).normalize("NFKC"), m = (re) => (s.match(re) || [])[1] || "", col = m(new RegExp(`\\b(${COLOURS})\\b(?! (?:Sport|Ocean|Milanese))`, "i"));
+  const gb = m(/\b((?:128|256|512)\s?GB|[12]\s?TB)\b(?! Unified)/i).replace(/\s/, ""), inch = m(/\b(1[1-6](?:\.\d)?)-inch/i);
+  let n;
+  if (/apple watch/i.test(s)) n = `Apple Watch ${m(/Watch (SE \d|Series \d+|Ultra \d)/i)} ${m(/\b(4\d)\s?mm/i)}mm ${/cellular/i.test(s) ? "GPS + Cellular" : "GPS"}${/titanium/i.test(s) ? " titanium" : ""}`;
+  else if (/macbook/i.test(s)) n = `${m(/(MacBook (?:Neo|Air|Pro))/i)} ${inch}-inch${/macbook neo/i.test(s) ? "" : ` ${m(/\b(M\d(?: Pro| Max)?)\b/)}`} ${gb}${/24GB Unified/i.test(s) ? ", 24GB memory" : ""}`;
+  else if (/ipad/i.test(s)) n = `${m(/(iPad (?:Pro|Air|mini))/i) || "iPad"} ${inch ? inch + "-inch " : ""}${m(/\b(M\d|A\d{2}(?: Pro)?)\b/)} ${gb}${/nano-texture/i.test(s) ? " nano-texture glass" : ""}${/cellular|\+ 5G/i.test(s) ? " with 5G" : ""}`;
+  else n = m(/(AirPods Max(?: 2)?)/i) || cleanShort(s);
+  return `${n}${col ? `, ${/titanium/i.test(n) ? col.replace(/ titanium/i, "") : col}` : ""}`.replace(/\s+/g, " ").replace(/ ,/g, ",").trim();
+};
+// label, title test, minimum price, guide, one line of advice with no price in it
+const MODELS = [
+  ["iPad Pro", "^apple ipad pro", 600, "ipad-pro-deals-uk", "Unless you edit video or draw professionally, an iPad Air does almost everything for much less."],
+  ["iPad Air", "^apple ipad air.{0,12}\\(M4\\)", 400, "ipad-air-deals-uk", "The 11-inch with 128GB suits most people; pay more only for a bigger screen or offline video."],
+  ["Apple Watch SE 3", "^apple watch se 3", 120, "apple-watch-se-3-deals-uk", "It is Apple's cheapest current watch: pick 40mm for a smaller wrist, and GPS alone unless you leave your phone at home."],
+  ["Apple Watch Series 11", "^apple watch series 11", 180, "apple-watch-series-11-deals-uk", "It is last year's model, so buy it only when it costs clearly less than the Series 12 in the same size."],
+  ["Apple Watch Series 12", "^apple watch series 12", 200, "apple-watch-series-12-deals-uk", "Pick 42mm for a smaller wrist, and GPS alone unless you leave your phone at home."],
+  ["MacBook Neo", "^apple macbook neo", 350, "macbook-neo-deals-uk", "It is fine for browsing, study and office work; choose 512GB if you keep photos and video on the laptop."],
+  ["MacBook Air", "^apple macbook air.{0,40}M5", 600, "macbook-air-deals-uk", "The 13-inch with 512GB suits most people; the 15-inch has the same chip and a bigger screen."],
+  ["AirPods Max", "^apple airpods max", 250, "airpods-max-deals-uk", "Colours are often priced differently, so choose the cheapest one you would be happy to wear."],
+];
+for (const [label, inc, min, slug, tip] of MODELS) { for (const c of TODAY) c.slugs.delete(slug); TODAY.push({ label, v: true, tip, max: 0, cap: 30, inc: new RegExp(inc, "i"), exc: /compatible with|protector|charger|cable|keyboard|pencil|folio/i, min, slugs: new Set([slug]) }); }
 export function todayRows(cat, facts, day) {
   const out = [];
   for (const v of facts) {
     if (!v.asin || !(v.p >= cat.min) || (cat.max && v.p > cat.max) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at)) continue;
     const head = String(v.title).normalize("NFKC").slice(0, 110); if (!cat.inc.test(head) || cat.exc.test(head)) continue;
+    if (cat.v) { const full = String(v.tl || v.title).normalize("NFKC"); if ((!v.tl && full.length > 78 && !/^amazon/i.test(v.sl || "")) || /renewed|refurb|pre-?owned|excellent condition/i.test(full) || (v.sl && !/^amazon/i.test(v.sl))) continue; }
     const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own);
     const off = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0;
-    out.push({ asin: v.asin, name: named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, img: v.img || "", lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
+    out.push({ asin: v.asin, name: cat.v ? variant(v) : named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, img: v.img || "", lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
   }
   // a price far above the rest is a marketplace mistake (31 Dec: an air fryer at £8,358)
   const ps = out.map((r) => r.p).sort((a, b) => a - b), mid = ps[ps.length >> 1] || 0; for (let i = out.length - 1; i >= 0; i--) if (out.length > 7 && out[i].p > mid * 12) out.splice(i, 1);
   // popular products with a real cut first, then other cuts, then the rest; the same product in another colour is listed once
   const score = (r) => (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
   const seen = new Set(), key = (r) => r.name.toLowerCase().replace(/\b(black|white|blue|pink|green|grey|gray|silver|gold|starlight|midnight|purple|red|navy|charcoal|teal|copper|nickel|aluminium|graphite|matte|cream|beige|rose|stone|sand|in)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, cat.cap || 30);
+  if (cat.v) { const by = new Map(); for (const r of out.sort((a, b) => a.p - b.p)) if (!by.has(r.name)) by.set(r.name, r); return [...by.values()].slice(0, cat.cap || 30); }
+  const low = {}; for (const r of out) { const k = key(r); if (!low[k] || r.p < low[k].p) low[k] = r; } // 1 Jan: show the cheapest colour, not whichever came first (iPad Pro read £1,299 with a silver one at £1,163)
+  return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).map((r) => low[key(r)]).slice(0, cat.cap || 30);
 }
 export const money = g;
 
