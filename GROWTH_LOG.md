@@ -1,5 +1,8 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 12:31
+Kindle book deals guide built (kindle monthly and daily deal both Breakout on Trends). Air purifier deals rewritten after ChatGPT gave CheckedDeals 4 of 5 links: 9 products, our own air-changes table. Remaining old-price wording (about 45 lines on 33 pages) filtered in build.mjs. 5 pages sent to Brave. No press replies and no pitch: no real story.
+
 ## 1 Jan 2027, reels rebuilt as cartoons
 Owner: the reels are "so lame". Slides dropped; 1, 2 and 3 Jan reels are now 15-second cartoons with our own character, Tag, plus matched sound (tiktok/toon/README.md). Baseline 190-230 views. Verdict 10 Jan.
 
