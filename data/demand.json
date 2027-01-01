@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "title_test": {
   "slugs": [
    "air-fryer-deals-uk",
@@ -261,6 +261,30 @@
    "why": "Trends 24h +250%, 1 Jan",
    "page": "best-gaming-laptop-uk",
    "status": "page exists, TO TEST"
+  },
+  {
+   "term": "kindle daily deal / kindle monthly deals / 99p kindle books",
+   "why": "Trends Shopping UK 24h, 1 Jan 12:40: monthly and daily Breakout, 99p +950%",
+   "page": "kindle-book-deals-uk",
+   "status": "NEW 1 Jan, TO TEST"
+  },
+  {
+   "term": "air fryer deals uk",
+   "why": "Trends 24h Breakout, 1 Jan",
+   "page": "air-fryer-deals-uk",
+   "status": "intro tidied; opening under test until 4 Jan"
+  },
+  {
+   "term": "samsung galaxy s26 deals",
+   "why": "Trends 24h +400%, 1 Jan",
+   "page": "",
+   "status": "check at 16:31"
+  },
+  {
+   "term": "best kitchen knives",
+   "why": "Trends 24h +400%, 1 Jan",
+   "page": "",
+   "status": "check at 16:31"
   }
  ],
  "epc": {

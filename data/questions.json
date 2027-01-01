@@ -439,49 +439,113 @@
    "q": "running shoes for women deals uk",
    "page": "best-running-shoes-for-women-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 10,
+     "who": "SportsShoes, JD, Up & Running, Nike"
+    }
+   ]
   },
   {
    "q": "walking boots deals uk",
    "page": "best-walking-boots-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "GO Outdoors 2, Absolute Snow 2"
+    }
+   ]
   },
   {
    "q": "lego botanicals deals uk",
    "page": "lego-botanicals-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 10,
+     "who": "brickcompare 4, checkeddeals, LEGO, Smyths"
+    }
+   ]
   },
   {
    "q": "heated airer deals uk",
    "page": "heated-clothes-airer-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "Robert Dyas"
+    }
+   ]
   },
   {
    "q": "air purifier deals uk",
    "page": "air-purifier-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals 4, Blueair"
+    }
+   ]
   },
   {
    "q": "laptop deals uk",
    "page": "laptop-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 0,
+     "who": "no links"
+    }
+   ]
   },
   {
    "q": "snow boots deals uk",
    "page": "snow-boots-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "Absolute Snow 3, checkeddeals"
+    }
+   ]
   },
   {
    "q": "winter gloves deals uk",
    "page": "winter-gloves-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "Absolute Snow 2"
+    }
+   ]
   },
   {
    "q": "action camera deals uk",
