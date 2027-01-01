@@ -58,7 +58,7 @@ const CATS = [
   ["office chair", "office chair|desk chair", "mat|wheels|gaming|caster", 40, ["office-chair-deals-uk", "best-office-chair-uk"]],
   ["keyboard", "keyboard", "piano|case|ipad|cover|stand|yamaha|casio|toy|lego|wrist|midi|kids|tray", 18, ["keyboard-deals-uk", "best-keyboard-uk", "best-gaming-keyboard-uk"]],
   ["SSD", "\\bssd\\b|solid state", "laptop|mini pc|geekom|surface|playstation 5 console|enclosure|heatsink|desktop", 30, ["ssd-deals-uk", "best-ssd-uk"]],
-  ["microphone", "microphone", "karaoke|kids|stand|headset|cover", 20, ["microphone-deals-uk", "best-microphone-uk"]],
+  ["microphone", "microphone", "karaoke|kids|stand|headset|cover|voice amplif|megaphone", 20, ["microphone-deals-uk", "best-microphone-uk"]],
   ["duvet", "duvet", "cover set|clip", 15, ["duvet-deals-uk", "best-duvet-uk"]],
   ["power bank", "power ?bank", "", 15, ["power-bank-deals-uk"]],
   ["electric shaver", "shaver|electric razor", "head|lady|blade|foil", 25, ["electric-shaver-deals-uk"]],
@@ -172,13 +172,14 @@ export const money = g;
 // 1 Jan: 469 "-deals-uk" guides had no live table. Each gets one from its own address: every word must be in the product's title.
 const SYN = { headphones: "headphones?|earbuds?|headset", headphone: "headphones?|earbuds?", tv: "tv|television", tvs: "tv|television", laptop: "laptops?|notebook|chromebook|macbook", vacuum: "vacuums?|hoover|vac", smartwatch: "smart ?watch", watch: "watch", trainers: "trainers?|shoes?|sneakers?", perfume: "parfum|perfume|toilette", speaker: "speakers?|soundbar", echo: "echo", ps5: "ps5|playstation ?5", playstation: "playstation|ps5", switch: "switch", lego: "lego", coffee: "coffee|espresso" };
 const rx = (w) => SYN[w] || (w.length > 3 && /s$/.test(w) && !/ss$/.test(w) ? `${w.replace(/(ies|es|s)$/, "")}\\w*` : w.length > 3 ? `${w}s?` : w);
+const AUTO_EXC = { bosch: /taschen|hieronymus|paperback|hardcover|garden of earthly/i, "printer-ink": /ink tank printer|photo printer|all-in-one|multifunction/i, microphone: /amplifier|megaphone|stand only/i };
 export function autoCats(guides, pricesOf) {
   const have = new Set(TODAY.flatMap((c) => [...c.slugs])), out = [];
   for (const p of guides) {
     const s = (p.slug.match(/^(?!boxing|january|amazon-(?!echo|fire)|christmas|black|prime|best)(.+)-deals-uk$/) || [])[1]; if (!s || have.has(p.slug) || p.archived) continue;
     const w = s.split("-").filter((x) => !/^(and|the|for|with|in|of|cheap|uk)$/.test(x)); if (!w.length) continue;
     const ps = pricesOf(p).sort((a, b) => a - b), min = Math.max(8, (ps[ps.length >> 1] || 20) * 0.3), names = (p.deals || []).map((d) => d.name).join(" "), isAcc = new RegExp(`\\b(${acc})s?\\b`, "i").test(s.replace(/-/g, " "));
-    out.push({ label: p.title.replace(/\{\{[^}]*\}\}/g, "").split(/[:,(]/)[0].replace(/\s+deals?\b.*$/i, "").trim().slice(0, 40), max: 0, cap: 30, auto: true, inc: { test: (t) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(w[0])})(?![a-z0-9])`, "i").test(t.slice(0, w.length === 1 ? 32 : 60)) && !/works with|compatible|for (?:apple|samsung|dyson|shark|ninja)/i.test(t.slice(0, 60)) && w.every((x) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(x)})(?![a-z0-9])`, "i").test(t)) }, exc: new RegExp(`renewed|refurb${isAcc ? "" : `|\\b(${acc})s?\\b`}|gift card`, "i"), min, slugs: new Set([p.slug]) });
+    out.push({ label: p.title.replace(/\{\{[^}]*\}\}/g, "").split(/[:,(]/)[0].replace(/\s+deals?\b.*$/i, "").trim().slice(0, 40), max: 0, cap: 30, auto: true, inc: { test: (t) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(w[0])})(?![a-z0-9])`, "i").test(t.slice(0, w.length === 1 ? 32 : 60)) && !/works with|compatible|for (?:apple|samsung|dyson|shark|ninja)/i.test(t.slice(0, 60)) && w.every((x) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(x)})(?![a-z0-9])`, "i").test(t)) && (w[0] !== "lego" || w.length === 1 || new RegExp(`lego[®™]?\\s+${w.slice(1).join("[\\s-]+")}`, "i").test(t)) && !(AUTO_EXC[s] && AUTO_EXC[s].test(t)) }, exc: new RegExp(`renewed|refurb${isAcc ? "" : `|\\b(${acc})s?\\b`}|gift card`, "i"), min, slugs: new Set([p.slug]) });
   }
   return out;
 }

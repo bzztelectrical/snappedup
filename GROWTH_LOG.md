@@ -1,5 +1,10 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 22:05: vacuums taken off pages that aren't about cleaning
+- The 28 Dec home strip sat on 1,060 guides and ChatGPT read its products as part of the page's own deals. Cut to 36. Cost: a few home clicks. Lesson: anything on a page is read as being about that page.
+- Table rule: LEGO sets need the full range name; art books, ink tank printers and voice amplifiers no longer match.
+- Left for 2 Jan: S26 overlap, knives, Awin offer and voucher codes, one low-click page, mini projector search.
+
 ## 1 Jan 2027, 20:30 to 21:40: owner says make it happen; Apple model pages rebuilt
 - **Ten model searches, one run each:** linked on iPad Air (1 of 4) and Pokemon Elite Trainer Box (2 of 8); nothing on AirPods 4, AirPods 5, AirPods Max, iPad Pro, iPad mini, Watch Series 11, Watch SE 3, MacBook Neo. So it is not 'all Apple'. iPad Air's page dates from 17 Dec: new pages can win (SEARCHES.md said 0 of 27).
 - **Found:** we held one colour of each model, so most of these pages had three products and no table, and the 'cheapest' price could be wrong (iPad Pro £1,299 shown, silver one £1,163.02).

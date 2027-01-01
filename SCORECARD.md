@@ -156,3 +156,7 @@ RIVAL SCORE 1 Jan 12:35, one run each: air purifier: us 0, checkeddeals 4, Bluea
 
 CHECK 1 Jan 16:31 (done 17:25). ChatGPT visits 19 by 16:30 (31 Dec 52). GB page views 159. Google 1, Yahoo 1. Searches, one run each: TV us 0 of 1 (checkeddeals), mattress 0 of 8 (shops), electric heater 0 of 12 (Argos 7), MacBook Air 0 of 1, robot vacuum 0 of 6 (checkeddeals). ChatGPT still holds older copies of our pages.
 SCALE 1 Jan: live discounted products 2,356 to 5,017; guides with a live deals table 116 to 438; rows in them 7,395; product pages 6,407 to 9,231. The eufy C10 was £199 on our page and £169.99 on the rival's: the harvest now has it.
+
+CHECK 1 Jan 21:31 (done 22:05). ChatGPT visits 38 by 21:30 (31 Dec 63). GB page views 275. Google 1, Yahoo 1, DuckDuckGo 1. 12 searches: linked on iPad Air and Pokemon ETB only; action camera 0 of 8 (checkeddeals 5), Ring doorbell 0 of 4 (checkeddeals 3). Treadmill cartoon after about 2 hours: Instagram 147 views, TikTok 78 (public).
+FOUND: asked to read our iPad Pro page, ChatGPT got our own product links (good) but listed a floor cleaner and a vacuum as its 5th and 6th iPad deals: the "Popular for the home" strip, on 1,060 guides since 28 Dec. Now on 36 floor and cleaning guides only, and never in the "Details on each deal" list.
+NOT DONE: Samsung S26 overlap (three pages), kitchen knives, Awin offer and Awin voucher codes, low-click page, mini projector search.

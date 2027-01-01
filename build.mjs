@@ -410,6 +410,8 @@ const lastMinuteStrip = /* 22 to 24 Dec 2026; reuse next year */ `<aside class="
 // 28 Dec: better-paying home picks on the busy tech, toy and beauty guides (home pays 5%, tech 3%, games 1%). Each shows only while Amazon's price today is under its limit.
 const HOME_PICKS = [["Tineco S7 Master floor cleaner", "B0G2KT2579", 450, "£599 until 27 December"], ["Dyson V10 Konical vacuum with auto-empty dock", "B0GR5PGML1", 400, "£549 until 22 December"], ["Roomba Max 775 robot vacuum", "B0HF5FJ2S6", 600, "£799 on Boxing Day"], ["Remington ONE hair dryer", "B0CM6D3BCZ", 55, "£66 on 24 December"]];
 let HOME_CUTS = "";
+// 1 Jan: the strip was on 1,060 guides. ChatGPT read our iPad Pro page and gave a floor cleaner and a vacuum as its 5th and 6th iPad deals. Now only on floor, cleaning and laundry guides.
+const HOMEY = /vacuum|hoover|floor|mop|carpet|steam-clean|cleaning|cleaner-deals|dyson|shark|vax|tineco|roomba|roborock|eufy|home-deals|household/;
 const HOME_STRIP = (() => {
   const all = PX(), min = new Date(Date.now() - 36 * 36e5).toISOString();
   const ok = HOME_PICKS.map(([n, a, lim, was]) => [n, a, all["asin=" + a], lim, was]).filter(([, , v, lim]) => v && v.p > 0 && v.p < lim && v.at > min && !(v.np && v.np >= v.at.slice(0, 10)));
@@ -1120,7 +1122,7 @@ for (const p of posts) {
   ${(p.__ads = bountyAds(p)), deals(p.deals, p)}
   ${p.todayTable || ""}
   ${p.buyWait || ""}
-  ${p.type === "guide" && !p.archived && !HOME_PICKS.some(([, a]) => JSON.stringify(p.deals || []).includes(a)) ? HOME_STRIP : ""}
+  ${p.type === "guide" && !p.archived && !HOME_PICKS.some(([, a]) => JSON.stringify(p.deals || []).includes(a)) && HOMEY.test(p.slug) ? HOME_STRIP : ""}
   ${p.__ads.top}
   ${p.type === "guide" ? amazonMore(p) : ""}
   ${stickyAmazon(p.type === "guide" ? p : null)}
@@ -1764,7 +1766,7 @@ ${shelf("wanted", "What people ask us about most", "", wanted, ["All prices", "/
   for (const slug of new Set(Q)) {
     const f = path.join(OUT, "guides", slug, "index.html"); if (!fs.existsSync(f)) continue;
     const h = fs.readFileSync(f, "utf8"), end = h.indexOf('<aside class="disclosure">'); if (end < 0) continue;
-    const seen = [...new Set([...h.slice(Math.max(0, h.indexOf("<article class=\"post")), end).matchAll(/\/dp\/([A-Z0-9]{10})/g)].map((m) => m[1]))].map((x) => F.get(x)).filter(Boolean).slice(0, 14);
+    const seen = [...new Set([...h.slice(Math.max(0, h.indexOf("<article class=\"post")), end).replace(/<aside class="(?:lastmin|ad-?[a-z-]*|promo[a-z-]*)"[\s\S]*?<\/aside>/g, "").matchAll(/\/dp\/([A-Z0-9]{10})/g)].map((m) => m[1]))].map((x) => F.get(x)).filter(Boolean).slice(0, 14);
     if (seen.length < 2) continue;
     const box = `<section class="prose one-each"><h2>Details on each deal</h2><ul>${seen.map((x) => `<li><a href="/price/${x.slug}/">${esc(x.name)}${x.off >= 5 ? ` deal</a>: ${gbp(x.p)}, ${x.off}% off` : `</a>: ${gbp(x.p)}`}</li>`).join("")}</ul></section>`;
     fs.writeFileSync(f, h.slice(0, end) + box + h.slice(end)); done++; links += seen.length;
