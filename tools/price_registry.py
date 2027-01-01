@@ -20,6 +20,7 @@ def records(d):
     for k, v in d.items():
         m = re.match(r"^asin=([A-Z0-9]{10})$", k); a = m.group(1) if m else v.get("asin")
         if not a or not v.get("title") or not isinstance(v.get("p"), (int, float)): continue
+        if v.get("hv"): continue  # 1 Jan: short-lived sale items
         if BAD.search(v["title"]) and not k.startswith("asin="): continue
         if k.startswith("q="):
             toks = [w for w in re.sub(r"[^a-z0-9 ]", " ", k[2:].lower()).split() if len(w) > 2 and not re.match(r"^(the|and|for|with|inch|pack|set|uk|new|men|women|kids|gift|gifts)$", w)]

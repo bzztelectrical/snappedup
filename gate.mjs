@@ -26,6 +26,8 @@ export function gate(ROOT, OUT, flags) {
   if (on("pricePages") && n.price < L.pricePages.min) bad.push(`pricePages: ${n.price} product pages, expected ${L.pricePages.min}+ (is the price file damaged?)`);
   if (on("openings") && n.noPriceOpening > L.openings.max) bad.push(`openings: ${n.noPriceOpening} guides open with "no price today"`);
   if (on("names") && n.sameName > L.names.max) bad.push(`names: ${n.sameName} product pages share another page's heading`);
+  n.files = fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter((x) => x.isFile()).length;
+  if (on("files") && n.files > L.files.max) bad.push(`files: ${n.files}, Cloudflare's free plan stops at 20,000. Lower "cap" in data/harvest.json`);
   console.log("gate", JSON.stringify(n));
   if (bad.length) { console.error("\nGATE FAILED, not publishing:\n- " + bad.join("\n- ") + "\n" + JSON.stringify(where).slice(0, 1500)); process.exit(1); }
 }

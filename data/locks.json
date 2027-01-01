@@ -36,5 +36,9 @@
  "names": {
   "max": 40,
   "why": "1 Jan audit: 918 product pages shared a heading, six were all 'Apple iPad 11-inch'."
+ },
+ "files": {
+  "max": 19000,
+  "why": "Cloudflare Pages refuses more than 20,000 files on the free plan."
  }
 }

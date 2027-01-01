@@ -45,8 +45,9 @@ function shortTitle(t) {
 }
 const prevFacts = new Map(Object.values(out).filter((v) => v && v.asin && v.f).map((v) => [v.asin, { f: v.f, br: v.br }]));
 function record(k, j, asin, searched) {
-  const day = today();
+  const day = today(), hv0 = out[k] && out[k].hv;
   out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined };
+  if (hv0) out[k].hv = hv0;
   if (String(j.title || "").length > 80) out[k].tl = String(j.title).slice(0, 200); // 1 Jan audit: 80 characters cut off the model. title stays short because page addresses and the category lists are built from it
   // 29 Dec: Amazon's own list price and facts for the product pages (batch calls only; was/off always belong to this same check).
   const o = out[k];
@@ -69,7 +70,13 @@ for (const k of [...keys].sort((a, b) => last(a).localeCompare(last(b)) || a.loc
 // 23 Dec: also every product that has ever had a /price/ page (data/price-registry.json). ChatGPT still opens those pages,
 // and ~1,180 had fallen off the list and showed old prices.
 try { for (const a of Object.keys(JSON.parse(fs.readFileSync("data/price-registry.json", "utf8")))) if (/^[A-Z0-9]{10}$/.test(a) && !known.has(a)) known.set(a, ["asin=" + a]); } catch {}
-const ids = [...known.keys()], noPrice = new Set();
+// 1 Jan: harvested sale items (hv = day last seen on sale). Kept while seen on sale in the last 3 days, then dropped unless a guide uses them.
+const old3 = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+for (const [k, v] of Object.entries(out)) if (v && v.hv && !keys.has(k)) { const a = k.slice(5); if (v.hv < old3) { delete out[k]; if ((known.get(a) || []).every((x) => x === k)) known.delete(a); } else if (!known.has(a)) known.set(a, [k]); }
+// 1 Jan: don't ask again about a product checked in the last 4 hours. Seven runs a day over 12,000 products would pass Amazon's daily allowance.
+const fresh4 = new Date(Date.now() - 4 * 36e5).toISOString(), isFresh = (ks) => ks.every((k) => out[k] && ((out[k].np || "") > (out[k].at || "") ? out[k].np : out[k].at || "") > fresh4);
+const allIds = [...known.keys()], ids = process.env.FORCE_ALL ? allIds : allIds.filter((a) => !isFresh(known.get(a))), noPrice = new Set();
+console.log(`known products ${allIds.length}, due ${ids.length}`);
 let calls = 0, stopped = false, badRow = 0;
 for (let i = 0; i < ids.length && Date.now() < deadline; i += 10) {
   const part = ids.slice(i, i + 10);
@@ -113,6 +120,31 @@ for (const k of qs) {
   } catch (e) { fail++; }
   if (n % 100 === 0) save();
   await wait(1200);
+}
+// Step 3 (1 Jan): the deal harvest. Once a day per search, oldest first: what is on sale now in every category and for every "-deals-uk" guide.
+{
+  const terms = JSON.parse(fs.readFileSync("data/harvest.json", "utf8")), log = fs.existsSync("data/harvest-log.json") ? JSON.parse(fs.readFileSync("data/harvest-log.json", "utf8")) : {};
+  const MAX_CALLS = Number(process.env.MAX_HARVEST ?? 900), CAP = terms.cap || 6000, skip = new RegExp(terms.skip, "i");
+  const jobs = terms.terms.flatMap((t) => Array.from({ length: t.pages }, (_, i) => ({ q: t.q, page: i + 1, id: `${t.q}|${i + 1}` }))).filter((x) => (log[x.id] || "") !== today()).sort((a, b) => (log[a.id] || "").localeCompare(log[b.id] || "") || a.page - b.page);
+  let have = Object.values(out).filter((v) => v && v.hv).length, calls = 0, added = 0, seenN = 0, empty = new Set(), bad = 0;
+  for (const x of jobs) {
+    if (stopped || calls >= MAX_CALLS || Date.now() > deadline) break;
+    if (empty.has(x.q)) { log[x.id] = today(); continue; }
+    let j = null; calls++;
+    try { j = await fetch(`https://snappedupdeals.co.uk/api/amz?deals=${encodeURIComponent(x.q)}&page=${x.page}`, { ...UA, signal: AbortSignal.timeout(20000) }).then((r) => r.json()); } catch { j = null; }
+    if (!j || !j.ok) { if (calls < 4 || bad < 3) console.log("harvest:", x.id, (j && j.error) || "no answer"); if (++bad >= 6) { console.log("harvest stopped after 6 failures in a row"); break; } await wait(/paused|429/.test((j && j.error) || "") ? 65000 : 4000); continue; }
+    bad = 0; log[x.id] = today(); if ((j.items || []).length < 10) empty.add(x.q);
+    for (const it of j.items || []) {
+      if (!it.asin || !(it.price >= 8) || !(it.was > it.price) || !(it.off >= 10) || it.off > 80 || skip.test(it.title || "") || /amazon\s*(resale|warehouse)/i.test(it.seller || "")) continue;
+      const k = "asin=" + it.asin, was = out[k]; seenN++;
+      if (!was && have >= CAP) continue;
+      record(k, it, it.asin, false); if (!was) { added++; have++; } if (!was || was.hv) out[k].hv = today();
+    }
+    if (calls % 50 === 0) save();
+    await wait(1200);
+  }
+  fs.writeFileSync("data/harvest-log.json", JSON.stringify(log));
+  console.log(`harvest: ${calls} calls of ${jobs.length} due, ${seenN} sale items seen, ${added} new, ${have} held`);
 }
 fs.writeFileSync("data/search-tried.json", JSON.stringify(Object.fromEntries(Object.entries(tried).filter(([k]) => keys.has(k)))));
 console.log(`searches ${n} of ${qs.length} due`);

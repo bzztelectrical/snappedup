@@ -3,7 +3,7 @@ Usage: merge_prices.py <dir with the bot's copies> . For each product keep the n
 import json, os, sys
 bot = sys.argv[1]
 def when(v): return max(str(v.get("at") or ""), str(v.get("np") or "")) if isinstance(v, dict) else ""
-for name in ("amz-prices.json", "search-tried.json", "price-registry.json"):
+for name in ("amz-prices.json", "search-tried.json", "price-registry.json", "harvest-log.json"):
     b, m = os.path.join(bot, name), os.path.join("data", name)
     if not os.path.exists(b): continue
     raw = open(b, encoding="utf-8").read(); B = json.loads(raw)
@@ -11,7 +11,10 @@ for name in ("amz-prices.json", "search-tried.json", "price-registry.json"):
     if isinstance(B, dict) and isinstance(M, dict):
         out = dict(M)
         for k, v in B.items():
-            if k not in M or when(v) >= when(M[k]): out[k] = v
+            if not isinstance(v, dict): out[k] = max(str(v), str(M.get(k) or "")) if name == "harvest-log.json" else v
+            elif k not in M or when(v) >= when(M[k]): out[k] = v
+        if name == "amz-prices.json":  # harvested items the robot dropped stay dropped
+            for k in [k for k, v in out.items() if isinstance(v, dict) and v.get("hv") and k not in B]: del out[k]
     else: out = B
     multi = raw.count("\n") > 2
     txt = json.dumps(out, ensure_ascii=False, **({"indent": 1} if multi else {"separators": (",", ":")}))

@@ -11,6 +11,9 @@ on:
       max_search:
         description: "Searches after the main refresh (1 = quick run, prices only)"
         default: "700"
+      max_harvest:
+        description: "Deal searches (0 = none)"
+        default: "900"
 permissions:
   contents: write
 jobs:
@@ -25,6 +28,7 @@ jobs:
       - name: Fetch today's Amazon prices
         env:
           MAX_SEARCH: ${{ inputs.max_search || '700' }}
+          MAX_HARVEST: ${{ inputs.max_harvest || '900' }}
         run: node tools/refresh_prices.mjs
       - name: Keep every published price URL alive (registry)
         run: python3 tools/price_registry.py
@@ -34,18 +38,18 @@ jobs:
         run: |
           git config user.name "Snapped Up prices bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/search-tried.json data/amz-prices.json data/price-registry.json
+          git add data/search-tried.json data/amz-prices.json data/price-registry.json data/harvest-log.json
           git diff --cached --quiet || (git commit -m "Daily Amazon prices $(date -u +%F)" || true)
           # 24 Dec: a leftover file from the build stopped the rebase and threw away a whole morning's prices.
           git status --short | head
           git reset -q --hard HEAD
           # 28 Dec: if main moved during the run, merge product by product (newest wins) instead of failing on a clash.
           git diff --quiet origin/main HEAD -- data && exit 0
-          mkdir -p /tmp/bot && cp data/amz-prices.json data/search-tried.json data/price-registry.json /tmp/bot/ 
+          mkdir -p /tmp/bot && cp data/amz-prices.json data/search-tried.json data/price-registry.json data/harvest-log.json /tmp/bot/ 
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 tools/merge_prices.py /tmp/bot
-            git add data/search-tried.json data/amz-prices.json data/price-registry.json
+            git add data/search-tried.json data/amz-prices.json data/price-registry.json data/harvest-log.json
             git diff --cached --quiet && exit 0
             git commit -qm "Daily Amazon prices $(date -u +%F)" && git push && exit 0
             sleep 10

@@ -145,6 +145,32 @@ export async function onRequestGet({ request, env, waitUntil }) {
       return json({ ok: false, error: msg }, 0);
     }
   }
+  // 1 Jan: ?deals=<words>&page=1-5 = one Amazon call for up to ten products that are on sale. Searches used to keep 1 result of 5 and never asked for sale items.
+  const dq = (u.searchParams.get("deals") || "").trim().slice(0, 80);
+  if (dq.length >= 3) {
+    if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
+    if (Date.now() < pausedUntil) return json({ ok: false, error: "paused: " + pausedReason }, 0);
+    const page = Math.min(5, Math.max(1, Number(u.searchParams.get("page")) || 1));
+    const dkey = new Request(`https://cache.snappedup/amz3?deals=${encodeURIComponent(dq.toLowerCase())}&page=${page}`);
+    const dhit = await caches.default.match(dkey);
+    if (dhit) return dhit;
+    try {
+      const body = { keywords: dq, searchIndex: "All", itemCount: 10, itemPage: page, minSavingPercent: 10, condition: "New", resources: FULL };
+      let j, note = "";
+      try { j = await callApi(env, "searchItems", body); }
+      catch (e) { if (!/ 400 /.test(String(e.message))) throw e; note = String(e.message).slice(0, 160); const { condition, ...b2 } = body; j = await callApi(env, "searchItems", b2); }
+      const items = (j?.searchResult?.items || []).map(shape).filter((x) => x.ok && x.price != null && !x.used);
+      const res = json({ ok: true, items, total: j?.searchResult?.totalResultCount || 0, ...(note ? { note } : {}) }, 21600);
+      waitUntil(caches.default.put(dkey, res.clone()));
+      return res;
+    } catch (e) {
+      const msg = String(e.message || e).slice(0, 160);
+      if (/ 404 |NoResults/i.test(msg)) return json({ ok: true, items: [], total: 0 }, 21600);
+      if (/ 429 /.test(msg)) { pausedUntil = Date.now() + 60_000; pausedReason = "rate limit"; }
+      else if (/ 403 /.test(msg)) { pausedUntil = Date.now() + 60 * 60_000; pausedReason = "not eligible"; }
+      return json({ ok: false, error: msg }, 0);
+    }
+  }
   if (!/^[A-Z0-9]{10}$/.test(asin) && q.length < 3) return json({ ok: false, error: "bad request" }, 3600);
   if (!env.AMAZON_CREDENTIAL_ID || !env.AMAZON_CREDENTIAL_SECRET) return json({ ok: false, error: "not configured" }, 300);
 
