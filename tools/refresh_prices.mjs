@@ -47,6 +47,7 @@ const prevFacts = new Map(Object.values(out).filter((v) => v && v.asin && v.f).m
 function record(k, j, asin, searched) {
   const day = today();
   out[k] = { p: j.price, at: j.at, title: shortTitle(j.title), img: j.img || (out[k] && out[k].img) || undefined, asin: j.asin || asin || undefined, s: searched ? day : (out[k] && out[k].s) || undefined };
+  if (String(j.title || "").length > 80) out[k].tl = String(j.title).slice(0, 200); // 1 Jan audit: 80 characters cut off the model. title stays short because page addresses and the category lists are built from it
   // 29 Dec: Amazon's own list price and facts for the product pages (batch calls only; was/off always belong to this same check).
   const o = out[k];
   if (j.was > j.price) { o.was = j.was; o.wl = j.wasLabel; if (j.off) o.off = j.off; }

@@ -20,6 +20,7 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 4. Bing and Copilot: sale-date pages kept right to the day. Google: links and fresh dated answers.
 
 ## To fix (delete when done)
+- Six near-identical iPad and Watch pages, smartwatch and tablet tables: spot-check with tools/audit_checks.py after each build.
 - Posts from 26, 27, 28 and 29 December show price history or "our price tracking" in the video itself. Instagram captions for 26 and 28 fixed on 1 Jan. Archiving (Instagram) and editing or making private (TikTok) only work in the phone apps; owner asked 1 Jan.
 
 ## Kept on track (owner, 1 Jan 14:50)
@@ -46,7 +47,7 @@ The owner's priority (31 Dec): know what is trending and be there first. Our win
 - Look three ways: rising today, rising this week, and what rose in the coming fortnight last year. Google Trends Shopping UK for all three, Bing volumes for size, ChatGPT for who gets linked, plus Amazon best sellers and new launches from the news.
 - When: full look at 06:30; a quick look at today and this week at 12:31 and 16:31, acting the same day on anything rising that we don't answer well.
 - Act on searches where people are about to buy something Amazon sells and pays for. For each: improve our page if we have one, build it if we don't. Track missing products first; a page needs 6 or more good ones with today's price.
-- **Page freeze from 1 Jan 14:00 until the 8 Jan verdict.** We went from 326 guides on 15 Dec to 1,089 on 1 Jan, and ChatGPT visits fell from 369 a day to 64. Improve existing pages only. The one exception is a search marked Breakout that we have no page for, one a day at most.
+- **Page freeze from 1 Jan 14:00 until the 10 Jan verdict.** We went from 326 guides on 15 Dec to 1,089 on 1 Jan, and ChatGPT visits fell from 369 a day to 64. Improve existing pages only. No exceptions (audit, 1 Jan).
 - **At least 100 searches scored a day** (owner, 31 Dec), free, no paid tools. Live: 8 ChatGPT questions at each of the five checks (about 40 a day), taken in turn from the 100 in data/questions.json. The rest: every search Bing and Google report us for (about 170 on 31 Dec), read once a day at 06:30. After each batch, improve at least one page we lost on. If ChatGPT slows down, limits us or asks for a check, stop that batch and carry on with the reports; don't work around it.
 - After 7 days, check which of these pages got visits or links. Do more like the winners; fix or fold the rest.
 
@@ -71,12 +72,10 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 ## Tests running (each gets a verdict on its date, then leaves this list)
 | Date | What | Keep if |
 |---|---|---|
-| 8 Jan | **Own links (1 Jan 14:00):** every product link in the HTML points at our own /price/ page; a visitor's browser turns it into the tagged Amazon link. 10 fixed searches, 3 runs each | we win more links than the 1 Jan baseline (0 of 10 searches). Don't undo it on clicks per visit, and not before 8 Jan. It was undone on 31 Dec after two days: that was the mistake |
-| 4 Jan | Answer-first opening: winners and fixed searches, 3 runs each. Until then leave the openings of those pages alone unless something is wrong on them | more links to us than 1 Jan |
+| 10 Jan | **The one test running:** own product pages as the link ChatGPT sees, rebuilt with real names and notes (1 Jan). 10 fixed searches, 3 runs each, 3 to 10 Jan. No other site-wide change until then | linked in at least 6 of 30 runs; 1 Jan was 1 of 13. Not judged on clicks per visit |
+| 11 Jan | The £1,000 date itself | the week averages 207 clicks a day; if not, tell the owner the honest date |
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
 | 7 Jan | New homepage (31 Dec) | more visitors go on to a guide or Amazon than 24-31 Dec |
-| 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |
-| 8 Jan | Product pages say "deal" and % off (31 Dec), and 99 guides link to them (1 Jan) | ChatGPT links or visits to /price/ pages go up |
 | 14 Jan | Google pages indexed (44 on 28 Dec), after the 31 Dec clean-up of sitemaps and 119 weak pages | above 44 and rising; no loss of clicks |
 | 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
 | 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |

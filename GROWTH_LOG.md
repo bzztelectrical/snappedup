@@ -1,5 +1,10 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 15:00: owner wants something that keeps Claude on track
+- Independent audit every night at 22:17 (AUDIT.md), and a gate that stops the site publishing when a lock in data/locks.json breaks. First audit run the same afternoon; its first three orders done in one build.
+- Whole site at once: 1,892 product pages got our own name and "who it suits" note, 918 shared headings became 0, 121 openings that said "no price today" became 0, old-price wording 0 across guides, daily posts and product pages. Same Roborock was £549.99 on three pages and £319.99 on others: fixed.
+- Reel sent by owner (13 Claude skills, Igor Henrique): not installed; SEO Audit and AI SEO rules already used since 29 and 31 Dec.
+
 ## 1 Jan 2027, 14:00: why the rival gets picked (owner: "stop going in circles")
 - **Test, one run each:** asked ChatGPT to open each robot vacuum page and list the product links. CheckedDeals: its own /d/ page for each of 6 products. Ours: a plain amazon.co.uk address for each of 6, our tag removed.
 - **When it began:** rebuilt old versions. iPad guide product links to Amazon: 10 until 16 Dec 11:00, 24 after the 11:51 "fix broken Amazon clicks" change that day, 60 on 1 Jan. Most were Amazon search links before, which can't be used as a product link. ChatGPT visits: 369 on 16 Dec, 122 on 18 Dec, 64 on 31 Dec. Fits the owner's date (growth stopped 16-17 Dec). Not proof: guides also went 326 to 483 in the same two days, and Christmas deliveries closed.

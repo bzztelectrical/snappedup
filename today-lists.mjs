@@ -21,7 +21,7 @@ const CATS = [
   ["TV", "\\b(4k|oled|qled|smart|mini.led)\\b.{0,60}\\btv\\b|\\btv\\b.{0,60}\\b(4k|oled|qled)\\b", "soundbar|stick|cube|box|projector|bracket|antenna|aerial|light", 120, ["tv-deals-uk", "best-tv-uk", "boxing-day-tv-deals-uk"]],
   ["Samsung TV", "samsung.{0,80}\\btv\\b|samsung.{0,40}\\b(oled|qled|neo)\\b", "soundbar|monitor|bracket|remote|frame bezel|odyssey", 120, ["samsung-tv-deals-uk"]],
   ["laptop", "laptop|macbook|chromebook|notebook pc", "backpack|rucksack|cooler|desk|tray|lock|table|kids|vtech|docking|hub|bag", 150, ["laptop-deals-uk", "best-budget-laptop-uk", "boxing-day-laptop-deals-uk"]],
-  ["tablet", "\\btablet\\b|ipad|galaxy tab|fire hd|fire max", "graphic|drawing|vitamin|dishwasher|keyboard|pencil|pen |stylus|pillow", 60, ["tablet-deals-uk", "best-tablet-uk"]],
+  ["tablet", "\\btablet\\b|ipad|galaxy tab|fire hd|fire max", "graphic|drawing|vitamin|dishwasher|keyboard|pencil|pen |stylus|pillow|mouse|trackpad", 60, ["tablet-deals-uk", "best-tablet-uk"]],
   ["Kindle", "kindle", "unlimited|cable", 60, ["kindle-deals-uk", "boxing-day-kindle-deals-uk"]],
   ["Echo", "echo (dot|show|pop|spot|studio|auto|hub)", "", 15, ["amazon-echo-deals-uk", "boxing-day-echo-deals-uk"]],
   ["electric toothbrush", "electric toothbrush|oral-b (io|pro|vitality)|sonicare", "heads|kids|paste|flosser", 18, ["electric-toothbrush-deals-uk"]],
@@ -106,7 +106,7 @@ const CATS = [
   ["vitamin and supplement", "vitamin|magnesium|omega-?3|collagen peptides", "shampoo|cream|\\bdog\\b|\\bcat\\b|face|lotion|light therapy|bath flakes|gift set|electrolyte", 5, ["vitamin-deals-uk"]],
   ["slipper", "slippers?\\b", "sock|girls|boys|kids", 10, ["best-slippers-uk"]],
   ["running shoe", "running (shoe|trainer)", "sock|kids", 30, ["best-running-shoes-uk"]],
-  ["smartwatch", "smart ?watch|galaxy watch|pixel watch|forerunner|venu", "kids|charger|for smartwatch|scale", 30, ["smartwatch-deals-uk"]],
+  ["smartwatch", "smart ?watch|galaxy watch|pixel watch|forerunner|venu", "kids|charger|for smartwatch|scale|guitar|amplifier", 30, ["smartwatch-deals-uk"]],
 ];
 // The 10 searches we fight rivals for (STRATEGY.md): up to 48 products each, and pages by price range built from the same rows.
 const LONG = new Set(["robot vacuum", "air fryer", "cordless vacuum", "coffee machine", "blender", "dehumidifier", "monitor", "video doorbell", "headphone", "electric toothbrush"]);

@@ -1,16 +1,16 @@
 {
  "_note": "Owner, 1 Jan 14:50: keep Claude on track. Don't loosen a lock before its date without his yes, quoted in 'why'.",
  "ownLinks": {
-  "until": "2027-01-08",
+  "until": "2027-01-10",
   "min": 60000,
   "maxAmazon": 200,
   "why": "Changed 29 Dec, undone 31 Dec too early. ChatGPT was handed Amazon's address instead of ours."
  },
  "pageFreeze": {
   "from": "2027-01-01",
-  "until": "2027-01-08",
+  "until": "2027-01-10",
   "guides": 1114,
-  "perDay": 1,
+  "perDay": 0,
   "why": "326 guides on 15 Dec, over 1,000 by 30 Dec; visits fell."
  },
  "answers": {
@@ -28,5 +28,13 @@
  "pricePages": {
   "min": 5000,
   "why": "A damaged price file would empty the site."
+ },
+ "openings": {
+  "max": 5,
+  "why": "1 Jan audit: 121 openings said 'no price today' in the part ChatGPT reads first."
+ },
+ "names": {
+  "max": 40,
+  "why": "1 Jan audit: 918 product pages shared a heading, six were all 'Apple iPad 11-inch'."
  }
 }

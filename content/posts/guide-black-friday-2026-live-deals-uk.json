@@ -1,143 +1,143 @@
 {
-  "type": "guide",
-  "date": "2026-11-17",
-  "updated": "2026-12-26",
-  "slug": "black-friday-2026-live-deals-uk",
-  "title": "Best deals UK today: live January sale prices",
-  "seoTitle": "Best Deals UK Today: January Sale Prices That Are Really Lower",
-  "description": "The best deals live in the UK today: Amazon prices at their lowest since the start of December, checked every day, with no inflated 'was' prices.",
-  "tags": [
-    "black-friday",
-    "christmas"
-  ],
-  "intro": "**Short answer (checked {{checked}}): the best deals we've found today are the Dyson V10 Konical with its auto-empty dock at {{p:B0GR5PGML1}}, the Sage Barista Express at {{p:B077YZXR1W}}, the Kindle Paperwhite at {{p:B0CFPWLGF2}} and the Garmin Venu 3 at {{p:B0CDC6H66Y}}.** On 26 December every product on this page was at its lowest price since the start of the month.\n\nAmazon prices on each card refresh every morning.",
-  "deals": [
-    {
-      "name": "Dyson V10 Konical with auto-empty dock",
-      "retailer": "Amazon",
-      "price": 349,
-      "url": "https://www.amazon.co.uk/dp/B0GR5PGML1",
-      "verdict": "Biggest vacuum cut",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £549. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Sage Barista Express coffee machine",
-      "retailer": "Amazon",
-      "price": 479,
-      "url": "https://www.amazon.co.uk/dp/B077YZXR1W",
-      "verdict": "Best coffee deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £629. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Amazon Kindle Paperwhite, 16GB",
-      "retailer": "Amazon",
-      "price": 134.99,
-      "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
-      "verdict": "Best Kindle deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £199.99. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Garmin Venu 3 smartwatch, 45mm",
-      "retailer": "Amazon",
-      "price": 219.95,
-      "url": "https://www.amazon.co.uk/dp/B0CDC6H66Y",
-      "verdict": "Best watch deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £265. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Ninja Foodi Dual Zone 7.6L air fryer",
-      "retailer": "Amazon",
-      "price": 159.98,
-      "url": "https://www.amazon.co.uk/dp/B08CN3G4N9",
-      "verdict": "Best air fryer deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £200. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Dyson Airwrap i.d., Ceramic Apricot",
-      "retailer": "Amazon",
-      "price": 349,
-      "url": "https://www.amazon.co.uk/dp/B0GSN7VKQD",
-      "verdict": "Best hair deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £424.27. Amazon price refreshed every morning."
-    },
-    {
-      "name": "PlayStation DualSense Edge controller",
-      "retailer": "Amazon",
-      "price": 169.99,
-      "url": "https://www.amazon.co.uk/dp/B0HL8TWPPR",
-      "verdict": "Best gaming deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £199.99. Amazon price refreshed every morning."
-    },
-    {
-      "name": "ghd Gold straightener",
-      "retailer": "Amazon",
-      "price": 149,
-      "url": "https://www.amazon.co.uk/dp/B0CFFTMVJN",
-      "verdict": "Best straightener deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £199. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Smeg retro jug blender",
-      "retailer": "Amazon",
-      "price": 149,
-      "url": "https://www.amazon.co.uk/dp/B0CGVTXHCH",
-      "verdict": "Best kitchen extra",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £189. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Philips Hue starter kit",
-      "retailer": "Amazon",
-      "price": 48.99,
-      "url": "https://www.amazon.co.uk/dp/B0FJY1PGK7",
-      "verdict": "Best smart home deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £69.99. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Amazon Kindle Scribe, 64GB",
-      "retailer": "Amazon",
-      "price": 349,
-      "url": "https://www.amazon.co.uk/dp/B0FC254WQH",
-      "verdict": "For note-takers",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £499.99. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Amazon Kindle, 16GB",
-      "retailer": "Amazon",
-      "price": 104.99,
-      "url": "https://www.amazon.co.uk/dp/B0G4SM81G1",
-      "verdict": "Cheapest Kindle",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £134.99. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Astro Bot (PS5)",
-      "retailer": "Amazon",
-      "price": 31.99,
-      "url": "https://www.amazon.co.uk/dp/B0D67G5Y6T",
-      "verdict": "Best game deal",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £44.95. Amazon price refreshed every morning."
-    },
-    {
-      "name": "Clinique Healthy Skin routine set",
-      "retailer": "Amazon",
-      "price": 19.5,
-      "url": "https://www.amazon.co.uk/dp/B0H4MQXXF5",
-      "verdict": "Best beauty set",
-      "verdictLevel": "great",
-      "note": "The lowest price at our December checks; it was as high as £26. Amazon price refreshed every morning."
-    }
-  ],
-  "body": "## Is it worth buying in the January sales?\n\nOnly if today's price is really lower. On 26 December only about 2% of the 1,753 Amazon products we checked were at least 3% below their lowest December price. Our [Boxing Day price check](/boxing-day-price-check-2026/) lists them, and shows which \"sale\" prices were lower before Christmas.\n\n## Deals by type\n\n- **Tech:** [Kindle](/guides/kindle-black-friday-deals-2026/), [iPad](/guides/ipad-deals-uk/), [Apple Watch](/guides/apple-watch-deals-uk/), [AirPods](/guides/airpods-black-friday-deals-2026/), [laptops](/guides/laptop-deals-uk/), [TVs](/guides/tv-black-friday-deals-2026/)\n- **Home:** [vacuums](/guides/boxing-day-vacuum-deals-uk/), [air fryers](/guides/air-fryer-deals-uk/), [coffee machines](/guides/sage-coffee-machine-deals-uk/), [dehumidifiers](/guides/dehumidifier-deals-uk/)\n- **Gaming:** [PS5](/guides/ps5-black-friday-deals-2026/), [Switch 2](/guides/nintendo-switch-2-console-deals-uk/), [Meta Quest 3S](/guides/meta-quest-3s-deals-uk/)\n- **New Year fitness:** [fitness deals](/guides/new-year-fitness-deals-uk/), [walking pads](/guides/best-walking-pad-uk/), [exercise bikes](/guides/best-exercise-bike-uk/)\n- **Beauty:** [hair stylers](/guides/dyson-airwrap-deals-uk/), [Boots sale](/guides/boots-black-friday-2026/)\n\n### Which January sales are on now?\n\nMost big shops. Our [January sales guide](/guides/january-sales-2027-uk/) lists who has started and when each one ends.\n\n### How do you pick these deals?\n\nWe record Amazon's price for each product every day and compare today's with the rest of December. We ignore the 'was' price. You can look up any other product in our [price checker](/amazon-price-checker/).\n\n### Do I need Prime?\n\nNot for most deals. A [free Prime trial](/guides/amazon-prime-free-trial-black-friday-2026/) helps if you want fast free delivery on small orders.\n\nSee also: [Amazon Boxing Day deals](/guides/amazon-boxing-day-sale-2026/), [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/), [today's price drops](/amazon-price-drops-today/)."
+ "type": "guide",
+ "date": "2026-11-17",
+ "updated": "2026-12-26",
+ "slug": "black-friday-2026-live-deals-uk",
+ "title": "Best deals UK today: live January sale prices",
+ "seoTitle": "Best Deals UK Today: January Sale Prices That Are Really Lower",
+ "description": "The best Amazon UK deals live today, checked every morning, with the price and Amazon's own 'was' price for each.",
+ "tags": [
+  "black-friday",
+  "christmas"
+ ],
+ "intro": "**Short answer (checked {{checked}}): the best deals we've found today are the Dyson V10 Konical with its auto-empty dock at {{p:B0GR5PGML1}}, the Sage Barista Express at {{p:B077YZXR1W}}, the Kindle Paperwhite at {{p:B0CFPWLGF2}} and the Garmin Venu 3 at {{p:B0CDC6H66Y}}.** On 26 December every product on this page was at its lowest price since the start of the month.\n\nAmazon prices on each card refresh every morning.",
+ "deals": [
+  {
+   "name": "Dyson V10 Konical with auto-empty dock",
+   "retailer": "Amazon",
+   "price": 349,
+   "url": "https://www.amazon.co.uk/dp/B0GR5PGML1",
+   "verdict": "Biggest vacuum cut",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £549. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Sage Barista Express coffee machine",
+   "retailer": "Amazon",
+   "price": 479,
+   "url": "https://www.amazon.co.uk/dp/B077YZXR1W",
+   "verdict": "Best coffee deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £629. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Amazon Kindle Paperwhite, 16GB",
+   "retailer": "Amazon",
+   "price": 134.99,
+   "url": "https://www.amazon.co.uk/dp/B0CFPWLGF2",
+   "verdict": "Best Kindle deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £199.99. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Garmin Venu 3 smartwatch, 45mm",
+   "retailer": "Amazon",
+   "price": 219.95,
+   "url": "https://www.amazon.co.uk/dp/B0CDC6H66Y",
+   "verdict": "Best watch deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £265. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Ninja Foodi Dual Zone 7.6L air fryer",
+   "retailer": "Amazon",
+   "price": 159.98,
+   "url": "https://www.amazon.co.uk/dp/B08CN3G4N9",
+   "verdict": "Best air fryer deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £200. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Dyson Airwrap i.d., Ceramic Apricot",
+   "retailer": "Amazon",
+   "price": 349,
+   "url": "https://www.amazon.co.uk/dp/B0GSN7VKQD",
+   "verdict": "Best hair deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £424.27. Amazon price refreshed every morning."
+  },
+  {
+   "name": "PlayStation DualSense Edge controller",
+   "retailer": "Amazon",
+   "price": 169.99,
+   "url": "https://www.amazon.co.uk/dp/B0HL8TWPPR",
+   "verdict": "Best gaming deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £199.99. Amazon price refreshed every morning."
+  },
+  {
+   "name": "ghd Gold straightener",
+   "retailer": "Amazon",
+   "price": 149,
+   "url": "https://www.amazon.co.uk/dp/B0CFFTMVJN",
+   "verdict": "Best straightener deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £199. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Smeg retro jug blender",
+   "retailer": "Amazon",
+   "price": 149,
+   "url": "https://www.amazon.co.uk/dp/B0CGVTXHCH",
+   "verdict": "Best kitchen extra",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £189. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Philips Hue starter kit",
+   "retailer": "Amazon",
+   "price": 48.99,
+   "url": "https://www.amazon.co.uk/dp/B0FJY1PGK7",
+   "verdict": "Best smart home deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £69.99. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Amazon Kindle Scribe, 64GB",
+   "retailer": "Amazon",
+   "price": 349,
+   "url": "https://www.amazon.co.uk/dp/B0FC254WQH",
+   "verdict": "For note-takers",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £499.99. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Amazon Kindle, 16GB",
+   "retailer": "Amazon",
+   "price": 104.99,
+   "url": "https://www.amazon.co.uk/dp/B0G4SM81G1",
+   "verdict": "Cheapest Kindle",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £134.99. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Astro Bot (PS5)",
+   "retailer": "Amazon",
+   "price": 31.99,
+   "url": "https://www.amazon.co.uk/dp/B0D67G5Y6T",
+   "verdict": "Best game deal",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £44.95. Amazon price refreshed every morning."
+  },
+  {
+   "name": "Clinique Healthy Skin routine set",
+   "retailer": "Amazon",
+   "price": 19.5,
+   "url": "https://www.amazon.co.uk/dp/B0H4MQXXF5",
+   "verdict": "Best beauty set",
+   "verdictLevel": "great",
+   "note": "The lowest price at our December checks; it was as high as £26. Amazon price refreshed every morning."
+  }
+ ],
+ "body": "## Is it worth buying in the January sales?\n\nOnly if today's price is really lower. On 26 December only about 2% of the 1,753 Amazon products we checked were at least 3% below their lowest December price. Our [Boxing Day price check](/boxing-day-price-check-2026/) lists them, and shows which \"sale\" prices were lower before Christmas.\n\n## Deals by type\n\n- **Tech:** [Kindle](/guides/kindle-black-friday-deals-2026/), [iPad](/guides/ipad-deals-uk/), [Apple Watch](/guides/apple-watch-deals-uk/), [AirPods](/guides/airpods-black-friday-deals-2026/), [laptops](/guides/laptop-deals-uk/), [TVs](/guides/tv-black-friday-deals-2026/)\n- **Home:** [vacuums](/guides/boxing-day-vacuum-deals-uk/), [air fryers](/guides/air-fryer-deals-uk/), [coffee machines](/guides/sage-coffee-machine-deals-uk/), [dehumidifiers](/guides/dehumidifier-deals-uk/)\n- **Gaming:** [PS5](/guides/ps5-black-friday-deals-2026/), [Switch 2](/guides/nintendo-switch-2-console-deals-uk/), [Meta Quest 3S](/guides/meta-quest-3s-deals-uk/)\n- **New Year fitness:** [fitness deals](/guides/new-year-fitness-deals-uk/), [walking pads](/guides/best-walking-pad-uk/), [exercise bikes](/guides/best-exercise-bike-uk/)\n- **Beauty:** [hair stylers](/guides/dyson-airwrap-deals-uk/), [Boots sale](/guides/boots-black-friday-2026/)\n\n### Which January sales are on now?\n\nMost big shops. Our [January sales guide](/guides/january-sales-2027-uk/) lists who has started and when each one ends.\n\n### How do you pick these deals?\n\nWe record Amazon's price for each product every day and compare today's with the rest of December. We ignore the 'was' price. You can look up any other product in our [price checker](/amazon-price-checker/).\n\n### Do I need Prime?\n\nNot for most deals. A [free Prime trial](/guides/amazon-prime-free-trial-black-friday-2026/) helps if you want fast free delivery on small orders.\n\nSee also: [Amazon Boxing Day deals](/guides/amazon-boxing-day-sale-2026/), [Boxing Day sales 2026](/guides/boxing-day-sales-2026-uk/), [today's price drops](/amazon-price-drops-today/)."
 }

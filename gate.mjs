@@ -2,8 +2,8 @@
 // Limits live in data/locks.json. Loosening one before its date needs the owner's yes, quoted in "why". The daily audit checks that file's history.
 import fs from "node:fs"; import path from "node:path";
 export function gate(ROOT, OUT, flags) {
-  const L = JSON.parse(fs.readFileSync(path.join(ROOT, "data/locks.json"), "utf8")), today = new Date().toISOString().slice(0, 10), bad = [], n = { guides: 0, answer: 0, own: 0, amazon: 0, untagged: 0, history: 0, price: 0, priced: 0 }, where = {};
-  const hist = /lowest (?:price )?(?:we['’]ve|we have) (?:tracked|recorded|seen)|(?:free|our) price history|price alerts?\b|we track(?:ed)? (?:amazon|the|every|its) ?prices?|was £[\d.,]+ earlier this (?:week|month)/i;
+  const L = JSON.parse(fs.readFileSync(path.join(ROOT, "data/locks.json"), "utf8")), today = new Date().toISOString().slice(0, 10), bad = [], n = { guides: 0, answer: 0, own: 0, amazon: 0, untagged: 0, history: 0, price: 0, sameName: 0, noPriceOpening: 0 }, where = {}, seenH = new Set();
+  const hist = /record low|all-time low|(?:three|six|3|6)[- ]month (?:low|range)|lowest (?:price )?(?:ever|we|since|this (?:month|year|week)|in (?:\w+ )?(?:days|weeks|months))|(?:have|has|had|['’]ve) been (?:about |around |as low as )?£[\d.,]+ (?:this|last|earlier|in|before|at)|price history|price alerts?\b|since the start of the month|was £[\d.,]+ (?:earlier|last week|yesterday)|(?:fell|dropped) (?:from|to) £[\d.,]+ (?:on|in|last)|we track(?:ed)? (?:amazon|the|every|its) ?prices?|PriceSpy|CamelCamelCamel|Keepa/i;
   for (const d of fs.readdirSync(path.join(OUT, "guides"), { withFileTypes: true })) {
     if (!d.isDirectory()) continue; const f = path.join(OUT, "guides", d.name, "index.html"); if (!fs.existsSync(f)) continue;
     const h = fs.readFileSync(f, "utf8"); n.guides++;
@@ -14,6 +14,8 @@ export function gate(ROOT, OUT, flags) {
     for (const m of h.match(/href="https:\/\/www\.amazon\.co\.uk\/[^"]*"/g) || []) if (!/tag=snappedup-21/.test(m)) { n.untagged++; (where.untagged ||= []).push(d.name + " " + m.slice(6, 90)); }
   }
   for (const d of fs.readdirSync(path.join(OUT, "price"))) { n.price++; }
+  for (const s of ["deals", "spotlight", "price"]) if (fs.existsSync(path.join(OUT, s))) for (const d of fs.readdirSync(path.join(OUT, s), { withFileTypes: true })) { const f = path.join(OUT, s, d.name, "index.html"); if (!d.isDirectory() || !fs.existsSync(f)) continue; const h = fs.readFileSync(f, "utf8"); if (hist.test(h.replace(/<(script|style)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, ""))) { n.history++; (where.history ||= []).push(s + "/" + d.name); } if (s === "price") { const k = (h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]; if (k && !/content="noindex/.test(h)) { const q = k.replace(/ (?:deal: \d+% off at Amazon UK today|price UK(?: today)?)$/, ""); if (seenH.has(q)) n.sameName++; seenH.add(q); } } }
+  for (const d of fs.readdirSync(path.join(OUT, "guides"))) { const f = path.join(OUT, "guides", d, "index.html"); if (fs.existsSync(f) && /<strong>Short answer(?:(?!<\/p>)[\s\S])*(?:no price today|not priced today)/.test(fs.readFileSync(f, "utf8"))) n.noPriceOpening++; }
   const posts = fs.readdirSync(path.join(ROOT, "content/posts")).filter((f) => /^guide-/.test(f)).length;
   const on = (k) => L[k] && (!L[k].until || today < L[k].until);
   if (on("ownLinks") && (!flags.ownLinks || n.own < L.ownLinks.min || n.amazon > L.ownLinks.maxAmazon)) bad.push(`ownLinks: product links must point at our own pages until ${L.ownLinks.until} (own ${n.own}, straight to Amazon ${n.amazon})`);
@@ -22,6 +24,8 @@ export function gate(ROOT, OUT, flags) {
   if (on("untagged") && n.untagged > L.untagged.max) bad.push(`untagged: ${n.untagged} Amazon links without our tag`);
   if (on("history") && n.history > L.history.max) bad.push(`history: ${n.history} guides mention price history or tracking (at most ${L.history.max})`);
   if (on("pricePages") && n.price < L.pricePages.min) bad.push(`pricePages: ${n.price} product pages, expected ${L.pricePages.min}+ (is the price file damaged?)`);
+  if (on("openings") && n.noPriceOpening > L.openings.max) bad.push(`openings: ${n.noPriceOpening} guides open with "no price today"`);
+  if (on("names") && n.sameName > L.names.max) bad.push(`names: ${n.sameName} product pages share another page's heading`);
   console.log("gate", JSON.stringify(n));
   if (bad.length) { console.error("\nGATE FAILED, not publishing:\n- " + bad.join("\n- ") + "\n" + JSON.stringify(where).slice(0, 1500)); process.exit(1); }
 }
