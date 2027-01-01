@@ -1,5 +1,10 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 23:50: top-pick research done (TOPPICK.md), first fixes live
+- Every guide opened with about 284 words before its heading, mostly unrelated products listed twice. The strip now holds the page's own products; 64 guides with under 3 priced products have no list.
+- The strip stays printed twice because removing the copy took own links to 54,295, under the lock's 60,000. Lock not touched.
+- Also: BraveSearchBot group in robots.txt, "lowest price yet" claims blocked and added to the gate, old daily cards off guides.
+
 ## 1 Jan 2027, 22:05: vacuums taken off pages that aren't about cleaning
 - The 28 Dec home strip sat on 1,060 guides and ChatGPT read its products as part of the page's own deals. Cut to 36. Cost: a few home clicks. Lesson: anything on a page is read as being about that page.
 - Table rule: LEGO sets need the full range name; art books, ink tank printers and voice amplifiers no longer match.

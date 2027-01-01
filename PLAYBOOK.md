@@ -22,6 +22,12 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 ## To fix (delete when done)
 - Six near-identical iPad and Watch pages, smartwatch and tablet tables: spot-check with tools/audit_checks.py after each build.
 
+**Top pick plan (TOPPICK.md, owner asked 1 Jan 23:22).** Done 1 Jan: every guide's top strip holds that page's own products, December "Latest deals" cards off guides, Brave may read product pages, six Apple dates corrected, "lowest price" wording out.
+- 2 Jan, before anything new: AUDIT.md orders 1 to 3 (old prices, false "cheapest" openings, wrong products). Ask ChatGPT to list the deals on 5 busy guides; any product from another page is a fault to fix. Record our place in the list (`questions.py add`, last number).
+- From 2 Jan: one-at-a-time emails for links (limits in OUTREACH.md): UK Apple, running-watch and Pokemon blogs, then student money pages. Judge at 20 emails or 31 Jan.
+- 11 Jan: edit three main Apple or Pokemon pages and leave three alone; iPad mini page; Christmas links out of guide footers; IndexNow sends only real changes; merge the laptop, microphone and SSD near-copies.
+- If visits per read stay under 6% for a week the strip wasn't it; if clicks per visit fall below 0.6 over 200 visits, put the old strip back.
+
 **Read SEARCHES.md (1 Jan research) before choosing what to work on.** We win Apple and Pokemon (6 of 7 runs), not broad categories (2 of 37); pages made since 8 Dec had won 0 of 27. New category pages and more product pages are not the plan until something shows they win.
 
 ## Scale (owner, 1 Jan: "upscale… moving at pace")
