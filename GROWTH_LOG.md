@@ -1551,3 +1551,6 @@ Tracking: 26 monitors, blenders, running shoes, walking pads and doorbells added
 - Trends: best torches uk +250% (built best-torches-uk), gaming laptop deals +250%, kindle deals +70%, soundbar +250% (pages exist).
 - Dehumidifier guide: table and 4 more picks. Google requests: mens-trail, womens running, robot vacuum, dehumidifier, january sales. Next free 07:05 on 2 Jan. Google had crawled the last three and left them out ("crawled, currently not indexed"): quality or trust, not discovery.
 - Torches and 25 more products tracked.
+
+## 1 Jan 09:00 clicks per page
+Owner sent a reel of 5 connectors (Perplexity, Playwright, Composio, Firecrawl, PostHog). None installed. PostHog pointed at a real gap: we could not see which page sends clicks to Amazon. Built our own counter: /src/go-<page>/ in Cloudflare paths, no cookies, no new account.

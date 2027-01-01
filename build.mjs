@@ -592,6 +592,8 @@ if(r.indexOf('snappedupdeals')>=0)return;var s=
 /google\\./.test(r)?'google':/bing\\./.test(r)?'bing':/mail|kit\\.com|convertkit/.test(m+r)?'email':/amazon\\./.test(r)?'amazon':/reddit/.test(r)?'reddit':/t\\.co|twitter|x\\.com/.test(r)?'x-twitter':
 r?'other-site':m?'other-app':/iPhone|iPad/.test(u)?'direct-iphone':/Android/.test(u)?'direct-android':'direct-desktop';
 sessionStorage.setItem('su_src',s);var f=document.createElement('iframe');f.src='/src/'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;(document.body||document.documentElement).appendChild(f);}catch(e){}})();
+/* 1 Jan: which page sends people to Amazon. A tap on an Amazon link loads one hidden /src/go-<page>/ page, so Cloudflare's paths show clicks per page. No cookies, nothing personal. The link itself is untouched. */
+(function(){var G=@@GOPAGES@@,last='';document.addEventListener('click',function(e){try{var a=e.target&&e.target.closest?e.target.closest('a[href*="amazon.co.uk"]'):null;if(!a||a.href===last)return;last=a.href;var p=location.pathname.split('/').filter(Boolean),s=!p.length?'home':p[0]==='guides'?(G.indexOf(p[1])>=0?p[1]:'guide-other'):p[0]==='price'?'price':p[0]==='deals'?'daily':'other';var f=document.createElement('iframe');f.src='/src/go-'+s+'/';f.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px';f.setAttribute('aria-hidden','true');f.tabIndex=-1;document.body.appendChild(f);}catch(x){}},true);})();
 </script>
 <script>
 /* 30 Dec weekly experiment (pounds per click 11p, orders per click 5-9% vs 18% for December): on iPhone, ChatGPT opens links in its own
@@ -631,6 +633,7 @@ const noLow = (s) => typeof s !== "string" || !LOW_RE.test(s) ? s : s.split("\n"
 // 1 Jan: Christmas is over. Labels and links that still say so are reworded from 1 Jan until the season comes round again (1 Oct).
 const OFFSEASON = todayUK.slice(5) < "10-01";
 const offSeason = (s) => !OFFSEASON || typeof s !== "string" ? s : s.replace(/^.*New: \[Boxing Day[^\n]*\n?/gm, "").replace(/\[Boxing Day sales?(?: 2026)?\]\(/g, "[January sales](").replace(/\[Amazon Boxing Day sale\]\(/g, "[Amazon sale](").replace(/\[Boxing Day ([^\]]*?)(?: to beat)?\]\(/g, "[January sale $1](").replace(/ want for Christmas 2026\?/g, " want?").replace(/ for Christmas 2026\?/g, "?").replace(/; our price pages track every model daily/g, "").replace(/(?:the |in )?Boxing Day and (?:the )?January sales/g, (m) => /^in /.test(m) ? "in January sales" : "the January sales").replace(/\bthe the\b/g, "the");
+const GO_PAGES = [...new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "data/questions.json"), "utf8")).questions.map((q) => q.page).filter(Boolean))]; // pages with their own click counter
 // 31 Dec 22:00: dated prices and "down from £X last week" are price history (Associates 6(y)) and weeks old. Strip them from every guide.
 const WHEN = "(?: (?:yesterday|last week(?:end)?|all last week|earlier (?:this|in the) week|at the (?:weekend|start of the (?:week|month)|end of last week)|most of last week|every day the week before|over the weekend|in our Black Friday check))";
 const HIST_CLAUSE = new RegExp(`,? (?:but |and )?(?:back )?(?:down|up) from £[\\d.,]+${WHEN}(?=[),.;: ]|$)`, "gi");
@@ -956,6 +959,7 @@ const write = (rel, content) => {
   if (typeof content === "string" && /\((?:last seen|price from) \d/.test(content)) content = noOld(content).replace(/\(((?:<[^>]+>)*)\(no price today\)((?:<\/[^>]+>)*)(?:, )?([^()<]*)\)/g, (m, o, c, x) => x.trim() ? `(${x.trim()})` : "").replace(/(not priced today(?:<\/[^>]+>)*) on Amazon(?: UK)? today/g, "$1").replace(/\bonly ((?:<[^>]+>)*)\(no price today\)/g, "worth a look too $1(no price today)");
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
+  if (typeof content === "string" && content.includes("@@GOPAGES@@")) content = content.replace("@@GOPAGES@@", () => JSON.stringify(GO_PAGES));
   fs.writeFileSync(f, content);
 };
 fs.cpSync(path.join(ROOT, "static"), OUT, { recursive: true });
@@ -1737,7 +1741,7 @@ write("robots.txt", `User-agent: Googlebot\nAllow: /\nDisallow: /price/\nDisallo
 // Traffic-source pages (4 Dec): 98% of visits arrive with no referrer. Each new visit loads one hidden
 // /src/<source>/ page, so Cloudflare Web Analytics → Page views by path shows where visitors really come from
 // (in-app browsers name themselves in the user agent; ChatGPT/Perplexity add utm_source).
-for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "claude", "grok", "mistral", "deepseek", "other-ai", "duckduckgo", "brave", "ecosia", "yahoo", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop", "tip-ios"])
+for (const s of ["instagram", "facebook", "tiktok", "snapchat", "pinterest", "whatsapp", "google-app", "google", "bing", "chatgpt", "perplexity", "meta-ai", "gemini", "copilot", "claude", "grok", "mistral", "deepseek", "other-ai", "duckduckgo", "brave", "ecosia", "yahoo", "email", "amazon", "reddit", "x-twitter", "other-app", "other-site", "direct-iphone", "direct-android", "direct-desktop", "tip-ios", ...["home", "price", "daily", "other", "guide-other", ...GO_PAGES].map((x) => `go-${x}`)])
   write(`src/${s}/index.html`, `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>src ${s}</title></head><body>${s}</body></html>`);
 write("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
