@@ -1,0 +1,21 @@
+from sfx import *
+setup(15.4,2)
+def ring(d): t=tt(d); g=(np.sin(2*np.pi*13*t)>0); return (np.sin(2*np.pi*1350*t)+.6*np.sin(2*np.pi*2140*t)+.3*np.sin(2*np.pi*3010*t))*(.35+.65*lp(g.astype(float),90))*np.minimum(1,t/.01)
+def key(): t=tt(.03); return lp(R.standard_normal(len(t)),3500)*np.exp(-t/.006)*3
+def buzz(): t=tt(.34); return np.sign(np.sin(2*np.pi*155*t))*.5*np.minimum(1,(.34-t)/.03)*(t<.34)+.3*np.sign(np.sin(2*np.pi*233*t))
+add(0,ring(1.55),.3); add(1.55,thud(110,.2,.8),.9); add(1.85,voice(190,110,.7,(450,900)),.35)
+add(2.9,whoosh(),.5); music(3.0,3.0,1,.34)
+for k in range(3):
+    for j in range(6): add(3.05+k*.95+j*.09+R.random()*.02,key(),.35)
+    add(3.0+k*.95+(.0 if k else .02),lp(buzz(),2500),.38)
+add(5.0,voice(260,170,.45),.34)
+add(5.9,whoosh(),.5); music(6.0,2.8,.72,.42,6,1600,stop=.5)
+add(6.6,flump(110),.5); add(7.2,voice(200,120,.6,(450,900)),.38); add(8.1,pop(520),.35)
+add(8.7,whoosh(),.5); add(8.9,voice(220,260,.25),.25); music(9.35,2.55,1.06,.64)
+x=R.standard_normal(int(2.2*SR)); add(9.5,(lp(x,5000)-lp(x,1500))*np.linspace(1,.2,len(x))*.25)
+add(9.4,pop(420),.6); add(9.55,voice(300,480,.35,(750,1250)),.45)
+for i in range(5): add(9.7+i*.39,boing(240,.22),.15)
+add(11.82,whoosh(),.6); music(11.9,3.5,1,.62)
+for i in range(3): add(12.2+i*.45,whoosh(.18),.35); add(12.32+i*.45,pop(330+i*90),.6)
+add(13.72,boing(260,.35),.35); add(13.87,pop(620),.4)
+save(sys.argv[1])

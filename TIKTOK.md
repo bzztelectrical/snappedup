@@ -169,3 +169,6 @@ Batch 30 Nov–6 Dec scheduled 30 Nov 08:00–08:10: specs tiktok/carousel/w1130
 | 31 Dec 2026 19:55 | Video | 31-thu-1930-declutter, Your brand disclosure (browser stalled about 20 min after the upload) | posted (under review); 30 Dec returns: 189 views, 29 Dec summer things: 214, 28 Dec gift card: 230, 12 likes |
 
 ## Week 28 Dec - 3 Jan: same 7 topics as INSTAGRAM.md, files tiktok/carousel/w1228/reels/*.tt.mp4, captions in w1228/captions.json, Your brand disclosure on.
+
+## Reel format from 1 Jan 2027
+Cartoon stories with Tag, not text slides. How to make them: tiktok/toon/README.md. Files stay in tiktok/carousel/<week>/reels/.

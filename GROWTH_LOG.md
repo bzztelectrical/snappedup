@@ -1,5 +1,8 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, reels rebuilt as cartoons
+Owner: the reels are "so lame". Slides dropped; 1, 2 and 3 Jan reels are now 15-second cartoons with our own character, Tag, plus matched sound (tiktok/toon/README.md). Baseline 190-230 views. Verdict 10 Jan.
+
 ## 22 Nov 2026: baseline review (from Cloudflare Web Analytics + Google Search Console, checked in Chrome)
 
 ### What's not working

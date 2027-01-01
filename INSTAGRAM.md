@@ -99,3 +99,6 @@ Owner added https://snappedupdeals.co.uk to the @snappedupdeals bio on 22 Dec. C
 
 ## Week 28 Dec - 3 Jan (reels, 19:00 daily via send_later; files tiktok/carousel/w1228/reels/*.ig.mp4, also Desktop\snapped-up\w1228)
 28 gift card · 29 vacuums and floor cleaners · 30 returns · 31 tidy-up · 1 home gym · 2 summer things early · 3 back-to-work swaps. All files 2.2-2.4 MB.
+
+## Reel format from 1 Jan 2027
+Cartoon stories with Tag, not text slides. How to make them: tiktok/toon/README.md. Files stay in tiktok/carousel/<week>/reels/.
