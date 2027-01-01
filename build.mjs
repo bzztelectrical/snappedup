@@ -630,7 +630,7 @@ const LOW_RE = /(?:,? (?:and |but )?(?:at |is |it['’]s |both )?(?:a |an |its |
 const noLow = (s) => typeof s !== "string" || !LOW_RE.test(s) ? s : s.split("\n").map((l) => { if (!LOW_RE.test(l) || /^#/.test(l)) return l; const lead = (l.match(/^\s*(?:[-*]|\d+\.)\s+/) || [""])[0]; const k = l.slice(lead.length).split(/(?<=[.!?](?:\*\*|\)|["”])?)\s+(?=[A-Z*\[“"£{(])/).map((x) => LOW_RE.test(x) ? x.replace(/(?:, (?:and |but )?|: ?| \(| - )(?:it['’]s |that['’]s |at )?(?:a |its |their )?(?:new |near-)?(?:record|all-time)[- ]low[^.,;:)]*\)?/i, "") : x).filter((x) => !LOW_RE.test(x)).join(" "); const kb = (k.match(/\*\*/g) || []).length % 2 ? k.replace(/\*\*/, "") : k; return kb.replace(/[*\s]/g, "").length < 12 ? "" : lead + kb; }).join("\n").replace(/\n{3,}/g, "\n\n").trim();
 // 1 Jan: Christmas is over. Labels and links that still say so are reworded from 1 Jan until the season comes round again (1 Oct).
 const OFFSEASON = todayUK.slice(5) < "10-01";
-const offSeason = (s) => !OFFSEASON || typeof s !== "string" ? s : s.replace(/^.*New: \[Boxing Day[^\n]*\n?/gm, "").replace(/\[Boxing Day ([^\]]*?)(?: to beat)?\]\(/g, "[January sale $1](").replace(/(?:the |in )?Boxing Day and (?:the )?January sales/g, (m) => /^in /.test(m) ? "in January sales" : "the January sales").replace(/\bthe the\b/g, "the");
+const offSeason = (s) => !OFFSEASON || typeof s !== "string" ? s : s.replace(/^.*New: \[Boxing Day[^\n]*\n?/gm, "").replace(/\[Boxing Day sales?(?: 2026)?\]\(/g, "[January sales](").replace(/\[Amazon Boxing Day sale\]\(/g, "[Amazon sale](").replace(/\[Boxing Day ([^\]]*?)(?: to beat)?\]\(/g, "[January sale $1](").replace(/ want for Christmas 2026\?/g, " want?").replace(/ for Christmas 2026\?/g, "?").replace(/; our price pages track every model daily/g, "").replace(/(?:the |in )?Boxing Day and (?:the )?January sales/g, (m) => /^in /.test(m) ? "in January sales" : "the January sales").replace(/\bthe the\b/g, "the");
 // 31 Dec 22:00: dated prices and "down from £X last week" are price history (Associates 6(y)) and weeks old. Strip them from every guide.
 const WHEN = "(?: (?:yesterday|last week(?:end)?|all last week|earlier (?:this|in the) week|at the (?:weekend|start of the (?:week|month)|end of last week)|most of last week|every day the week before|over the weekend|in our Black Friday check))";
 const HIST_CLAUSE = new RegExp(`,? (?:but |and )?(?:back )?(?:down|up) from £[\\d.,]+${WHEN}(?=[),.;: ]|$)`, "gi");
@@ -1411,6 +1411,7 @@ ${disclosureNote}</article>${stickyAmazon({ deals: [{ name: pp.name, url: amz, p
     pfaq.push([`How much is the ${pp.name} on Amazon UK?`, `${gbp(pp.p)} when we checked on ${fmtDate(pp.at)}.${wasLine} Amazon can change it at any time, so check the live price before you buy.`]);
     pfaq.forEach((x) => { x[0] = cleanName(x[0]); });
     const pfaqHtml = `<h2>${esc(nm)} price: quick answers</h2>${pfaq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}`;
+    (globalThis.PRICE_INDEX ||= new Map()).set(pp.asin, { slug: pp.slug, name: nm, p: pp.p, off });
     const isDeal = !!(was && off >= 10); // 31 Dec: ChatGPT links rivals' single-product deal pages for "<x> deals uk"; ours never said deal
     const body = `<article class="post"><nav class="crumbs"><a href="/">Home</a> › <a href="/prices/">Amazon prices today</a></nav>
 <p class="kicker">Amazon UK price, checked ${fmtDate(pp.at)}</p>
@@ -1704,6 +1705,20 @@ ${shelf("wanted", "What people ask us about most", "", wanted, ["All prices", "/
 </div>`;
   const f = path.join(OUT, "index.html"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--HOME-->", () => html.replace(/\s*→(?=<)/g, "")));
   console.log(`home: star ${star?.name}, ${depts.length} departments, ${cuts.length} cuts, ${wanted.length} wanted, ${TREND.length} trending`);
+}
+// 1 Jan: ChatGPT links rivals' single-product deal pages, and no guide linked to ours, so they were orphans. The 100 searched pages now list theirs near the foot (the cards above still go to Amazon).
+{
+  const Q = JSON.parse(fs.readFileSync(path.join(ROOT, "data/questions.json"), "utf8")).questions.map((q) => q.page).filter(Boolean);
+  const F = globalThis.PRICE_INDEX || new Map(); let done = 0, links = 0;
+  for (const slug of new Set(Q)) {
+    const f = path.join(OUT, "guides", slug, "index.html"); if (!fs.existsSync(f)) continue;
+    const h = fs.readFileSync(f, "utf8"), end = h.indexOf('<aside class="disclosure">'); if (end < 0) continue;
+    const seen = [...new Set([...h.slice(Math.max(0, h.indexOf("<article class=\"post")), end).matchAll(/\/dp\/([A-Z0-9]{10})/g)].map((m) => m[1]))].map((x) => F.get(x)).filter(Boolean).slice(0, 14);
+    if (seen.length < 2) continue;
+    const box = `<section class="prose one-each"><h2>Details on each deal</h2><ul>${seen.map((x) => `<li><a href="/price/${x.slug}/">${esc(x.name)}${x.off >= 5 ? ` deal</a>: ${gbp(x.p)}, ${x.off}% off` : `</a>: ${gbp(x.p)}`}</li>`).join("")}</ul></section>`;
+    fs.writeFileSync(f, h.slice(0, end) + box + h.slice(end)); done++; links += seen.length;
+  }
+  console.log(`product page links: ${links} on ${done} guides`);
 }
 write("price-slugs.json", JSON.stringify(fs.readdirSync(path.join(OUT, "price")))); // used by functions/_middleware.js for dead price links
 { // 23 Dec: all-year first (89% of ChatGPT's reads are not seasonal), out-of-season gift pages last, plus how to cite us.

@@ -250,5 +250,20 @@
    "page": "steam-iron-deals-uk",
    "status": "page exists, TO TEST"
   }
- ]
+ ],
+ "epc": {
+  "_note": "Amazon Sponsored Products for Creators, 1 Jan: paid per qualifying click ON TOP of commission, since 18 Dec. Actual so far 37 clicks, £14.18 (38p). 'Up to' figures. Use ONLY to choose which searches to work on, never to rank a product: our pages say pay never decides the picks.",
+  "up_to": {
+   "robot vacuum (Roborock, Ecovacs, Dreame)": "60p-£1.70",
+   "dehumidifier (Komore, Humilabs, EcoNour, VonHaus, Pro Breeze)": "99p-£1.50",
+   "air purifier (Blueair)": "£1.35-1.71",
+   "hair straightener (ghd Platinum+)": "£1.68",
+   "wet and dry floor cleaner (Tineco, Roborock F25)": "73p-£1.21",
+   "TV wall bracket (Bontec)": "73-75p",
+   "power station (EcoFlow)": "71p",
+   "espresso machine (Ninja Luxe)": "46p",
+   "cordless vacuum (Halo, Shark)": "18p-£1.64",
+   "LEGO, gaming mice, GPUs": "1-9p"
+  }
+ }
 }
