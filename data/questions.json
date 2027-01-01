@@ -215,6 +215,13 @@
      "us": 0,
      "links": 5,
      "who": "checkeddeals 5"
+    },
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 6,
+     "who": "checkeddeals 6"
     }
    ]
   },
@@ -585,19 +592,43 @@
    "q": "mattress deals uk",
    "page": "mattress-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 8,
+     "who": "John Lewis 3, Sleepy Sheep 2, Mattress Online 2, Bensons"
+    }
+   ]
   },
   {
    "q": "electric heater deals uk",
    "page": "electric-heater-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 12,
+     "who": "Argos 7, Currys 2, checkeddeals 2, B&Q"
+    }
+   ]
   },
   {
    "q": "tv deals uk",
    "page": "tv-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "checkeddeals"
+    }
+   ]
   },
   {
    "q": "mini projector deals uk",
@@ -609,7 +640,15 @@
    "q": "macbook air deals uk",
    "page": "macbook-air-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-01",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "John Lewis"
+    }
+   ]
   },
   {
    "q": "macbook neo deals uk",
