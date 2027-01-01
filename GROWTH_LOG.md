@@ -1541,3 +1541,13 @@ FOUND: ChatGPT links single-product deal pages for "<x> deals uk" (blender, moni
 CHANGED on /price/ pages: title and heading say "deal, X% off" when Amazon shows a cut of 10%+; answers sit above the adverts; products with no price today no longer show an old one. Judge 7 Jan: /price/ visits from ChatGPT, and blender/monitor/toothbrush searches.
 COMPLIANCE: dated prices and "down from £X last week" stripped from guides at build (noHist, 88 mentions to 31, rest general or other shops); prices-after-black-friday-2026-uk (a price study) removed, redirects to January sales.
 Tracking: 26 monitors, blenders, running shoes, walking pads and doorbells added.
+
+## 1 Jan 07:30 morning review
+- FOUND: Amazon pays per qualifying click ("Sponsored Products for Creators", inside Creator Connections) on top of commission. Started by itself 18 Dec: 37 clicks, £14.18, 38p each. Listed maximums: Roborock Qrevo S Pro £1.70, dehumidifiers £1-1.50, ghd Platinum+ £1.68, Blueair £1.35, Tineco £1.21. Policy read (updated 17 Sep 2026): normal tagged links count, disclosure needed, claims must be accurate, invalid clicks are clawed back. Used to choose searches only.
+- MY MISTAKE: taking /price/ out of sitemap.xml on 31 Dec also stopped their nightly IndexNow submission (the script read only that file). Fixed; everything resubmitted 06:52.
+- FOUND: no guide linked to any product page. 99 guides now list theirs near the foot (1,158 links). Judge 8 Jan.
+- January sales: Very ends 2 Jan; Currys has no end date (our 4 January was unsupported, removed).
+- Year change: Christmas and Boxing Day labels reworded to 1 Oct (offSeason in build.mjs), 10 titles.
+- Trends: best torches uk +250% (built best-torches-uk), gaming laptop deals +250%, kindle deals +70%, soundbar +250% (pages exist).
+- Dehumidifier guide: table and 4 more picks. Google requests: mens-trail, womens running, robot vacuum, dehumidifier, january sales. Next free 07:05 on 2 Jan. Google had crawled the last three and left them out ("crawled, currently not indexed"): quality or trust, not discovery.
+- Torches and 25 more products tracked.

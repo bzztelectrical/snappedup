@@ -3,6 +3,7 @@
 // [label, include, exclude, minimum price, guide slugs]
 const acc = "case|cover|liner|filter|charger|cable|strap|band|protector|replacement|accessor|spare|battery for|stand for|mount|bag for|pods|capsules|descal|cleaning (solution|tablet)|compatible with|brush head|refill|mat for|sleeve|adapter|kit for|remote control for|skin|holder";
 const CATS = [
+  ["torches", "\\b(torch|torches|flashlight)\\b", "head ?torch|headlamp|blow|weed|lighter|soldering|weld|watch|amazfit|1000000|100000|radio|hellfire|relay|book", 12, ["best-torches-uk"]],
   ["men's trail running shoes", "(?<!wo)men.{0,60}(trail running|peregrine|cascadia|speedgoat|gel-sonoma|gel-venture)|trail running.{0,40}(?<!wo)men", "women|sock|short|jacket|vest|steel|spike|pack", 14, ["mens-trail-running-shoes-uk"]],
   ["women's running shoes", "(women|ladies).{0,60}running (shoe|trainer)|running (shoe|trainer)s?.{0,30}women|clifton 10 women|ride 19 women|adrenaline women", "sock|legging|short|jacket|vest|safety|steel|spike", 18, ["best-running-shoes-for-women-uk"]],
   ["action camera", "gopro hero|osmo action|osmo nano|insta360|action cam|akaso", "mount|battery|\\bcase\\b|strap|selfie|charger|sd card|protector|housing|accessor|\\bgrip\\b|pole|gimbal|tripod|webcam|kids|filter", 45, ["action-camera-deals-uk"]],

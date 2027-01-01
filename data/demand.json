@@ -249,6 +249,18 @@
    "why": "Trends 24h +90% (best steam iron), 31 Dec 16:35",
    "page": "steam-iron-deals-uk",
    "status": "page exists, TO TEST"
+  },
+  {
+   "term": "best torches uk",
+   "why": "Trends 24h +250%, 1 Jan 06:50",
+   "page": "best-torches-uk",
+   "status": "NEW 1 Jan, TO TEST"
+  },
+  {
+   "term": "gaming laptop deals",
+   "why": "Trends 24h +250%, 1 Jan",
+   "page": "best-gaming-laptop-uk",
+   "status": "page exists, TO TEST"
   }
  ],
  "epc": {

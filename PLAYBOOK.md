@@ -2,7 +2,7 @@
 In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says what to do; HOWTO.md says how. Notes, logs and archive/ are history. When a rule changes, edit the rule here instead of adding another one.
 
 ## Goal
-£1,000 a week by 1 February 2027: about 650 Amazon clicks a day at December's 22p a click. Report the real number and the gap; never promise it. Two numbers matter: people arriving, and the share who click through to Amazon.
+£1,000 a week by 1 February 2027: about 650 Amazon clicks a day at December's 22p a click (final: £629.74, 2,861 clicks, 514 orders). Report the real number and the gap; never promise it. Two numbers matter: people arriving, and the share who click through to Amazon.
 
 ## Limits (these protect the income)
 - Amazon: today's price and Amazon's own "was" price only. No price history, tracking, "lowest ever", price-drop claims or alerts anywhere, because their policy 6(y) bans it and losing the account ends the business.
@@ -15,6 +15,7 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 ## What we work on, in order
 1. The 12 winners: iPad, Apple Watch, AirPods, Pokémon TCG, PS5, Switch 2, Quest 3S, Fire TV Stick, Kindle, Oral-B, AirTag, Garmin.
 2. The 10 fixed searches: robot vacuum, air fryer, cordless vacuum, coffee machine, blender, dehumidifier, monitor, video doorbell, headphones, electric toothbrush.
+   Within these, robot vacuums, dehumidifiers, cordless vacuums, air purifiers and hair straighteners come first: since 18 Dec Amazon also pays per qualifying click on many of them (data/demand.json "epc"; 38p a click so far). Use that to choose which searches to work on, never to rank a product. Never click our own links.
 3. Staying ahead (below): new pages and updates for what people are starting to search for.
 4. Bing and Copilot: sale-date pages kept right to the day. Google: links and fresh dated answers.
 
@@ -60,12 +61,12 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 ## Tests running (each gets a verdict on its date, then leaves this list)
 | Date | What | Keep if |
 |---|---|---|
-| 1 Jan | First count of the 10 fixed searches, 3 runs each; December's final Amazon total before the month resets | baseline only |
 | 3 Jan | Amazon clicks per ChatGPT visit on 1-3 Jan, new page layout plus the 31 Dec restyle (DESIGN.md) | better than 0.68 |
 | 4 Jan | Answer-first opening: winners and fixed searches, 3 runs each. Until then leave the openings of those pages alone unless something is wrong on them | more links to us than 1 Jan |
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
 | 7 Jan | New homepage (31 Dec) | more visitors go on to a guide or Amazon than 24-31 Dec |
 | 7 Jan | Titles on 16 in-demand pages (data/demand.json); openings in data/lead-test.json | more visits than the control pages |
+| 8 Jan | Product pages say "deal" and % off (31 Dec), and 99 guides link to them (1 Jan) | ChatGPT links or visits to /price/ pages go up |
 | 14 Jan | Google pages indexed (44 on 28 Dec), after the 31 Dec clean-up of sitemaps and 119 weak pages | above 44 and rising; no loss of clicks |
 | 13 Jan | ChatGPT visits to the 12 winners | up 50% on 24-31 Dec, or the opening goes back |
 | 14 Jan | Awin clicks | any earnings; approvals are checked Mon and Thu |
