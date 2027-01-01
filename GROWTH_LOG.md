@@ -1,5 +1,11 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 16:10 to 17:25: owner says scale up, don't accept defeat
+- **Found:** each Amazon search returned 5 products and we kept 1, and never asked for sale items. Built the deal harvester (functions/api/amz.js ?deals=, tools/refresh_prices.mjs step 3, data/harvest.json). First full run: 719 calls, 4,329 sale items seen, 2,896 held.
+- Live tables on 438 guides (116 before), made from each guide's own address (autoCats).
+- First full run was lost because the gate read the brand HealthKeep as Keepa; fixed, and the robot now saves before it is judged.
+- Four posts with price history taken down (Instagram deleted, TikTok set to Only you).
+
 ## 1 Jan 2027, 15:00: owner wants something that keeps Claude on track
 - Independent audit every night at 22:17 (AUDIT.md), and a gate that stops the site publishing when a lock in data/locks.json breaks. First audit run the same afternoon; its first three orders done in one build.
 - Whole site at once: 1,892 product pages got our own name and "who it suits" note, 918 shared headings became 0, 121 openings that said "no price today" became 0, old-price wording 0 across guides, daily posts and product pages. Same Roborock was £549.99 on three pages and £319.99 on others: fixed.

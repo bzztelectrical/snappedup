@@ -28,7 +28,7 @@ const CATS = [
   ["hair dryer", "hair ?dryer|supersonic", "brush only|diffuser only|holder", 20, ["hair-dryer-deals-uk"]],
   ["Garmin watch", "garmin", "scale|edge|index|dash|hrm|inreach|tacx", 70, ["garmin-deals-uk", "boxing-day-garmin-deals-uk"]],
   ["dehumidifier", "dehumidifier", "moisture absorber|crystals|sachet", 35, ["dehumidifier-deals-uk"]],
-  ["electric heater", "heater|radiator", "heated|car |water heater|patio|underfloor|valve|hand warmer", 20, ["electric-heater-deals-uk"]],
+  ["electric heater", "heater|radiator", "heated|car |water heater|patio|underfloor|valve|hand warmer|soundbar|speaker", 20, ["electric-heater-deals-uk"]],
   ["electric blanket", "electric (blanket|under|over|heated)|heated (throw|blanket|underblanket|overblanket)", "airer|gilet|vest|jacket|scarf|pad", 20, ["electric-blanket-deals-uk"]],
   ["kettle", "\\bkettle\\b", "toaster set|toy|camping|bell|barbecue|bbq|weber", 15, ["kettle-deals-uk"]],
   ["Ninja", "ninja", "lego|costume|turtle|kidz|toy", 40, ["ninja-deals-uk", "boxing-day-ninja-deals-uk"]],
