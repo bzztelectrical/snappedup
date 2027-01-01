@@ -1270,6 +1270,7 @@ const IMG_OF = Object.fromEntries(Object.values(PX()).filter((v) => v && v.asin 
 const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 {
   let pr = {}; try { pr = PX(); } catch {}
+  const ONPAGE = new Set(posts.flatMap((p) => (p.deals || []).map((d) => (String(d.url || "").match(/\/dp\/([A-Z0-9]{10})/) || [])[1]))); // 1 Jan: a product we list always gets its own page, or ChatGPT is handed Amazon's address
   const byAsin = new Map();
   for (const [k, v] of Object.entries(pr)) {
     const asin = (k.match(/^asin=([A-Z0-9]{10})$/) || [])[1] || v.asin;
@@ -1278,7 +1279,7 @@ const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDa
     if (/^q=/.test(k)) { // search matches must actually be the product asked for
       const toks = k.slice(2).toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 2 && !/^(the|and|for|with|inch|pack|set|uk|new|men|women|kids|gift|gifts)$/.test(w));
       const tl = v.title.toLowerCase().replace(/[^a-z0-9 ]/g, " ");
-      if (toks.length && toks.filter((w) => tl.includes(w)).length / toks.length < 0.6) continue;
+      if (!ONPAGE.has(asin) && toks.length && toks.filter((w) => tl.includes(w)).length / toks.length < 0.6) continue;
     }
     const prev = byAsin.get(asin);
     if (!prev || (v.at || "") > (prev.at || "")) byAsin.set(asin, { ...v, asin, h: (prev && prev.h) || [] });

@@ -1,7 +1,7 @@
 # How to run Snapped Up (reference; PLAYBOOK.md decides what to do)
 
 ## Publish
-`git pull --rebase origin main` → edit → `python3 tools/og.py` (new pages) → `node build.mjs` → `node check.mjs` (exit code 0) → `python3 tools/answers.py` (missing openings, raw code) → `python3 tools/stale_claims.py` (ended cuts) → commit → pull --rebase → push → Cloudflare Pages check says success → look at the live page. Commit messages for notes only start with `[CF-Pages-Skip]`; Pages allows about 500 builds a month. Commit before browser work, which can stall.
+`git pull --rebase origin main` → edit → `python3 tools/og.py` (new pages) → `node build.mjs` → `node check.mjs` (exit code 0) → `python3 tools/answers.py` (missing openings, raw code) → `python3 tools/stale_claims.py` (ended cuts) → `python3 tools/own_links.py` (product links ChatGPT sees as Amazon's: under 40) → commit → pull --rebase → push → Cloudflare Pages check says success → look at the live page. Commit messages for notes only start with `[CF-Pages-Skip]`; Pages allows about 500 builds a month. Commit before browser work, which can stall.
 
 ## Pages
 - One JSON file per page in content/posts/guide-<slug>.json: type, date, updated, slug, tags, title, seoTitle (60 characters, search words first), description, intro (starts "**Short answer (checked {{checked}}):**"), body (3-5 `### Question?` FAQs, "See also:" links), deals (name, retailer, price, url, verdict, verdictLevel great/good/wait, note). Use /dp/ASIN links; the builder adds the tag.
