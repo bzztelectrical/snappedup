@@ -22,6 +22,12 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 ## To fix (delete when done)
 - Posts from 26, 27, 28 and 29 December show price history or "our price tracking" in the video itself. Instagram captions for 26 and 28 fixed on 1 Jan. Archiving (Instagram) and editing or making private (TikTok) only work in the phone apps; owner asked 1 Jan.
 
+## Kept on track (owner, 1 Jan 14:50)
+- **Audit:** an independent check runs at 22:17 every night and writes AUDIT.md. Every run opens AUDIT.md first and clears the orders due before starting anything of its own.
+- **Gate:** gate.mjs stops the site publishing if a rule in data/locks.json breaks. Fix the cause. Loosen a lock before its date only with the owner's yes, quoted in the file.
+- **Whole site first:** before fixing one page, ask whether the same fix can be made on every page from data we already hold. If it can, do that.
+- **No verdict on thin numbers:** a test runs to its date with at least 200 visits or 30 searches behind it, unless it is breaking something.
+
 ## Every avenue, every day
 Owner, 31 Dec 17:49: work on all of them at the same time; don't wait for one to fail. ChatGPT gets the most time, but each line below gets at least one real action a day, and the 21:31 report says what it was.
 | Avenue | Daily action | Run |
