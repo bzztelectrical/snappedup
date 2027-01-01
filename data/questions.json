@@ -13,7 +13,8 @@
      "links": 3,
      "who": "Apple, Macworld"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "Apple Watch deals uk",
@@ -27,7 +28,8 @@
      "links": 4,
      "who": "John Lewis, Apple"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "AirPods deals uk",
@@ -41,7 +43,8 @@
      "links": 9,
      "who": "us first; Argos, John Lewis, Currys, Amazon"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "AirPods Pro deals uk",
@@ -55,7 +58,8 @@
      "links": 2,
      "who": "John Lewis"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "Pokemon TCG deals uk",
@@ -69,7 +73,8 @@
      "links": 3,
      "who": "DexCompare x2"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "PS5 deals uk",
@@ -139,7 +144,8 @@
      "links": 4,
      "who": "checkeddeals x4"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "Oral-B deals uk",
@@ -167,7 +173,8 @@
      "links": 3,
      "who": "Idealo x2"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "Garmin deals uk",
@@ -181,7 +188,8 @@
      "links": 9,
      "who": "First Class Watches x4, Sigma Sports x3, F Hinds, Very"
     }
-   ]
+   ],
+   "compare": true
   },
   {
    "q": "robot vacuum deals uk",
@@ -1009,6 +1017,34 @@
    "page": "january-sales-2027-uk",
    "group": "wider",
    "runs": []
+  },
+  {
+   "q": "iPad Air deals uk",
+   "group": "winner",
+   "page": "ipad-air-deals-uk",
+   "runs": [],
+   "compare": true
+  },
+  {
+   "q": "AirPods 4 deals uk",
+   "group": "winner",
+   "page": "airpods-4-deals-uk",
+   "runs": [],
+   "compare": true
+  },
+  {
+   "q": "Apple Watch Series 11 deals uk",
+   "group": "winner",
+   "page": "apple-watch-series-11-deals-uk",
+   "runs": [],
+   "compare": true
+  },
+  {
+   "q": "Pokemon Elite Trainer Box deals uk",
+   "group": "winner",
+   "page": "pokemon-elite-trainer-box-deals-uk",
+   "runs": [],
+   "compare": true
   }
  ]
 }

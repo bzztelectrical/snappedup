@@ -1,5 +1,8 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 1 Jan 2027, 19:45: search research done (SEARCHES.md)
+- Owner asked for one agent on how we get all the searches. Report in SEARCHES.md. Done from it tonight: harvest put back to 907 calls (the robot's own limit was 900 anyway, so the 1,457 told to the owner would never have run), 12 comparison searches added, our linked address now recorded.
+
 ## 1 Jan 2027, 18:00: Amazon promo codes (owner's idea, for social posts)
 - Not in our UK Associates menus (Promotions & Bounties, Tools); /home/promohub/promocodes is page not found. The Creator University tile on the home page (bottom) goes to amazon.co.uk/b?node=59323385031, a shopping-site page, so not opened in the browser; owner asked to send a screenshot of it.
 - Amazon's US guides put the list at Promotions > Amazon Promo Codes; creatorcodes.com (third party, unconfirmed) says Amazon is retiring that page.

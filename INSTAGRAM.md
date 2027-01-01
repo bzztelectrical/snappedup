@@ -103,3 +103,4 @@ Owner added https://snappedupdeals.co.uk to the @snappedupdeals bio on 22 Dec. C
 ## Reel format from 1 Jan 2027
 Cartoon stories with Tag, not text slides. How to make them: tiktok/toon/README.md. Files stay in tiktok/carousel/<week>/reels/.
 - 1 Jan 2027 16:15: posts of 26, 27 and 28 Dec (and 29 Dec on Instagram) removed because they mention price history (owner's yes). Instagram: deleted. TikTok: set to Only you. On TikTok the owner menu is on the profile: open the video, three dots top right, Privacy settings.
+- 1 Jan 2027 19:25: cartoon 1, treadmill (01-fri-1930-homegym), shared. Late: 22 minutes lost to a stalled browser call.
