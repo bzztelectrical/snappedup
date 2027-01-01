@@ -65,6 +65,7 @@ One site-wide change at a time, three full days, then keep it or undo it on the 
 Done means: build and checks pass, answers.py is clean, the live page has been looked at, results logged.
 
 ## Reporting
+The 06:30 message opens with last night's audit: the mark out of 10, what it caught, and what was done about it, good or bad. His phone gets no alert from the audit itself.
 Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the trend chart, clicks against target. Mistakes said plainly. Say "one run" when it was one run.
 
 ## Tests running (each gets a verdict on its date, then leaves this list)
