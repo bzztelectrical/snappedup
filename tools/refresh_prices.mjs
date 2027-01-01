@@ -135,7 +135,7 @@ for (const k of qs) {
     if (!j || !j.ok) { if (calls < 4 || bad < 3) console.log("harvest:", x.id, (j && j.error) || "no answer"); if (++bad >= 6) { console.log("harvest stopped after 6 failures in a row"); break; } await wait(/paused|429/.test((j && j.error) || "") ? 65000 : 4000); continue; }
     bad = 0; log[x.id] = today(); if ((j.items || []).length < 10) empty.add(x.q);
     for (const it of j.items || []) {
-      if (!it.asin || !(it.price >= 8) || !(it.was > it.price) || !(it.off >= 10) || it.off > 80 || skip.test(it.title || "") || /amazon\s*(resale|warehouse)/i.test(it.seller || "")) continue;
+      if (!it.asin || !(it.price >= 8) || !(it.was > it.price) || !(it.off >= 10) || it.off > 70 || skip.test(it.title || "") || /amazon\s*(resale|warehouse)/i.test(it.seller || "")) continue;
       const k = "asin=" + it.asin, was = out[k]; seenN++;
       if (!was && have >= CAP) continue;
       record(k, it, it.asin, false); if (!was) { added++; have++; } if (!was || was.hv) out[k].hv = today();
