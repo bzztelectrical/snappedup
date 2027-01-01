@@ -112,7 +112,7 @@ const CATS = [
 const LONG = new Set(["robot vacuum", "air fryer", "cordless vacuum", "coffee machine", "blender", "dehumidifier", "monitor", "video doorbell", "headphone", "electric toothbrush"]);
 const BANDS = [["robot vacuum", 300, "robot-vacuums-under-300-uk"], ["air fryer", 100, "air-fryers-under-100-uk"], ["cordless vacuum", 200, "cordless-vacuums-under-200-uk"], ["coffee machine", 100, "coffee-machines-under-100-uk"], ["coffee machine", 200, "coffee-machines-under-200-uk"], ["blender", 100, "blenders-under-100-uk"], ["dehumidifier", 150, "dehumidifiers-under-150-uk"], ["monitor", 200, "monitors-under-200-uk"], ["video doorbell", 100, "video-doorbells-under-100-uk"], ["headphone", 50, "headphones-under-50-uk"], ["headphone", 100, "headphones-under-100-uk"], ["electric toothbrush", 100, "electric-toothbrushes-under-100-uk"]];
 for (const [l, max, slug] of BANDS) { const c = CATS.find((x) => x[0] === l); CATS.push([`${l === "headphone" ? "headphones" : l} under £${max}`, c[1], c[2], c[3], [slug], max]); }
-export const TODAY = CATS.map(([label, inc, exc, min, slugs, max]) => ({ label, max: max || 0, cap: max || LONG.has(label) ? 48 : 30, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router|skincare/.test(label) ? (/drill|router|skincare/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs }));
+export const TODAY = CATS.map(([label, inc, exc, min, slugs, max]) => ({ label, max: max || 0, cap: 48, inc: new RegExp(inc, "i"), exc: new RegExp(`renewed|refurb|${/Apple Watch|AirPods|cordless drill|Wi-Fi router|skincare/.test(label) ? (/drill|router|skincare/.test(label) ? "compatible with|holder|replacement" : "compatible with|charger|cable|protector") : `\\b(${acc})s?\\b`}${exc ? `|${exc}` : ""}`, "i"), min, slugs: new Set(slugs) }));
 
 const g = (n) => `£${n.toFixed(2).replace(/\.00$/, "").replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 export const cleanShort = (t) => String(t).normalize("NFKC").split(/\s[|–-]\s|, (?=[A-Z0-9])|,(?=[A-Z])|\s*[\[(:]|\. | with /)[0].replace(/[™®\u200b-\u200f\ufeff]/g, "").replace(/(Supersonic|Ball|Konical|Dok|Fluffycones|PencilVac)TM\b/g, "$1").replace(/\s+/g, " ").trim().slice(0, 62).replace(/\s+\S{0,3}$/, (m, i, s) => s.length >= 60 ? "" : m).replace(/[ ,-]+$/, "");
@@ -141,3 +141,17 @@ export function todayRows(cat, facts, day) {
   return out.sort((a, b) => score(b) - score(a) || a.p - b.p).filter((r) => { const k = key(r); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, cat.cap || 30);
 }
 export const money = g;
+
+// 1 Jan: 469 "-deals-uk" guides had no live table. Each gets one from its own address: every word must be in the product's title.
+const SYN = { headphones: "headphones?|earbuds?|headset", headphone: "headphones?|earbuds?", tv: "tv|television", tvs: "tv|television", laptop: "laptops?|notebook|chromebook|macbook", vacuum: "vacuums?|hoover|vac", smartwatch: "smart ?watch", watch: "watch", trainers: "trainers?|shoes?|sneakers?", perfume: "parfum|perfume|toilette", speaker: "speakers?|soundbar", echo: "echo", ps5: "ps5|playstation ?5", playstation: "playstation|ps5", switch: "switch", lego: "lego", coffee: "coffee|espresso" };
+const rx = (w) => SYN[w] || (w.length > 3 && /s$/.test(w) && !/ss$/.test(w) ? `${w.replace(/(ies|es|s)$/, "")}\\w*` : w.length > 3 ? `${w}s?` : w);
+export function autoCats(guides, pricesOf) {
+  const have = new Set(TODAY.flatMap((c) => [...c.slugs])), out = [];
+  for (const p of guides) {
+    const s = (p.slug.match(/^(?!boxing|january|amazon-(?!echo|fire)|christmas|black|prime|best)(.+)-deals-uk$/) || [])[1]; if (!s || have.has(p.slug) || p.archived) continue;
+    const w = s.split("-").filter((x) => !/^(and|the|for|with|in|of|cheap|uk)$/.test(x)); if (!w.length) continue;
+    const ps = pricesOf(p).sort((a, b) => a - b), min = Math.max(8, (ps[ps.length >> 1] || 20) * 0.3), names = (p.deals || []).map((d) => d.name).join(" "), isAcc = new RegExp(`\\b(${acc})s?\\b`, "i").test(s.replace(/-/g, " "));
+    out.push({ label: p.title.replace(/\{\{[^}]*\}\}/g, "").split(/[:,(]/)[0].replace(/\s+deals?\b.*$/i, "").trim().slice(0, 40), max: 0, cap: 30, auto: true, inc: { test: (t) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(w[0])})(?![a-z0-9])`, "i").test(t.slice(0, w.length === 1 ? 32 : 60)) && !/works with|compatible|for (?:apple|samsung|dyson|shark|ninja)/i.test(t.slice(0, 60)) && w.every((x) => new RegExp(`(?:^|[^a-z0-9])(?:${rx(x)})(?![a-z0-9])`, "i").test(t)) }, exc: new RegExp(`renewed|refurb${isAcc ? "" : `|\\b(${acc})s?\\b`}|gift card`, "i"), min, slugs: new Set([p.slug]) });
+  }
+  return out;
+}

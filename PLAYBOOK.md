@@ -21,7 +21,11 @@ In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says 
 
 ## To fix (delete when done)
 - Six near-identical iPad and Watch pages, smartwatch and tablet tables: spot-check with tools/audit_checks.py after each build.
-- Posts from 26, 27, 28 and 29 December show price history or "our price tracking" in the video itself. Instagram captions for 26 and 28 fixed on 1 Jan. Archiving (Instagram) and editing or making private (TikTok) only work in the phone apps; owner asked 1 Jan.
+
+## Scale (owner, 1 Jan: "upscale… moving at pace")
+- **Deal harvest:** the price robot asks Amazon for sale items on 574 searches a day (data/harvest.json, about 900 calls), keeps up to 6,000 at once, drops them three days after the sale ends. Made by `node tools/harvest_terms.mjs`; each item gets its own product page and joins the live table on matching guides.
+- **Every "-deals-uk" guide has a live table** once it has 4 matching products (autoCats in today-lists.mjs). A guide without one is a gap: add a harvest search for it.
+- Limits: Amazon's calls (about 8,640 a day, less if sales fall: products checked in the last 4 hours are skipped) and Cloudflare's 20,000 files (gate stops at 19,000).
 
 ## Kept on track (owner, 1 Jan 14:50)
 - **Audit:** an independent check runs at 22:17 every night and writes AUDIT.md. Every run opens AUDIT.md first and clears the orders due before starting anything of its own.
@@ -73,7 +77,7 @@ Short, for a phone. The fix first, then ChatGPT, Bing and other AIs, Google, the
 | Date | What | Keep if |
 |---|---|---|
 | 10 Jan | **The one test running:** own product pages as the link ChatGPT sees, rebuilt with real names and notes (1 Jan). 10 fixed searches, 3 runs each, 3 to 10 Jan. No other site-wide change until then | linked in at least 6 of 30 runs; 1 Jan was 1 of 13. Not judged on clicks per visit |
-| 11 Jan | The £1,000 date itself | the week averages 207 clicks a day; if not, tell the owner the honest date |
+| 11 Jan | Pace to £1,000 by 1 February (owner, 1 Jan 16:08: scale up, don't accept defeat). The date stands | 207 clicks a day that week. If short, name the next biggest thing to scale and start it that day; always give him the real number |
 | 6 Jan | Tip for iPhone visitors to open Amazon's app | more orders per click |
 | 7 Jan | New homepage (31 Dec) | more visitors go on to a guide or Amazon than 24-31 Dec |
 | 14 Jan | Google pages indexed (44 on 28 Dec), after the 31 Dec clean-up of sitemaps and 119 weak pages | above 44 and rising; no loss of clicks |

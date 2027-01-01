@@ -1017,7 +1017,7 @@ function compareBox(p) {
 
 // 29 Dec: "today's deals" line and table on the category guides (today-lists.mjs): what ChatGPT copied from a rival, built from Amazon's own figures and our history.
 {
-  const { TODAY, todayRows, money } = await import("./today-lists.mjs");
+  const { TODAY: TODAY0, autoCats, todayRows, money } = await import("./today-lists.mjs");
   const factBy = {}; for (const [k, v] of Object.entries(PX())) if (v && v.asin && v.p && !/resale|warehouse/i.test(v.sl || "")) { const o = factBy[v.asin]; if (!o || (k.startsWith("asin=") && (v.at || "") >= (o.at || "").slice(0, 10)) || (!o.k && (v.at || "") > (o.at || "")) || (v.at || "").slice(0, 10) > (o.at || "").slice(0, 10)) factBy[v.asin] = { ...v, k: k.startsWith("asin=") }; }
   const facts = Object.values(factBy); // 30 Dec: products found by search count too (they were missing from every list)
   const cnt = {}; for (const v of facts) if (v.p) cnt[(v.at || "").slice(0, 10)] = (cnt[(v.at || "").slice(0, 10)] || 0) + 1;
@@ -1033,12 +1033,13 @@ function compareBox(p) {
     const li = c.map((r, i) => { const u = esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`)), nm = r.name.length > 70 ? r.name.slice(0, 68).replace(/\s+\S*$/, "") + "…" : r.name;
       return `<li><a class="dg-img" href="${u}" rel="sponsored nofollow noopener" target="_blank" tabindex="-1"><img src="${esc(r.img.replace("_SL500_", "_SL200_"))}" alt="${esc(nm)}" width="84" height="84"${i > 3 ? ' loading="lazy"' : ""}></a><div class="dg-txt"><a class="dg-name" href="${u}" rel="sponsored nofollow noopener" target="_blank">${esc(nm)}</a><span class="dg-price"><strong>${money(r.p)}</strong>${r.was ? ` <s>${money(r.was)}</s> <b class="dg-off">${r.off}% off</b>` : ""}</span></div><a class="qp-btn btn" href="${u}" rel="sponsored nofollow noopener" target="_blank" aria-label="See deal: ${esc(nm)}">See deal</a></li>`; }).join("");
     return `<aside class="quick-picks deal-grid" aria-label="${esc(cap)} deals today"><p class="dg-head"><strong>Best ${esc(cap)} deals today</strong> Amazon UK prices, checked ${fmtDate(day)} (ad)</p><ol>${li}</ol><p class="qp-note">Was = Amazon's own list or previous price. Prices can change during the day. ${total > c.length ? `<a href="#todays-prices">Compare all ${total} ↓</a>` : ""}</p></aside>`; };
+  const TODAY = [...TODAY0, ...autoCats(posts.filter((p) => p.type === "guide"), (p) => (p.deals || []).filter((d) => d.price > 0 && !d.soldOut).map((d) => d.price))];
   if (day && day >= yest) for (const c of TODAY) {
     const rowsAll = todayRows(c, facts, day), rows = rowsAll; if (rows.length < 4) continue;
     const L = c.label, cap = /^[a-z][A-Z]/.test(L) ? L : L.charAt(0).toUpperCase() + L.slice(1), a = (r, t) => `<a href="${esc(affiliate(`https://www.amazon.co.uk/dp/${r.asin}`))}" rel="sponsored nofollow noopener" target="_blank">${t}</a>`;
     const off = (r) => r.off ? `, ${r.off}% off ${money(r.was)}` : "";
     const cuts = rows.filter((r) => r.off >= 5).length, best = Math.max(...rows.map((r) => r.off));
-    { const g0 = c.slugs.find((s) => posts.some((x) => x.type === "guide" && x.slug === s && !x.archived)); if (g0) globalThis.TODAY_LISTS.push({ cap, slug: g0, rows, day }); }
+    { const g0 = [...c.slugs].find((s) => posts.some((x) => x.type === "guide" && x.slug === s && !x.archived)); if (g0) globalThis.TODAY_LISTS.push({ cap, slug: g0, rows, day }); }
     for (const slug of c.slugs) {
       const p = posts.find((x) => x.type === "guide" && x.slug === slug && !x.archived); if (!p) continue;
       const rows = (() => { // 1 Jan audit: 20 tables left out the page's own first pick
