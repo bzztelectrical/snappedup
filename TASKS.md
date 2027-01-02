@@ -13,6 +13,20 @@ Objective: £1,000 a week by 1 February 2027. Two numbers decide it: Amazon clic
 | 4 | Ask ChatGPT to list the deals on 5 of those pages | 12:31 | 0 products that belong to another page | OPEN |
 | 5 | Wrong products still showing: sock on ugg-slippers-deals-uk, stand on aftershave-deals-uk, then the rest of AUDIT.md order 3 | 16:31 | 0 left on the pages the audit named | OPEN |
 
+## Avenues board
+Every way we could reach £1,000 a week, kept by the boss. Each needs a sum (visits x clicks per visit x pounds per click), the evidence, the cheapest quick test, and a verdict date. Add at least one new one a day; kill the ones that fail. Enough live avenues to add up to £1,000, or say how far short they are.
+
+| Avenue | Could be worth a week (sum and how sure) | Quickest test | Verdict by | State |
+|---|---|---|---|---|
+| More of our clicks end in an order (8% last week, 22% before Christmas) | to work out | 10 busiest kitchen, home and health pages fixed first | to set | starting 2 Jan |
+| Better-paying products in front of the same visitors (kitchen 37p, home 51p, health £1.19 a click against phones 16p; small numbers) | to work out | to set | to set | new |
+| Other shops through Awin, where they pay more than Amazon or Amazon has no stock | to work out | to set | Mon and Thu approvals | part started |
+| Bing and Copilot | to work out | to set | to set | stuck on few links |
+| Links and mentions from UK blogs | to work out | 20 personal emails | 31 Jan | not started |
+| Pinterest, Instagram and TikTok | to work out | the three cartoons | 10 Jan | running |
+| Amazon bounties and Creator Connections | to work out | to set | to set | small so far (£10.50 and £15.48 in 30 days) |
+| The morning email list | to work out | to set | to set | not looked at lately |
+
 ## Last 7 days
 | Day | Done | Clicks | £ per click | What it taught us |
 |---|---|---|---|---|

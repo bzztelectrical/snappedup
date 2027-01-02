@@ -2,7 +2,7 @@
 In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says what to do; HOWTO.md says how. Notes, logs and archive/ are history. When a rule changes, edit the rule here instead of adding another one.
 
 
-**The boss (owner, 2 Jan 2027).** TASKS.md holds the day's tasks. Every run opens it first, does the tasks with its name on before its usual work, and writes the proof beside them. The boss sets the list at 05:07 and chases it at 13:07; the auditor marks it at 22:17. Open audit orders reach the runs through TASKS.md, so there is one list. The boss can't loosen a lock or a limit in this file.
+**The boss (owner, 2 Jan 2027).** TASKS.md holds the day's tasks. Every run opens it first, does the tasks with its name on before its usual work, and writes the proof beside them. The boss sets the list at 05:07 and chases it at 13:07; the auditor marks it at 22:17. Open audit orders reach the runs through TASKS.md, so there is one list. The boss can't loosen a lock or a limit in this file. It also keeps the avenues board in TASKS.md and puts a hard question to the team each day: the 06:30 run answers the morning's and the 16:31 run the afternoon's, in TASKS.md, with evidence and a sum, not "will look into it".
 
 ## Goal
 £1,000 a week by 1 February 2027: about 650 Amazon clicks a day at December's 22p a click (final: £629.74, 2,861 clicks, 514 orders). Report the real number and the gap; never promise it. Two numbers matter: people arriving, and the share who click through to Amazon.
