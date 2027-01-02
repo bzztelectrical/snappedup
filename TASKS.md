@@ -27,6 +27,14 @@ Every way we could reach £1,000 a week, kept by the boss. Each needs a sum (vis
 | Amazon bounties and Creator Connections | to work out | to set | to set | small so far (£10.50 and £15.48 in 30 days) |
 | The morning email list | to work out | to set | to set | not looked at lately |
 
+## Rivals scoreboard
+Recorded ChatGPT runs to 1 Jan: 65. Runs that linked us: 10. Runs that linked CheckedDeals: 35. Argos: 17. The boss updates this from data/questions.json each morning and names the next searches to take.
+
+Searches CheckedDeals held the last time we asked and we didn't: Fire TV Stick deals uk, Kindle deals uk, robot vacuum deals uk, air fryer deals uk, cordless vacuum deals uk, coffee machine deals uk, monitor deals uk, video doorbell deals uk, headphones deals uk, electric toothbrush deals uk, ninja air fryer deals uk, running shoes deals uk, lego botanicals deals uk, air purifier deals uk, snow boots deals uk, action camera deals uk, electric heater deals uk, tv deals uk, ring doorbell deals uk, AirPods 5 deals uk, AirPods Max deals uk.
+
+| Search | Who holds it | Why their page wins (checked, not guessed) | What we changed | Result |
+|---|---|---|---|---|
+
 ## Last 7 days
 | Day | Done | Clicks | £ per click | What it taught us |
 |---|---|---|---|---|
