@@ -1635,3 +1635,21 @@ RANGES (openings untouched, both test groups respected): coffee machines 6 to 12
 WINNERS: AirTag 3 to 7 cards (the page said "you'll need a holder" and sold none): Belkin, Apple FineWoven, wallet and collar holders; battery FAQ with Apple's two support pages as sources (CR2032; bitter-coated cells may not work). Garmin 8 to 14 cards (Forerunner 70 and 570, Venu 3S, 265S, Instinct 3 Solar, Venu X1), battery table from Garmin's listings, 70/165/265, small wrists, longest battery; fixed an unlinked "See Fitbit vs Garmin". Oral-B table: removed an iO6 row that had shown an empty price cell.
 NOT CHANGED: PS5 page still says consoles come in short drops at other shops; that rests on the 26 Dec stock page and no console has an Amazon price in our data. TechRadar and GamesRadar now say stock is easy to find; the 06:30 run should recheck it. Old October/November daily posts still quote "last year's Black Friday price"; not winner pages, left for a site-wide pass.
 Checks: build, check.mjs (exit 0), audit_checks 6 PASS, stale_claims 0, own_links 35, look.py clean at 390px, no "moved between" left in dist. answers.py still flags the same 3 old Christmas pages. Script: tools/evening_0101_2013.py.
+
+## 2 Jan 12:31 check (finished 13:45)
+**BIGGEST FIND: ChatGPT answers from stored copies of our pages, some weeks old, even when asked to open the page (one ask each).** Date on the copy it used: electric blankets 8 November, toothbrushes 7 December, air fryers 29 December, robot vacuums 30 December, coffee machines today. So a fix made today may not reach it for weeks, except where it re-reads. Coffee, the one it re-read, is the one search of ours that placed this morning. That is one case, not proof. Next: which pages were re-read since 31 Dec and why (links in, visits, IndexNow, Bing's own recrawl?), and get the busy ones re-read. It also weakens the 3 to 10 January test: show each page's copy date beside its result.
+**Shopper check (pages picked by search size: Cloudflare only lists the top 15 paths, and no kitchen, home or health page is in it):**
+- air-fryer: led with £159.98 while the same size and settings in gunmetal was £125 further down. Cheaper one leads, marketplace seller stated.
+- electric-toothbrush: led with the £55 iO3. iO2 is £31.50 for one person; the Duo has two handles for £54.99. Both now in the opening; "2 handles" shown in the table.
+- electric-blanket: opening named a blanket that is out of stock. Now the £40 Silentnight double and £29.99 Dimplex.
+- robot-vacuum: £169.99 eufy C10 was missing from the opening though logged as added at 08:50. Added.
+- blood-pressure-monitor: "the cheapest" now says "of the five here". Taken out of the site's top strip.
+- mattress: listings without a size dropped, size now shown in names.
+- coffee, cordless, dehumidifier, scales, carpet cleaner, steam iron: first picks fine, no change.
+- Site-wide: 283 openings ended without a full stop; fixed.
+ChatGPT listed only our own products for all five pages: 0 from other pages.
+**Searches, one run each: 0 of 5.** best amazon deals today uk: CheckedDeals 9 of 10 links, one of them its page called "deals-today". best deals today uk: Independent 6, Good Housekeeping 3, CheckedDeals 1. january sales end: Independent only. carpet cleaner: CheckedDeals 5 of 9. steam iron: CheckedDeals 4 of 6.
+/prices/ is now titled "Best Amazon Deals Today UK (date)" with the picks first; same address.
+**Amazon rule (boss task 1) brought forward from 16:31:** see TASKS.md. Two Boxing Day pages also compared Amazon's prices over December; gone.
+**Links: 0 emails sent.** the5krunner and CoolCuration publish no email (forms only), and CoolCuration asks not to be sent AI-made products. TapSmart publishes one but asks people to write only if they fit its list, and we don't. Need a list of sites with published addresses first.
+Trends (deals, UK shopping, 24h): prezzo, john lewis laptop, argos tv. Nothing Amazon can win.
