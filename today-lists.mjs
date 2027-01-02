@@ -123,6 +123,9 @@ const named = (v) => {
   if (v.br && v.br.length < 18 && !t.slice(0, 40).toLowerCase().includes(v.br.toLowerCase().split(" ")[0]) && !/generic/i.test(v.br)) n = `${v.br} ${n}`;
   if (/ipad|macbook|galaxy|pixel|iphone|kindle|tablet/i.test(n)) { const g = (t.match(/\b((?:32|64|128|256|512)\s?GB|[12]\s?TB)\b(?! ?RAM| LPDDR| Unified)/i) || [])[1]; if (g && !n.includes(g)) n += ` ${g.replace(/\s/, "")}`; if (/ipad/i.test(n)) { const c = (t.match(/\b(A\d{2}(?: Pro)?|M\d)\b/) || [])[1]; if (c && !n.includes(c)) n += ` (${c})`; } }
   if (!/\d/.test(n)) { const code = (t.match(/^[^,]{4,50},\s*([A-Z]{1,3}\d{1,4}[A-Za-z+]{0,4})\s*,/) || [])[1]; if (code) n += ` ${code}`; } // 'eufy Robot Vacuum Cleaner, C10, ...'
+  const full = String(v.tl || v.title).normalize("NFKC"); // 2 Jan: a shopper must see what they get for the money
+  if (/toothbrush/i.test(n) && /\b2 handles\b/i.test(full) && !/2 handles|duo/i.test(n)) n += " (2 handles)";
+  if (/mattress/i.test(n) && !/topper|protector/i.test(n)) { const z = (full.match(/\b(small double|super king|small single|double|king|single)\b(?! layer| sided)/i) || [])[1]; if (z && !new RegExp(`\\b${z}\\b`, "i").test(n)) n += `, ${z.toLowerCase()}`; }
   return n;
 };
 // 1 Jan 2027: one page per Apple model, every size and colour, new and sold by Amazon where the seller is known, cheapest first.
@@ -155,6 +158,7 @@ export function todayRows(cat, facts, day) {
   const out = [];
   for (const v of facts) {
     if (!v.asin || !(v.p >= cat.min) || (cat.max && v.p > cat.max) || (v.at || "").slice(0, 10) !== day || (v.np && v.np > v.at)) continue;
+    if (/^mattress$/i.test(cat.label) && !/\b(double|king|single|4ft|5ft|3ft|6ft|\d{2,3}\s?[x×]\s?\d{3})\b/i.test(String(v.tl || v.title))) continue; // no size on Amazon's listing: £143.92 for what?
     const head = String(v.title).normalize("NFKC").slice(0, 110); if (!cat.inc.test(head) || cat.exc.test(head)) continue;
     if (cat.v) { const full = String(v.tl || v.title).normalize("NFKC"); if ((!v.tl && full.length > 78 && !/^amazon/i.test(v.sl || "")) || /renewed|refurb|pre-?owned|excellent condition/i.test(full) || (v.sl && !/^amazon/i.test(v.sl))) continue; }
     const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own);
