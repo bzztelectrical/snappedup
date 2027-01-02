@@ -2,6 +2,8 @@
 In force from 31 Dec 2026 (owner's yes, 13:31). This is the only file that says what to do; HOWTO.md says how. Notes, logs and archive/ are history. When a rule changes, edit the rule here instead of adding another one.
 
 
+**The researcher (owner, 2 Jan 2027: "we need to be winning the top searches too").** Runs at 03:37 and keeps TOPSEARCHES.md: the 50 biggest UK shopping searches we could earn from, who holds each, and what it takes to be first. The boss reads it at 05:07 and turns the best of it into tasks. Browser checks ask ChatGPT the searches it lists under "Ask today" before any others, and record them with `questions.py add`. Brand, model and broad searches all count: a big search we can't win yet stays on the list with what is missing.
+
 **The boss (owner, 2 Jan 2027).** TASKS.md holds the day's tasks. Every run opens it first, does the tasks with its name on before its usual work, and writes the proof beside them. The boss sets the list at 05:07 and chases it at 13:07; the auditor marks it at 22:17. Open audit orders reach the runs through TASKS.md, so there is one list. The boss can't loosen a lock or a limit in this file. It also keeps the avenues board in TASKS.md and puts a hard question to the team each day: the 06:30 run answers the morning's and the 16:31 run the afternoon's, in TASKS.md, with evidence and a sum, not "will look into it".
 
 ## Goal
