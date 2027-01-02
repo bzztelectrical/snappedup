@@ -314,6 +314,15 @@
      "us": 0,
      "links": 3,
      "who": "checkeddeals, AO, Very"
+    },
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 9,
+     "who": "checkeddeals x6,johnlewis,appliancesdirect",
+     "ours": "/guides/coffee-machine-black-friday-deals-2026/",
+     "pos": 4
     }
    ]
   },
@@ -356,6 +365,13 @@
      "us": 0,
      "links": 3,
      "who": "Product Inspector, Tesco, Appliances Direct"
+    },
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 4,
+     "who": "checkeddeals x3,which"
     }
    ]
   },
@@ -1185,6 +1201,34 @@
      "us": 0,
      "links": 2,
      "who": "costco,apple"
+    }
+   ]
+  },
+  {
+   "q": "eufy C10 deals uk",
+   "group": "wider",
+   "page": "robot-vacuum-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals x2"
+    }
+   ]
+  },
+  {
+   "q": "Dreame L50 Ultra AE deals uk",
+   "group": "wider",
+   "page": "robot-vacuum-deals-uk",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "checkeddeals"
     }
    ]
   }

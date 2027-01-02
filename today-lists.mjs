@@ -122,6 +122,7 @@ const named = (v) => {
   if (/apple watch|galaxy watch|garmin/i.test(n)) n = n.replace(/\s+(?:GPS )?Smart ?watch\b.*$/i, (m) => (/GPS/.test(m) ? " GPS" : "")); // 'Apple Watch Series 12 GPS 42mm', not the whole listing title
   if (v.br && v.br.length < 18 && !t.slice(0, 40).toLowerCase().includes(v.br.toLowerCase().split(" ")[0]) && !/generic/i.test(v.br)) n = `${v.br} ${n}`;
   if (/ipad|macbook|galaxy|pixel|iphone|kindle|tablet/i.test(n)) { const g = (t.match(/\b((?:32|64|128|256|512)\s?GB|[12]\s?TB)\b(?! ?RAM| LPDDR| Unified)/i) || [])[1]; if (g && !n.includes(g)) n += ` ${g.replace(/\s/, "")}`; if (/ipad/i.test(n)) { const c = (t.match(/\b(A\d{2}(?: Pro)?|M\d)\b/) || [])[1]; if (c && !n.includes(c)) n += ` (${c})`; } }
+  if (!/\d/.test(n)) { const code = (t.match(/^[^,]{4,50},\s*([A-Z]{1,3}\d{1,4}[A-Za-z+]{0,4})\s*,/) || [])[1]; if (code) n += ` ${code}`; } // 'eufy Robot Vacuum Cleaner, C10, ...'
   return n;
 };
 // 1 Jan 2027: one page per Apple model, every size and colour, new and sold by Amazon where the seller is known, cheapest first.
@@ -148,6 +149,8 @@ const MODELS = [
   ["AirPods Max", "^apple airpods max", 250, "airpods-max-deals-uk", "Colours are often priced differently, so choose the cheapest one you would be happy to wear."],
 ];
 for (const [label, inc, min, slug, tip] of MODELS) { for (const c of TODAY) c.slugs.delete(slug); TODAY.push({ label, v: true, tip, max: 0, cap: 30, inc: new RegExp(inc, "i"), exc: /compatible with|protector|charger|cable|keyboard|pencil|folio/i, min, slugs: new Set([slug]) }); }
+// Names people know. 2 Jan: known makes come before unknown sellers in every list; what we're paid plays no part.
+export const KNOWN_BRANDS = /\b(shark|dyson|ninja|philips|tineco|sage|samsung|bose|sony|braun|de.?longhi|bissell|kenwood|roborock|lg|beats|apple|ipad|airpods|macbook|eufy|anker|soundcore|dreame|tefal|tower|russell hobbs|morphy richards|breville|bosch|k[äa]rcher|henry|numatic|vax|hoover|miele|beko|hisense|tcl|panasonic|toshiba|jbl|sennheiser|logitech|razer|corsair|steelseries|hp|dell|lenovo|asus|acer|msi|microsoft|google|garmin|fitbit|amazfit|polar|oral-?b|ghd|remington|babyliss|dyson|wahl|gillette|lego|nutribullet|kitchenaid|smeg|le creuset|cosori|instant pot|ring|blink|tp-link|tapo|philips hue|amazon|echo|kindle|fire tv|meaco\w*|de longhi|dimplex|dreamland|silentnight|emma|simba|levoit|blueair|brabantia|joseph joseph|salter|renpho|withings|crucial|sandisk|western digital|wd|seagate|kingston|nintendo|xbox|playstation|nespresso|tassimo|krups|gtech|nilfisk|stanley|dewalt|makita|ryobi|black\+decker|theragun|withings|brooks|asics|adidas|nike|new balance|hoka|skechers|le creuset|epson|canon|brother|fujifilm|instax|gopro|dji|sonos|marshall|ultimate ears|tommee tippee|graco|joie|maxi-cosi|pro breeze|ecoair|swan|dreo|duux|challenge|comfee|vonhaus|delonghi|melitta|gaggia|jura|lavazza|lelit|magimix|vitamix|haden|dualit|beurer|omron|foreo|einhell|bush|sharp|polaroid|nikon|kodak|insta360|tomtom|nextbase|hive|arlo|reolink|ugreen|belkin|secretlab|hyperx|turtle beach|george foreman|weber|ooni|slumberdown|tempur|ikea|vileda|minky|addis|beldray|honeywell|stihl|flymo|gardena|hozelock|worx|sanctuary|est[eé]e lauder|clinique|olaplex|cerave|boss|dior|chanel|versace|calvin klein|paco rabanne|jean paul gaultier|armani|yves saint laurent|mattel|barbie|hot wheels|playmobil|vtech|fisher-price|hasbro|nerf|pok[eé]mon|bluey|tonies|toniebox|yoto|schleich|puma|under armour|reebok|ugg|crocs|salomon|north face|berghaus|regatta|levi)\b/i;
 export function todayRows(cat, facts, day) {
   const out = [];
   for (const v of facts) {
@@ -161,7 +164,7 @@ export function todayRows(cat, facts, day) {
   // a price far above the rest is a marketplace mistake (31 Dec: an air fryer at £8,358)
   const ps = out.map((r) => r.p).sort((a, b) => a - b), mid = ps[ps.length >> 1] || 0; for (let i = out.length - 1; i >= 0; i--) if (out.length > 7 && out[i].p > mid * 12) out.splice(i, 1);
   // popular products with a real cut first, then other cuts, then the rest; the same product in another colour is listed once
-  const score = (r) => (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
+  const score = (r) => (KNOWN_BRANDS.test(r.name) ? 1200 : 0) + (r.off >= 8 ? 1000 : r.low ? 700 : 0) + (r.rk <= 100 ? 200 - r.rk : 0) + Math.min(r.off, 50) * 3 + (r.low ? 60 : 0);
   const seen = new Set(), key = (r) => r.name.toLowerCase().replace(/\b(black|white|blue|pink|green|grey|gray|silver|gold|starlight|midnight|purple|red|navy|charcoal|teal|copper|nickel|aluminium|graphite|matte|cream|beige|rose|stone|sand|in)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   if (cat.v) { const by = new Map(); for (const r of out.sort((a, b) => a.p - b.p)) if (!by.has(r.name)) by.set(r.name, r); return [...by.values()].slice(0, cat.cap || 30); }
   const low = {}; for (const r of out) { const k = key(r); if (!low[k] || r.p < low[k].p) low[k] = r; } // 1 Jan: show the cheapest colour, not whichever came first (iPad Pro read £1,299 with a silver one at £1,163)

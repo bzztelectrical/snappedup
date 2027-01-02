@@ -1,7 +1,7 @@
 {
   "type": "guide",
   "date": "2026-11-17",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "slug": "apple-watch-deals-uk",
   "title": "Apple Watch deals UK: which model to buy and today's prices",
   "seoTitle": "Apple Watch Deals UK Today: SE 3 {{p:B0HJ9VKGVW}}, Series 12 {{p:B0HJBD17FW}} (Checked {{checked}})",
@@ -10,7 +10,7 @@
     "apple",
     "smartwatches"
   ],
-  "intro": "**Short answer (checked {{checked}}): for most people the best Apple Watch deal is the SE 3 (40mm) at {{p:B0HJ9VKGVW}} on Amazon UK. It tracks workouts, sleep and heart rate, and it's the cheapest new one. Pay {{p:B0HJBD17FW}} for the Series 12 if you want the ECG app.**\n\n{{below:B0FQFNPWC8:340|The older Series 11 is {{p:B0FQFNPWC8}}, which saves money on the Series 12.|Skip the older Series 11 unless it's well below the Series 12 price.}} The 40mm and 42mm sizes suit smaller wrists. An Apple Watch only works with an iPhone.",
+  "intro": "**Short answer (checked {{checked}}): for most people the best Apple Watch deal is the SE 3 (40mm) at {{p:B0HJ9VKGVW}} on Amazon UK. It tracks workouts, sleep and heart rate, and it's the cheapest new one. If you want the ECG app, the Series 12 (42mm) is {{below:B0HJ9QJCVR:368|{{p:B0HJ9QJCVR}} in Dark Bronze, less than the other colours|{{p:B0HJBD17FW}}}}.**\n\n{{below:B0FQFNPWC8:340|The older Series 11 is {{p:B0FQFNPWC8}}, which saves money on the Series 12.|Skip the older Series 11 unless it's well below the Series 12 price.}} The 40mm and 42mm sizes suit smaller wrists. An Apple Watch only works with an iPhone.",
   "deals": [
     {
       "name": "Apple Watch SE 3 (GPS, 40mm)",
@@ -29,6 +29,15 @@
       "verdict": "Last year's model",
       "verdictLevel": "good",
       "note": "Sleep score and hypertension notifications, ECG and an always-on screen. Buy it over the Series 12 only if it costs clearly less today. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Apple Watch Series 12 (GPS, 42mm), Dark Bronze",
+      "retailer": "Amazon",
+      "price": 345,
+      "url": "https://www.amazon.co.uk/dp/B0HJ9QJCVR",
+      "verdict": "Newest, for less",
+      "verdictLevel": "good",
+      "note": "The same watch as the black one, in Dark Bronze with an olive band."
     },
     {
       "name": "Apple Watch Series 12 (GPS, 42mm)",

@@ -1,5 +1,11 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 2 Jan 2027, 08:31: five pages lead with the right pick (boss task 3); known makes first everywhere
+- eufy C10 named at £169.99; coffee leads with the Magnifica Evo; nutribullet 600 kit at £49.99; Series 12 from £345; dehumidifier grid is Meaco, Pro Breeze, EcoAir, Swan, Duux.
+- Every list on about 430 guides puts makes people know before unknown sellers (KNOWN_BRANDS, today-lists.mjs). Live before the 3 Jan test starts.
+- ChatGPT before the change: eufy C10 0 of 2 and Dreame L50 0 of 1 (CheckedDeals, same products and prices as ours), dehumidifier 0 of 4 (CheckedDeals 3: it does hold this one), coffee 1 of 9 (our Black Friday page, 4th). Same product, same price, still them: points to being found, not to what the page says.
+- apple-watch-deals-uk left out of the 7 January opening test (its opening was wrong).
+
 ## 2 Jan 2027, 07:20: old Amazon prices out; the most-read lists rebuilt (boss tasks 1 and 2)
 - **Task 1:** 49 ended daily posts and spotlights hold no prices now, only links to live guides. Press-sourced and dated prices, "last week", "this morning" and lows of any kind are cut from notes and text at build time (OLD_PX). "Top picks" boxes leave out anything without a price today, and disappear if fewer than two are left. The gate has a new lock, oldPrice 0. Left in on purpose: Apple's own June price rise on the iPad page, other shops' October mattress prices.
 - **Task 2:** "best deals" on the home page, /prices/ and the January sales page: a known brand, sold by Amazon or the maker where we know the seller, 15 to 60% off, one per kind, in order of demand. Yinet, MICCOO, Mutsault and the £1,699 laptop are gone. Home page test (verdict 7 Jan): the products changed on 2 Jan, the layout didn't.
