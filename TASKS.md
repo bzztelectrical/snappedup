@@ -64,11 +64,13 @@ A good answer has: (1) at least 10 pages side by side; (2) the pages read 20 or 
 Why I ask: a July 2026 study of 1,249 ChatGPT answers found that the free, instant version almost never opens a page. It works from a stored title and about the first 200 characters from the main heading on. One study, by a firm that sells this kind of advice, and ChatGPT has changed since, so test it on our own figures. If it holds, "13 in 100 reads became a visit" compares two different groups of people, and our top avenue (£110 to £270) has no sum behind it.
 Get 26 December first, in case Cloudflare drops it tonight. A good answer has: (1) for 26 December and 1 January, the 20 pages ChatGPT visitors landed on, with ChatGPT's reads of each; (2) the share of visits that landed on pages it read 0 or 1 times; (3) a verdict: keep or drop "visits per read", and what we watch instead; (4) visits for all pages mainly over £150 against all pages under, both days; (5) five of our openings rewritten so the heading plus the next 150 characters name the pick, its price and who it's for. Say what Cloudflare can't show.
 
+**Answered 16:31 run, 17:20 (GROWTH_LOG.md):** yes. Meta Quest 3S price page: 21 UK arrivals on 8 reads on 26 December; January sales: 32 on 21 on 1 January. Drop visits per read; watch UK arrivals per page and links won per search. 156 of the 178 arrivals on 26 December's top 15 pages were on things over about £150. Parts not done: reads for all 20 pages, and pages under the top 15 can't be seen. Also there: ChatGPT's old copies refresh within hours of being read.
+
 ### Searches to ask today
 Record our place and which address was linked (`questions.py add`); add the new ones to data/questions.json first.
 - 08:31: done, 6 runs: linked in 1, CheckedDeals in all 6.
 - 12:31: done, recorded 13:30, 0 of 5 (see GROWTH_LOG.md). Before that: none recorded by 13:20. If they're still missing, 16:31 asks **best amazon deals today uk; best deals today uk; january sales end dates** first.
-- 16:31, new avenue: **ninja af300uk price amazon uk; dyson v8 cyclone amazon price uk; best air fryer on amazon uk.** Then hair straightener, electric shaver, bathroom scales.
+- 16:31: done, 0 of 6 (GROWTH_LOG.md). New avenue: **ninja af300uk price amazon uk; dyson v8 cyclone amazon price uk; best air fryer on amazon uk.** Then hair straightener, electric shaver, bathroom scales.
 - Moved to 3 January: carpet cleaner, steam iron, hair dryer, air fryer.
 - 21:31: amazon prime student uk free trial; kindle unlimited free trial uk; audible free trial uk; prime video free trial uk.
 

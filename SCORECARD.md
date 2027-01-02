@@ -164,3 +164,5 @@ NOT DONE: Samsung S26 overlap (three pages), kitchen knives, Awin offer and Awin
 MORNING 2 Jan 06:30 (finished 07:15). 1 Jan full day: ChatGPT visits 58 (31 Dec 64); UK page views 338 (281 on 31 Dec); Amazon clicks 68 (64), items ordered 6 (8.8% of clicks, £369 of goods), fees £0.56 (two small items shipped). 1p a click so far; 7 days 772 clicks, £87.14, 11p. Creator Connections yesterday £0. ChatGPT: robot vacuum 0 of 2, cordless vacuum 0 of 6, CheckedDeals both. No press replies. Google Trends (deals, UK shopping, 24h): iPhone Air, wifi deals, best iPhone deals all Breakout. Google indexing requests not made: moved to 16:31.
 
 CHECK 2 Jan 12:31. ChatGPT visits 39 by 12:30 (1 Jan 6, New Year's morning); 47 by 13:30. All views to 13:30: 630, of them China 318 (likely bots), UK 192, USA 79. ChatGPT searches 0 of 5. Amazon clicks for today not in yet.
+
+CHECK 2 Jan 16:31. ChatGPT visits 73 by 16:30 (1 Jan 19 by then, 58 all day). UK arrivals 112 (1 Jan 134 all day). ChatGPT searches 0 of 6. Amazon clicks for today not in; 1 Jan 68.

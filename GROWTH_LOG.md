@@ -1653,3 +1653,33 @@ ChatGPT listed only our own products for all five pages: 0 from other pages.
 **Amazon rule (boss task 1) brought forward from 16:31:** see TASKS.md. Two Boxing Day pages also compared Amazon's prices over December; gone.
 **Links: 0 emails sent.** the5krunner and CoolCuration publish no email (forms only), and CoolCuration asks not to be sent AI-made products. TapSmart publishes one but asks people to write only if they fit its list, and we don't. Need a list of sites with published addresses first.
 Trends (deals, UK shopping, 24h): prezzo, john lewis laptop, argos tv. Nothing Amazon can win.
+
+## 2 Jan 16:31 check (finished 17:20)
+**CORRECTION to 12:31: ChatGPT's old copies of our pages refresh within hours of being read.** The 12:31 note said a fix might take weeks to reach it. At 13:35 its copies were dated 8 Nov (electric blanket), 7 Dec (toothbrush), 29 Dec (air fryer), 30 Dec (robot vacuum). By 16:50 all four were dated today, with today's new first picks. So the first person to ask after a quiet spell can get the old page, and the next gets the new one. Five busy pages (iPad, OLED, Pokemon TCG, Apple Watch, January sales) were dated 1 or 2 January. Limit: we had opened all four ourselves, so we don't know if it was our asking or other people's.
+- OpenAI's own crawler (OAI-SearchBot) had fetched the blanket page 7 times since 27 Dec while the copy still said 8 Nov. Being crawled does not refresh the copy it answers from; being read seems to.
+- Fits the rival: CheckedDeals' links for "ninja af300uk price" and "dyson v8 cyclone price" have today's date (0102) in the address. A new address has no old copy. We tried stamped addresses in December without a lasting win, so not repeating it.
+
+**ANSWER to the boss's 16:31 question: yes, many visitors come without a live read of the page. Drop "visits per read".**
+Landing pages from Cloudflare > Web analytics > Visits (UK), which counts arrivals, not clicks round the site. Reads are ChatGPT-User for the same day and page.
+
+| Page, day | UK arrivals | ChatGPT reads |
+|---|---|---|
+| Meta Quest 3S price page, 26 Dec | 21 | 8 |
+| January sales, 1 Jan | 32 | 21 |
+| OLED TV, 26 Dec | 13 | 13 |
+| Brand page Apple, 26 Dec | 10 | 24 |
+
+- At least 13 of 21 and 11 of 32 arrivals can't have had a read of their own. A read can serve more than one person through the stored copy.
+- Watch instead: UK arrivals per page per day, and links won per search asked.
+- **26 Dec, 464 UK arrivals, top 15 pages (178 arrivals):** Quest price 21, Boxing Day Apple 19, Boxing Day iPad 16, Apple Watch 15, Amazon Boxing Day 15, OLED 13, Series 11 12, brand Apple 10, PS Portal 9, Quest 3S guide 9, Boxing Day Watch 8, laptops 8, 65in TV 8, Boxing Day Quest 8, Boxing Day sales 7. 156 of the 178 are on pages mainly over 150 pounds.
+- **1 Jan, 134 arrivals:** January sales 32, iPad 6, home 5, Ecovacs price page 4, 55in TV 3, brand Sage 3, then 2s. 2 Jan to 16:30, 112: January sales 10, Pokemon TCG 9, then 3s and 2s.
+- Against the 06:30 explanation: the top page on 26 Dec was one product's price page, so people do open us for a single price when the product is dear and wanted.
+- Can't see: pages below the top 15 (286 of 464 arrivals on 26 Dec), or what was asked. Not done: reads for all 20 pages.
+- Tool: the AI crawler page takes `&path=/guides/x/` and `&crawler=ChatGPT-User` in the address with `from=2026-12-26T00:00:00&to=...` (no Z). No more picking by hand. 26 Dec drops out within a day.
+
+**Five openings rewritten** (pick, price, who it's for): OLED TV, 55-inch TV, 65-inch TV, treadmill (was a list of unknown makes), PlayStation Portal. Live page check found two more earlier-price sections on the coffee and Le Creuset Black Friday pages and a "flat for three months" line on treadmills: removed, and added to the gate.
+
+**Searches, one run each: 0 of 6, plus electric blanket (extra): linked, 7th of 7.** ninja af300uk price: CheckedDeals only. dyson v8 cyclone price: CheckedDeals only. best air fryer on amazon uk: Amazon 4, BBC Good Food, Good Housekeeping. hair straightener: CheckedDeals 2 of 2. electric shaver: CheckedDeals 5 of 5. bathroom scales: CheckedDeals 2, Argos.
+**Google:** 44 pages indexed, 2,136 not; 28 clicks since mid October. /prices/ and electric-toothbrush were unknown to Google; air fryer and electric blanket crawled early December and left out. All four requested. Robot vacuum was asked for on 1 January. Past requests got pages crawled, not indexed.
+**Links: 0 sent.** Alastair Running publishes an address, but for paid work, and we don't pay. Directory sites hide the addresses. Two checks today, no fit: suggest the boss cuts this avenue or aims it at facts sites already get wrong.
+Trends, 7 days: kindle 99p deals, kindle monthly deals (up 300 to 350 per cent). 24 hours: nothing for Amazon.
