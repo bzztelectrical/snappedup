@@ -50,5 +50,23 @@
   "tablet-deals-uk",
   "tv-deals-uk",
   "vacuum-cleaner-deals-uk"
- ]
+ ],
+ "excluded": {
+  "why": "1 Jan: their false 'cheapest' openings were corrected mid-test, so leave them out of the 7 January verdict",
+  "pages": [
+   "aftershave-deals-uk",
+   "amazon-echo-deals-uk",
+   "microwave-deals-uk",
+   "ninja-deals-uk",
+   "samsung-galaxy-a-deals-uk",
+   "bean-to-cup-coffee-machine-deals-uk",
+   "coffee-machine-deals-uk",
+   "dyson-deals-uk",
+   "hair-dryer-deals-uk",
+   "kettle-deals-uk",
+   "office-chair-deals-uk",
+   "soundbar-deals-uk",
+   "stand-mixer-deals-uk"
+  ]
+ }
 }

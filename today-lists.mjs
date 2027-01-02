@@ -156,7 +156,7 @@ export function todayRows(cat, facts, day) {
     if (cat.v) { const full = String(v.tl || v.title).normalize("NFKC"); if ((!v.tl && full.length > 78 && !/^amazon/i.test(v.sl || "")) || /renewed|refurb|pre-?owned|excellent condition/i.test(full) || (v.sl && !/^amazon/i.test(v.sl))) continue; }
     const own = (v.h || []).filter((x) => x[2] === v.asin).map((x) => x[1]), lo = Math.min(v.p, ...own), hi = Math.max(v.p, ...own);
     const off = v.was > v.p * 1.02 && v.was < v.p * 3 ? Math.round((1 - v.p / v.was) * 100) : 0;
-    out.push({ asin: v.asin, name: cat.v ? variant(v) : named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, img: v.img || "", lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
+    out.push({ asin: v.asin, sl: v.sl || "", name: cat.v ? variant(v) : named(v), p: v.p, was: off ? v.was : 0, off, rk: v.rk || 101, img: v.img || "", lo, hi, low: own.length >= 4 && v.p <= lo * 1.005 && hi > lo * 1.05 });
   }
   // a price far above the rest is a marketplace mistake (31 Dec: an air fryer at £8,358)
   const ps = out.map((r) => r.p).sort((a, b) => a - b), mid = ps[ps.length >> 1] || 0; for (let i = out.length - 1; i >= 0; i--) if (out.length > 7 && out[i].p > mid * 12) out.splice(i, 1);

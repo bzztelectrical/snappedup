@@ -1,5 +1,11 @@
 # Growth log (critical weekly review; user 22 Nov: "be super critical every week")
 
+## 2 Jan 2027, 07:20: old Amazon prices out; the most-read lists rebuilt (boss tasks 1 and 2)
+- **Task 1:** 49 ended daily posts and spotlights hold no prices now, only links to live guides. Press-sourced and dated prices, "last week", "this morning" and lows of any kind are cut from notes and text at build time (OLD_PX). "Top picks" boxes leave out anything without a price today, and disappear if fewer than two are left. The gate has a new lock, oldPrice 0. Left in on purpose: Apple's own June price rise on the iPad page, other shops' October mattress prices.
+- **Task 2:** "best deals" on the home page, /prices/ and the January sales page: a known brand, sold by Amazon or the maker where we know the seller, 15 to 60% off, one per kind, in order of demand. Yinet, MICCOO, Mutsault and the £1,699 laptop are gone. Home page test (verdict 7 Jan): the products changed on 2 Jan, the layout didn't.
+- **Lead test (verdict 7 Jan):** 13 of its 46 pages had false openings corrected on 1 Jan, so they're excluded (data/lead-test.json).
+- Price run took 55 minutes this morning (05:45 to 06:41): 12,000 products and 900 deal searches. Start it earlier or split it.
+
 ## 2 Jan 2027, 00:10: why the money fell, and false openings out
 - **Amazon fees report, 2 to 31 Dec:** before Christmas (2 to 24 Dec) 1,978 clicks, 428 items, 21.6% bought, £526.06, 27p a click. 25 to 31 Dec: 804 clicks, 67 items, 8.3% bought, £69.90, 9p a click. Fees count on dispatch, so a little of the last week may still land; the buying rate doesn't depend on that.
 - **Pay per click by type, 30 days (small numbers, and a category's sales can come from clicks on something else):** Health and Personal Care £1.19 (65 clicks), Home 51p (52), Kitchen 37p (153), Video Games 28p, Computers 20p, Phones and trackers 16p (221), Electronics 15p (268), Toys 10p (192).

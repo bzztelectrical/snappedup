@@ -40,5 +40,9 @@
  "files": {
   "max": 19000,
   "why": "Cloudflare Pages refuses more than 20,000 files on the free plan."
+ },
+ "oldPrice": {
+  "max": 0,
+  "why": "2 Jan, audit order 1: Amazon Associates policy 6(y). Old prices were live on guides, boxes and ended posts."
  }
 }
