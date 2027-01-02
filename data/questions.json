@@ -230,6 +230,13 @@
      "us": 0,
      "links": 6,
      "who": "checkeddeals 6"
+    },
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals x2 (robot-vacuums-under-400)"
     }
    ]
   },
@@ -279,6 +286,13 @@
      "us": 0,
      "links": 2,
      "who": "checkeddeals 2"
+    },
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 6,
+     "who": "checkeddeals x4 (one is cordless-vacuums-under-250),johnlewis,sharkninja"
     }
    ]
   },
