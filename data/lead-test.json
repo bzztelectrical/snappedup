@@ -52,7 +52,7 @@
   "vacuum-cleaner-deals-uk"
  ],
  "excluded": {
-  "why": "1 Jan: their false 'cheapest' openings were corrected mid-test, so leave them out of the 7 January verdict",
+  "why": "1 Jan: their false 'cheapest' openings were corrected mid-test, so leave them out of the 7 January verdict. 2 Jan 12:43: air fryer, robot vacuum, toothbrush and electric blanket openings changed too",
   "pages": [
    "aftershave-deals-uk",
    "amazon-echo-deals-uk",
@@ -67,7 +67,11 @@
    "office-chair-deals-uk",
    "soundbar-deals-uk",
    "stand-mixer-deals-uk",
-   "apple-watch-deals-uk"
+   "apple-watch-deals-uk",
+   "air-fryer-deals-uk",
+   "robot-vacuum-deals-uk",
+   "electric-toothbrush-deals-uk",
+   "electric-blanket-deals-uk"
   ]
  }
 }

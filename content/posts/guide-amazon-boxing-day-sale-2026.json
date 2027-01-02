@@ -1,189 +1,189 @@
 {
- "type": "guide",
- "date": "2026-11-28",
- "updated": "2026-12-26",
- "slug": "amazon-boxing-day-sale-2026",
- "title": "Amazon Boxing Day sale 2026: the real deals today",
- "seoTitle": "Amazon Sale UK: Real Price Cuts Today, Boxing Day to New Year (Checked {{checked}})",
- "description": "Amazon Boxing Day deals that are really cheaper: today's UK prices below the lowest we saw in December, checked every morning, and what to skip.",
- "tags": [
-  "boxing-day",
-  "sales",
-  "amazon"
- ],
- "intro": "**Short answer (checked {{checked}}): some Boxing Day prices on Amazon UK are real cuts, but most aren't. The best ones now: {{below:B0GX6VQ15Y:9999|the Dyson V8 Cyclone at {{p:B0GX6VQ15Y}} (£259 on Boxing Day), the Tineco|the Tineco}} S7 Master floor cleaner at {{p:B0G2KT2579}} (£599 on Boxing Day) and the Roomba Max 775 at {{p:B0HF5FJ2S6}} (£799 on Boxing Day). Also good: the DREAME L50 Ultra AE robot vacuum at {{p:B0GT1X2B1P}}, the Samsung 50-inch QN80H TV at {{p:B0GYZPLTHG}} and the Remington ONE hair dryer at {{p:B0CM6D3BCZ}}. When we added them, each was below its lowest price at our checks from 1 to 24 December.**\n\nOn the morning of 26 December we compared 1,753 Amazon products with their own December prices. Only 2% were clearly cheaper, and 41% cost more than their December low. See every one in our [Boxing Day price check](/boxing-day-price-check-2026/).",
- "deals": [
-  {
-   "name": "Tineco Floor One S7 Master wet and dry vacuum",
-   "retailer": "Amazon",
-   "price": 399,
-   "url": "https://www.amazon.co.uk/dp/B0G2KT2579",
-   "verdict": "Price cut today",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £599. It was £599 on Boxing Day, and £439 at its lowest in December before now. Amazon price refreshed every morning."
-  },
-  {
-   "name": "iRobot Roomba Max 775 Combo robot vacuum",
-   "retailer": "Amazon",
-   "price": 478.98,
-   "url": "https://www.amazon.co.uk/dp/B0HF5FJ2S6",
-   "verdict": "Price cut today",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £799. It was £799 at our checks from 23 to 26 December. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Google Pixel 10 Pro, 128GB (Obsidian)",
-   "retailer": "Amazon",
-   "price": 492.33,
-   "url": "https://www.amazon.co.uk/dp/B0FHL2XPXS",
-   "verdict": "Price cut",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £649.99. It was £649.99 at our checks from 22 to 25 December. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Bissell ProHeat 2X Revolution Pet Pro carpet cleaner",
-   "retailer": "Amazon",
-   "price": 189.6,
-   "url": "https://www.amazon.co.uk/dp/B07C78HWM5",
-   "verdict": "Price cut today",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £270. It was £270 on Boxing Day, and £211.47 at its lowest in December before now. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Dyson V8 Cyclone cordless vacuum",
-   "retailer": "Amazon",
-   "price": 207,
-   "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
-   "verdict": "Price cut",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £279.15. It was £259 on Boxing Day and £287.40 in mid-December. Up to 60 minutes a charge. Amazon price refreshed every morning."
-  },
-  {
-   "name": "nutribullet Ultra 1200W blender",
-   "retailer": "Amazon",
-   "price": 99,
-   "url": "https://www.amazon.co.uk/dp/B0CSDWRT8N",
-   "verdict": "Price cut today",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £129.99. It was £129 at our checks from 17 to 25 December. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Mobvoi under-desk walking pad",
-   "retailer": "Amazon",
-   "price": 113.39,
-   "url": "https://www.amazon.co.uk/dp/B0DRHVSHQY",
-   "verdict": "Cheaper again today",
-   "verdictLevel": "great",
-   "note": "The lowest price at our December checks; it was as high as £139.99. It was £139.99 on 24 December. Amazon price refreshed every morning."
-  },
-  {
-   "name": "DREAME L50 Ultra AE robot vacuum and mop",
-   "retailer": "Amazon",
-   "price": 399,
-   "url": "https://www.amazon.co.uk/dp/B0GT1X2B1P",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £549. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Samsung 50-inch QN80H Neo QLED TV",
-   "retailer": "Amazon",
-   "price": 639,
-   "url": "https://www.amazon.co.uk/dp/B0GYZPLTHG",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £649. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Sage Barista Touch Impress coffee machine",
-   "retailer": "Amazon",
-   "price": 784.99,
-   "url": "https://www.amazon.co.uk/dp/B0DZ2YSZ7M",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £991.67. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Remington ONE Dry and Style hair dryer",
-   "retailer": "Amazon",
-   "price": 49.99,
-   "url": "https://www.amazon.co.uk/dp/B0CM6D3BCZ",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £66. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Samsung Galaxy Buds4 Pro",
-   "retailer": "Amazon",
-   "price": 136,
-   "url": "https://www.amazon.co.uk/dp/B0G58R6868",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £139. Amazon price refreshed every morning."
-  },
-  {
-   "name": "dreame H14 wet and dry vacuum",
-   "retailer": "Amazon",
-   "price": 455.18,
-   "url": "https://www.amazon.co.uk/dp/B0D3RM9PGF",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £541.89. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Nextbase 322GW front and rear dash cam",
-   "retailer": "Amazon",
-   "price": 160.65,
-   "url": "https://www.amazon.co.uk/dp/B07ZJHK5BM",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £189. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Optimum Nutrition Gold Standard whey, 900g",
-   "retailer": "Amazon",
-   "price": 39.99,
-   "url": "https://www.amazon.co.uk/dp/B000GISTZ4",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £45.12. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Xbox Wireless Headset",
-   "retailer": "Amazon",
-   "price": 94.99,
-   "url": "https://www.amazon.co.uk/dp/B0DGQWNTJT",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £99. Amazon price refreshed every morning."
-  },
-  {
-   "name": "nutribullet 600 Series",
-   "retailer": "Amazon",
-   "price": 54,
-   "url": "https://www.amazon.co.uk/dp/B01N27W15O",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £54.99. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Le Creuset 20cm round casserole",
-   "retailer": "Amazon",
-   "price": 160.3,
-   "url": "https://www.amazon.co.uk/dp/B00YUYWGL8",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £179.68. Amazon price refreshed every morning."
-  },
-  {
-   "name": "Monopoly with storage tray",
-   "retailer": "Amazon",
-   "price": 14.99,
-   "url": "https://www.amazon.co.uk/dp/B0DMW6778N",
-   "verdict": "Real Boxing Day cut",
-   "verdictLevel": "great",
-   "note": "The lowest we saw from 1 to 24 December was £15.99. Amazon price refreshed every morning."
-  }
- ],
- "body": "## Which Amazon Boxing Day deals are real?\n\nThe cards above are products that cost less on 26 December than at any of our daily checks from 1 to 24 December. Prices can change through the day, so check the price on Amazon before you buy.\n\nLooking at something else? Paste the Amazon link into our [price checker](/amazon-price-checker/) to see how today's price compares.\n\n## Do you need Prime?\n\nMostly no. Prime gives you free fast delivery, and a few deals may be Prime-only. A [Prime free trial](https://www.amazon.co.uk/amazonprime) lasts 30 days if you're eligible, and you can cancel before it renews.\n\n## Is Boxing Day cheaper than Black Friday on Amazon?\n\nUsually not by much. Last year:\n\n- Some prices simply **returned to Black Friday levels**. The Ninja Double Stack XL was back to its Black Friday price, and AirPods Pro 2 were still at their Black Friday price.\n- The biggest cuts were on **Amazon devices** and older models being cleared.\n- Some were **dearer than earlier in December**. One Boxing Day preview listed a Ring doorbell at £49.99 that had been £39.99 earlier that month.\n\nThe pattern: popular gifts (AirPods, Lego, Ring, Kindles) rarely get cheaper after Christmas, because demand has already peaked and stock is lower. Clearance lines, fashion, last year's TVs and laptops, and Christmas leftovers are where Boxing Day tends to win. Our own data says the same: see the [full table](/guides/boxing-day-vs-black-friday-prices-uk/).\n\n## Buy now or wait for January?\n\n- **Buy now** if today's price is below its December low and you want it anyway. Sale stock can run out.\n- **Wait** if it cost less earlier in December. There's a fair chance it will come back down.\n- **Bought it before Christmas and it's cheaper now?** Check the return date on your Amazon order page. Many Christmas orders have a longer returns window.\n\n## Got Christmas money for books?\n\n{{until:2026-12-17|If you want Audible, Amazon's current offer (£0.99 a month for three months for eligible members) ends on 17 December, before Boxing Day.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) has the details. Kindle readers can also try [Kindle Unlimited](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) free.\n\n## FAQs\n\n### Is there an Amazon Boxing Day sale in 2026?\n\nPrices on some products did drop by the morning of 26 December, as the cards above show. Amazon's own [deals page](https://www.amazon.co.uk/deals) lists its current offers.\n\n### How long do Amazon's Boxing Day deals last?\n\nThere's no fixed end date we can point to. Last year some deals lasted a single day and others carried on into January.\n\n### Is Boxing Day better than Black Friday on Amazon?\n\nRarely for popular gifts. See our [Black Friday vs Boxing Day table](/guides/boxing-day-vs-black-friday-prices-uk/), which compares the same products.\n\n### How do I know if a deal is real?\n\nCompare the price with what the same product cost over the last few weeks, not with the 'was' price. That's what our [Boxing Day price check](/boxing-day-price-check-2026/) does.\n\nSee also: [Boxing Day price check](/boxing-day-price-check-2026/), [Boxing Day phone deals](/guides/boxing-day-phone-deals-uk/), [Garmin](/guides/boxing-day-garmin-deals-uk/), [Samsung](/guides/boxing-day-samsung-deals-uk/), [gaming](/guides/boxing-day-gaming-deals-uk/), [hair stylers](/guides/boxing-day-hair-deals-uk/), [January sales 2027](/guides/january-sales-2027-uk/), [Amazon price drops today](/amazon-price-drops-today/), [last-minute Christmas gifts](/guides/last-minute-christmas-gifts-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [£25 Amazon gift card ideas](/guides/what-to-buy-with-25-amazon-gift-card-uk/), [£50 Amazon gift card ideas](/guides/what-to-buy-with-50-amazon-gift-card-uk/), [£100 Amazon gift card ideas](/guides/what-to-buy-with-100-amazon-gift-card-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Boxing Day Ninja deals](/guides/boxing-day-ninja-deals-uk/).\n\nNew: [what to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/), [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Boxing Day headphones prices to beat](/guides/boxing-day-headphones-deals-uk/).\n\nSee also: [John Lewis January sale](/guides/john-lewis-january-sale-2027-uk/), [When is the next Amazon sale in the UK?](/guides/when-is-the-next-amazon-sale-uk/), [When is Prime Day 2027?](/guides/when-is-prime-day-2027-uk/), [Best Roombas UK](/guides/best-roomba-uk/), [Best Inflatable Hot Tubs UK](/guides/best-hot-tub-uk/)."
+  "type": "guide",
+  "date": "2026-11-28",
+  "updated": "2026-12-26",
+  "slug": "amazon-boxing-day-sale-2026",
+  "title": "Amazon Boxing Day sale 2026: the real deals today",
+  "seoTitle": "Amazon Sale UK: Real Price Cuts Today, Boxing Day to New Year (Checked {{checked}})",
+  "description": "Amazon Boxing Day deals that are really cheaper: today's UK prices below the lowest we saw in December, checked every morning, and what to skip.",
+  "tags": [
+    "boxing-day",
+    "sales",
+    "amazon"
+  ],
+  "intro": "**Short answer (checked {{checked}}): Boxing Day is over, but these Amazon UK cuts are still on today: {{below:B0GX6VQ15Y:9999|the Dyson V8 Cyclone at {{p:B0GX6VQ15Y}}, the Tineco|the Tineco}} S7 Master floor cleaner at {{p:B0G2KT2579}} and the Roomba Max 775 at {{p:B0HF5FJ2S6}}. Also good: the DREAME L50 Ultra AE robot vacuum at {{p:B0GT1X2B1P}}, the Samsung 50-inch QN80H TV at {{p:B0GYZPLTHG}} and the Remington ONE hair dryer at {{p:B0CM6D3BCZ}}.**",
+  "deals": [
+    {
+      "name": "Tineco Floor One S7 Master wet and dry vacuum",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0G2KT2579",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £599. It was £599 on Boxing Day, and £439 at its lowest in December before now. Amazon price refreshed every morning."
+    },
+    {
+      "name": "iRobot Roomba Max 775 Combo robot vacuum",
+      "retailer": "Amazon",
+      "price": 478.98,
+      "url": "https://www.amazon.co.uk/dp/B0HF5FJ2S6",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £799. It was £799 at our checks from 23 to 26 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Google Pixel 10 Pro, 128GB (Obsidian)",
+      "retailer": "Amazon",
+      "price": 492.33,
+      "url": "https://www.amazon.co.uk/dp/B0FHL2XPXS",
+      "verdict": "Price cut",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £649.99. It was £649.99 at our checks from 22 to 25 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Bissell ProHeat 2X Revolution Pet Pro carpet cleaner",
+      "retailer": "Amazon",
+      "price": 189.6,
+      "url": "https://www.amazon.co.uk/dp/B07C78HWM5",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £270. It was £270 on Boxing Day, and £211.47 at its lowest in December before now. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Dyson V8 Cyclone cordless vacuum",
+      "retailer": "Amazon",
+      "price": 207,
+      "url": "https://www.amazon.co.uk/dp/B0GX6VQ15Y",
+      "verdict": "Price cut",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £279.15. It was £259 on Boxing Day and £287.40 in mid-December. Up to 60 minutes a charge. Amazon price refreshed every morning."
+    },
+    {
+      "name": "nutribullet Ultra 1200W blender",
+      "retailer": "Amazon",
+      "price": 99,
+      "url": "https://www.amazon.co.uk/dp/B0CSDWRT8N",
+      "verdict": "Price cut today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £129.99. It was £129 at our checks from 17 to 25 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Mobvoi under-desk walking pad",
+      "retailer": "Amazon",
+      "price": 113.39,
+      "url": "https://www.amazon.co.uk/dp/B0DRHVSHQY",
+      "verdict": "Cheaper again today",
+      "verdictLevel": "great",
+      "note": "The lowest price at our December checks; it was as high as £139.99. It was £139.99 on 24 December. Amazon price refreshed every morning."
+    },
+    {
+      "name": "DREAME L50 Ultra AE robot vacuum and mop",
+      "retailer": "Amazon",
+      "price": 399,
+      "url": "https://www.amazon.co.uk/dp/B0GT1X2B1P",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £549. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung 50-inch QN80H Neo QLED TV",
+      "retailer": "Amazon",
+      "price": 639,
+      "url": "https://www.amazon.co.uk/dp/B0GYZPLTHG",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £649. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Sage Barista Touch Impress coffee machine",
+      "retailer": "Amazon",
+      "price": 784.99,
+      "url": "https://www.amazon.co.uk/dp/B0DZ2YSZ7M",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £991.67. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Remington ONE Dry and Style hair dryer",
+      "retailer": "Amazon",
+      "price": 49.99,
+      "url": "https://www.amazon.co.uk/dp/B0CM6D3BCZ",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £66. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Samsung Galaxy Buds4 Pro",
+      "retailer": "Amazon",
+      "price": 136,
+      "url": "https://www.amazon.co.uk/dp/B0G58R6868",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £139. Amazon price refreshed every morning."
+    },
+    {
+      "name": "dreame H14 wet and dry vacuum",
+      "retailer": "Amazon",
+      "price": 455.18,
+      "url": "https://www.amazon.co.uk/dp/B0D3RM9PGF",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £541.89. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Nextbase 322GW front and rear dash cam",
+      "retailer": "Amazon",
+      "price": 160.65,
+      "url": "https://www.amazon.co.uk/dp/B07ZJHK5BM",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £189. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Optimum Nutrition Gold Standard whey, 900g",
+      "retailer": "Amazon",
+      "price": 39.99,
+      "url": "https://www.amazon.co.uk/dp/B000GISTZ4",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £45.12. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Xbox Wireless Headset",
+      "retailer": "Amazon",
+      "price": 94.99,
+      "url": "https://www.amazon.co.uk/dp/B0DGQWNTJT",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £99. Amazon price refreshed every morning."
+    },
+    {
+      "name": "nutribullet 600 Series",
+      "retailer": "Amazon",
+      "price": 54,
+      "url": "https://www.amazon.co.uk/dp/B01N27W15O",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £54.99. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Le Creuset 20cm round casserole",
+      "retailer": "Amazon",
+      "price": 160.3,
+      "url": "https://www.amazon.co.uk/dp/B00YUYWGL8",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £179.68. Amazon price refreshed every morning."
+    },
+    {
+      "name": "Monopoly with storage tray",
+      "retailer": "Amazon",
+      "price": 14.99,
+      "url": "https://www.amazon.co.uk/dp/B0DMW6778N",
+      "verdict": "Real Boxing Day cut",
+      "verdictLevel": "great",
+      "note": "The lowest we saw from 1 to 24 December was £15.99. Amazon price refreshed every morning."
+    }
+  ],
+  "body": "## Which Amazon Boxing Day deals are real?\n\nThe cards above are products that cost less on 26 December than at any of our daily checks from 1 to 24 December. Prices can change through the day, so check the price on Amazon before you buy.\n\nLooking at something else? Paste the Amazon link into our [price checker](/amazon-price-checker/) to see how today's price compares.\n\n## Do you need Prime?\n\nMostly no. Prime gives you free fast delivery, and a few deals may be Prime-only. A [Prime free trial](https://www.amazon.co.uk/amazonprime) lasts 30 days if you're eligible, and you can cancel before it renews.\n\n## Is Boxing Day cheaper than Black Friday on Amazon?\n\nUsually not by much. Last year:\n\n- Some prices simply **returned to Black Friday levels**. The Ninja Double Stack XL was back to its Black Friday price, and AirPods Pro 2 were still at their Black Friday price.\n- The biggest cuts were on **Amazon devices** and older models being cleared.\n- Some were **dearer than earlier in December**. One Boxing Day preview listed a Ring doorbell at £49.99 that had been £39.99 earlier that month.\n\nThe pattern: popular gifts (AirPods, Lego, Ring, Kindles) rarely get cheaper after Christmas, because demand has already peaked and stock is lower. Clearance lines, fashion, last year's TVs and laptops, and Christmas leftovers are where Boxing Day tends to win. Our own data says the same: see the [full table](/guides/boxing-day-vs-black-friday-prices-uk/).\n\n## Buy now or wait for January?\n\n- **Buy now** if today's price is below its December low and you want it anyway. Sale stock can run out.\n- **Wait** if it cost less earlier in December. There's a fair chance it will come back down.\n- **Bought it before Christmas and it's cheaper now?** Check the return date on your Amazon order page. Many Christmas orders have a longer returns window.\n\n## Got Christmas money for books?\n\n{{until:2026-12-17|If you want Audible, Amazon's current offer (£0.99 a month for three months for eligible members) ends on 17 December, before Boxing Day.|New Audible members can usually get a 30-day free trial: [how it works](/guides/audible-free-trial-deals-uk/).}} Our [Audible free trial guide](/guides/audible-free-trial-deals-uk/) has the details. Kindle readers can also try [Kindle Unlimited](https://www.amazon.co.uk/kindle-dbs/hz/subscribe/ku) free.\n\n## FAQs\n\n### Is there an Amazon Boxing Day sale in 2026?\n\nPrices on some products did drop by the morning of 26 December, as the cards above show. Amazon's own [deals page](https://www.amazon.co.uk/deals) lists its current offers.\n\n### How long do Amazon's Boxing Day deals last?\n\nThere's no fixed end date we can point to. Last year some deals lasted a single day and others carried on into January.\n\n### Is Boxing Day better than Black Friday on Amazon?\n\nRarely for popular gifts. See our [Black Friday vs Boxing Day table](/guides/boxing-day-vs-black-friday-prices-uk/), which compares the same products.\n\n### How do I know if a deal is real?\n\nCompare the price with what the same product cost over the last few weeks, not with the 'was' price. That's what our [Boxing Day price check](/boxing-day-price-check-2026/) does.\n\nSee also: [Boxing Day price check](/boxing-day-price-check-2026/), [Boxing Day phone deals](/guides/boxing-day-phone-deals-uk/), [Garmin](/guides/boxing-day-garmin-deals-uk/), [Samsung](/guides/boxing-day-samsung-deals-uk/), [gaming](/guides/boxing-day-gaming-deals-uk/), [hair stylers](/guides/boxing-day-hair-deals-uk/), [January sales 2027](/guides/january-sales-2027-uk/), [Amazon price drops today](/amazon-price-drops-today/), [last-minute Christmas gifts](/guides/last-minute-christmas-gifts-uk/), [Boxing Day iPad deals](/guides/boxing-day-ipad-deals-uk/), [Boxing Day Kindle deals](/guides/boxing-day-kindle-deals-uk/), [Boxing Day Fire TV Stick deals](/guides/boxing-day-fire-tv-stick-deals-uk/), [Boxing Day Apple Watch deals](/guides/boxing-day-apple-watch-deals-uk/), [Boxing Day PS5 deals](/guides/boxing-day-ps5-deals-uk/), [Boxing Day AirTag deals](/guides/boxing-day-airtag-deals-uk/), [Boxing Day Oral-B deals](/guides/boxing-day-oral-b-deals-uk/), [Boxing Day robot vacuum deals](/guides/boxing-day-robot-vacuum-deals-uk/), [Boxing Day Echo deals](/guides/boxing-day-echo-deals-uk/), [Boxing Day Samsung tablet deals](/guides/boxing-day-samsung-tablet-deals-uk/), [Boxing Day AirPods deals](/guides/boxing-day-airpods-deals-uk/), [Boxing Day Meta Quest deals](/guides/boxing-day-meta-quest-deals-uk/), [Boxing Day Pokémon deals](/guides/boxing-day-pokemon-deals-uk/), [Boxing Day Dyson deals](/guides/boxing-day-dyson-deals-uk/), [Boxing Day Switch 2 deals](/guides/boxing-day-nintendo-switch-2-deals-uk/), [£25 Amazon gift card ideas](/guides/what-to-buy-with-25-amazon-gift-card-uk/), [£50 Amazon gift card ideas](/guides/what-to-buy-with-50-amazon-gift-card-uk/), [£100 Amazon gift card ideas](/guides/what-to-buy-with-100-amazon-gift-card-uk/), [Boxing Day vs Black Friday: our price data](/guides/boxing-day-vs-black-friday-prices-uk/), [Boxing Day laptop deals](/guides/boxing-day-laptop-deals-uk/), [Boxing Day Ninja deals](/guides/boxing-day-ninja-deals-uk/).\n\nNew: [what to buy with an Amazon gift card](/guides/what-to-buy-with-amazon-gift-card-uk/), [Boxing Day TV prices to beat](/guides/boxing-day-tv-deals-uk/), [Boxing Day Apple prices to beat](/guides/boxing-day-apple-deals-uk/), [Boxing Day air fryer prices to beat](/guides/boxing-day-air-fryer-deals-uk/), [Boxing Day headphones prices to beat](/guides/boxing-day-headphones-deals-uk/).\n\nSee also: [John Lewis January sale](/guides/john-lewis-january-sale-2027-uk/), [When is the next Amazon sale in the UK?](/guides/when-is-the-next-amazon-sale-uk/), [When is Prime Day 2027?](/guides/when-is-prime-day-2027-uk/), [Best Roombas UK](/guides/best-roomba-uk/), [Best Inflatable Hot Tubs UK](/guides/best-hot-tub-uk/)."
 }

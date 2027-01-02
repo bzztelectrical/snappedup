@@ -758,7 +758,15 @@
    "q": "carpet cleaner deals uk",
    "page": "carpet-cleaner-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 9,
+     "who": "checkeddeals x5, Appliances Direct x2, Argos, AO"
+    }
+   ]
   },
   {
    "q": "epilator deals uk",
@@ -1229,6 +1237,62 @@
      "us": 0,
      "links": 1,
      "who": "checkeddeals"
+    }
+   ]
+  },
+  {
+   "q": "best amazon deals today uk",
+   "page": "/prices/",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 10,
+     "who": "checkeddeals x9, Amazon"
+    }
+   ]
+  },
+  {
+   "q": "best deals today uk",
+   "page": "/",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 11,
+     "who": "Independent x6, Good Housekeeping x3, checkeddeals, TechRadar"
+    }
+   ]
+  },
+  {
+   "q": "when do january sales end uk 2027",
+   "page": "january-sales-2027-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "Independent"
+    }
+   ]
+  },
+  {
+   "q": "steam iron deals uk",
+   "page": "steam-iron-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 6,
+     "who": "checkeddeals x4, John Lewis, Product Inspector"
     }
    ]
   }
