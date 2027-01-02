@@ -922,7 +922,15 @@
    "q": "electric shaver deals uk",
    "page": "electric-shaver-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 5,
+     "who": "checkeddeals x5"
+    }
+   ]
   },
   {
    "q": "hair dryer deals uk",
@@ -934,7 +942,15 @@
    "q": "hair straightener deals uk",
    "page": "hair-straightener-deals-uk",
    "group": "wider",
-   "runs": []
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 2,
+     "who": "checkeddeals x2"
+    }
+   ]
   },
   {
    "q": "dyson airwrap deals uk",
@@ -1293,6 +1309,78 @@
      "us": 0,
      "links": 6,
      "who": "checkeddeals x4, John Lewis, Product Inspector"
+    }
+   ]
+  },
+  {
+   "q": "ninja af300uk price amazon uk",
+   "page": "air-fryer-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "checkeddeals"
+    }
+   ]
+  },
+  {
+   "q": "dyson v8 cyclone amazon price uk",
+   "page": "dyson-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 1,
+     "who": "checkeddeals"
+    }
+   ]
+  },
+  {
+   "q": "best air fryer on amazon uk",
+   "page": "air-fryer-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 6,
+     "who": "Amazon x4, BBC Good Food, Good Housekeeping"
+    }
+   ]
+  },
+  {
+   "q": "bathroom scales deals uk",
+   "page": "bathroom-scales-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 0,
+     "links": 3,
+     "who": "checkeddeals x2, Argos"
+    }
+   ]
+  },
+  {
+   "q": "electric blanket deals uk",
+   "page": "electric-blanket-deals-uk",
+   "group": "money",
+   "runs": [
+    {
+     "d": "2027-01-02",
+     "on": "chatgpt",
+     "us": 1,
+     "links": 7,
+     "who": "checkeddeals x3, Argos x3",
+     "ours": "/guides/electric-blanket-deals-uk/",
+     "pos": 7
     }
    ]
   }
